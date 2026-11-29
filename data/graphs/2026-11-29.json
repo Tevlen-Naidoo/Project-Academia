@@ -1,0 +1,1371 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T11:59:46.246518Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2611.33380",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.33380",
+            "ids": {
+              "arxiv": "2611.33380",
+              "doi": "10.1109/IROS60139.2025.11245845",
+              "s2": "5024ee1d02536ffd8e418e0c54f0062ee1902a44",
+              "openalex": "W4416749636"
+            },
+            "title": "FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots",
+            "year": 2025,
+            "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+            "citations": 6,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "This work proposes FOCI (Field Overlap Collision Integral), an algorithm that is able to optimize trajectories directly on the Gaussians themselves, using the notion of the overlap integral between Gaussians in 3D Gaussian Splats.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.33380",
+              "pdf": "https://arxiv.org/pdf/2611.33380"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2110.00168",
+            "ids": {
+              "arxiv": "2110.00168",
+              "doi": "10.1109/lra.2022.3150497",
+              "s2": "edcf7fd9cb17dfd9f6e6d6e97620b31cd7613a8d"
+            },
+            "title": "Vision-Only Robot Navigation in a Neural Radiance World",
+            "year": 2021,
+            "venue": "IEEE Robotics and Automation Letters",
+            "citations": 327,
+            "influential_citations": 21,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2110.00168",
+              "pdf": "https://arxiv.org/pdf/2110.00168",
+              "doi": "https://doi.org/10.1109/lra.2022.3150497"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2403.11625",
+            "ids": {
+              "arxiv": "2403.11625",
+              "doi": "10.1109/tpami.2025.3538496",
+              "s2": "a84a0cbc20351aa27ef74eca9fd8ccb8372ca865"
+            },
+            "title": "GaussNav: Gaussian Splatting for Visual Navigation",
+            "year": 2024,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 93,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2403.11625",
+              "pdf": "https://arxiv.org/pdf/2403.11625",
+              "doi": "https://doi.org/10.1109/tpami.2025.3538496"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s10107-004-0559-y",
+            "ids": {
+              "doi": "10.1007/s10107-004-0559-y",
+              "s2": "321759af5a7d74afeb515719d8da25fba4759764"
+            },
+            "title": "On the implementation of an interior-point filter line-search algorithm for large-scale nonlinear programming",
+            "year": 2006,
+            "venue": "Mathematical programming",
+            "citations": 10466,
+            "influential_citations": 970,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/321759af5a7d74afeb515719d8da25fba4759764",
+              "doi": "https://doi.org/10.1007/s10107-004-0559-y"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.04079",
+            "ids": {
+              "arxiv": "2308.04079",
+              "doi": "10.1145/3592433",
+              "s2": "2cc1d857e86d5152ba7fe6a8355c2a0150cc280a"
+            },
+            "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+            "year": 2023,
+            "venue": "ACM Transactions on Graphics",
+            "citations": 11928,
+            "influential_citations": 2992,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.04079",
+              "pdf": "https://arxiv.org/pdf/2308.04079",
+              "doi": "https://doi.org/10.1145/3592433"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tssc.1968.300136",
+            "ids": {
+              "doi": "10.1109/tssc.1968.300136",
+              "s2": "221aa3be55a4ead8fc2aa83b12aac370bfba72f5"
+            },
+            "title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
+            "year": 1968,
+            "venue": "IEEE Transactions on Systems Science and Cybernetics",
+            "citations": 14354,
+            "influential_citations": 530,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/221aa3be55a4ead8fc2aa83b12aac370bfba72f5",
+              "doi": "https://doi.org/10.1109/tssc.1968.300136"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/99.660313",
+            "ids": {
+              "doi": "10.1109/99.660313",
+              "s2": "32ef8d891edde06cc01357fa5c4d1ab7fe631720"
+            },
+            "title": "OpenMP: an industry standard API for shared-memory programming",
+            "year": 1998,
+            "citations": 3907,
+            "influential_citations": 452,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/32ef8d891edde06cc01357fa5c4d1ab7fe631720",
+              "doi": "https://doi.org/10.1109/99.660313"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s12532-018-0139-4",
+            "ids": {
+              "doi": "10.1007/s12532-018-0139-4",
+              "s2": "71b03c8885b425c02e0b722c1133fcccb70ba413"
+            },
+            "title": "CasADi: a software framework for nonlinear optimization and optimal control",
+            "year": 2018,
+            "venue": "Mathematical Programming Computation",
+            "citations": 4426,
+            "influential_citations": 278,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/71b03c8885b425c02e0b722c1133fcccb70ba413",
+              "doi": "https://doi.org/10.1007/s12532-018-0139-4"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2003.08934",
+            "ids": {
+              "arxiv": "2003.08934",
+              "doi": "10.48550/arxiv.2003.08934",
+              "s2": "428b663772dba998f5dc6a24488fff1858a0899f"
+            },
+            "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+            "year": 2020,
+            "venue": "European Conference on Computer Vision",
+            "citations": 1847,
+            "influential_citations": 301,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2003.08934",
+              "pdf": "https://arxiv.org/pdf/2003.08934",
+              "doi": "https://doi.org/10.48550/arxiv.2003.08934"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2112.05131",
+            "ids": {
+              "arxiv": "2112.05131",
+              "doi": "10.1109/cvpr52688.2022.00542",
+              "s2": "e91f73aaef155391b5b07e6612f5346dea888f64"
+            },
+            "title": "Plenoxels: Radiance Fields without Neural Networks",
+            "year": 2021,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 2436,
+            "influential_citations": 152,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2112.05131",
+              "pdf": "https://arxiv.org/pdf/2112.05131",
+              "doi": "https://doi.org/10.1109/cvpr52688.2022.00542"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2201.08117",
+            "ids": {
+              "arxiv": "2201.08117",
+              "doi": "10.1126/scirobotics.abk2822",
+              "s2": "5da5c2167a85ecb5d1ea22656ae36fdf995df0f2"
+            },
+            "title": "Learning robust perceptive locomotion for quadrupedal robots in the wild",
+            "year": 2022,
+            "venue": "Science Robotics",
+            "citations": 1353,
+            "influential_citations": 72,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2201.08117",
+              "pdf": "https://arxiv.org/pdf/2201.08117",
+              "doi": "https://doi.org/10.1126/scirobotics.abk2822"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/icra.2011.5980280",
+            "ids": {
+              "doi": "10.1109/icra.2011.5980280",
+              "s2": "56ca783385dfa46a3917850bb52179d0bba25903"
+            },
+            "title": "STOMP: Stochastic trajectory optimization for motion planning",
+            "year": 2011,
+            "venue": "IEEE International Conference on Robotics and Automation",
+            "citations": 1084,
+            "influential_citations": 97,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/56ca783385dfa46a3917850bb52179d0bba25903",
+              "doi": "https://doi.org/10.1109/icra.2011.5980280"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/0278364913488805",
+            "ids": {
+              "doi": "10.1177/0278364913488805",
+              "s2": "f358d770a1c31a67a06d467827bfde9f298278ac"
+            },
+            "title": "CHOMP: Covariant Hamiltonian optimization for motion planning",
+            "year": 2013,
+            "venue": "Int. J. Robotics Res.",
+            "citations": 958,
+            "influential_citations": 95,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f358d770a1c31a67a06d467827bfde9f298278ac",
+              "doi": "https://doi.org/10.1177/0278364913488805"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iros.2016.7758092",
+            "ids": {
+              "doi": "10.1109/iros.2016.7758092",
+              "s2": "bfba319e021ec261ad7cad164749cc5eb85951f5"
+            },
+            "title": "ANYmal - a highly mobile and dynamic quadrupedal robot",
+            "year": 2016,
+            "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+            "citations": 1060,
+            "influential_citations": 51,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bfba319e021ec261ad7cad164749cc5eb85951f5",
+              "doi": "https://doi.org/10.1109/iros.2016.7758092"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/icra.2011.5980479",
+            "ids": {
+              "doi": "10.1109/icra.2011.5980479",
+              "s2": "54d0fc859a6d9df491f4cec2ba994ab8275cbc44"
+            },
+            "title": "Anytime Motion Planning using the RRT*",
+            "year": 2011,
+            "venue": "IEEE International Conference on Robotics and Automation",
+            "citations": 956,
+            "influential_citations": 53,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/54d0fc859a6d9df491f4cec2ba994ab8275cbc44",
+              "doi": "https://doi.org/10.1109/icra.2011.5980479"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2008.08835",
+            "ids": {
+              "arxiv": "2008.08835",
+              "doi": "10.1109/lra.2020.3047728",
+              "s2": "6fd8ff3bfee9ba2b57eea07780da868964a47486"
+            },
+            "title": "EGO-Planner: An ESDF-Free Gradient-Based Local Planner for Quadrotors",
+            "year": 2020,
+            "venue": "IEEE Robotics and Automation Letters",
+            "citations": 657,
+            "influential_citations": 63,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2008.08835",
+              "pdf": "https://arxiv.org/pdf/2008.08835",
+              "doi": "https://doi.org/10.1109/lra.2020.3047728"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1911.08860",
+            "ids": {
+              "arxiv": "1911.08860",
+              "doi": "10.48550/arxiv.1911.08860",
+              "s2": "89e6ede718a1363eced7e70049e0e686ab98307a"
+            },
+            "title": "Efficient Derivative Computation for Cumulative B-Splines on Lie Groups",
+            "year": 2019,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 125,
+            "influential_citations": 27,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1911.08860",
+              "pdf": "https://arxiv.org/pdf/1911.08860",
+              "doi": "https://doi.org/10.48550/arxiv.1911.08860"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:809d6288df1657ba9e8ee9b9373f0a9717f69b00",
+            "ids": {
+              "s2": "809d6288df1657ba9e8ee9b9373f0a9717f69b00"
+            },
+            "title": "MA27 -- A set of Fortran subroutines for solving sparse symmetric sets of linear equations",
+            "year": 1982,
+            "citations": 157,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/809d6288df1657ba9e8ee9b9373f0a9717f69b00"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1002/rob.21842",
+            "ids": {
+              "doi": "10.1002/rob.21842",
+              "s2": "573d95bab7a3df7f87e72a5e4693ad6c4dad811b"
+            },
+            "title": "Flying on point clouds: Online trajectory generation and autonomous navigation for quadrotors in cluttered environments",
+            "year": 2018,
+            "venue": "J. Field Robotics",
+            "citations": 181,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/573d95bab7a3df7f87e72a5e4693ad6c4dad811b",
+              "doi": "https://doi.org/10.1002/rob.21842"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.26910",
+            "ids": {
+              "arxiv": "2607.26910",
+              "doi": "10.1145/3767308.3835366",
+              "s2": "d7e9f4a4e05a7ce5ac2631ce2030537c0e635821"
+            },
+            "title": "CinemaTraj: Composing Atomic Camera Trajectories for 3D Scenes with LLM Agents",
+            "year": 2026,
+            "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+            "citations": 4,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.26910",
+              "pdf": "https://arxiv.org/pdf/2607.26910",
+              "doi": "https://doi.org/10.1145/3767308.3835366"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2512.09656",
+            "ids": {
+              "arxiv": "2512.09656",
+              "doi": "10.48550/arxiv.2512.09656",
+              "s2": "5c414c740d0eb3725bc8d29422aee56f78d31957"
+            },
+            "title": "ReMoSPLAT: Reactive Mobile Manipulation Control on a Gaussian Splat",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2512.09656",
+              "pdf": "https://arxiv.org/pdf/2512.09656",
+              "doi": "https://doi.org/10.48550/arxiv.2512.09656"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.04595",
+            "ids": {
+              "arxiv": "2507.04595",
+              "doi": "10.1109/jsteap.2026.3715562",
+              "s2": "fc85ef31328d639ba7c79c10588ab9a1f3277a1f"
+            },
+            "title": "Photon Splatting: A Physics-Guided Neural Surrogate for Real-Time Channel Modeling in Quasi-Static Wireless Environments",
+            "year": 2025,
+            "venue": "IEEE Journal of Selected Topics in Electromagnetics, Antennas and Propagation",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.04595",
+              "pdf": "https://arxiv.org/pdf/2507.04595",
+              "doi": "https://doi.org/10.1109/jsteap.2026.3715562"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.08948",
+            "ids": {
+              "arxiv": "2607.08948",
+              "doi": "10.1109/icra57385.2026.11697029",
+              "s2": "07b65756ba1ca3417bca96a909389044e0cd8d73"
+            },
+            "title": "SplatCtrl: Perception–Action Coupling via Gaussian Scene Representations and Reactive Robot Control",
+            "year": 2026,
+            "venue": "IEEE International Conference on Robotics and Automation",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.08948",
+              "pdf": "https://arxiv.org/pdf/2607.08948",
+              "doi": "https://doi.org/10.1109/icra57385.2026.11697029"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.11752",
+            "ids": {
+              "arxiv": "2610.11752",
+              "s2": "5300e7eaa575d8cf4063809418935582f0700d07"
+            },
+            "title": "2DGS-Planner: Rasterization-based Path Planning in 2D Gaussian Splatting Map",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.11752",
+              "pdf": "https://arxiv.org/pdf/2610.11752"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.00673",
+            "ids": {
+              "arxiv": "2607.00673",
+              "doi": "10.48550/arxiv.2607.00673",
+              "s2": "c8caf9beb725b4a2172aa49ef600c4c315c7249d"
+            },
+            "title": "Path Planning in Physically Viable World Models",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.00673",
+              "pdf": "https://arxiv.org/pdf/2607.00673",
+              "doi": "https://doi.org/10.48550/arxiv.2607.00673"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2611.33380",
+          "target": "arxiv:2110.00168",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "arxiv:2403.11625",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "doi:10.1007/s10107-004-0559-y",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "doi:10.1109/tssc.1968.300136",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "doi:10.1109/99.660313",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "doi:10.1007/s12532-018-0139-4",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "arxiv:2003.08934",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "arxiv:2112.05131",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "arxiv:2201.08117",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "doi:10.1109/icra.2011.5980280",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "doi:10.1177/0278364913488805",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "doi:10.1109/iros.2016.7758092",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "doi:10.1109/icra.2011.5980479",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "arxiv:2008.08835",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "arxiv:1911.08860",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "s2:809d6288df1657ba9e8ee9b9373f0a9717f69b00",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "doi:10.1002/rob.21842",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26910",
+          "target": "arxiv:2611.33380",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.09656",
+          "target": "arxiv:2611.33380",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.04595",
+          "target": "arxiv:2611.33380",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.08948",
+          "target": "arxiv:2611.33380",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.11752",
+          "target": "arxiv:2611.33380",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.00673",
+          "target": "arxiv:2611.33380",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33380",
+          "target": "arxiv:2512.09656",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.11625",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.04079",
+          "target": "arxiv:2003.08934",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.04079",
+          "target": "arxiv:2112.05131",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.08835",
+          "target": "doi:10.1109/icra.2011.5980280",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26910",
+          "target": "arxiv:2403.11625",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26910",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.09656",
+          "target": "doi:10.1177/0278364913488805",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.09656",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.04595",
+          "target": "arxiv:2403.11625",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.04595",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.08948",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.11752",
+          "target": "arxiv:2512.09656",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.11752",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.11752",
+          "target": "arxiv:2110.00168",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.00673",
+          "target": "doi:10.1007/s10107-004-0559-y",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.00673",
+          "target": "arxiv:2110.00168",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 6,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.32313",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.32313",
+            "ids": {
+              "arxiv": "2611.32313",
+              "doi": "10.4230/LIPIcs.IPEC.2024.24",
+              "s2": "9d4d4d4a698cd4e4b15d404a76832d6a264d7f09"
+            },
+            "title": "Roman Hitting Functions",
+            "year": 2026,
+            "venue": "International Symposium on Parameterized and Exact Computation",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.32313",
+              "pdf": "https://arxiv.org/pdf/2611.32313",
+              "doi": "https://doi.org/10.4230/LIPIcs.IPEC.2024.24"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-0-387-35608-2_24",
+            "ids": {
+              "doi": "10.1007/978-0-387-35608-2_24",
+              "s2": "5f288a83da8946db12e88bec1e63f18e8001c2bb"
+            },
+            "title": "Server Placements, Roman Domination and other Dominating Set Variants",
+            "year": 2002,
+            "venue": "IFIP TCS",
+            "citations": 34,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5f288a83da8946db12e88bec1e63f18e8001c2bb",
+              "doi": "https://doi.org/10.1007/978-0-387-35608-2_24"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-1-4471-5559-1",
+            "ids": {
+              "doi": "10.1007/978-1-4471-5559-1",
+              "s2": "6d6b407d16a9159c3449b9e01fc99b4103669150"
+            },
+            "title": "Fundamentals of Parameterized Complexity",
+            "year": 2013,
+            "venue": "Texts in Computer Science",
+            "citations": 1557,
+            "influential_citations": 139,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6d6b407d16a9159c3449b9e01fc99b4103669150",
+              "doi": "https://doi.org/10.1007/978-1-4471-5559-1"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1287/moor.4.3.233",
+            "ids": {
+              "doi": "10.1287/moor.4.3.233",
+              "s2": "b4e0ca86d00efc6c548939e3ed614bf64dd9d0ab"
+            },
+            "title": "A Greedy Heuristic for the Set-Covering Problem",
+            "year": 1979,
+            "venue": "Mathematics of Operations Research",
+            "citations": 2927,
+            "influential_citations": 237,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b4e0ca86d00efc6c548939e3ed614bf64dd9d0ab",
+              "doi": "https://doi.org/10.1287/moor.4.3.233"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1409.3742",
+            "ids": {
+              "arxiv": "1409.3742",
+              "doi": "10.48550/arxiv.1409.3742",
+              "s2": "9885b180fb86deb0be6ab2fb98f3f7d441bb34ab"
+            },
+            "title": "Data reductions and combinatorial bounds for improved approximation algorithms",
+            "year": 2014,
+            "venue": "Journal of computer and system sciences (Print)",
+            "citations": 14,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1409.3742",
+              "pdf": "https://arxiv.org/pdf/1409.3742",
+              "doi": "https://doi.org/10.48550/arxiv.1409.3742"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/3-540-29953-x",
+            "ids": {
+              "doi": "10.1007/3-540-29953-x",
+              "s2": "94899246a7c0b3592c6bf8f7aa0ad3c9203f61f9"
+            },
+            "title": "Parameterized Complexity Theory",
+            "year": 2006,
+            "venue": "Texts in Theoretical Computer Science. An EATCS Series",
+            "citations": 2257,
+            "influential_citations": 260,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/94899246a7c0b3592c6bf8f7aa0ad3c9203f61f9",
+              "doi": "https://doi.org/10.1007/3-540-29953-x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2204.04765",
+            "ids": {
+              "arxiv": "2204.04765",
+              "doi": "10.1007/s00453-024-01211-w",
+              "s2": "79abe240578e9361b361502b16af91a5712ede78"
+            },
+            "title": "Minimal Roman Dominating Functions: Extensions and Enumeration",
+            "year": 2022,
+            "venue": "Algorithmica",
+            "citations": 10,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2204.04765",
+              "pdf": "https://arxiv.org/pdf/2204.04765",
+              "doi": "https://doi.org/10.1007/s00453-024-01211-w"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2208.05261",
+            "ids": {
+              "arxiv": "2208.05261",
+              "doi": "10.48550/arxiv.2208.05261",
+              "s2": "a85e4b5ab92e70f342e78249e4a58b26aae332a2"
+            },
+            "title": "Roman Census: Enumerating and Counting Roman Dominating Functions on Graph Classes",
+            "year": 2022,
+            "venue": "International Symposium on Mathematical Foundations of Computer Science",
+            "citations": 6,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2208.05261",
+              "pdf": "https://arxiv.org/pdf/2208.05261",
+              "doi": "https://doi.org/10.48550/arxiv.2208.05261"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0020-0190(88)90065-8",
+            "ids": {
+              "doi": "10.1016/0020-0190(88)90065-8",
+              "s2": "bf6af5a2d45964c7daf45a22976d6f2ffe205c16"
+            },
+            "title": "On Generating All Maximal Independent Sets",
+            "year": 1988,
+            "venue": "Information Processing Letters",
+            "citations": 914,
+            "influential_citations": 78,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bf6af5a2d45964c7daf45a22976d6f2ffe205c16",
+              "doi": "https://doi.org/10.1016/0020-0190(88)90065-8"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1305.1979",
+            "ids": {
+              "arxiv": "1305.1979",
+              "doi": "10.1145/2591796.2591884",
+              "s2": "d4501f8c91b9d1659ad0f4d73194d968bc5012b3"
+            },
+            "title": "Analytical approach to parallel repetition",
+            "year": 2013,
+            "venue": "Symposium on the Theory of Computing",
+            "citations": 609,
+            "influential_citations": 60,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1305.1979",
+              "pdf": "https://arxiv.org/pdf/1305.1979",
+              "doi": "https://doi.org/10.1145/2591796.2591884"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.disc.2003.06.004",
+            "ids": {
+              "doi": "10.1016/j.disc.2003.06.004",
+              "s2": "a68d391f3037372a6ddafcd5ff679f00438eff48"
+            },
+            "title": "Roman domination in graphs",
+            "year": 2004,
+            "venue": "Discrete Mathematics",
+            "citations": 649,
+            "influential_citations": 43,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a68d391f3037372a6ddafcd5ff679f00438eff48",
+              "doi": "https://doi.org/10.1016/j.disc.2003.06.004"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1137/s0097539793250299",
+            "ids": {
+              "doi": "10.1137/s0097539793250299",
+              "s2": "7ef4a7c086ff5d72484b029f03385ee575473ffc"
+            },
+            "title": "Identifying the Minimal Transversals of a Hypergraph and Related Problems",
+            "year": 1995,
+            "venue": "SIAM journal on computing (Print)",
+            "citations": 491,
+            "influential_citations": 41,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7ef4a7c086ff5d72484b029f03385ee575473ffc",
+              "doi": "https://doi.org/10.1137/s0097539793250299"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1002/net.1975.5.3.237",
+            "ids": {
+              "doi": "10.1002/net.1975.5.3.237",
+              "s2": "246f38b6c14664e1c434ffdbc224511d3812e0fb"
+            },
+            "title": "Bounds on Backtrack Algorithms for Listing Cycles, Paths, and Spanning Trees",
+            "year": 1975,
+            "venue": "Networks",
+            "citations": 306,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/246f38b6c14664e1c434ffdbc224511d3812e0fb",
+              "doi": "https://doi.org/10.1002/net.1975.5.3.237"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1601.02939",
+            "ids": {
+              "arxiv": "1601.02939",
+              "doi": "10.48550/arxiv.1601.02939",
+              "s2": "430efb5d94c93017fa174b1ef9d9800aa154063d"
+            },
+            "title": "The minimal hitting set generation problem: algorithms and computation",
+            "year": 2016,
+            "venue": "SIAM Journal on Discrete Mathematics",
+            "citations": 89,
+            "influential_citations": 6,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1601.02939",
+              "pdf": "https://arxiv.org/pdf/1601.02939",
+              "doi": "https://doi.org/10.48550/arxiv.1601.02939"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2002.05014",
+            "ids": {
+              "arxiv": "2002.05014",
+              "doi": "10.48550/arxiv.2002.05014",
+              "s2": "a86490b29619f3fded918f7d7eaee1018cf870ae"
+            },
+            "title": "Hypergraphs: an introduction and review",
+            "year": 2020,
+            "venue": "arXiv.org",
+            "citations": 65,
+            "influential_citations": 2,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2002.05014",
+              "pdf": "https://arxiv.org/pdf/2002.05014",
+              "doi": "https://doi.org/10.48550/arxiv.2002.05014"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1407.2053",
+            "ids": {
+              "arxiv": "1407.2053",
+              "doi": "10.1137/120862612",
+              "s2": "923d467cb2fb697cc60b368cbcfb49accb7cbeec"
+            },
+            "title": "On the Enumeration of Minimal Dominating Sets and Related Notions",
+            "year": 2014,
+            "venue": "SIAM Journal on Discrete Mathematics",
+            "citations": 110,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1407.2053",
+              "pdf": "https://arxiv.org/pdf/1407.2053",
+              "doi": "https://doi.org/10.1137/120862612"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-030-51117-3",
+            "ids": {
+              "doi": "10.1007/978-3-030-51117-3",
+              "s2": "9b43d293a4d86075a57494216446ca3de65bd890"
+            },
+            "title": "Topics in Domination in Graphs",
+            "year": 2020,
+            "venue": "Developments in Mathematics",
+            "citations": 184,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9b43d293a4d86075a57494216446ca3de65bd890",
+              "doi": "https://doi.org/10.1007/978-3-030-51117-3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:58e4011f49a9ea361ff1fc683ff80c3d8decc28f",
+            "ids": {
+              "s2": "58e4011f49a9ea361ff1fc683ff80c3d8decc28f"
+            },
+            "title": "APPLICATIONS AND VARIATIONS OF DOMINATION IN GRAPHS",
+            "year": 2000,
+            "citations": 91,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/58e4011f49a9ea361ff1fc683ff80c3d8decc28f"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-540-28639-4_15",
+            "ids": {
+              "doi": "10.1007/978-3-540-28639-4_15",
+              "s2": "dd8c658e31fb2b20a39a07a8de4db1c9abd4faf3"
+            },
+            "title": "A Structural View on Parameterizing Problems: Distance from Triviality",
+            "year": 2004,
+            "venue": "IWPEC",
+            "citations": 123,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/dd8c658e31fb2b20a39a07a8de4db1c9abd4faf3",
+              "doi": "https://doi.org/10.1007/978-3-540-28639-4_15"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1007/978-0-387-35608-2_24",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1007/978-1-4471-5559-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1287/moor.4.3.233",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "arxiv:1409.3742",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1007/3-540-29953-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "arxiv:2204.04765",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "arxiv:2208.05261",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1016/0020-0190(88)90065-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "arxiv:1305.1979",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1016/j.disc.2003.06.004",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1137/s0097539793250299",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1002/net.1975.5.3.237",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "arxiv:1601.02939",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "arxiv:2002.05014",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "arxiv:1407.2053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1007/978-3-030-51117-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "s2:58e4011f49a9ea361ff1fc683ff80c3d8decc28f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.32313",
+          "target": "doi:10.1007/978-3-540-28639-4_15",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1409.3742",
+          "target": "doi:10.1007/978-1-4471-5559-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2204.04765",
+          "target": "arxiv:1407.2053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2204.04765",
+          "target": "doi:10.1007/978-0-387-35608-2_24",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2204.04765",
+          "target": "arxiv:1409.3742",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2204.04765",
+          "target": "s2:58e4011f49a9ea361ff1fc683ff80c3d8decc28f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2204.04765",
+          "target": "doi:10.1007/978-3-030-51117-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2204.04765",
+          "target": "doi:10.1137/s0097539793250299",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2204.04765",
+          "target": "arxiv:1601.02939",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2204.04765",
+          "target": "doi:10.1016/j.disc.2003.06.004",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.05261",
+          "target": "arxiv:1407.2053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.05261",
+          "target": "doi:10.1007/978-0-387-35608-2_24",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.05261",
+          "target": "arxiv:1409.3742",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.05261",
+          "target": "arxiv:2204.04765",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.05261",
+          "target": "s2:58e4011f49a9ea361ff1fc683ff80c3d8decc28f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.05261",
+          "target": "doi:10.1007/978-3-030-51117-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.05261",
+          "target": "doi:10.1016/0020-0190(88)90065-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.05261",
+          "target": "doi:10.1137/s0097539793250299",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.05261",
+          "target": "arxiv:1601.02939",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1601.02939",
+          "target": "doi:10.1016/0020-0190(88)90065-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1601.02939",
+          "target": "doi:10.1137/s0097539793250299",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.2053",
+          "target": "doi:10.1137/s0097539793250299",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.34232",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.34232",
+            "ids": {
+              "arxiv": "2611.34232",
+              "s2": "4812759c622f13d5e16e64ea9a2752aa4e5da54a",
+              "openalex": "W7240047157"
+            },
+            "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "OS-Omni is introduced, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments, and indicates that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.34232",
+              "pdf": "https://arxiv.org/pdf/2611.34232"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T11:59:46.246518Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2611.33380",
+      "pick_title": "FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots",
+      "source": "s2",
+      "references_seen": 32,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2110.00168",
+            "ids": {
+              "arxiv": "2110.00168",
+              "doi": "10.1109/lra.2022.3150497",
+              "s2": "edcf7fd9cb17dfd9f6e6d6e97620b31cd7613a8d"
+            },
+            "title": "Vision-Only Robot Navigation in a Neural Radiance World",
+            "year": 2021,
+            "venue": "IEEE Robotics and Automation Letters",
+            "citations": 327,
+            "influential_citations": 21,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2110.00168",
+              "pdf": "https://arxiv.org/pdf/2110.00168",
+              "doi": "https://doi.org/10.1109/lra.2022.3150497"
+            }
+          },
+          "label": "background",
+          "score": 5.684,
+          "reasons": [
+            "Influential reference for this paper",
+            "327 citations"
+          ],
+          "quote": "We are confident that the existing issues can be resolved by constraining the trajectory to be close to the initial guess, tuning the weights of the individual cost terms, or using higher-order derivatives of the trajectory as the effort cost. b) Trajectories are parameterized over an interval that…",
+          "supports": [
+            "arxiv:2611.33380"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2403.11625",
+            "ids": {
+              "arxiv": "2403.11625",
+              "doi": "10.1109/tpami.2025.3538496",
+              "s2": "a84a0cbc20351aa27ef74eca9fd8ccb8372ca865"
+            },
+            "title": "GaussNav: Gaussian Splatting for Visual Navigation",
+            "year": 2024,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 93,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2403.11625",
+              "pdf": "https://arxiv.org/pdf/2403.11625",
+              "doi": "https://doi.org/10.1109/tpami.2025.3538496"
+            }
+          },
+          "label": "background",
+          "score": 5.079,
+          "reasons": [
+            "Influential reference for this paper",
+            "93 citations"
+          ],
+          "quote": "In GaussNav [4], Lei et al. reduce the Gaussian Splat to a point cloud of its means, which is voxelized and then projected to a two-dimensional cost map where trajectories are planned.",
+          "supports": [
+            "arxiv:2611.33380"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s10107-004-0559-y",
+            "ids": {
+              "doi": "10.1007/s10107-004-0559-y",
+              "s2": "321759af5a7d74afeb515719d8da25fba4759764"
+            },
+            "title": "On the implementation of an interior-point filter line-search algorithm for large-scale nonlinear programming",
+            "year": 2006,
+            "venue": "Mathematical programming",
+            "citations": 10466,
+            "influential_citations": 970,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/321759af5a7d74afeb515719d8da25fba4759764",
+              "doi": "https://doi.org/10.1007/s10107-004-0559-y"
+            }
+          },
+          "label": "background",
+          "score": 4.709,
+          "reasons": [
+            "10k citations"
+          ],
+          "supports": [
+            "arxiv:2611.33380"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": [
+        "TLDR lookup: batch at 0: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=paperId%2CexternalIds%2Cvenue%2CpublicationVenue%2CpublicationTypes%2Cjournal%2CpublicationDate%2CcitationCount%2CinfluentialCitationCount%2Ctldr"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2611.32313",
+      "pick_title": "Roman Hitting Functions",
+      "source": "s2",
+      "references_seen": 43,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1007/978-0-387-35608-2_24",
+            "ids": {
+              "doi": "10.1007/978-0-387-35608-2_24",
+              "s2": "5f288a83da8946db12e88bec1e63f18e8001c2bb"
+            },
+            "title": "Server Placements, Roman Domination and other Dominating Set Variants",
+            "year": 2002,
+            "venue": "IFIP TCS",
+            "citations": 34,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5f288a83da8946db12e88bec1e63f18e8001c2bb",
+              "doi": "https://doi.org/10.1007/978-0-387-35608-2_24"
+            }
+          },
+          "label": "background",
+          "score": 4.536,
+          "reasons": [
+            "Influential reference for this paper",
+            "34 citations"
+          ],
+          "quote": "…solution f ∗ for this M inimum RHF instance, we know that There is clearly a small gap between lower and upper bound in the previous theorem, but there is also a gap in the corresponding (in)approximability result concerning M inimum R oman D omination in [46] that is simply not made explicit.",
+          "supports": [
+            "arxiv:2611.32313"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-1-4471-5559-1",
+            "ids": {
+              "doi": "10.1007/978-1-4471-5559-1",
+              "s2": "6d6b407d16a9159c3449b9e01fc99b4103669150"
+            },
+            "title": "Fundamentals of Parameterized Complexity",
+            "year": 2013,
+            "venue": "Texts in Computer Science",
+            "citations": 1557,
+            "influential_citations": 139,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6d6b407d16a9159c3449b9e01fc99b4103669150",
+              "doi": "https://doi.org/10.1007/978-1-4471-5559-1"
+            }
+          },
+          "label": "background",
+          "score": 4.127,
+          "reasons": [
+            "1.6k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "This includes notions from parameterized complexity, concerning FPT and the further lower levels of the W -hierarchy up to W [3], as described in textbooks like [30, 24].",
+          "supports": [
+            "arxiv:2611.32313"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1287/moor.4.3.233",
+            "ids": {
+              "doi": "10.1287/moor.4.3.233",
+              "s2": "b4e0ca86d00efc6c548939e3ed614bf64dd9d0ab"
+            },
+            "title": "A Greedy Heuristic for the Set-Covering Problem",
+            "year": 1979,
+            "venue": "Mathematics of Operations Research",
+            "citations": 2927,
+            "influential_citations": 237,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b4e0ca86d00efc6c548939e3ed614bf64dd9d0ab",
+              "doi": "https://doi.org/10.1287/moor.4.3.233"
+            }
+          },
+          "label": "background",
+          "score": 3.962,
+          "reasons": [
+            "2.9k citations"
+          ],
+          "quote": "The claimed algorithm would run the well-known greedy algorithm for H itting S et (or S et C over in the dual interpretation; see [18]) on the underlying simple hypergraph and will get a collection C ⊆ X that covers S = Compared to the optimum cover C ∗ , Chvátal [18] proved that | C | ≤ (ln…",
+          "supports": [
+            "arxiv:2611.32313"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.34232",
+      "pick_title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": []
+    }
+  ]
+}

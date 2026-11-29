@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T11:59:39.570080Z",
+  "candidates_file": "candidates/2026-11-29.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.8938,
+      "adjusted": 0.8938,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.75,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.875,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.2857,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in IEEE/RJS International Conference on Intelligent RObots and Systems · 6 citations",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.33380",
+        "ids": {
+          "arxiv": "2611.33380",
+          "doi": "10.1109/IROS60139.2025.11245845",
+          "s2": "5024ee1d02536ffd8e418e0c54f0062ee1902a44",
+          "openalex": "W4416749636"
+        },
+        "title": "FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots",
+        "authors": [
+          {
+            "name": "Mario Gomez Andreu",
+            "affiliation": null
+          },
+          {
+            "name": "Carlos Martinez Cuenca",
+            "affiliation": null
+          },
+          {
+            "name": "Maximum Wilder-Smith",
+            "affiliation": null
+          },
+          {
+            "name": "Victor Klemm",
+            "affiliation": null
+          },
+          {
+            "name": "Vaishakh Patil",
+            "affiliation": null
+          },
+          {
+            "name": "Marco Hutter",
+            "affiliation": null
+          },
+          {
+            "name": "Jesus Tordesillas",
+            "affiliation": null
+          }
+        ],
+        "abstract": "3D Gaussian Splatting (3DGS) has recently gained popularity as a faster alternative to Neural Radiance Fields (NeRFs) in 3D reconstruction and view synthesis methods. Leveraging the spatial information encoded in 3DGS, this work proposes FOCI (Field Overlap Collision Integral), an algorithm that is able to optimize trajectories directly on the Gaussians themselves. FOCI leverages a novel and interpretable collision formulation for 3DGS using the notion of the overlap integral between Gaussians. The formulation presented applies to different robot morphologies (e.g., fixed and mobile base manipulators, legged robots, UAVs) and handles both static and dynamic Gaussian-Splat environments. Contrary to other approaches, which represent the robot with conservative bounding boxes that underestimate the traversability of the environment, we propose to represent the environment and the robot as Gaussian Splats. This not only has desirable computational properties, but also allows for orientation-aware planning, allowing the robot to pass through very tight and narrow spaces. We extensively test our algorithm in both synthetic and real Gaussian Splats, showcasing that collision-free trajectories for legged, aerial and manipulator robots can be computed in seconds, even with hundreds of thousands of Gaussians making up the environment. The code is available at https://github.com/leggedrobotics/foci",
+        "tldr": "This work proposes FOCI (Field Overlap Collision Integral), an algorithm that is able to optimize trajectories directly on the Gaussians themselves, using the notion of the overlap integral between Gaussians in 3D Gaussian Splats.",
+        "topics": [
+          "robotics",
+          "vision"
+        ],
+        "source_categories": [
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-11-29",
+          "submitted": "2026-11-24",
+          "published": "2025-05-13"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+          "venue_type": "conference",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 6,
+          "influential": 1,
+          "last_12_months": 2,
+          "per_month": 0.323,
+          "by_year": {
+            "2026": 2
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.33380",
+          "pdf": "https://arxiv.org/pdf/2611.33380",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-11-29T11:55:51.677143Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "graph-theory",
+      "funnel": "fresh",
+      "score": 0.7387,
+      "adjusted": 0.7387,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.2857,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in International Symposium on Parameterized and Exact Computation · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.32313",
+        "ids": {
+          "arxiv": "2611.32313",
+          "doi": "10.4230/LIPIcs.IPEC.2024.24",
+          "s2": "9d4d4d4a698cd4e4b15d404a76832d6a264d7f09",
+          "openalex": null
+        },
+        "title": "Roman Hitting Functions",
+        "authors": [
+          {
+            "name": "Henning Fernau",
+            "affiliation": null
+          },
+          {
+            "name": "Samuel German",
+            "affiliation": null
+          },
+          {
+            "name": "Kevin Mann",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Roman domination is one of few examples where the related extension problem is polynomial-time solvable even if the original decision problem is NP-complete. This is interesting as it allows to establish polynomial-delay enumeration algorithms for listing minimal Roman dominating functions, while it is open for more than four decades if all minimal dominating sets of a graph can be enumerated with polynomial delay, or even in output-polynomial time. To find the reason why this is the case, we combine the idea of hitting set with the idea of Roman domination. We hence obtain and study a new problem, called Roman Hitting Function, generalizing Roman Domination towards hypergraphs. This allows us to delineate the frontier of polynomial-delay enumerability. Our main focus is on the extension version of this problem, as this was the key problem when coping with Roman domination functions. While doing this, we find some conditions under which the Extension Roman Hitting Function problem is NP-complete. We then use parameterized complexity as a tool to get a better understanding of why Extension Roman Hitting Function behaves in this way. We discuss another generalization of Extension Roman Domination, where both a lower and an upper bound on the sought minimal Roman domination function is provided. The additional upper bound makes the problem hard, and the applied parameterized complexity analysis provides hardness results. From the viewpoint of Parameterized Complexity, the studies on extension problems are quite interesting as they provide more and more examples of parameterized problems complete for W[3], a complexity class with only very few natural members known some years ago. We employ our findings to present polynomial-delay and FPT-delay enumeration algorithms for Roman hitting functions, also drawing the borderline between polynomial delay and transversal hardness.",
+        "tldr": null,
+        "topics": [
+          "graph-theory",
+          "theory"
+        ],
+        "source_categories": [
+          "cs.CC",
+          "cs.DM"
+        ],
+        "dates": {
+          "first_seen": "2026-11-29",
+          "submitted": "2026-11-24",
+          "published": "2026-11-24"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "International Symposium on Parameterized and Exact Computation",
+          "venue_type": "conference",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.32313",
+          "pdf": "https://arxiv.org/pdf/2611.32313",
+          "doi": "https://doi.org/10.4230/LIPIcs.IPEC.2024.24",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-11-29T11:55:51.677143Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 0.9969,
+      "adjusted": 0.7203,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9907,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "116 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.34232",
+        "ids": {
+          "arxiv": "2611.34232",
+          "doi": null,
+          "s2": "4812759c622f13d5e16e64ea9a2752aa4e5da54a",
+          "openalex": "W7240047157"
+        },
+        "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+        "authors": [
+          {
+            "name": "Hui Shen",
+            "affiliation": null
+          },
+          {
+            "name": "Yunta Hsieh",
+            "affiliation": null
+          },
+          {
+            "name": "Jianing Ma",
+            "affiliation": null
+          },
+          {
+            "name": "Zhuoran Yin",
+            "affiliation": null
+          },
+          {
+            "name": "Zhuhan Bao",
+            "affiliation": null
+          },
+          {
+            "name": "Ziyuan Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Qi Han",
+            "affiliation": null
+          },
+          {
+            "name": "Xiuqi Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Xianbang Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Wenhao Chai",
+            "affiliation": null
+          },
+          {
+            "name": "Sihan Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Chenyang Zhao",
+            "affiliation": null
+          },
+          {
+            "name": "Yanheng Shang",
+            "affiliation": null
+          },
+          {
+            "name": "Dongfu Jiang",
+            "affiliation": null
+          },
+          {
+            "name": "Rui Sun",
+            "affiliation": null
+          },
+          {
+            "name": "Xingzhi Li",
+            "affiliation": null
+          },
+          {
+            "name": "Chenqi Yin",
+            "affiliation": null
+          },
+          {
+            "name": "Zesen Zhao",
+            "affiliation": null
+          },
+          {
+            "name": "Boyuan Zheng",
+            "affiliation": null
+          },
+          {
+            "name": "Jisen Li",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaoxia Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Ruoyan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Ruiyao Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Jing Xiong",
+            "affiliation": null
+          },
+          {
+            "name": "He Xiao",
+            "affiliation": null
+          },
+          {
+            "name": "Nan Zheng",
+            "affiliation": null
+          },
+          {
+            "name": "Hangxiang Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Shengyang Tao",
+            "affiliation": null
+          },
+          {
+            "name": "Deyang Luorong",
+            "affiliation": null
+          },
+          {
+            "name": "Yifeng Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Jingxuan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Chaofan Tao",
+            "affiliation": null
+          },
+          {
+            "name": "Yuren Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Jiaqi Mo",
+            "affiliation": null
+          },
+          {
+            "name": "Rui Hu",
+            "affiliation": null
+          },
+          {
+            "name": "Xing Wei",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaofeng Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Xin Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Han Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Mengyao Wen",
+            "affiliation": null
+          },
+          {
+            "name": "Guobin Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Shatong Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Hei Ting Una Chan",
+            "affiliation": null
+          },
+          {
+            "name": "Sicheng Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Kai Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Mengkang Hu",
+            "affiliation": null
+          },
+          {
+            "name": "Zhongwei Wan",
+            "affiliation": null
+          },
+          {
+            "name": "Xin Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Chuanyang Zheng",
+            "affiliation": null
+          },
+          {
+            "name": "Ziheng Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Hengyuan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Zunhai Su",
+            "affiliation": null
+          },
+          {
+            "name": "Kanzhi Cheng",
+            "affiliation": null
+          },
+          {
+            "name": "Dehan Kong",
+            "affiliation": null
+          },
+          {
+            "name": "Yian Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Hanrong Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Jiawei Lu",
+            "affiliation": null
+          },
+          {
+            "name": "Yifan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Junnan Li",
+            "affiliation": null
+          },
+          {
+            "name": "Changyi Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Jintao Qu",
+            "affiliation": null
+          },
+          {
+            "name": "Wenyao Gao",
+            "affiliation": null
+          },
+          {
+            "name": "Jiaxuan Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Jiaxin Deng",
+            "affiliation": null
+          },
+          {
+            "name": "Yuhao Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Xuesong Ye",
+            "affiliation": null
+          },
+          {
+            "name": "Jingwen Gu",
+            "affiliation": null
+          },
+          {
+            "name": "Yichi Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Qun Lou",
+            "affiliation": null
+          },
+          {
+            "name": "Shen Yan",
+            "affiliation": null
+          },
+          {
+            "name": "Ben Athiwaratkun",
+            "affiliation": null
+          },
+          {
+            "name": "Qiushi Sun",
+            "affiliation": null
+          },
+          {
+            "name": "Mi Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Ping Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Wenhu Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Ngai Wong",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
+        "tldr": "OS-Omni is introduced, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments, and indicates that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
+        "topics": [
+          "vision",
+          "ml",
+          "ai"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-11-29",
+          "submitted": "2026-11-25",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 116,
+          "hf_comments": 4,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.34232",
+          "pdf": "https://arxiv.org/pdf/2611.34232",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-11-29T11:55:51.677143Z"
+      }
+    }
+  ]
+}
