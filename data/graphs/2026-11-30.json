@@ -1,0 +1,795 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T13:46:38.135328Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2601.18864",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2601.18864",
+            "ids": {
+              "arxiv": "2601.18864",
+              "doi": "10.1051/0004-6361/202662819",
+              "openalex": "W7125990488"
+            },
+            "title": "Inside the cocoon: A comprehensive explanation of the spectra of little red dots",
+            "year": 2026,
+            "venue": "Astronomy and Astrophysics",
+            "citations": 82,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.18864",
+              "pdf": "https://arxiv.org/pdf/2601.18864",
+              "doi": "https://doi.org/10.1051/0004-6361/202662819"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.18520/cs/v109/i4/808-809",
+            "ids": {
+              "doi": "10.18520/cs/v109/i4/808-809",
+              "s2": "a4be20749563cfd90977c72df04094ed852f7e88"
+            },
+            "title": "Annual Review of Astronomy and Astrophysics",
+            "year": 2015,
+            "citations": 316,
+            "influential_citations": 36,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a4be20749563cfd90977c72df04094ed852f7e88",
+              "doi": "https://doi.org/10.18520/cs/v109/i4/808-809"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2512.03130",
+            "ids": {
+              "arxiv": "2512.03130",
+              "doi": "10.1038/s41550-026-02934-2",
+              "s2": "0a5fdde279890f273ef7ce0b2e66e43eca44b010"
+            },
+            "title": "A critical evaluation of the physical nature of the little red dots",
+            "year": 2025,
+            "venue": "Nature Astronomy",
+            "citations": 20,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2512.03130",
+              "pdf": "https://arxiv.org/pdf/2512.03130",
+              "doi": "https://doi.org/10.1038/s41550-026-02934-2"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.26872",
+            "ids": {
+              "arxiv": "2603.26872",
+              "doi": "10.3847/1538-4357/aea577",
+              "s2": "d0e9c66bab0ea41ca1af9b31826deefb7c75e581"
+            },
+            "title": "A Cosmological Framework for Stellar Collisions at High Redshift in Proto-globular Clusters, Nuclear Star Clusters, and Little Red Dots",
+            "year": 2026,
+            "venue": "Astrophysical Journal",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.26872",
+              "pdf": "https://arxiv.org/pdf/2603.26872",
+              "doi": "https://doi.org/10.3847/1538-4357/aea577"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.34743",
+            "ids": {
+              "arxiv": "2611.34743",
+              "s2": "6cbe3f74f0147417b2b9cf55d4a9e269c8d55906"
+            },
+            "title": "Black holes in little red and blue dots drive no superwinds in the first 1.5 billion years",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.34743",
+              "pdf": "https://arxiv.org/pdf/2611.34743"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.07070",
+            "ids": {
+              "arxiv": "2611.07070",
+              "s2": "2d9409a15596da2944a85a9e66b4cb916190007a"
+            },
+            "title": "On the importance of medium-resolution continuum spectroscopy for JWST's extragalactic legacy",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.07070",
+              "pdf": "https://arxiv.org/pdf/2611.07070"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.34552",
+            "ids": {
+              "arxiv": "2610.34552",
+              "s2": "37bf34daaa756dbb5f248989d1f5b818ff0e1241"
+            },
+            "title": "Multiphase Gas Structure in JWST Little Red Dots",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.34552",
+              "pdf": "https://arxiv.org/pdf/2610.34552"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.01647",
+            "ids": {
+              "arxiv": "2608.01647",
+              "s2": "3660b0225a7ee4c566a6a436ce4fe8ca71285422"
+            },
+            "title": "NEXUS: Spectral Variability of Little Red Dots and Blue Active Galactic Nuclei at $2 \\lesssim z \\lesssim 6$",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.01647",
+              "pdf": "https://arxiv.org/pdf/2608.01647"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2601.18864",
+          "target": "doi:10.18520/cs/v109/i4/808-809",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "arxiv:2601.18864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.26872",
+          "target": "arxiv:2601.18864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.34743",
+          "target": "arxiv:2601.18864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07070",
+          "target": "arxiv:2601.18864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.34552",
+          "target": "arxiv:2601.18864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.01647",
+          "target": "arxiv:2601.18864",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 6,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.31198",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.31198",
+            "ids": {
+              "arxiv": "2611.31198",
+              "doi": "10.18653/2026.findings-emnlp.1699",
+              "s2": "98a39cf6b438844fee3958d70b59d0e42acdddf2",
+              "openalex": "W7224632768"
+            },
+            "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+            "year": 2026,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This work proposes ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library and consistently improves over the base library across deployed agents of varying scales, demonstrating the scalability of the approach.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.31198",
+              "pdf": "https://arxiv.org/pdf/2611.31198"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2302.11713",
+            "ids": {
+              "arxiv": "2302.11713",
+              "doi": "10.48550/arxiv.2302.11713",
+              "s2": "f890b4dfe915174b23db909b07c515d465eaeff2"
+            },
+            "title": "Can Pre-trained Vision and Language Models Answer Visual Information-Seeking Questions?",
+            "year": 2023,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 291,
+            "influential_citations": 78,
+            "is_review": false,
+            "tldr": "The findings reveal that state-of-the-art pre-trained multi-modal models face challenges in answering visual information-seeking questions, but fine-tuning on the InfoSeek dataset elicits models to use fine-grained knowledge that was learned during their pre-training.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2302.11713",
+              "pdf": "https://arxiv.org/pdf/2302.11713",
+              "doi": "https://doi.org/10.48550/arxiv.2302.11713"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.09224",
+            "ids": {
+              "arxiv": "2306.09224",
+              "doi": "10.1109/iccv51070.2023.00289",
+              "s2": "3d0eb04ca61c47161cd8eee3fb89f12da164f6e6"
+            },
+            "title": "Encyclopedic VQA: Visual questions about detailed properties of fine-grained categories",
+            "year": 2023,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 165,
+            "influential_citations": 51,
+            "is_review": false,
+            "tldr": "This work proposes Encyclopedic-VQA, a large scale visual question answering (VQA) dataset featuring visual questions about detailed properties of fine-grained categories and instances that enables future research on retrieval-augmented vision+language models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.09224",
+              "pdf": "https://arxiv.org/pdf/2306.09224",
+              "doi": "https://doi.org/10.1109/iccv51070.2023.00289"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2506.20670",
+            "ids": {
+              "arxiv": "2506.20670",
+              "doi": "10.48550/arxiv.2506.20670",
+              "s2": "43a3c8a9bb672e2f013dc563a178a0dc901f5363"
+            },
+            "title": "MMSearch-R1: Incentivizing LMMs to Search",
+            "year": 2025,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 150,
+            "influential_citations": 29,
+            "is_review": false,
+            "tldr": "MMSearch-R1 is presented, the first end-to-end reinforcement learning framework that enables LMMs to perform on-demand, multi-turn search in real-world Internet environments and matches the performance of a larger RAG-based model while reducing search calls by over 30%.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.20670",
+              "pdf": "https://arxiv.org/pdf/2506.20670",
+              "doi": "https://doi.org/10.48550/arxiv.2506.20670"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/proc.1985.13210",
+            "ids": {
+              "doi": "10.1109/proc.1985.13210",
+              "s2": "7ad5ae13992f494369d4abba054dd5ad9fc6bc35"
+            },
+            "title": "The reflective practitioner: How professionals think in action",
+            "year": 1985,
+            "venue": "Proceedings of the IEEE",
+            "citations": 18497,
+            "influential_citations": 2094,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7ad5ae13992f494369d4abba054dd5ad9fc6bc35",
+              "doi": "https://doi.org/10.1109/proc.1985.13210"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2412.15606",
+            "ids": {
+              "arxiv": "2412.15606",
+              "doi": "10.48550/arxiv.2412.15606",
+              "s2": "616a8e2e315bbb3d50e597fc95ba84e7b0638a38"
+            },
+            "title": "Multi-modal Agent Tuning: Building a VLM-Driven Agent for Efficient Tool Usage",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 72,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2412.15606",
+              "pdf": "https://arxiv.org/pdf/2412.15606",
+              "doi": "https://doi.org/10.48550/arxiv.2412.15606"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2508.21475",
+            "ids": {
+              "arxiv": "2508.21475",
+              "s2": "3544efb256f46d1f108054e9538620270e159d06"
+            },
+            "title": "MMSearch-Plus: Benchmarking Provenance-Aware Search for Multimodal Browsing Agents",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 52,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.21475",
+              "pdf": "https://arxiv.org/pdf/2508.21475"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:fc56deebf9c0f2dcfa8f684114a2d839601701b6",
+            "ids": {
+              "s2": "fc56deebf9c0f2dcfa8f684114a2d839601701b6"
+            },
+            "title": "MMSearch: Unveiling the Potential of Large Models as Multi-modal Search Engines",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 33,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/fc56deebf9c0f2dcfa8f684114a2d839601701b6"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.05288",
+            "ids": {
+              "arxiv": "2504.05288",
+              "doi": "10.52202/085713-2513",
+              "s2": "f17005b8bbbb10ec2cbd6b430db5ad702828e22b"
+            },
+            "title": "Seeking and Updating with Live Visual Knowledge",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 35,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.05288",
+              "pdf": "https://arxiv.org/pdf/2504.05288",
+              "doi": "https://doi.org/10.52202/085713-2513"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1707.01495",
+            "ids": {
+              "arxiv": "1707.01495",
+              "doi": "10.48550/arxiv.1707.01495",
+              "s2": "429ed4c9845d0abd1f8204e1d7705919559bc2a2"
+            },
+            "title": "Hindsight Experience Replay",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 3059,
+            "influential_citations": 465,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1707.01495",
+              "pdf": "https://arxiv.org/pdf/1707.01495",
+              "doi": "https://doi.org/10.48550/arxiv.1707.01495"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.16719",
+            "ids": {
+              "arxiv": "2511.16719",
+              "doi": "10.48550/arxiv.2511.16719",
+              "s2": "9e341dd3dcf9ab98020625332700f84d56760c08"
+            },
+            "title": "SAM 3: Segment Anything with Concepts",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 1718,
+            "influential_citations": 289,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.16719",
+              "pdf": "https://arxiv.org/pdf/2511.16719",
+              "doi": "https://doi.org/10.48550/arxiv.2511.16719"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.10647",
+            "ids": {
+              "arxiv": "2511.10647",
+              "doi": "10.48550/arxiv.2511.10647",
+              "s2": "bdc42352b968f52386fb09d1b43db9d8816fe083"
+            },
+            "title": "Depth Anything 3: Recovering the Visual Space from Any Views",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 1106,
+            "influential_citations": 240,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.10647",
+              "pdf": "https://arxiv.org/pdf/2511.10647",
+              "doi": "https://doi.org/10.48550/arxiv.2511.10647"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.12516",
+            "ids": {
+              "arxiv": "2504.12516",
+              "doi": "10.48550/arxiv.2504.12516",
+              "s2": "41d1ea36a9af136efc42f3c85516d00cc1d13458"
+            },
+            "title": "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 733,
+            "influential_citations": 114,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.12516",
+              "pdf": "https://arxiv.org/pdf/2504.12516",
+              "doi": "https://doi.org/10.48550/arxiv.2504.12516"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2309.17428",
+            "ids": {
+              "arxiv": "2309.17428",
+              "doi": "10.48550/arxiv.2309.17428",
+              "s2": "a1426b13b74dbad17b34606d25aabe1d61f6e11a"
+            },
+            "title": "CRAFT: Customizing LLMs by Creating and Retrieving from Specialized Toolsets",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 174,
+            "influential_citations": 18,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2309.17428",
+              "pdf": "https://arxiv.org/pdf/2309.17428",
+              "doi": "https://doi.org/10.48550/arxiv.2309.17428"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.06821",
+            "ids": {
+              "arxiv": "2504.06821",
+              "doi": "10.48550/arxiv.2504.06821",
+              "s2": "eda5889e6ebcdd761512d1b544c4adeccb9a1981"
+            },
+            "title": "Inducing Programmatic Skills for Agentic Tasks",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 135,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.06821",
+              "pdf": "https://arxiv.org/pdf/2504.06821",
+              "doi": "https://doi.org/10.48550/arxiv.2504.06821"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.19255",
+            "ids": {
+              "arxiv": "2505.19255",
+              "doi": "10.48550/arxiv.2505.19255",
+              "s2": "731861e42ed3743c46f511c5b8dc303d7cca636f"
+            },
+            "title": "VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 110,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.19255",
+              "pdf": "https://arxiv.org/pdf/2505.19255",
+              "doi": "https://doi.org/10.48550/arxiv.2505.19255"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2508.13186",
+            "ids": {
+              "arxiv": "2508.13186",
+              "doi": "10.48550/arxiv.2508.13186",
+              "s2": "3b450471b41b1d30090495d9eca0db3f79872290"
+            },
+            "title": "MM-BrowseComp: A Comprehensive Benchmark for Multimodal Browsing Agents",
+            "year": 2025,
+            "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+            "citations": 52,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.13186",
+              "pdf": "https://arxiv.org/pdf/2508.13186",
+              "doi": "https://doi.org/10.48550/arxiv.2508.13186"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.28767",
+            "ids": {
+              "arxiv": "2603.28767",
+              "doi": "10.48550/arxiv.2603.28767",
+              "s2": "36424e22f418fbace2fd40d2728663cce51c6df9"
+            },
+            "title": "Gen-Searcher: Reinforcing Agentic Search for Image Generation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 41,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.28767",
+              "pdf": "https://arxiv.org/pdf/2603.28767",
+              "doi": "https://doi.org/10.48550/arxiv.2603.28767"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.12801",
+            "ids": {
+              "arxiv": "2510.12801",
+              "doi": "10.48550/arxiv.2510.12801",
+              "s2": "def3b03377a8d128bd9bb0e48b6e6ab0924eeb86"
+            },
+            "title": "DeepMMSearch-R1: Empowering Multimodal LLMs in Multimodal Web Search",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 51,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.12801",
+              "pdf": "https://arxiv.org/pdf/2510.12801",
+              "doi": "https://doi.org/10.48550/arxiv.2510.12801"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2302.11713",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2306.09224",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2506.20670",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "doi:10.1109/proc.1985.13210",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2412.15606",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2508.21475",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "s2:fc56deebf9c0f2dcfa8f684114a2d839601701b6",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2504.05288",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:1707.01495",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2511.16719",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2511.10647",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2504.12516",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2309.17428",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2504.06821",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2505.19255",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2508.13186",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2603.28767",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.31198",
+          "target": "arxiv:2510.12801",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2302.11713",
+          "target": "arxiv:2306.09224",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.09224",
+          "target": "arxiv:2302.11713",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.20670",
+          "target": "arxiv:2302.11713",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.21475",
+          "target": "arxiv:2504.12516",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.13186",
+          "target": "arxiv:2506.20670",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.13186",
+          "target": "arxiv:2504.12516",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.12801",
+          "target": "arxiv:2306.09224",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.12801",
+          "target": "arxiv:2506.20670",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.12801",
+          "target": "arxiv:2302.11713",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.36826",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.36826",
+            "ids": {
+              "arxiv": "2611.36826"
+            },
+            "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+            "year": 2026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.36826",
+              "pdf": "https://arxiv.org/pdf/2611.36826"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2611.36826: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.36826/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

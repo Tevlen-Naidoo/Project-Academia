@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T13:45:54.724645Z",
+  "candidates_file": "candidates/2026-11-30.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "astronomy",
+      "funnel": "waves",
+      "score": 0.9022,
+      "adjusted": 0.9022,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9722,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.2,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "82 citations, about 82 a month · Published in Astronomy and Astrophysics",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2601.18864",
+        "ids": {
+          "arxiv": "2601.18864",
+          "doi": "10.1051/0004-6361/202662819",
+          "s2": null,
+          "openalex": "W7125990488"
+        },
+        "title": "Inside the cocoon: A comprehensive explanation of the spectra of little red dots",
+        "authors": [
+          {
+            "name": "Albert Sneppen",
+            "affiliation": null
+          },
+          {
+            "name": "Darach Watson",
+            "affiliation": null
+          },
+          {
+            "name": "James Matthews",
+            "affiliation": null
+          },
+          {
+            "name": "G. P. Nikopoulos",
+            "affiliation": null
+          },
+          {
+            "name": "N. Allen",
+            "affiliation": null
+          },
+          {
+            "name": "G. Brammer",
+            "affiliation": null
+          },
+          {
+            "name": "Rasmus Damgaard",
+            "affiliation": null
+          },
+          {
+            "name": "K. E. Heintz",
+            "affiliation": null
+          },
+          {
+            "name": "Christian Knigge",
+            "affiliation": null
+          },
+          {
+            "name": "K. S. Long",
+            "affiliation": null
+          },
+          {
+            "name": "Vadim Rusakov",
+            "affiliation": null
+          },
+          {
+            "name": "Stuart A. Sim",
+            "affiliation": null
+          },
+          {
+            "name": "Joris Witstok",
+            "affiliation": null
+          }
+        ],
+        "abstract": "The James Webb Space Telescope ( , _⊙ inside ionised cocoons of tens of mathrm has revealed a new population of compact galaxies, the `little red dots' (LRDs), whose nature remains unclear. We assemble grating spectra for 53 LRD-like objects and use self-consistent radiative-transfer calculations to show that a supermassive black hole embedded in a dense gas cocoon reproduces the spectra in detail, without requiring a stellar-like photosphere. The near-symmetric, electron-scattering-broadened emission line-shapes can be reproduced by cocoons with comparable inflowing and outflowing mass-fluxes. The same cocoon structure also simultaneously accounts for the continuum shapes, H and He line equivalent widths, and absorption features, and predicts metal-line absorption, X-ray weakness, and muted variability. We predict correlations should exist between Balmer break strength, Balmer line absorption, and scattering line width, and confirm their presence in the observed sample. Typical LRDs have black holes of order 10^ 6 M M _⊙, likely fed by a much larger cold-gas reservoir.",
+        "tldr": null,
+        "topics": [
+          "astronomy"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-11-30",
+          "submitted": null,
+          "published": "2026-11-03"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Astronomy and Astrophysics",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 82,
+          "influential": null,
+          "last_12_months": 82,
+          "per_month": 82.0,
+          "by_year": {
+            "2026": 82
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2601.18864",
+          "pdf": "https://arxiv.org/pdf/2601.18864",
+          "doi": "https://doi.org/10.1051/0004-6361/202662819",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-11-30T13:38:23.261488Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.85,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8899,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "35 upvotes on Hugging Face · Published in Conference on Empirical Methods in Natural Language Processing",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.31198",
+        "ids": {
+          "arxiv": "2611.31198",
+          "doi": "10.18653/2026.findings-emnlp.1699",
+          "s2": "98a39cf6b438844fee3958d70b59d0e42acdddf2",
+          "openalex": "W7224632768"
+        },
+        "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+        "authors": [
+          {
+            "name": "Rui Sun",
+            "affiliation": null
+          },
+          {
+            "name": "Junhua Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Luca Zancato",
+            "affiliation": null
+          },
+          {
+            "name": "Md Mofijul Islam",
+            "affiliation": null
+          },
+          {
+            "name": "Kai-Wei Chang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Recent multimodal search agents use reasoning, vision, and live web search across many turns to answer questions beyond parametric knowledge by orchestrating a small library of hand-crafted search and visual tools. However, the library is laborious to create and maintain, and frozen when new query types, evidence formats, and failure modes are encountered in the wild. Human practitioners, by contrast, cope with insufficient tools by fashioning new ones from familiar parts and reusing them across tasks. Inspired by this, we propose ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library. We evaluate ToolSmith on three in-domain multimodal search benchmarks and ten out-of-domain benchmarks under a VLM-as-a-Judge protocol. ToolSmith consistently improves over the base library across deployed agents of varying scales, with larger backbones reaping greater gains, demonstrating the scalability of the approach. Our code and data are available at https://threesr.github.io/toolsmith/.",
+        "tldr": "This work proposes ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library and consistently improves over the base library across deployed agents of varying scales, demonstrating the scalability of the approach.",
+        "topics": [
+          "ai",
+          "vision",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-11-30",
+          "submitted": "2026-11-23",
+          "published": "2026-11-23"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "venue_type": "conference",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 35,
+          "hf_comments": 3,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.31198",
+          "pdf": "https://arxiv.org/pdf/2611.31198",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-11-30T13:38:23.261488Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "nlp",
+      "funnel": "fresh",
+      "score": 0.784,
+      "adjusted": 0.784,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.875,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "28 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.36826",
+        "ids": {
+          "arxiv": "2611.36826",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+        "authors": [
+          {
+            "name": "Shaoping Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Chenhui Hu",
+            "affiliation": null
+          },
+          {
+            "name": "Zhuoran Jin",
+            "affiliation": null
+          },
+          {
+            "name": "Jiachun Li",
+            "affiliation": null
+          },
+          {
+            "name": "Chenhao Yuan",
+            "affiliation": null
+          },
+          {
+            "name": "Tianyi Men",
+            "affiliation": null
+          },
+          {
+            "name": "Shizhu He",
+            "affiliation": null
+          },
+          {
+            "name": "Jun Zhao",
+            "affiliation": null
+          }
+        ],
+        "abstract": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive phenomenon: a more informed teacher can produce less useful OPD supervision. Across three complete development sets and three seeds, adding gold evidence does not reliably improve OPD; on HotpotQA, it reduces F1 by 2.05 under otherwise matched conditions. We explain this reversal through reachability, projection, and compatibility. The more informed teacher selects correct responses more often yet can assign incompatible credit to their answer tokens. Matching the answer sequence scored by OPD and supervised fine-tuning contracts 93.8--99.3% of their layer-wise gradient-coherence gap across four datasets. Matched interventions show that reward rescaling alone is insufficient. Answer-space projection and answer-aware selection help only when they target the active bottleneck. Overall, the supervised sequence links teacher knowledge to student learning and determines whether privilege yields useful OPD updates.",
+        "tldr": null,
+        "topics": [
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-11-30",
+          "submitted": "2026-11-27",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 28,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.36826",
+          "pdf": "https://arxiv.org/pdf/2611.36826",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-11-30T13:38:23.261488Z"
+      }
+    }
+  ]
+}

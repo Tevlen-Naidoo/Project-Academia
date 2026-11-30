@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T13:46:38.135328Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2601.18864",
+      "pick_title": "Inside the cocoon: A comprehensive explanation of the spectra of little red dots",
+      "source": "s2",
+      "references_seen": 2,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.18520/cs/v109/i4/808-809",
+            "ids": {
+              "doi": "10.18520/cs/v109/i4/808-809",
+              "s2": "a4be20749563cfd90977c72df04094ed852f7e88"
+            },
+            "title": "Annual Review of Astronomy and Astrophysics",
+            "year": 2015,
+            "citations": 316,
+            "influential_citations": 36,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a4be20749563cfd90977c72df04094ed852f7e88",
+              "doi": "https://doi.org/10.18520/cs/v109/i4/808-809"
+            }
+          },
+          "label": "background",
+          "score": 3.285,
+          "reasons": [
+            "316 citations",
+            "Survey: a good entry point"
+          ],
+          "supports": [
+            "arxiv:2601.18864"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.31198",
+      "pick_title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+      "source": "s2",
+      "references_seen": 35,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2302.11713",
+            "ids": {
+              "arxiv": "2302.11713",
+              "doi": "10.48550/arxiv.2302.11713",
+              "s2": "f890b4dfe915174b23db909b07c515d465eaeff2"
+            },
+            "title": "Can Pre-trained Vision and Language Models Answer Visual Information-Seeking Questions?",
+            "year": 2023,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 291,
+            "influential_citations": 78,
+            "is_review": false,
+            "tldr": "The findings reveal that state-of-the-art pre-trained multi-modal models face challenges in answering visual information-seeking questions, but fine-tuning on the InfoSeek dataset elicits models to use fine-grained knowledge that was learned during their pre-training.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2302.11713",
+              "pdf": "https://arxiv.org/pdf/2302.11713",
+              "doi": "https://doi.org/10.48550/arxiv.2302.11713"
+            }
+          },
+          "label": "background",
+          "score": 5.921,
+          "reasons": [
+            "Influential reference for this paper",
+            "291 citations"
+          ],
+          "quote": "A visual information-seeking benchmark (Chen et al., 2023) of fine-grained questions about entities depicted in images (e.g., species, models, landmarks).",
+          "supports": [
+            "arxiv:2611.31198"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.09224",
+            "ids": {
+              "arxiv": "2306.09224",
+              "doi": "10.1109/iccv51070.2023.00289",
+              "s2": "3d0eb04ca61c47161cd8eee3fb89f12da164f6e6"
+            },
+            "title": "Encyclopedic VQA: Visual questions about detailed properties of fine-grained categories",
+            "year": 2023,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 165,
+            "influential_citations": 51,
+            "is_review": false,
+            "tldr": "This work proposes Encyclopedic-VQA, a large scale visual question answering (VQA) dataset featuring visual questions about detailed properties of fine-grained categories and instances that enables future research on retrieval-augmented vision+language models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.09224",
+              "pdf": "https://arxiv.org/pdf/2306.09224",
+              "doi": "https://doi.org/10.1109/iccv51070.2023.00289"
+            }
+          },
+          "label": "background",
+          "score": 5.634,
+          "reasons": [
+            "Influential reference for this paper",
+            "165 citations"
+          ],
+          "quote": "EncyclopedicVQA.",
+          "supports": [
+            "arxiv:2611.31198"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2506.20670",
+            "ids": {
+              "arxiv": "2506.20670",
+              "doi": "10.48550/arxiv.2506.20670",
+              "s2": "43a3c8a9bb672e2f013dc563a178a0dc901f5363"
+            },
+            "title": "MMSearch-R1: Incentivizing LMMs to Search",
+            "year": 2025,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 150,
+            "influential_citations": 29,
+            "is_review": false,
+            "tldr": "MMSearch-R1 is presented, the first end-to-end reinforcement learning framework that enables LMMs to perform on-demand, multi-turn search in real-world Internet environments and matches the performance of a larger RAG-based model while reducing search calls by over 30%.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.20670",
+              "pdf": "https://arxiv.org/pdf/2506.20670",
+              "doi": "https://doi.org/10.48550/arxiv.2506.20670"
+            }
+          },
+          "label": "background",
+          "score": 5.482,
+          "reasons": [
+            "Influential reference for this paper",
+            "150 citations"
+          ],
+          "quote": "Because each ablation requires re-running Phases 1–4 of the pipeline end-to-end on the full training pool, we restrict every sweep below to one representative ID benchmark (FVQA) and one representative OOD benchmark (MMSearch) to keep the compute budget tractable.",
+          "supports": [
+            "arxiv:2611.31198"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.36826",
+      "pick_title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2611.36826: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.36826/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2611.36826: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2611.36826?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}
