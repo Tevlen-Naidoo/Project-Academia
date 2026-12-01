@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T21:08:52.609504Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2611.41909",
+      "pick_title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2611.41909: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.41909/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2611.41909: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2611.41909?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2604.13016",
+      "pick_title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+      "source": "s2",
+      "references_seen": 45,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2501.12948",
+            "ids": {
+              "arxiv": "2501.12948",
+              "doi": "10.1038/s41586-025-09422-z",
+              "s2": "2eed1fad9bbf887d4395de40f20144c4fafefd7f"
+            },
+            "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+            "year": 2025,
+            "venue": "Nature",
+            "citations": 6244,
+            "influential_citations": 989,
+            "is_review": false,
+            "tldr": "A new artificial intelligence model, DeepSeek-R1, is introduced, demonstrating that the reasoning abilities of large language models can be incentivized through pure reinforcement learning, removing the need for human-annotated demonstrations.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2501.12948",
+              "pdf": "https://arxiv.org/pdf/2501.12948",
+              "doi": "https://doi.org/10.1038/s41586-025-09422-z"
+            }
+          },
+          "label": "background",
+          "score": 7.534,
+          "reasons": [
+            "Influential reference for this paper",
+            "6.2k citations"
+          ],
+          "quote": "5B) [Guo et al., 2025] as the student and compare two teachers: DeepSeek-R1-Distill-Qwen-7B (R1-Distill-7B) [Guo et al., 2025] and Skywork-OR1-Math-7B [He et al., 2025b], where the latter is obtained by applying RL post-training to R1-Distill-7B.",
+          "supports": [
+            "arxiv:2604.13016"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.11456",
+            "ids": {
+              "arxiv": "2504.11456",
+              "doi": "10.48550/arxiv.2504.11456",
+              "s2": "89713edb86935480d2223358de41104a72985ed4"
+            },
+            "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 321,
+            "influential_citations": 67,
+            "is_review": false,
+            "tldr": "DeepMath-103K is introduced, a large-scale mathematical dataset designed with high difficulty, rigorous decontamination against numerous benchmarks, and verifiable answers for rule-based RL reward that fosters the development of generalizable and advancing reasoning.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.11456",
+              "pdf": "https://arxiv.org/pdf/2504.11456",
+              "doi": "https://doi.org/10.48550/arxiv.2504.11456"
+            }
+          },
+          "label": "background",
+          "score": 5.923,
+          "reasons": [
+            "Influential reference for this paper",
+            "321 citations"
+          ],
+          "quote": "We remove any DeepMath example flagged by either exact-match or semantic deduplication.",
+          "supports": [
+            "arxiv:2604.13016"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1503.02531",
+            "ids": {
+              "arxiv": "1503.02531",
+              "doi": "10.48550/arxiv.1503.02531",
+              "s2": "0c908739fbff75f03469d13d4a1a07de3414ee19"
+            },
+            "title": "Distilling the Knowledge in a Neural Network",
+            "year": 2015,
+            "venue": "arXiv.org",
+            "citations": 28262,
+            "influential_citations": 3033,
+            "is_review": false,
+            "tldr": "This work shows that it can significantly improve the acoustic model of a heavily used commercial system by distilling the knowledge in an ensemble of models into a single model and introduces a new type of ensemble composed of one or more full models and many specialist models which learn to distinguish fine-grained classes that the full models confuse.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1503.02531",
+              "pdf": "https://arxiv.org/pdf/1503.02531",
+              "doi": "https://doi.org/10.48550/arxiv.1503.02531"
+            }
+          },
+          "label": "background",
+          "score": 5.302,
+          "reasons": [
+            "28k citations"
+          ],
+          "quote": "Knowledge distillation (KD) [Hinton et al., 2015] transfers knowledge from a large model to a smaller one by training a student network on the soft output distributions of a teacher.",
+          "supports": [
+            "arxiv:2604.13016"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.41525",
+      "pick_title": "Boolean Basis and Succinctness of Modal Logic and Computation Tree Logic via Hella-Vilander games",
+      "source": "openalex",
+      "references_seen": 12,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1145/772062.772064",
+            "ids": {
+              "doi": "10.1145/772062.772064",
+              "openalex": "W2175748456"
+            },
+            "title": "An n! lower bound on formula size",
+            "year": 2003,
+            "venue": "ACM Transactions on Computational Logic",
+            "citations": 73,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2175748456",
+              "doi": "https://doi.org/10.1145/772062.772064"
+            }
+          },
+          "label": "background",
+          "score": 1.495,
+          "reasons": [
+            "73 citations"
+          ],
+          "supports": [
+            "arxiv:2611.41525"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.2168/lmcs-1(1:6)2005",
+            "ids": {
+              "doi": "10.2168/lmcs-1(1:6)2005",
+              "openalex": "W2950144551"
+            },
+            "title": "The succinctness of first-order logic on linear orders",
+            "year": 2005,
+            "venue": "Logical Methods in Computer Science",
+            "citations": 65,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2950144551",
+              "doi": "https://doi.org/10.2168/lmcs-1(1:6)2005"
+            }
+          },
+          "label": "background",
+          "score": 1.456,
+          "reasons": [
+            "65 citations"
+          ],
+          "supports": [
+            "arxiv:2611.41525"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/sfcs.1975.29",
+            "ids": {
+              "doi": "10.1109/sfcs.1975.29",
+              "openalex": "W2054698117"
+            },
+            "title": "The effect of basis on size of Boolean expressions",
+            "year": 1975,
+            "venue": "Annual Symposium on Foundations of Computer Science",
+            "citations": 29,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2054698117",
+              "doi": "https://doi.org/10.1109/sfcs.1975.29"
+            }
+          },
+          "label": "background",
+          "score": 1.182,
+          "reasons": [
+            "29 citations"
+          ],
+          "supports": [
+            "arxiv:2611.41525"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": [
+        "S2 references for ARXIV:2611.41525: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.41525/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

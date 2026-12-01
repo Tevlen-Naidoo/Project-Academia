@@ -1,0 +1,1558 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T21:08:52.609504Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2611.41909",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.41909",
+            "ids": {
+              "arxiv": "2611.41909"
+            },
+            "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+            "year": 2026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.41909",
+              "pdf": "https://arxiv.org/pdf/2611.41909"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2611.41909: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.41909/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2604.13016",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2604.13016",
+            "ids": {
+              "arxiv": "2604.13016",
+              "s2": "02671a75ba5aa68941e5d8ce46ab6a8350acdd14",
+              "openalex": "W7154505894"
+            },
+            "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+            "year": 2026,
+            "venue": "Transactions on machine learning research",
+            "citations": 389,
+            "influential_citations": 55,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.13016",
+              "pdf": "https://arxiv.org/pdf/2604.13016"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2501.12948",
+            "ids": {
+              "arxiv": "2501.12948",
+              "doi": "10.1038/s41586-025-09422-z",
+              "s2": "2eed1fad9bbf887d4395de40f20144c4fafefd7f"
+            },
+            "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+            "year": 2025,
+            "venue": "Nature",
+            "citations": 6244,
+            "influential_citations": 989,
+            "is_review": false,
+            "tldr": "A new artificial intelligence model, DeepSeek-R1, is introduced, demonstrating that the reasoning abilities of large language models can be incentivized through pure reinforcement learning, removing the need for human-annotated demonstrations.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2501.12948",
+              "pdf": "https://arxiv.org/pdf/2501.12948",
+              "doi": "https://doi.org/10.1038/s41586-025-09422-z"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.11456",
+            "ids": {
+              "arxiv": "2504.11456",
+              "doi": "10.48550/arxiv.2504.11456",
+              "s2": "89713edb86935480d2223358de41104a72985ed4"
+            },
+            "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 321,
+            "influential_citations": 67,
+            "is_review": false,
+            "tldr": "DeepMath-103K is introduced, a large-scale mathematical dataset designed with high difficulty, rigorous decontamination against numerous benchmarks, and verifiable answers for rule-based RL reward that fosters the development of generalizable and advancing reasoning.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.11456",
+              "pdf": "https://arxiv.org/pdf/2504.11456",
+              "doi": "https://doi.org/10.48550/arxiv.2504.11456"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1503.02531",
+            "ids": {
+              "arxiv": "1503.02531",
+              "doi": "10.48550/arxiv.1503.02531",
+              "s2": "0c908739fbff75f03469d13d4a1a07de3414ee19"
+            },
+            "title": "Distilling the Knowledge in a Neural Network",
+            "year": 2015,
+            "venue": "arXiv.org",
+            "citations": 28262,
+            "influential_citations": 3033,
+            "is_review": false,
+            "tldr": "This work shows that it can significantly improve the acoustic model of a heavily used commercial system by distilling the knowledge in an ensemble of models into a single model and introduces a new type of ensemble composed of one or more full models and many specialist models which learn to distinguish fine-grained classes that the full models confuse.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1503.02531",
+              "pdf": "https://arxiv.org/pdf/1503.02531",
+              "doi": "https://doi.org/10.48550/arxiv.1503.02531"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1908.10084",
+            "ids": {
+              "arxiv": "1908.10084",
+              "doi": "10.18653/v1/d19-1410",
+              "s2": "93d63ec754f29fa22572615320afe0521f7ec66d"
+            },
+            "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+            "year": 2019,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 23004,
+            "influential_citations": 2739,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1908.10084",
+              "pdf": "https://arxiv.org/pdf/1908.10084",
+              "doi": "https://doi.org/10.18653/v1/d19-1410"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.03300",
+            "ids": {
+              "arxiv": "2402.03300",
+              "doi": "10.48550/arxiv.2402.03300",
+              "s2": "35b142ea69598e6241f0011312128031df55895c"
+            },
+            "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 11509,
+            "influential_citations": 3326,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.03300",
+              "pdf": "https://arxiv.org/pdf/2402.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2402.03300"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.09388",
+            "ids": {
+              "arxiv": "2505.09388",
+              "s2": "d2d84d56f730f81d276a02b48d5d44db5bde0b4a"
+            },
+            "title": "Qwen3 Technical Report",
+            "year": 2025,
+            "citations": 10820,
+            "influential_citations": 1576,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.09388",
+              "pdf": "https://arxiv.org/pdf/2505.09388"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.01108",
+            "ids": {
+              "arxiv": "1910.01108",
+              "doi": "10.48550/arxiv.1910.01108",
+              "s2": "a54b56af24bb4873ed0163b77df63b92bd018ddc"
+            },
+            "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+            "year": 2019,
+            "venue": "arXiv.org",
+            "citations": 11196,
+            "influential_citations": 1343,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.01108",
+              "pdf": "https://arxiv.org/pdf/1910.01108",
+              "doi": "https://doi.org/10.48550/arxiv.1910.01108"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2109.01652",
+            "ids": {
+              "arxiv": "2109.01652",
+              "doi": "10.48550/arxiv.2109.01652",
+              "s2": "ff0b2681d7b05e16c46dfb71d980cc2f605907cd"
+            },
+            "title": "Finetuned Language Models Are Zero-Shot Learners",
+            "year": 2021,
+            "venue": "International Conference on Learning Representations",
+            "citations": 5668,
+            "influential_citations": 500,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2109.01652",
+              "pdf": "https://arxiv.org/pdf/2109.01652",
+              "doi": "https://doi.org/10.48550/arxiv.2109.01652"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.14476",
+            "ids": {
+              "arxiv": "2503.14476",
+              "doi": "10.48550/arxiv.2503.14476",
+              "s2": "dd4cfde3e135f799a9a71b4f57e13a29de89f7e3"
+            },
+            "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 3359,
+            "influential_citations": 682,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.14476",
+              "pdf": "https://arxiv.org/pdf/2503.14476",
+              "doi": "https://doi.org/10.48550/arxiv.2503.14476"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2002.10957",
+            "ids": {
+              "arxiv": "2002.10957",
+              "doi": "10.48550/arxiv.2002.10957",
+              "s2": "c6c734e16f66fbfcefac7625cc64599e83292c1e"
+            },
+            "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+            "year": 2020,
+            "venue": "Neural Information Processing Systems",
+            "citations": 3089,
+            "influential_citations": 282,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2002.10957",
+              "pdf": "https://arxiv.org/pdf/2002.10957",
+              "doi": "https://doi.org/10.48550/arxiv.2002.10957"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1909.10351",
+            "ids": {
+              "arxiv": "1909.10351",
+              "doi": "10.48550/arxiv.1909.10351",
+              "s2": "0cbf97173391b0430140117027edcaf1a37968c7"
+            },
+            "title": "TinyBERT: Distilling BERT for Natural Language Understanding",
+            "year": 2019,
+            "venue": "Findings",
+            "citations": 2683,
+            "influential_citations": 352,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1909.10351",
+              "pdf": "https://arxiv.org/pdf/1909.10351",
+              "doi": "https://doi.org/10.48550/arxiv.1909.10351"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1506.03099",
+            "ids": {
+              "arxiv": "1506.03099",
+              "doi": "10.48550/arxiv.1506.03099",
+              "s2": "df137487e20ba7c6e1e2b9a1e749f2a578b5ad99"
+            },
+            "title": "Scheduled Sampling for Sequence Prediction with Recurrent Neural Networks",
+            "year": 2015,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2749,
+            "influential_citations": 222,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1506.03099",
+              "pdf": "https://arxiv.org/pdf/1506.03099",
+              "doi": "https://doi.org/10.48550/arxiv.1506.03099"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2110.08207",
+            "ids": {
+              "arxiv": "2110.08207",
+              "doi": "10.48550/arxiv.2110.08207",
+              "s2": "17dd3555fd1ccf1141cf984347fa1b3fd6b009ca"
+            },
+            "title": "Multitask Prompted Training Enables Zero-Shot Task Generalization",
+            "year": 2021,
+            "venue": "arXiv.org",
+            "citations": 2138,
+            "influential_citations": 150,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2110.08207",
+              "pdf": "https://arxiv.org/pdf/2110.08207",
+              "doi": "https://doi.org/10.48550/arxiv.2110.08207"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.13649",
+            "ids": {
+              "arxiv": "2306.13649",
+              "s2": "a57ef1f5c3af185af79751855b8033b7fc6d89b3"
+            },
+            "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1459,
+            "influential_citations": 241,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.13649",
+              "pdf": "https://arxiv.org/pdf/2306.13649"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1606.07947",
+            "ids": {
+              "arxiv": "1606.07947",
+              "doi": "10.18653/v1/d16-1139",
+              "s2": "57a10537978600fd33dcdd48922c791609a4851a"
+            },
+            "title": "Sequence-Level Knowledge Distillation",
+            "year": 2016,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 1771,
+            "influential_citations": 166,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1606.07947",
+              "pdf": "https://arxiv.org/pdf/1606.07947",
+              "doi": "https://doi.org/10.18653/v1/d16-1139"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2403.13372",
+            "ids": {
+              "arxiv": "2403.13372",
+              "doi": "10.48550/arxiv.2403.13372",
+              "s2": "d5d7b26dbdf09737878644530b226a79c9f43bfb"
+            },
+            "title": "LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models",
+            "year": 2024,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 2198,
+            "influential_citations": 97,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2403.13372",
+              "pdf": "https://arxiv.org/pdf/2403.13372",
+              "doi": "https://doi.org/10.48550/arxiv.2403.13372"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1902.03393",
+            "ids": {
+              "arxiv": "1902.03393",
+              "doi": "10.1609/aaai.v34i04.5963",
+              "s2": "bc6dfc6bda2d929fec91042dce1831fd07999b39"
+            },
+            "title": "Improved Knowledge Distillation via Teacher Assistant",
+            "year": 2019,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 1587,
+            "influential_citations": 144,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1902.03393",
+              "pdf": "https://arxiv.org/pdf/1902.03393",
+              "doi": "https://doi.org/10.1609/aaai.v34i04.5963"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.18734",
+            "ids": {
+              "arxiv": "2601.18734",
+              "doi": "10.48550/arxiv.2601.18734",
+              "s2": "06571d39f14fbd771423bf57c9a237faaf7994bf"
+            },
+            "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 584,
+            "influential_citations": 140,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.18734",
+              "pdf": "https://arxiv.org/pdf/2601.18734",
+              "doi": "https://doi.org/10.48550/arxiv.2601.18734"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.25562",
+            "ids": {
+              "arxiv": "2603.25562",
+              "doi": "10.48550/arxiv.2603.25562",
+              "s2": "727028cfc4acdc13a400945fc4eb1b713a67e32e"
+            },
+            "title": "Revisiting On-Policy Distillation: Empirical Failure Modes and Simple Fixes",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 178,
+            "influential_citations": 20,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.25562",
+              "pdf": "https://arxiv.org/pdf/2603.25562",
+              "doi": "https://doi.org/10.48550/arxiv.2603.25562"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.10165",
+            "ids": {
+              "arxiv": "2603.10165",
+              "doi": "10.48550/arxiv.2603.10165",
+              "s2": "a9c7ba60203bafc0f1c3da9813ca49f28434e981"
+            },
+            "title": "OpenClaw-RL: Train Any Agent Simply by Talking",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 102,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.10165",
+              "pdf": "https://arxiv.org/pdf/2603.10165",
+              "doi": "https://doi.org/10.48550/arxiv.2603.10165"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.11137",
+            "ids": {
+              "arxiv": "2603.11137",
+              "doi": "10.48550/arxiv.2603.11137",
+              "s2": "5d14aa153ecbbb5d8ef376b679ced75f0177a14a"
+            },
+            "title": "Scaling Reasoning Efficiently via Relaxed On-Policy Distillation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 92,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.11137",
+              "pdf": "https://arxiv.org/pdf/2603.11137",
+              "doi": "https://doi.org/10.48550/arxiv.2603.11137"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.26844",
+            "ids": {
+              "arxiv": "2605.26844",
+              "doi": "10.48550/arxiv.2605.26844",
+              "s2": "f8824d04b6252002eebd55bcf871afad88bd537b"
+            },
+            "title": "Not All Disagreement Is Learnable: Token Teachability in On-Policy Distillation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 71,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.26844",
+              "pdf": "https://arxiv.org/pdf/2605.26844",
+              "doi": "https://doi.org/10.48550/arxiv.2605.26844"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.03677",
+            "ids": {
+              "arxiv": "2605.03677",
+              "doi": "10.48550/arxiv.2605.03677",
+              "s2": "c6fdaa84594c99e5a1946f739df2b0e4bf593209"
+            },
+            "title": "Uni-OPD: Unifying On-Policy Distillation with a Dual-Perspective Recipe",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 63,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.03677",
+              "pdf": "https://arxiv.org/pdf/2605.03677",
+              "doi": "https://doi.org/10.48550/arxiv.2605.03677"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.11709",
+            "ids": {
+              "arxiv": "2606.11709",
+              "doi": "10.48550/arxiv.2606.11709",
+              "s2": "c145a1aadc5c7629fd50b2296bc43411a6d7f1c3"
+            },
+            "title": "RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 62,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.11709",
+              "pdf": "https://arxiv.org/pdf/2606.11709",
+              "doi": "https://doi.org/10.48550/arxiv.2606.11709"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.15912",
+            "ids": {
+              "arxiv": "2606.15912",
+              "doi": "10.48550/arxiv.2606.15912",
+              "s2": "127369212d3ac2cee7f8120e4aa23342173b2c1c"
+            },
+            "title": "On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents",
+            "year": 2026,
+            "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+            "citations": 48,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.15912",
+              "pdf": "https://arxiv.org/pdf/2606.15912",
+              "doi": "https://doi.org/10.48550/arxiv.2606.15912"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.26790",
+            "ids": {
+              "arxiv": "2606.26790",
+              "doi": "10.48550/arxiv.2606.26790",
+              "s2": "4a51d68871235aacc788f744e1ecee82368bba15"
+            },
+            "title": "OPID: On-Policy Skill Distillation for Agentic Reinforcement Learning",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 45,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.26790",
+              "pdf": "https://arxiv.org/pdf/2606.26790",
+              "doi": "https://doi.org/10.48550/arxiv.2606.26790"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.13010",
+            "ids": {
+              "arxiv": "2604.13010",
+              "doi": "10.48550/arxiv.2604.13010",
+              "s2": "52d4f110af917a6244e9c90e3b75f6c8bc1482f7"
+            },
+            "title": "Lightning OPD: Efficient Post-Training for Large Reasoning Models with Offline On-Policy Distillation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 45,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.13010",
+              "pdf": "https://arxiv.org/pdf/2604.13010",
+              "doi": "https://doi.org/10.48550/arxiv.2604.13010"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.06387",
+            "ids": {
+              "arxiv": "2605.06387",
+              "doi": "10.48550/arxiv.2605.06387",
+              "s2": "308808813603509236930cd73a9ea1a8fa1126e1"
+            },
+            "title": "Asymmetric On-Policy Distillation: Bridging Exploitation and Imitation at the Token Level",
+            "year": 2026,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 43,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.06387",
+              "pdf": "https://arxiv.org/pdf/2605.06387",
+              "doi": "https://doi.org/10.48550/arxiv.2605.06387"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2501.12948",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1908.10084",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2109.01652",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2002.10957",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1909.10351",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1506.03099",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2110.08207",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2403.13372",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1902.03393",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.26844",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.26790",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2603.11137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2501.12948",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.11456",
+          "target": "arxiv:2501.12948",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.11456",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.11456",
+          "target": "arxiv:1908.10084",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.09388",
+          "target": "arxiv:2501.12948",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.09388",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.01108",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.01108",
+          "target": "arxiv:1902.03393",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.01108",
+          "target": "arxiv:1909.10351",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2109.01652",
+          "target": "arxiv:2110.08207",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14476",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2002.10957",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2002.10957",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2002.10957",
+          "target": "arxiv:1909.10351",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.10351",
+          "target": "arxiv:2002.10957",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.10351",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.10351",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.10351",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:2002.10957",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1909.10351",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1506.03099",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1606.07947",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.13372",
+          "target": "arxiv:2109.01652",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.13372",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1902.03393",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2603.10165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2603.11137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.26844",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.26844",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2603.11137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2603.10165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2604.13010",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2604.13010",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2605.03677",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.26790",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.26790",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.26790",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.26790",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.26790",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.26790",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2403.13372",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:1506.03099",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 389,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.41525",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.41525",
+            "ids": {
+              "arxiv": "2611.41525",
+              "doi": "10.4230/LIPIcs.CSL.2026.35",
+              "openalex": "W7130402599"
+            },
+            "title": "Boolean Basis and Succinctness of Modal Logic and Computation Tree Logic via Hella-Vilander games",
+            "year": 2026,
+            "citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.41525",
+              "pdf": "https://arxiv.org/pdf/2611.41525",
+              "doi": "https://doi.org/10.4230/LIPIcs.CSL.2026.35"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/772062.772064",
+            "ids": {
+              "doi": "10.1145/772062.772064",
+              "openalex": "W2175748456"
+            },
+            "title": "An n! lower bound on formula size",
+            "year": 2003,
+            "venue": "ACM Transactions on Computational Logic",
+            "citations": 73,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2175748456",
+              "doi": "https://doi.org/10.1145/772062.772064"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.2168/lmcs-1(1:6)2005",
+            "ids": {
+              "doi": "10.2168/lmcs-1(1:6)2005",
+              "openalex": "W2950144551"
+            },
+            "title": "The succinctness of first-order logic on linear orders",
+            "year": 2005,
+            "venue": "Logical Methods in Computer Science",
+            "citations": 65,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2950144551",
+              "doi": "https://doi.org/10.2168/lmcs-1(1:6)2005"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/sfcs.1975.29",
+            "ids": {
+              "doi": "10.1109/sfcs.1975.29",
+              "openalex": "W2054698117"
+            },
+            "title": "The effect of basis on size of Boolean expressions",
+            "year": 1975,
+            "venue": "Annual Symposium on Foundations of Computer Science",
+            "citations": 29,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2054698117",
+              "doi": "https://doi.org/10.1109/sfcs.1975.29"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5591/978-1-57735-516-8/ijcai11-153",
+            "ids": {
+              "doi": "10.5591/978-1-57735-516-8/ijcai11-153",
+              "openalex": "W1618831014"
+            },
+            "title": "Succinctness of epistemic languages",
+            "year": 2011,
+            "venue": "UWA Profiles and Research Repository (UWA)",
+            "citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1618831014",
+              "doi": "https://doi.org/10.5591/978-1-57735-516-8/ijcai11-153"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1093/logcom/exz025",
+            "ids": {
+              "doi": "10.1093/logcom/exz025",
+              "openalex": "W2996136717"
+            },
+            "title": "Formula size games for modal logic and μ-calculus",
+            "year": 2019,
+            "venue": "Journal of Logic and Computation",
+            "citations": 21,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2996136717",
+              "doi": "https://doi.org/10.1093/logcom/exz025"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "openalex:W2403386217",
+            "ids": {
+              "openalex": "W2403386217"
+            },
+            "title": "Some Exponential Lower Bounds on Formula-size in Modal Logic",
+            "year": 2014,
+            "venue": "HAL",
+            "citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2403386217"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-642-30870-3_33",
+            "ids": {
+              "doi": "10.1007/978-3-642-30870-3_33",
+              "openalex": "W2109725814"
+            },
+            "title": "On the Relative Succinctness of Two Extensions by Definitions of Multimodal Logic",
+            "year": 2012,
+            "venue": "Lecture notes in computer science",
+            "citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2109725814",
+              "doi": "https://doi.org/10.1007/978-3-642-30870-3_33"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.46298/lmcs-21(3:10)2025",
+            "ids": {
+              "doi": "10.46298/lmcs-21(3:10)2025",
+              "openalex": "W4412904166"
+            },
+            "title": "Boolean basis, formula size, and number of modal operators",
+            "year": 2025,
+            "venue": "Logical Methods in Computer Science",
+            "citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4412904166",
+              "doi": "https://doi.org/10.46298/lmcs-21(3:10)2025"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2611.41525",
+          "target": "doi:10.1145/772062.772064",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.41525",
+          "target": "doi:10.2168/lmcs-1(1:6)2005",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.41525",
+          "target": "doi:10.1109/sfcs.1975.29",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.41525",
+          "target": "doi:10.5591/978-1-57735-516-8/ijcai11-153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.41525",
+          "target": "doi:10.1093/logcom/exz025",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.41525",
+          "target": "openalex:W2403386217",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.41525",
+          "target": "doi:10.1007/978-3-642-30870-3_33",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.41525",
+          "target": "doi:10.46298/lmcs-21(3:10)2025",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2611.41525: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.41525/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

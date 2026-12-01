@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T21:08:41.238026Z",
+  "candidates_file": "candidates/2026-12-01.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.85,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9446,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "53 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.41909",
+        "ids": {
+          "arxiv": "2611.41909",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+        "authors": [
+          {
+            "name": "Xu He",
+            "affiliation": null
+          },
+          {
+            "name": "Runqi Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Hejia Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Jiaming Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Haoxian Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Songlin Tang",
+            "affiliation": null
+          },
+          {
+            "name": "Changyuan Zheng",
+            "affiliation": null
+          },
+          {
+            "name": "Yifan Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Minghong Cai",
+            "affiliation": null
+          },
+          {
+            "name": "Liyang Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Yiran Qiao",
+            "affiliation": null
+          },
+          {
+            "name": "Pengfei Wan",
+            "affiliation": null
+          },
+          {
+            "name": "Zhiyong Wu",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
+        "tldr": null,
+        "topics": [
+          "vision"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-01",
+          "submitted": "2026-11-30",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 53,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.41909",
+          "pdf": "https://arxiv.org/pdf/2611.41909",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-01T21:02:23.507008Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "waves",
+      "score": 0.9851,
+      "adjusted": 0.8373,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9919,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.7661,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "389 citations, about 389 a month · Published in Transactions on machine learning research",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2604.13016",
+        "ids": {
+          "arxiv": "2604.13016",
+          "doi": null,
+          "s2": "02671a75ba5aa68941e5d8ce46ab6a8350acdd14",
+          "openalex": "W7154505894"
+        },
+        "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+        "authors": [
+          {
+            "name": "Yaxuan Li",
+            "affiliation": null
+          },
+          {
+            "name": "Yuxin Zuo",
+            "affiliation": null
+          },
+          {
+            "name": "Bingxiang He",
+            "affiliation": null
+          },
+          {
+            "name": "Jinqian Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Chaojun Xiao",
+            "affiliation": null
+          },
+          {
+            "name": "Cheng Qian",
+            "affiliation": null
+          },
+          {
+            "name": "Tianyu Yu",
+            "affiliation": null
+          },
+          {
+            "name": "Huan-ang Gao",
+            "affiliation": null
+          },
+          {
+            "name": "Wenkai Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Zhiyuan Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Ning Ding",
+            "affiliation": null
+          }
+        ],
+        "abstract": "On-policy distillation (OPD) has become a core technique in the post-training of large language models, yet its training dynamics remain poorly understood. This paper provides a systematic investigation of OPD dynamics and mechanisms. We first identify that two conditions govern whether OPD succeeds or fails: (i) the student and teacher should share compatible thinking patterns; and (ii) even with consistent thinking patterns and higher scores, the teacher must offer genuinely new capabilities beyond what the student has seen during training. We validate these findings through weak-to-strong reverse distillation, showing that same-family 1.5B and 7B teachers are distributionally indistinguishable from the student's perspective. Probing into the token-level mechanism, we show that successful OPD is characterized by progressive alignment on high-probability tokens at student-visited states, a small shared token set that concentrates most of the probability mass (97%-99%). We further propose two practical strategies to recover failing OPD: off-policy cold start and teacher-aligned prompt selection. Finally, we show that OPD's apparent free lunch of dense token-level reward comes at a cost, raising the question of whether OPD can scale to long-horizon distillation.",
+        "tldr": null,
+        "topics": [
+          "ml",
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-01",
+          "submitted": null,
+          "published": "2026-11-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Transactions on machine learning research",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 389,
+          "influential": 55,
+          "last_12_months": 387,
+          "per_month": 389.0,
+          "by_year": {
+            "2026": 387
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2604.13016",
+          "pdf": "https://arxiv.org/pdf/2604.13016",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-01T21:02:23.507008Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "fresh",
+      "score": 0.8979,
+      "adjusted": 0.7632,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.6667,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.41525",
+        "ids": {
+          "arxiv": "2611.41525",
+          "doi": "10.4230/LIPIcs.CSL.2026.35",
+          "s2": null,
+          "openalex": "W7130402599"
+        },
+        "title": "Boolean Basis and Succinctness of Modal Logic and Computation Tree Logic via Hella-Vilander games",
+        "authors": [
+          {
+            "name": "Sebastian Pfau",
+            "affiliation": null
+          }
+        ],
+        "abstract": "The Hella-Vilander game for modal logic is a model comparison game that captures the formula size necessary to separate sets of pointed Kripke structures. We introduce the M-ON game for modal logic as a modification of this game. Our game captures the necessary number of modal operators, i.e., Diamonds and Boxes instead of formula size. We use our game to show that the bi-implication, sometimes also called equivalence, enables us to write modal logic formula with significantly fewer modal operators. With this we show, that with bi-implications we can also write significantly shorter modal logic formulas. This result holds even if only special classes of Kripke structures are considered. To be more precise we show that there is an exponential succinctness gap between modal logic and its extension with bi-implication on the class of structures with a transitive and reflexive accessibility relation, as well as on the class of structures with a symmetrical and reflexive accessibility relation. Next we show that for the class of structures with a transitive and symmetrical accessibility relation this succinctness gap disappears. Then we introduce a version of our game for computation tree logic and use it to show that with bi-implications we can also write formulas in this logic with exponentially less temporal operators. Lastly we show that for both logics without bi-implication the representation through DAGs or circuits is exponentially more succinct than the representation with formulas.",
+        "tldr": null,
+        "topics": [
+          "theory",
+          "ml",
+          "ai"
+        ],
+        "source_categories": [
+          "cs.LO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-01",
+          "submitted": "2026-11-30",
+          "published": null
+        },
+        "publication": {
+          "status": "published",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "arxiv_doi"
+        },
+        "citations": {
+          "total": 1,
+          "influential": null,
+          "last_12_months": 1,
+          "per_month": 1.0,
+          "by_year": {
+            "2026": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.41525",
+          "pdf": "https://arxiv.org/pdf/2611.41525",
+          "doi": "https://doi.org/10.4230/LIPIcs.CSL.2026.35",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-01T21:02:23.507008Z"
+      }
+    }
+  ]
+}
