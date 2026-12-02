@@ -87,9 +87,11 @@ function boardButton(b: BoardButtonData) {
 function prereqItem(pre: Prerequisite) {
 	return html`
 		<li>
-			<span class="badge">${PREREQ_LABELS[pre.label]}</span>
-			<a href=${pre.href}>${pre.title}</a>
-			<span class="meta">${[pre.year, pre.venue].filter(Boolean).join(" · ")}</span>
+			<p class="prereq-head">
+				<span class="badge prereq-${pre.label}">${PREREQ_LABELS[pre.label]}</span>
+				<span class="meta">${[pre.year, pre.venue].filter(Boolean).join(" · ")}</span>
+			</p>
+			<a class="prereq-title" href=${pre.href}>${pre.title}</a>
 			${pre.reasons.length ? html`<p class="meta">${pre.reasons.join("; ")}</p>` : nothing}
 			${pre.quote ? html`<blockquote>${pre.quote}</blockquote>` : nothing}
 			${pre.tldr ? html`<p class="tldr">${pre.tldr}</p>` : nothing} ${boardButton(pre.board)}
@@ -109,11 +111,13 @@ export class PaperCard extends LightElement {
 		return html`
 			<article class="pick" id="pick-${p.rank}">
 				<p class="badges">
-					<span class="badge">${p.topic_label}</span>
-					<span class="badge">${p.funnel === "waves" ? "Making waves" : "New"}</span>
+					<span class="badge topic">${p.topic_label}</span>
+					${p.funnel === "waves"
+						? html`<span class="badge waves">Making waves</span>`
+						: html`<span class="badge fresh">New</span>`}
 					${status
 						? html`<span class="badge status">${status}${p.venue ? ` · ${p.venue}` : ""}</span>`
-						: html`<span class="badge">Preprint</span>`}
+						: html`<span class="badge status">Preprint</span>`}
 					${p.repick ? html`<span class="badge">Picked before</span>` : nothing}
 				</p>
 				<h2><a href=${p.href}>${p.title}</a></h2>
@@ -127,10 +131,12 @@ export class PaperCard extends LightElement {
 							</details>
 						`
 					: nothing}
-				${linkRow(p.links)} ${boardButton(p.board)}
-				${p.graph
-					? html`<p class="graph-link"><a href=${p.graph.href}>See connected papers (${p.graph.count})</a></p>`
-					: nothing}
+				<div class="pick-actions">
+					${boardButton(p.board)} ${linkRow(p.links)}
+					${p.graph
+						? html`<p class="graph-link"><a href=${p.graph.href}>Connected papers (${p.graph.count})</a></p>`
+						: nothing}
+				</div>
 				${p.prerequisites.length
 					? html`
 							<details class="prereqs">

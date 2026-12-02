@@ -1,8 +1,12 @@
 /* components/settings.ts: <account-settings> and <push-settings>. */
+.settings { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.1rem 1.3rem; box-shadow: var(--shadow-sm); }
+.settings > :last-child { margin-bottom: 0; }
+.settings h2 { margin-top: 0; }
 .settings ol li { margin: .4rem 0; }
-account-settings + push-settings { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: .5rem; }
+account-settings + push-settings { margin-top: 1.25rem; }
 .token-form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: end; margin-top: 1rem; }
-.token-form label { display: flex; flex-direction: column; font-size: var(--text-sm); color: var(--muted); flex: 1 1 16rem; min-width: 0; }
-.token-form input { font: inherit; padding: .4rem; width: 100%; }
-.account-id { font: var(--text-sm) var(--font-mono); word-break: break-all; user-select: all; }
+.token-form label { display: flex; flex-direction: column; gap: .25rem; font-size: var(--text-sm); font-weight: 500; color: var(--muted); flex: 1 1 16rem; min-width: 0; }
+.token-form input { width: 100%; }
+.account-id { font: var(--text-sm) var(--font-mono); word-break: break-all; user-select: all; background: var(--badge); border-radius: var(--radius-sm); padding: .4rem .6rem; }
 .sign-in-email { margin-top: 1rem; }
+.sign-in-email summary { color: var(--accent); font-weight: 500; font-size: var(--text-md); }

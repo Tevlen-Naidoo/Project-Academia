@@ -63,10 +63,11 @@ export class ArchiveList extends LightElement {
 				${days.map(
 					(day) => html`
 						<li class="day">
-							<h2><a href=${day.href}>${day.label}</a></h2>
+							<h2 class="day-label"><a href=${day.href}>${day.label}</a></h2>
 							<ul>
 								${day.picks.map(
-									(p) => html`<li><a href=${p.href}>${p.title}</a> <span class="meta">${p.topic_label}</span></li>`,
+									(p) =>
+										html`<li><a href=${p.href}>${p.title}</a> <span class="badge topic">${p.topic_label}</span></li>`,
 								)}
 							</ul>
 						</li>
