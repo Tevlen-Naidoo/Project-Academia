@@ -18,8 +18,9 @@ export class SiteHeader extends LightElement {
 
 	override render() {
 		return html`
+			<div class="top-bar">
 			<header class="top">
-				<a class="brand" href=${href("index.html")}>Project Academia</a>
+				<a class="brand" href=${href("index.html")}><span class="brand-mark" aria-hidden="true">A</span>Project Academia</a>
 				<nav>
 					${NAV.map(
 						([key, path, label]) =>
@@ -27,6 +28,7 @@ export class SiteHeader extends LightElement {
 					)}
 				</nav>
 			</header>
+			</div>
 		`;
 	}
 }
@@ -86,8 +88,12 @@ export class DayPager extends LightElement {
 	override render() {
 		return html`
 			<nav class="pager">
-				${this.olderHref ? html`<a href=${this.olderHref}>← ${this.olderLabel}</a>` : html`<span></span>`}
-				${this.newerHref ? html`<a href=${this.newerHref}>${this.newerLabel} →</a>` : nothing}
+				${this.olderHref
+					? html`<a class="older" href=${this.olderHref}><small>← Older</small>${this.olderLabel}</a>`
+					: html`<span></span>`}
+				${this.newerHref
+					? html`<a class="newer" href=${this.newerHref}><small>Newer →</small>${this.newerLabel}</a>`
+					: nothing}
 			</nav>
 		`;
 	}

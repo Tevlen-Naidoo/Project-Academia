@@ -9,15 +9,24 @@
  */
 :root {
   /* --- colours ------------------------------------------------------------- */
-  --bg: #ffffff; /* page background */
-  --fg: #1d1d1f; /* body text */
-  --muted: #5f6368; /* secondary text: authors, dates, hints */
-  --line: #e2e2e5; /* borders and dividers */
-  --card: #f7f7f8; /* card and panel background */
-  --accent: #1a5fb4; /* links, buttons, focus */
-  --badge: #ececef; /* badge background */
+  --bg: #f6f5f1; /* page background: a warm paper tone */
+  --fg: #1c1c1e; /* body text */
+  --muted: #62646a; /* secondary text: authors, dates, hints */
+  --line: #e3e1da; /* borders and dividers */
+  --card: #ffffff; /* card and panel background */
+  --panel: #eeece6; /* board columns and other sunken panels */
+  --accent: #1f57b0; /* links, buttons, focus */
+  --accent-fg: #ffffff; /* text on a filled accent button */
+  --accent-soft: #e5edfa; /* tinted backgrounds: topic badges, current nav item */
+  --badge: #efeee9; /* badge background */
+  --fresh: #1f7a45; /* the "New" badge */
+  --fresh-soft: #e2f3e8;
+  --waves: #9a5b00; /* the "Making waves" badge */
+  --waves-soft: #fbefd9;
   --danger: #c5221f; /* errors and blocked drops */
   --shadow: rgba(0, 0, 0, 0.25); /* the card you are dragging */
+  --shadow-sm: 0 1px 2px rgba(28, 28, 30, 0.05), 0 1px 3px rgba(28, 28, 30, 0.04); /* resting cards */
+  --header-bg: rgba(246, 245, 241, 0.85); /* the sticky header, see-through */
 
   /* Graph dot colours, one per role (see components/graph.ts). */
   --g-pick: #1a5fb4;
@@ -30,32 +39,43 @@
   /* --- type ---------------------------------------------------------------- */
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, Menlo, monospace;
+  /* Titles and headings: a book serif that every device already has. */
+  --font-title: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Charter, "Bitstream Charter", Georgia, serif;
   --line-height: 1.55;
   --text-sm: 0.85rem;
   --text-md: 0.9rem;
-  --h1-size: 1.5rem;
-  --h2-size: 1.15rem;
+  --h1-size: 1.85rem;
+  --h2-size: 1.3rem;
 
   /* --- shape and space ----------------------------------------------------- */
   --radius-sm: 8px; /* buttons, board cards, messages */
-  --radius-lg: 10px; /* pick cards, graph panels */
+  --radius-lg: 14px; /* pick cards, graph panels, board columns */
   --radius-pill: 999px; /* badges */
   --gutter: 1rem; /* space at the page's left and right edges */
-  --page-width: 46rem; /* reading width on phones and tablets */
-  --page-width-wide: 72rem; /* width on wide screens, where the board has 3 columns */
+  --page-width: 48rem; /* reading width: Today, a day, the archive, settings */
+  --page-width-wide: 74rem; /* the board and connected papers, on wide screens */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #161618;
+    --bg: #141416;
     --fg: #ececee;
     --muted: #a0a0a8;
     --line: #2e2e33;
-    --card: #1f1f23;
+    --card: #1d1d21;
+    --panel: #19191c;
     --accent: #8ab4f8;
-    --badge: #2c2c31;
+    --accent-fg: #10213f;
+    --accent-soft: #1f2a3d;
+    --badge: #2a2a2f;
+    --fresh: #81c995;
+    --fresh-soft: #1c2e23;
+    --waves: #f0bd6b;
+    --waves-soft: #33291a;
     --danger: #f28b82;
     --shadow: rgba(0, 0, 0, 0.5);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --header-bg: rgba(20, 20, 22, 0.85);
 
     --g-pick: #8ab4f8;
     --g-read: #f29b6b;

@@ -1,23 +1,54 @@
 /* components/papers.ts: <paper-card>, its prerequisites and <board-button>. */
-.pick { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1rem 1.1rem; margin: 0 0 1.25rem; }
-.badges { margin: 0 0 .25rem; display: flex; flex-wrap: wrap; gap: .35rem; }
-.authors { color: var(--muted); font-size: var(--text-md); margin: .25rem 0; }
-.reason { font-weight: 600; margin: .5rem 0; }
+.pick { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.25rem 1.4rem 1.1rem; margin: 0 0 1.25rem; box-shadow: var(--shadow-sm); }
+@media (max-width: 36rem) {
+  .pick { padding: 1rem 1rem .9rem; }
+}
+.badges { margin: 0 0 .6rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+.pick h2 { font-size: 1.4rem; line-height: 1.25; margin: 0 0 .4rem; }
+.pick h2 a { color: var(--fg); text-decoration: none; }
+.pick h2 a:hover { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; }
+.authors { color: var(--muted); font-size: var(--text-md); margin: 0 0 .75rem; }
+/* Why it was picked: a quiet highlighted line, not a second heading. */
+.reason { display: inline-block; font-size: var(--text-md); font-weight: 500; color: var(--fg); background: var(--badge); border-radius: var(--radius-sm); padding: .2rem .6rem; margin: 0 0 .75rem; }
 .tldr { margin: .5rem 0; }
 
 /* The abstract shows six lines until you open it. */
 details.abstract summary { list-style: none; cursor: pointer; }
 details.abstract summary::-webkit-details-marker { display: none; }
-.clamp { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+.clamp { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; color: color-mix(in srgb, var(--fg) 88%, var(--bg)); }
 details.abstract[open] .clamp { display: block; -webkit-line-clamp: unset; }
-.more { display: inline-block; color: var(--accent); font-size: var(--text-md); margin-top: .2rem; }
+.more { display: inline-block; color: var(--accent); font-size: var(--text-md); font-weight: 500; margin-top: .2rem; }
 details.abstract[open] .more { display: none; }
 
 ul.links { list-style: none; padding: 0; margin: .75rem 0; display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
-.on-board { color: var(--muted); font-size: var(--text-md); }
+.on-board { color: var(--fresh); font-size: var(--text-md); font-weight: 500; margin: 0; }
+.on-board::before { content: "✓ "; }
 .graph-link { margin: .5rem 0; }
 
-details.prereqs { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .75rem; }
-details.prereqs summary { cursor: pointer; font-weight: 600; }
-details.prereqs ul { padding-left: 1.1rem; }
-details.prereqs li { margin: .75rem 0; }
+/* Add to reading list, then the paper's links, on one row. */
+.pick-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.1rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.pick-actions ul.links, .pick-actions .graph-link { margin: 0; }
+.pick-actions a { font-size: var(--text-md); font-weight: 500; text-decoration: none; }
+.pick-actions a:hover { text-decoration: underline; }
+
+details.prereqs { margin: 1rem -1.4rem -1.1rem; padding: .75rem 1.4rem; background: var(--panel); border-top: 1px solid var(--line); border-radius: 0 0 var(--radius-lg) var(--radius-lg); }
+@media (max-width: 36rem) {
+  details.prereqs { margin: 1rem -1rem -.9rem; padding: .75rem 1rem; }
+}
+details.prereqs summary { font-weight: 600; font-size: var(--text-md); list-style: none; display: flex; align-items: center; gap: .4rem; }
+details.prereqs summary::-webkit-details-marker { display: none; }
+details.prereqs summary::before { content: "›"; display: inline-block; width: .8rem; font-size: 1.2rem; line-height: 1; color: var(--muted); transition: transform .15s; }
+details.prereqs[open] summary::before { transform: rotate(90deg); }
+details.prereqs ul { list-style: none; padding: 0; margin: .75rem 0 .25rem; display: grid; gap: .6rem; }
+details.prereqs li { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: .7rem .85rem; }
+.prereq-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0 0 .3rem; }
+.prereq-head .meta { margin: 0; }
+.prereq-title { font-family: var(--font-title); font-size: 1.05rem; font-weight: 600; color: var(--fg); text-decoration: none; }
+.prereq-title:hover { color: var(--accent); text-decoration: underline; }
+.badge.prereq-read_first { background: color-mix(in srgb, var(--g-read) 15%, transparent); color: var(--g-read); }
+.badge.prereq-foundation { background: color-mix(in srgb, var(--g-found) 15%, transparent); color: var(--g-found); }
+.badge.prereq-background { background: color-mix(in srgb, var(--g-bg) 15%, transparent); color: var(--g-bg); }
+details.prereqs li board-button { margin-top: .5rem; }
+/* Several of these per pick, so their buttons stay secondary to the pick's own. */
+details.prereqs li button.button { background: var(--card); color: var(--accent); min-height: 2rem; padding: .25rem .75rem; font-size: var(--text-sm); }
+details.prereqs li button.button:hover:not(:disabled) { background: var(--accent-soft); filter: none; }

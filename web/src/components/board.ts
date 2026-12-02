@@ -64,8 +64,8 @@ export class BoardCard extends LightElement {
 				? `Started ${c.started_on}`
 				: `Added ${c.added_on}`;
 		return html`
-			<a href=${paperLink(c.paper.links) || "#"} draggable="false">${c.paper.title}</a>
-			<span class="meta">${when}</span>
+			<a class="card-title" href=${paperLink(c.paper.links) || "#"} draggable="false">${c.paper.title}</a>
+			<p class="meta card-when">${when}</p>
 			${linkRow(c.paper.links, { code: false })}
 			<p class="actions">
 				${MOVES.filter(([column]) => column !== c.column).map(
@@ -99,8 +99,8 @@ export class BoardColumn extends LightElement {
 		const older = this.column === "done" ? cards.slice(DONE_SHOWN) : [];
 		return html`
 			<section aria-label=${COLUMN_NAMES[this.column]}>
-				<h2>${COLUMN_NAMES[this.column]} <small>${count}</small></h2>
-				${cards.length ? this.list(shown) : html`<p class="meta empty-column">Empty.</p>`}
+				<h2>${COLUMN_NAMES[this.column]} <small class="count">${count}</small></h2>
+				${cards.length ? this.list(shown) : html`<p class="meta empty-column">Nothing here yet.</p>`}
 				${older.length
 					? html`<details class="older">
 							<summary>${older.length} older</summary>
