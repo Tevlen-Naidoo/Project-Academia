@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:21:17.918416Z",
+  "candidates_file": "candidates/2026-12-03.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.85,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7535,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.1429,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "5 upvotes on Hugging Face · Published in ACM Transactions on Graphics",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.37898",
+        "ids": {
+          "arxiv": "2611.37898",
+          "doi": "10.1145/3842587",
+          "s2": "6677297d093b41959e21300e4270725ffe95d454",
+          "openalex": "W7225634601"
+        },
+        "title": "AnyStitch: Generative Large Parallax Image Stitching",
+        "authors": [
+          {
+            "name": "Zixuan Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Lingen Li",
+            "affiliation": null
+          },
+          {
+            "name": "Junhao Zhuang",
+            "affiliation": null
+          },
+          {
+            "name": "Ruikang Li",
+            "affiliation": null
+          },
+          {
+            "name": "Tianfan Xue",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Wide field-of-view panorama stitching is important for computational photography and immersive visual applications, but often faces some challenges like severe geometric disparities. The typical \"warp-and-blend\" stitching technique only works with limited parallax and fails on large-parallax scenes, due to its inherent restriction to 2D geometric transformations that cannot resolve underlying 3D structures. To break this limitation, we present AnyStitch, a generative framework that can merge multiple reference images with large parallax into a seamless panorama. Unlike previous methods, we formulate the stitching problem as a reference-based image generation process, which naturally avoids stitching artifacts. Specifically, we propose a Hierarchical Projected Rotary Positional Encoding (HPRoPE) based on a 3D feed-forward model to establish accurate geometric relationships between the inputs and the panoramic canvas while preserving fidelity. Given that the resolution of the generated image varies with the number of inputs, we design a spatial autoregressive generation strategy to generate visually coherent panoramas at flexible resolutions. Finally, to enable the supervised fine-tuning of the proposed model, we construct a paired dataset utilizing 3D Gaussian Splatting (3DGS) scenes. Experiments demonstrate that AnyStitch can seamlessly stitch a variable number of inputs (like 22 views in teaser) with large camera motion, support flexible control of target view and projection type, and handle simple dynamic scenes. Project page: https://cecret3350.github.io/AnyStitch/.",
+        "tldr": "A Hierarchical Projected Rotary Positional Encoding based on a 3D feed-forward model based on a 3D feed-forward model to establish accurate geometric relationships between the inputs and the panoramic canvas while preserving fidelity is proposed.",
+        "topics": [
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-03",
+          "submitted": "2026-11-27",
+          "published": "2026-11-09"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "ACM Transactions on Graphics",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 5,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.37898",
+          "pdf": "https://arxiv.org/pdf/2611.37898",
+          "doi": "https://doi.org/10.1145/3842587",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-03T02:14:19.055668Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.7866,
+      "adjusted": 0.7866,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.8125,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in International Conference on Human Factors in Computing Systems · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.40473",
+        "ids": {
+          "arxiv": "2611.40473",
+          "doi": "10.1145/3772318.3790336",
+          "s2": "8041da114fc5630a99c6516b5b94d6cc5a0e844e",
+          "openalex": "W7154041432"
+        },
+        "title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+        "authors": [
+          {
+            "name": "Ramtin Tabatabaei",
+            "affiliation": null
+          },
+          {
+            "name": "Vassilis Kostakos",
+            "affiliation": null
+          },
+          {
+            "name": "Wafa Johal",
+            "affiliation": null
+          }
+        ],
+        "abstract": "In human-robot collaboration, repeated failures are inevitable and can undermine trust and perceptions of robot intelligence. While some failures severely disrupt tasks and others are relatively benign, their cumulative impact on trust is not clearly understood. We investigated whether users perceive repeated failures of the same type differently from varied failures, and how robot awareness of its own failures affects these perceptions. In a collaborative physical task with 54 participants, we manipulated failure sequence (homogeneous vs. heterogeneous) and awareness (none, partial, full). Results show that trust and perceived intelligence were influenced by both current and prior failures, with homogeneous sequences leading to smaller reductions in these evaluations compared to heterogeneous ones. Robots displaying awareness, whether partial or full, were consistently rated higher than unaware robots, particularly for grasping and planning failures. Our findings provide a deeper understanding of how failure type, sequence, and robot awareness shape users' perceptions of collaborative robots.",
+        "tldr": "Results show that trust and perceived intelligence were influenced by both current and prior failures, with homogeneous sequences leading to smaller reductions in these evaluations compared to heterogeneous ones.",
+        "topics": [
+          "robotics"
+        ],
+        "source_categories": [
+          "cs.HC",
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-03",
+          "submitted": "2026-11-30",
+          "published": "2026-04-13"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "International Conference on Human Factors in Computing Systems",
+          "venue_type": "conference",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 2,
+          "influential": 0,
+          "last_12_months": 2,
+          "per_month": 0.26,
+          "by_year": {
+            "2026": 2
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.40473",
+          "pdf": "https://arxiv.org/pdf/2611.40473",
+          "doi": "https://doi.org/10.1145/3772318.3790336",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-03T02:14:19.055668Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "image-processing",
+      "funnel": "fresh",
+      "score": 0.7823,
+      "adjusted": 0.7823,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.8333,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in IEEE Transactions on Very Large Scale Integration (vlsi) Systems · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.01224",
+        "ids": {
+          "arxiv": "2612.01224",
+          "doi": "10.1109/TVLSI.2024.3415505",
+          "s2": "141898fee2964b896915864d8dfdeec5d4e5f454",
+          "openalex": "W4400032715"
+        },
+        "title": "A Parallel Architecture and Implementation for Near-Lossless Hyperspectral Image Compression Based on CCSDS 123.0-B-2 With Scalable Data-Rate Performance",
+        "authors": [
+          {
+            "name": "Panagiotis Chatziantoniou",
+            "affiliation": null
+          },
+          {
+            "name": "Antonis Tsigkanos",
+            "affiliation": null
+          },
+          {
+            "name": "Dimitris Theodoropoulos",
+            "affiliation": null
+          },
+          {
+            "name": "Nektarios Kranitis",
+            "affiliation": null
+          },
+          {
+            "name": "Antonis Paschalis",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Hyperspectral and multispectral imaging plays a crucial role in Earth observation, but the large data volumes require compression for storage and downlink. The CCSDS 123.0-B-2 standard, released in 2019, supports near-lossless compression through a closed-loop quantizer and introduces a Hybrid Entropy Coder. However, the in-loop quantizer adds data dependencies that limit throughput. This work presents an efficient parallel hardware architecture based on CCSDS 123.0-B-2, addressing this bottleneck with an external, hardware-efficient quantizer while maintaining competitive near-lossless reconstruction quality and CCSDS compatibility. Segmentation along the spectral cube's X-axis enables scalable throughput with a constant embedded memory footprint. Implemented in VHDL and targeting Xilinx Kintex UltraScale technology, the architecture is validated and demonstrated using SpaceFibre serial-link IP cores and test equipment, achieving very high code coverage. Measurements on a complete breadboard system show that a single hyperspectral compression engine (HCE) achieves 285 MSamples/s (4.56 Gb/s) at 1.68 W, while six parallel HCEs achieve 1590 MSamples/s (25.44 Gb/s) at 6.12 W. Maximum performance depends on image dimensions, available FPGA resources and high-speed serial-interface technology. To the best of our knowledge, this implementation achieves the highest throughput for CCSDS 123.0-B-2-based near-lossless compression on FPGA technology suitable for next-generation institutional missions.",
+        "tldr": "This contribution addresses the need for high data-rate on-board compression by presenting an efficient parallel architecture and hardware implementation based on CCSDS 123.0-B-2 implemented in FPGA technology suitable for next-generation institutional missions.",
+        "topics": [
+          "image-processing",
+          "vision"
+        ],
+        "source_categories": [
+          "eess.IV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-03",
+          "submitted": "2026-12-01",
+          "published": "2024-09-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "IEEE Transactions on Very Large Scale Integration (vlsi) Systems",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 10,
+          "influential": 2,
+          "last_12_months": 4,
+          "per_month": 0.37,
+          "by_year": {
+            "2026": 3,
+            "2025": 8,
+            "2024": 2
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.01224",
+          "pdf": "https://arxiv.org/pdf/2612.01224",
+          "doi": "https://doi.org/10.1109/TVLSI.2024.3415505",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-03T02:14:19.055668Z"
+      }
+    }
+  ]
+}

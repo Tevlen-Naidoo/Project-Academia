@@ -1,0 +1,2018 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:21:56.958637Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2611.37898",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.37898",
+            "ids": {
+              "arxiv": "2611.37898",
+              "doi": "10.1145/3842587",
+              "s2": "6677297d093b41959e21300e4270725ffe95d454",
+              "openalex": "W7225634601"
+            },
+            "title": "AnyStitch: Generative Large Parallax Image Stitching",
+            "year": 2026,
+            "venue": "ACM Transactions on Graphics",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "A Hierarchical Projected Rotary Positional Encoding based on a 3D feed-forward model based on a 3D feed-forward model to establish accurate geometric relationships between the inputs and the panoramic canvas while preserving fidelity is proposed.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.37898",
+              "pdf": "https://arxiv.org/pdf/2611.37898",
+              "doi": "https://doi.org/10.1145/3842587"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tip.2003.819861",
+            "ids": {
+              "doi": "10.1109/tip.2003.819861",
+              "openalex": "W2133665775"
+            },
+            "title": "Image quality assessment: from error visibility to structural similarity",
+            "year": 2004,
+            "venue": "IEEE Transactions on Image Processing",
+            "citations": 70206,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2133665775",
+              "doi": "https://doi.org/10.1109/tip.2003.819861"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2106.09685",
+            "ids": {
+              "arxiv": "2106.09685",
+              "doi": "10.48550/arxiv.2106.09685",
+              "openalex": "W3168867926"
+            },
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "year": 2022,
+            "venue": "International Conference on Learning Representations",
+            "citations": 40237,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2106.09685",
+              "pdf": "https://arxiv.org/pdf/2106.09685",
+              "doi": "https://doi.org/10.48550/arxiv.2106.09685"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3592433",
+            "ids": {
+              "doi": "10.1145/3592433",
+              "openalex": "W4385318467"
+            },
+            "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+            "year": 2023,
+            "venue": "ACM Transactions on Graphics",
+            "citations": 13011,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4385318467",
+              "doi": "https://doi.org/10.1145/3592433"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2018.00068",
+            "ids": {
+              "doi": "10.1109/cvpr.2018.00068",
+              "openalex": "W2962785568"
+            },
+            "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+            "year": 2018,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 25656,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2962785568",
+              "doi": "https://doi.org/10.1109/cvpr.2018.00068"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iccv51070.2023.00387",
+            "ids": {
+              "doi": "10.1109/iccv51070.2023.00387",
+              "openalex": "W4390872297"
+            },
+            "title": "Scalable Diffusion Models with Transformers",
+            "year": 2023,
+            "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+            "citations": 10542,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4390872297",
+              "doi": "https://doi.org/10.1109/iccv51070.2023.00387"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.21631",
+            "ids": {
+              "arxiv": "2511.21631",
+              "doi": "10.48550/arxiv.2511.21631",
+              "openalex": "W4416780398"
+            },
+            "title": "Qwen3-VL Technical Report",
+            "year": 2025,
+            "venue": "arXiv",
+            "citations": 6469,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.21631",
+              "pdf": "https://arxiv.org/pdf/2511.21631",
+              "doi": "https://doi.org/10.48550/arxiv.2511.21631"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr42600.2020.00252",
+            "ids": {
+              "doi": "10.1109/cvpr42600.2020.00252",
+              "openalex": "W3035172746"
+            },
+            "title": "Scalability in Perception for Autonomous Driving: Waymo Open Dataset",
+            "year": 2020,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 5633,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3035172746",
+              "doi": "https://doi.org/10.1109/cvpr42600.2020.00252"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s11263-006-0002-3",
+            "ids": {
+              "doi": "10.1007/s11263-006-0002-3",
+              "openalex": "W2126060993"
+            },
+            "title": "Automatic Panoramic Image Stitching using Invariant Features",
+            "year": 2006,
+            "venue": "International Journal of Computer Vision",
+            "citations": 2982,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2126060993",
+              "doi": "https://doi.org/10.1007/s11263-006-0002-3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr52734.2025.00499",
+            "ids": {
+              "doi": "10.1109/cvpr52734.2025.00499",
+              "openalex": "W4413146238"
+            },
+            "title": "VGGT: Visual Geometry Grounded Transformer",
+            "year": 2025,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 2955,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4413146238",
+              "doi": "https://doi.org/10.1109/cvpr52734.2025.00499"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3072959.3073599",
+            "ids": {
+              "doi": "10.1145/3072959.3073599",
+              "openalex": "W2738551266"
+            },
+            "title": "Tanks and temples: benchmarking large-scale scene reconstruction",
+            "year": 2017,
+            "venue": "ACM Transactions on Graphics",
+            "citations": 2827,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2738551266",
+              "doi": "https://doi.org/10.1145/3072959.3073599"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr52733.2024.01956",
+            "ids": {
+              "doi": "10.1109/cvpr52733.2024.01956",
+              "openalex": "W4402816534"
+            },
+            "title": "DUSt3R: Geometric 3D Vision Made Easy",
+            "year": 2024,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 2527,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4402816534",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.01956"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tpami.2020.3045810",
+            "ids": {
+              "doi": "10.1109/tpami.2020.3045810",
+              "openalex": "W3017136408"
+            },
+            "title": "Image Quality Assessment: Unifying Structure and Texture Similarity",
+            "year": 2020,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 2015,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3017136408",
+              "doi": "https://doi.org/10.1109/tpami.2020.3045810"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.10647",
+            "ids": {
+              "arxiv": "2511.10647",
+              "doi": "10.48550/arxiv.2511.10647",
+              "openalex": "W7105740705"
+            },
+            "title": "Depth Anything 3: Recovering the Visual Space from Any Views",
+            "year": 2026,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1148,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.10647",
+              "pdf": "https://arxiv.org/pdf/2511.10647",
+              "doi": "https://doi.org/10.48550/arxiv.2511.10647"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr52733.2024.02092",
+            "ids": {
+              "doi": "10.1109/cvpr52733.2024.02092",
+              "openalex": "W4402775760"
+            },
+            "title": "DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision",
+            "year": 2024,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 799,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4402775760",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.02092"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.13347",
+            "ids": {
+              "arxiv": "2507.13347",
+              "doi": "10.48550/arxiv.2507.13347",
+              "openalex": "W4416063870"
+            },
+            "title": "$π^3$: Permutation-Equivariant Visual Geometry Learning",
+            "year": 2026,
+            "venue": "International Conference on Learning Representations",
+            "citations": 675,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.13347",
+              "pdf": "https://arxiv.org/pdf/2507.13347",
+              "doi": "https://doi.org/10.48550/arxiv.2507.13347"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2013.303",
+            "ids": {
+              "doi": "10.1109/cvpr.2013.303",
+              "openalex": "W4249418251"
+            },
+            "title": "As-Projective-As-Possible Image Stitching with Moving DLT",
+            "year": 2013,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 616,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4249418251",
+              "doi": "https://doi.org/10.1109/cvpr.2013.303"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tpami.2025.3613256",
+            "ids": {
+              "doi": "10.1109/tpami.2025.3613256",
+              "openalex": "W4414432428"
+            },
+            "title": "ViewCrafter: Taming Video Diffusion Models for High-Fidelity Novel View Synthesis",
+            "year": 2025,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 571,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4414432428",
+              "doi": "https://doi.org/10.1109/tpami.2025.3613256"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr52734.2025.00574",
+            "ids": {
+              "doi": "10.1109/cvpr52734.2025.00574",
+              "openalex": "W4413146013"
+            },
+            "title": "Gen3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control",
+            "year": 2025,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 497,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4413146013",
+              "doi": "https://doi.org/10.1109/cvpr52734.2025.00574"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/tip.2003.819861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "arxiv:2106.09685",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1145/3592433",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/cvpr.2018.00068",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/iccv51070.2023.00387",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "arxiv:2511.21631",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/cvpr42600.2020.00252",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1007/s11263-006-0002-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/cvpr52734.2025.00499",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1145/3072959.3073599",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/cvpr52733.2024.01956",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/tpami.2020.3045810",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "arxiv:2511.10647",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/cvpr52733.2024.02092",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "arxiv:2507.13347",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/cvpr.2013.303",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/tpami.2025.3613256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37898",
+          "target": "doi:10.1109/cvpr52734.2025.00574",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.40473",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.40473",
+            "ids": {
+              "arxiv": "2611.40473",
+              "doi": "10.1145/3772318.3790336",
+              "s2": "8041da114fc5630a99c6516b5b94d6cc5a0e844e",
+              "openalex": "W7154041432"
+            },
+            "title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+            "year": 2026,
+            "venue": "International Conference on Human Factors in Computing Systems",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "Results show that trust and perceived intelligence were influenced by both current and prior failures, with homogeneous sequences leading to smaller reductions in these evaluations compared to heterogeneous ones.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.40473",
+              "pdf": "https://arxiv.org/pdf/2611.40473",
+              "doi": "https://doi.org/10.1145/3772318.3790336"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s12369-008-0001-3",
+            "ids": {
+              "doi": "10.1007/s12369-008-0001-3",
+              "s2": "b3f6067a627b2c8952536c52414fddf892d735c6"
+            },
+            "title": "Measurement Instruments for the Anthropomorphism, Animacy, Likeability, Perceived Intelligence, and Perceived Safety of Robots",
+            "year": 2009,
+            "venue": "Int. J. Soc. Robotics",
+            "citations": 3301,
+            "influential_citations": 266,
+            "is_review": true,
+            "tldr": "A literature review has been performed on the measurements of five key concepts in HRI: anthropomorphism, animacy, likeability, perceived intelligence, and perceived safety, distilled into five consistent questionnaires using semantic differential scales.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b3f6067a627b2c8952536c52414fddf892d735c6",
+              "doi": "https://doi.org/10.1007/s12369-008-0001-3"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/s1071-5819(03)00038-7",
+            "ids": {
+              "doi": "10.1016/s1071-5819(03)00038-7",
+              "s2": "b0e89da3eb67767b63ca5c23c233238f70263ae7"
+            },
+            "title": "The role of trust in automation reliance",
+            "year": 2003,
+            "venue": "Int. J. Hum. Comput. Stud.",
+            "citations": 1374,
+            "influential_citations": 90,
+            "is_review": false,
+            "tldr": "A need for future research focused on understanding automation use, examining individual differences in automation reliance, and developing valid and reliable self-report measures of trust in automation is suggested.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b0e89da3eb67767b63ca5c23c233238f70263ae7",
+              "doi": "https://doi.org/10.1016/s1071-5819(03)00038-7"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1407.3501",
+            "ids": {
+              "arxiv": "1407.3501",
+              "doi": "10.1038/nature14422",
+              "s2": "1a632fb89b6b05dc16fbc026d86e390e22ca6ac3"
+            },
+            "title": "Robots that can adapt like animals",
+            "year": 2014,
+            "venue": "Nature",
+            "citations": 1219,
+            "influential_citations": 102,
+            "is_review": false,
+            "tldr": "An intelligent trial-and-error algorithm is introduced that allows robots to adapt to damage in less than two minutes in large search spaces without requiring self-diagnosis or pre-specified contingency plans, and may shed light on the principles that animals use to adaptation to injury.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1407.3501",
+              "pdf": "https://arxiv.org/pdf/1407.3501",
+              "doi": "https://doi.org/10.1038/nature14422"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1518/hfes.46.1.50_30392",
+            "ids": {
+              "doi": "10.1518/hfes.46.1.50_30392",
+              "s2": "7dd86508438657ac7a704a5d952a2a4422808975"
+            },
+            "title": "Trust in Automation: Designing for Appropriate Reliance",
+            "year": 2004,
+            "venue": "Hum. Factors",
+            "citations": 7466,
+            "influential_citations": 913,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7dd86508438657ac7a704a5d952a2a4422808975",
+              "doi": "https://doi.org/10.1518/hfes.46.1.50_30392"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/0018720811417254",
+            "ids": {
+              "doi": "10.1177/0018720811417254",
+              "s2": "22e2077034a4dc31a0f2cd125f604c3a4d656f59"
+            },
+            "title": "A Meta-Analysis of Factors Affecting Trust in Human-Robot Interaction",
+            "year": 2011,
+            "venue": "Hum. Factors",
+            "citations": 2142,
+            "influential_citations": 158,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/22e2077034a4dc31a0f2cd125f604c3a4d656f59",
+              "doi": "https://doi.org/10.1177/0018720811417254"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/ro-man57019.2023.10309558",
+            "ids": {
+              "doi": "10.1109/ro-man57019.2023.10309558",
+              "s2": "75bb86df05ca20b39cd4eb80fe0d7dca21b9d550"
+            },
+            "title": "Robot Broken Promise? Repair strategies for mitigating loss of trust for repeated failures",
+            "year": 2023,
+            "venue": "IEEE International Symposium on Robot and Human Interactive Communication",
+            "citations": 8,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/75bb86df05ca20b39cd4eb80fe0d7dca21b9d550",
+              "doi": "https://doi.org/10.1109/ro-man57019.2023.10309558"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3389/fpsyg.2018.00861",
+            "ids": {
+              "doi": "10.3389/fpsyg.2018.00861",
+              "s2": "d48d57abe467393121fe58c6cd60f51f4c8b82a1"
+            },
+            "title": "Understanding and Resolving Failures in Human-Robot Interaction: Literature Review and Model Development",
+            "year": 2018,
+            "venue": "Frontiers in Psychology",
+            "citations": 385,
+            "influential_citations": 31,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d48d57abe467393121fe58c6cd60f51f4c8b82a1",
+              "doi": "https://doi.org/10.3389/fpsyg.2018.00861"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/2696454.2696497",
+            "ids": {
+              "doi": "10.1145/2696454.2696497",
+              "s2": "344b00021c1ff66cb0efdd2648dd735976e7d582"
+            },
+            "title": "Would You Trust a (Faulty) Robot? Effects of Error, Task Type and Personality on Human-Robot Cooperation and Trust",
+            "year": 2015,
+            "venue": "IEEE/ACM International Conference on Human-Robot Interaction",
+            "citations": 675,
+            "influential_citations": 45,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/344b00021c1ff66cb0efdd2648dd735976e7d582",
+              "doi": "https://doi.org/10.1145/2696454.2696497"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iros.2010.5654369",
+            "ids": {
+              "doi": "10.1109/iros.2010.5654369",
+              "s2": "0ae705501edfa94f610f10424faa7d4e7615a1f8"
+            },
+            "title": "Unfreezing the robot: Navigation in dense, interacting crowds",
+            "year": 2010,
+            "venue": "2010 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+            "citations": 725,
+            "influential_citations": 38,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0ae705501edfa94f610f10424faa7d4e7615a1f8",
+              "doi": "https://doi.org/10.1109/iros.2010.5654369"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/0018720816634228",
+            "ids": {
+              "doi": "10.1177/0018720816634228",
+              "s2": "629bf1f076f8d5bc203c573d4ba1dad5bb6743cf"
+            },
+            "title": "A Meta-Analysis of Factors Influencing the Development of Trust in Automation",
+            "year": 2016,
+            "venue": "Hum. Factors",
+            "citations": 642,
+            "influential_citations": 19,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/629bf1f076f8d5bc203c573d4ba1dad5bb6743cf",
+              "doi": "https://doi.org/10.1177/0018720816634228"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/hri.2019.8673169",
+            "ids": {
+              "doi": "10.1109/hri.2019.8673169",
+              "s2": "7bb211e65903cb9004723b2955ea64d007819108"
+            },
+            "title": "“I Don't Believe You”: Investigating the Effects of Robot Trust Violation and Repair",
+            "year": 2019,
+            "venue": "IEEE/ACM International Conference on Human-Robot Interaction",
+            "citations": 130,
+            "influential_citations": 15,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7bb211e65903cb9004723b2955ea64d007819108",
+              "doi": "https://doi.org/10.1109/hri.2019.8673169"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3439720",
+            "ids": {
+              "doi": "10.1145/3439720",
+              "s2": "e759f045a1d1b992930b5c555db38e2433b63cf5"
+            },
+            "title": "A Taxonomy of Social Errors in Human-Robot Interaction",
+            "year": 2021,
+            "venue": "ACM Trans. Hum. Robot Interact.",
+            "citations": 143,
+            "influential_citations": 10,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e759f045a1d1b992930b5c555db38e2433b63cf5",
+              "doi": "https://doi.org/10.1145/3439720"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/hri.2013.6483596",
+            "ids": {
+              "doi": "10.1109/hri.2013.6483596",
+              "s2": "ae60863ca2de576f7f9343d6c8f86ed258aa9741"
+            },
+            "title": "Impact of robot failures and feedback on real-time trust",
+            "year": 2013,
+            "venue": "IEEE/ACM International Conference on Human-Robot Interaction",
+            "citations": 328,
+            "influential_citations": 28,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ae60863ca2de576f7f9343d6c8f86ed258aa9741",
+              "doi": "https://doi.org/10.1109/hri.2013.6483596"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3389/frobt.2017.00021",
+            "ids": {
+              "doi": "10.3389/frobt.2017.00021",
+              "s2": "403149d5bb7052b6f7a50a6b075dcbf37f1ca72b"
+            },
+            "title": "To Err Is Robot: How Humans Assess and Act toward an Erroneous Social Robot",
+            "year": 2017,
+            "venue": "Frontiers in Robotics and AI",
+            "citations": 253,
+            "influential_citations": 17,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/403149d5bb7052b6f7a50a6b075dcbf37f1ca72b",
+              "doi": "https://doi.org/10.3389/frobt.2017.00021"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1184/r1/6552464.v1",
+            "ids": {
+              "doi": "10.1184/r1/6552464.v1",
+              "s2": "78250cdfdde497999e40a1e2c1bb51738b7b06b1"
+            },
+            "title": "Creating Trustworthy Robots: Lessons and Inspirations from Automated Systems",
+            "year": 2009,
+            "citations": 97,
+            "influential_citations": 3,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/78250cdfdde497999e40a1e2c1bb51738b7b06b1",
+              "doi": "https://doi.org/10.1184/r1/6552464.v1"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.rineng.2024.102397",
+            "ids": {
+              "doi": "10.1016/j.rineng.2024.102397",
+              "s2": "051e33e9d99f8921e3b254786d06c324a1b4a535"
+            },
+            "title": "A Review on Fault Detection and Diagnosis of Industrial Robots and Multi-axis Machines",
+            "year": 2024,
+            "venue": "Results in Engineering",
+            "citations": 98,
+            "influential_citations": 2,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/051e33e9d99f8921e3b254786d06c324a1b4a535",
+              "doi": "https://doi.org/10.1016/j.rineng.2024.102397"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2101.01625",
+            "ids": {
+              "arxiv": "2101.01625",
+              "doi": "10.1145/3434073.3444657",
+              "s2": "1e46c6970d1b3f4f3f9df4c3598f24939e712b2e"
+            },
+            "title": "Explainable AI for Robot Failures: Generating Explanations that Improve User Assistance in Fault Recovery",
+            "year": 2021,
+            "venue": "IEEE/ACM International Conference on Human-Robot Interaction",
+            "citations": 157,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2101.01625",
+              "pdf": "https://arxiv.org/pdf/2101.01625",
+              "doi": "https://doi.org/10.1145/3434073.3444657"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/robot.2004.1302508",
+            "ids": {
+              "doi": "10.1109/robot.2004.1302508",
+              "s2": "873bb784ab859200e05600a63fc51c70fef61450"
+            },
+            "title": "Follow-up analysis of mobile robot failures",
+            "year": 2004,
+            "venue": "IEEE International Conference on Robotics and Automation, 2004. Proceedings. ICRA '04. 2004",
+            "citations": 140,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/873bb784ab859200e05600a63fc51c70fef61450",
+              "doi": "https://doi.org/10.1109/robot.2004.1302508"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.ijhcs.2026.103971",
+            "ids": {
+              "doi": "10.1016/j.ijhcs.2026.103971",
+              "s2": "998d1620e17117a439b12184135be9dec65a231a"
+            },
+            "title": "How communicating an AI’s relational risk influences trust perceptions in AI-assisted decision-making",
+            "year": 2026,
+            "venue": "International Journal of Human-Computer Studies",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/998d1620e17117a439b12184135be9dec65a231a",
+              "doi": "https://doi.org/10.1016/j.ijhcs.2026.103971"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3772318.3809027",
+            "ids": {
+              "doi": "10.1145/3772318.3809027",
+              "s2": "e6b9614e44fdf6e06ff8386e1609deee508dc923"
+            },
+            "title": "Session Summary Podcast: Session 139: Living with Robots",
+            "year": 2026,
+            "venue": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e6b9614e44fdf6e06ff8386e1609deee508dc923",
+              "doi": "https://doi.org/10.1145/3772318.3809027"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1007/s12369-008-0001-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1016/s1071-5819(03)00038-7",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "arxiv:1407.3501",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1518/hfes.46.1.50_30392",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1177/0018720811417254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1109/ro-man57019.2023.10309558",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.3389/fpsyg.2018.00861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1145/2696454.2696497",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1109/iros.2010.5654369",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1177/0018720816634228",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1109/hri.2019.8673169",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1145/3439720",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1109/hri.2013.6483596",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.3389/frobt.2017.00021",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1184/r1/6552464.v1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1016/j.rineng.2024.102397",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "arxiv:2101.01625",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40473",
+          "target": "doi:10.1109/robot.2004.1302508",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.ijhcs.2026.103971",
+          "target": "arxiv:2611.40473",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1145/3772318.3809027",
+          "target": "arxiv:2611.40473",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/ro-man57019.2023.10309558",
+          "target": "doi:10.3389/fpsyg.2018.00861",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/ro-man57019.2023.10309558",
+          "target": "doi:10.1177/0018720811417254",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/ro-man57019.2023.10309558",
+          "target": "doi:10.1518/hfes.46.1.50_30392",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fpsyg.2018.00861",
+          "target": "doi:10.1109/hri.2013.6483596",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fpsyg.2018.00861",
+          "target": "doi:10.1177/0018720811417254",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fpsyg.2018.00861",
+          "target": "doi:10.3389/frobt.2017.00021",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fpsyg.2018.00861",
+          "target": "doi:10.1145/2696454.2696497",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fpsyg.2018.00861",
+          "target": "doi:10.1518/hfes.46.1.50_30392",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/frobt.2017.00021",
+          "target": "doi:10.1145/2696454.2696497",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/frobt.2017.00021",
+          "target": "doi:10.1007/s12369-008-0001-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.ijhcs.2026.103971",
+          "target": "doi:10.1518/hfes.46.1.50_30392",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.ijhcs.2026.103971",
+          "target": "doi:10.1109/ro-man57019.2023.10309558",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 2,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.01224",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.01224",
+            "ids": {
+              "arxiv": "2612.01224",
+              "doi": "10.1109/TVLSI.2024.3415505",
+              "s2": "141898fee2964b896915864d8dfdeec5d4e5f454",
+              "openalex": "W4400032715"
+            },
+            "title": "A Parallel Architecture and Implementation for Near-Lossless Hyperspectral Image Compression Based on CCSDS 123.0-B-2 With Scalable Data-Rate Performance",
+            "year": 2024,
+            "venue": "IEEE Transactions on Very Large Scale Integration (vlsi) Systems",
+            "citations": 10,
+            "influential_citations": 2,
+            "is_review": false,
+            "tldr": "This contribution addresses the need for high data-rate on-board compression by presenting an efficient parallel architecture and hardware implementation based on CCSDS 123.0-B-2 implemented in FPGA technology suitable for next-generation institutional missions.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.01224",
+              "pdf": "https://arxiv.org/pdf/2612.01224",
+              "doi": "https://doi.org/10.1109/TVLSI.2024.3415505"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1163/ej.9789004163300.i-1081.440",
+            "ids": {
+              "doi": "10.1163/ej.9789004163300.i-1081.440",
+              "s2": "497d3e9006db04242649672eb5fd9ca41f95b89a"
+            },
+            "title": "Consultative Committee For Space Data Systems",
+            "year": 2009,
+            "citations": 853,
+            "influential_citations": 47,
+            "is_review": false,
+            "tldr": "The article describes the work of CCSDS till its beginning in the 80s till today, when the committee was incorporated as a subcommittee of the International Organization for Standardization (ISO).",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/497d3e9006db04242649672eb5fd9ca41f95b89a",
+              "doi": "https://doi.org/10.1163/ej.9789004163300.i-1081.440"
+            }
+          },
+          "role": "read_first"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tip.2003.819861",
+            "ids": {
+              "doi": "10.1109/tip.2003.819861",
+              "s2": "eae2e0fa72e898c289365c0af16daf57a7a6cf40"
+            },
+            "title": "Image quality assessment: from error visibility to structural similarity",
+            "year": 2004,
+            "venue": "IEEE Transactions on Image Processing",
+            "citations": 62866,
+            "influential_citations": 9193,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/eae2e0fa72e898c289365c0af16daf57a7a6cf40",
+              "doi": "https://doi.org/10.1109/tip.2003.819861"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tetc.2018.2854412",
+            "ids": {
+              "doi": "10.1109/tetc.2018.2854412",
+              "s2": "1e1bb681e3b7e18e61d77fb577e2802558690cd6"
+            },
+            "title": "A 3.3 Gbps CCSDS 123.0-B-1 Multispectral & Hyperspectral Image Compression Hardware Accelerator on a Space-Grade SRAM FPGA",
+            "year": 2018,
+            "venue": "IEEE Transactions on Emerging Topics in Computing",
+            "citations": 36,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1e1bb681e3b7e18e61d77fb577e2802558690cd6",
+              "doi": "https://doi.org/10.1109/tetc.2018.2854412"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:6ffded40b714f22a8a1477224f74c7174f2881f2",
+            "ids": {
+              "s2": "6ffded40b714f22a8a1477224f74c7174f2881f2"
+            },
+            "title": "Low-complexity lossless compression of hyperspectral imagery via adaptive filtering",
+            "year": 2005,
+            "citations": 75,
+            "influential_citations": 10,
+            "is_review": false,
+            "tldr": "A low-complexity, adaptive predictive technique for lossless compression of hyperspectral data is presented, which relies on the sign algorithm from the repertoire of adaptive filtering.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6ffded40b714f22a8a1477224f74c7174f2881f2"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tvlsi.2020.3020164",
+            "ids": {
+              "doi": "10.1109/tvlsi.2020.3020164",
+              "s2": "f6399a559eeac9488bf215df59fa9d7d69328104"
+            },
+            "title": "High-Performance COTS FPGA SoC for Parallel Hyperspectral Image Compression With CCSDS-123.0-B-1",
+            "year": 2020,
+            "venue": "IEEE Transactions on Very Large Scale Integration (vlsi) Systems",
+            "citations": 26,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f6399a559eeac9488bf215df59fa9d7d69328104",
+              "doi": "https://doi.org/10.1109/tvlsi.2020.3020164"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/rs11060673",
+            "ids": {
+              "doi": "10.3390/rs11060673",
+              "s2": "f18aab107cc28ba7323d765134cef0ff2677d0c7"
+            },
+            "title": "A Parallel FPGA Implementation of the CCSDS-123 Compression Algorithm",
+            "year": 2019,
+            "venue": "Remote Sensing",
+            "citations": 41,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f18aab107cc28ba7323d765134cef0ff2677d0c7",
+              "doi": "https://doi.org/10.3390/rs11060673"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1907.02959",
+            "ids": {
+              "arxiv": "1907.02959",
+              "doi": "10.1109/tgrs.2019.2927434",
+              "s2": "a7c9706fdb0bdc70d805d49aad580143cd874004"
+            },
+            "title": "High-Throughput Onboard Hyperspectral Image Compression With Ground-Based CNN Reconstruction",
+            "year": 2019,
+            "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+            "citations": 39,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1907.02959",
+              "pdf": "https://arxiv.org/pdf/1907.02959",
+              "doi": "https://doi.org/10.1109/tgrs.2019.2927434"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/aero.2016.7500697",
+            "ids": {
+              "doi": "10.1109/aero.2016.7500697",
+              "s2": "0ae69b6c10246fe4a77ea2021dfc406fc058a065"
+            },
+            "title": "RC64: High performance rad-hard manycore",
+            "year": 2016,
+            "venue": "IEEE Aerospace Conference",
+            "citations": 28,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0ae69b6c10246fe4a77ea2021dfc406fc058a065",
+              "doi": "https://doi.org/10.1109/aero.2016.7500697"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/rs9100973",
+            "ids": {
+              "doi": "10.3390/rs9100973",
+              "s2": "b844c0a71ad876016c9a7510f6b86697352c2bbe"
+            },
+            "title": "Parallel Implementation of the CCSDS 1.2.3 Standard for Hyperspectral Lossless Compression",
+            "year": 2017,
+            "venue": "Remote Sensing",
+            "citations": 29,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b844c0a71ad876016c9a7510f6b86697352c2bbe",
+              "doi": "https://doi.org/10.3390/rs9100973"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tgrs.2022.3160646",
+            "ids": {
+              "doi": "10.1109/tgrs.2022.3160646",
+              "s2": "0622d5bce54d60a6d7ecd92bde42663b3208d3dc"
+            },
+            "title": "A real-time FPGA implementation of the CCSDS 123.0-B-2 standard",
+            "year": 2022,
+            "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+            "citations": 15,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0622d5bce54d60a6d7ecd92bde42663b3208d3dc",
+              "doi": "https://doi.org/10.1109/tgrs.2022.3160646"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/rs13214388",
+            "ids": {
+              "doi": "10.3390/rs13214388",
+              "s2": "7b2520b0ca46cd571a067a2b68184e3eb8d9c591"
+            },
+            "title": "Hardware Implementation of the CCSDS 123.0-B-2 Near-Lossless Compression Standard Following an HLS Design Methodology",
+            "year": 2021,
+            "venue": "Remote Sensing",
+            "citations": 13,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7b2520b0ca46cd571a067a2b68184e3eb8d9c591",
+              "doi": "https://doi.org/10.3390/rs13214388"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2205.04123",
+            "ids": {
+              "arxiv": "2205.04123",
+              "doi": "10.1109/taes.2022.3173583",
+              "s2": "dd97673f36ac058dd3bedb598a9d73a1cd912f8c"
+            },
+            "title": "An Efficient Architecture and High-Throughput Implementation of CCSDS-123.0-B-2 Hybrid Entropy Coder Targeting Space-Grade SRAM FPGA Technology",
+            "year": 2022,
+            "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+            "citations": 12,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2205.04123",
+              "pdf": "https://arxiv.org/pdf/2205.04123",
+              "doi": "https://doi.org/10.1109/taes.2022.3173583"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.01244",
+            "ids": {
+              "arxiv": "2612.01244",
+              "doi": "10.1109/vlsi-soc54400.2022.9939616",
+              "s2": "8e692db2d48080a63c9d0add47381452db02c635"
+            },
+            "title": "High-Performance Hardware Accelerators for Next Generation On-Board Data Processing",
+            "year": 2022,
+            "venue": "IEEE/IFIP International Conference on Very Large Scale Integration of System-on-Chip",
+            "citations": 5,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.01244",
+              "pdf": "https://arxiv.org/pdf/2612.01244",
+              "doi": "https://doi.org/10.1109/vlsi-soc54400.2022.9939616"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/aero55745.2023.10115907",
+            "ids": {
+              "doi": "10.1109/aero55745.2023.10115907",
+              "s2": "c43a0a38d1c8853232ad8cc92fd58d9ebee4145e"
+            },
+            "title": "High-Performance Embedded System-on-a-Chip for space imaging spectrometer",
+            "year": 2023,
+            "venue": "IEEE Aerospace Conference",
+            "citations": 7,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c43a0a38d1c8853232ad8cc92fd58d9ebee4145e",
+              "doi": "https://doi.org/10.1109/aero55745.2023.10115907"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/jstars.2018.2869697",
+            "ids": {
+              "doi": "10.1109/jstars.2018.2869697",
+              "s2": "c7fc7956218e378287ae7a66e8d180c7f45e8d73"
+            },
+            "title": "An Efficient Real-Time FPGA Implementation of the CCSDS-123 Compression Standard for Hyperspectral Images",
+            "year": 2018,
+            "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+            "citations": 48,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c7fc7956218e378287ae7a66e8d180c7f45e8d73",
+              "doi": "https://doi.org/10.1109/jstars.2018.2869697"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/rs12152400",
+            "ids": {
+              "doi": "10.3390/rs12152400",
+              "s2": "bfbf5337cd792272d1bd1b4c849e64a300fcc4b2"
+            },
+            "title": "Traceable Radiometry Underpinning Terrestrial- and Helio-Studies (TRUTHS): An Element of a Space-Based Climate and Calibration Observatory",
+            "year": 2020,
+            "venue": "Remote Sensing",
+            "citations": 28,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bfbf5337cd792272d1bd1b4c849e64a300fcc4b2",
+              "doi": "https://doi.org/10.3390/rs12152400"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/lgrs.2022.3213975",
+            "ids": {
+              "doi": "10.1109/lgrs.2022.3213975",
+              "s2": "358b9b3a52f45591c1db83e0e7305fd7c06515ac"
+            },
+            "title": "Reducing Data Dependencies in the Feedback Loop of the CCSDS 123.0-B-2 Predictor",
+            "year": 2022,
+            "venue": "IEEE Geoscience and Remote Sensing Letters",
+            "citations": 11,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/358b9b3a52f45591c1db83e0e7305fd7c06515ac",
+              "doi": "https://doi.org/10.1109/lgrs.2022.3213975"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/access.2019.2892308",
+            "ids": {
+              "doi": "10.1109/access.2019.2892308",
+              "s2": "b70ac6c44b57a32e758bd5b742fb694edacd5bc3"
+            },
+            "title": "Scalable Hardware-Based On-Board Processing for Run-Time Adaptive Lossless Hyperspectral Compression",
+            "year": 2019,
+            "venue": "IEEE Access",
+            "citations": 31,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b70ac6c44b57a32e758bd5b742fb694edacd5bc3",
+              "doi": "https://doi.org/10.1109/access.2019.2892308"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/ahs.2018.8541473",
+            "ids": {
+              "doi": "10.1109/ahs.2018.8541473",
+              "s2": "9dec6d9f3435c57ed611a1e615178fc272c60c42"
+            },
+            "title": "High Performance Space Computing with System-on-Chip Instrument Avionics for Space-based Next Generation Imaging Spectrometers (NGIS)",
+            "year": 2018,
+            "venue": "NASA/ESA Conference on Adaptive Hardware and Systems",
+            "citations": 20,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9dec6d9f3435c57ed611a1e615178fc272c60c42",
+              "doi": "https://doi.org/10.1109/ahs.2018.8541473"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s41598-025-89866-5",
+            "ids": {
+              "doi": "10.1038/s41598-025-89866-5",
+              "s2": "3b3e12da66ccf89e29da8d85477301e0f7ddf5f4"
+            },
+            "title": "Integrating type-2 fuzzy logic controllers with digital twin and neural networks for advanced hydropower system management",
+            "year": 2025,
+            "venue": "Scientific Reports",
+            "citations": 45,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3b3e12da66ccf89e29da8d85477301e0f7ddf5f4",
+              "doi": "https://doi.org/10.1038/s41598-025-89866-5"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.06894",
+            "ids": {
+              "arxiv": "2502.06894",
+              "doi": "10.48550/arxiv.2502.06894",
+              "s2": "bd0fe0f5ec4b22129f1fb4ca884cb701b12358e7"
+            },
+            "title": "AI-Driven HSI: Multimodality, Fusion, Challenges, and the Deep Learning Revolution",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 12,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.06894",
+              "pdf": "https://arxiv.org/pdf/2502.06894",
+              "doi": "https://doi.org/10.48550/arxiv.2502.06894"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tcsi.2025.3545127",
+            "ids": {
+              "doi": "10.1109/tcsi.2025.3545127",
+              "s2": "815f2a260f6a7bd4ecbacbfdf8cbf0e166b1b260"
+            },
+            "title": "An On-Board Satellite Multispectral and Hyperspectral Compressor (MHyC): An Efficient Architecture of a Simple Lossless Algorithm",
+            "year": 2025,
+            "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+            "citations": 11,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/815f2a260f6a7bd4ecbacbfdf8cbf0e166b1b260",
+              "doi": "https://doi.org/10.1109/tcsi.2025.3545127"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/jstars.2024.3476990",
+            "ids": {
+              "doi": "10.1109/jstars.2024.3476990",
+              "s2": "ac3426877216f4557d2501e8144b6e220e5d1aa0"
+            },
+            "title": "Lightweight Bit-Depth Recovery Network for Gaofen Satellite Multispectral Image Compression",
+            "year": 2024,
+            "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+            "citations": 10,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ac3426877216f4557d2501e8144b6e220e5d1aa0",
+              "doi": "https://doi.org/10.1109/jstars.2024.3476990"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/newcas64648.2025.11107013",
+            "ids": {
+              "doi": "10.1109/newcas64648.2025.11107013",
+              "s2": "fa5a22bac7a765028549967816bfa97399f27dd9"
+            },
+            "title": "A Band Interleaved by Pixel (BIP) Architecture of a Simple Lossless Algorithm (SLA) for On-Board Satellite Hyperspectral Data Compression",
+            "year": 2025,
+            "venue": "IEEE International New Circuits and Systems Conference",
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/fa5a22bac7a765028549967816bfa97399f27dd9",
+              "doi": "https://doi.org/10.1109/newcas64648.2025.11107013"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/lgrs.2025.3536038",
+            "ids": {
+              "doi": "10.1109/lgrs.2025.3536038",
+              "s2": "b4f480763d30cf3bf5f80fc192b2897de29b6f27"
+            },
+            "title": "A Simplified Predictor With Adjustable Compression Ratio Based on CCSDS 123.0-B-2",
+            "year": 2025,
+            "venue": "IEEE Geoscience and Remote Sensing Letters",
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b4f480763d30cf3bf5f80fc192b2897de29b6f27",
+              "doi": "https://doi.org/10.1109/lgrs.2025.3536038"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iscas56072.2025.11043791",
+            "ids": {
+              "doi": "10.1109/iscas56072.2025.11043791",
+              "s2": "dfd945b705cae22bd7f75aa212d1970a45e5a798"
+            },
+            "title": "A Band Interleaved by Line (BIL) Architecture of a Simple Lossless Algorithm (SLA) for On-board Satellite Hyperspectral Data Compression",
+            "year": 2025,
+            "venue": "International Symposium on Circuits and Systems",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/dfd945b705cae22bd7f75aa212d1970a45e5a798",
+              "doi": "https://doi.org/10.1109/iscas56072.2025.11043791"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/isvlsi65124.2025.11130232",
+            "ids": {
+              "doi": "10.1109/isvlsi65124.2025.11130232",
+              "s2": "e0e7bd8f8527ac1adbdfa2cb589d66f968cc1c63"
+            },
+            "title": "Autonomously Reconfigurable Telemetry and Monitoring System for CubeSats",
+            "year": 2025,
+            "venue": "IEEE Computer Society Annual Symposium on VLSI",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e0e7bd8f8527ac1adbdfa2cb589d66f968cc1c63",
+              "doi": "https://doi.org/10.1109/isvlsi65124.2025.11130232"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/access.2026.3733833",
+            "ids": {
+              "doi": "10.1109/access.2026.3733833",
+              "s2": "2f4d73a402eb20cdcc237fe4dd030bb1b7dd84be"
+            },
+            "title": "SPanet: Intelligent Invertible Super-Panchromatic Neural Video Transcoder for Scene-Adaptive Satellite Surveillance",
+            "year": 2026,
+            "venue": "IEEE Access",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2f4d73a402eb20cdcc237fe4dd030bb1b7dd84be",
+              "doi": "https://doi.org/10.1109/access.2026.3733833"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/access.2026.3682344",
+            "ids": {
+              "doi": "10.1109/access.2026.3682344",
+              "s2": "0613764a9bca212872c37bc6452f40068d3225d9"
+            },
+            "title": "Cross-Family Evaluation of a Near-Lossless Hyperspectral Compression Core for Real-Time FPGA Deployment",
+            "year": 2026,
+            "venue": "IEEE Access",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0613764a9bca212872c37bc6452f40068d3225d9",
+              "doi": "https://doi.org/10.1109/access.2026.3682344"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1163/ej.9789004163300.i-1081.440",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/tip.2003.819861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/tetc.2018.2854412",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "s2:6ffded40b714f22a8a1477224f74c7174f2881f2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/tvlsi.2020.3020164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.3390/rs11060673",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "arxiv:1907.02959",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/aero.2016.7500697",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.3390/rs9100973",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/tgrs.2022.3160646",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.3390/rs13214388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "arxiv:2205.04123",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "arxiv:2612.01244",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/aero55745.2023.10115907",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/jstars.2018.2869697",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.3390/rs12152400",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/lgrs.2022.3213975",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/access.2019.2892308",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01224",
+          "target": "doi:10.1109/ahs.2018.8541473",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-89866-5",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.06894",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/tcsi.2025.3545127",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/jstars.2024.3476990",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/newcas64648.2025.11107013",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/lgrs.2025.3536038",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/iscas56072.2025.11043791",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/isvlsi65124.2025.11130232",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2026.3733833",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2026.3682344",
+          "target": "arxiv:2612.01224",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/rs11060673",
+          "target": "doi:10.1109/jstars.2018.2869697",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/rs11060673",
+          "target": "doi:10.1109/tetc.2018.2854412",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/rs11060673",
+          "target": "doi:10.3390/rs9100973",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/rs11060673",
+          "target": "doi:10.1163/ej.9789004163300.i-1081.440",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.02959",
+          "target": "s2:6ffded40b714f22a8a1477224f74c7174f2881f2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.02959",
+          "target": "doi:10.1109/jstars.2018.2869697",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.02959",
+          "target": "doi:10.1163/ej.9789004163300.i-1081.440",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/rs13214388",
+          "target": "doi:10.1109/jstars.2018.2869697",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/rs13214388",
+          "target": "doi:10.1109/tetc.2018.2854412",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/rs13214388",
+          "target": "doi:10.3390/rs9100973",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/rs13214388",
+          "target": "doi:10.1163/ej.9789004163300.i-1081.440",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/rs13214388",
+          "target": "doi:10.3390/rs11060673",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.04123",
+          "target": "doi:10.1109/ahs.2018.8541473",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.04123",
+          "target": "s2:6ffded40b714f22a8a1477224f74c7174f2881f2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.04123",
+          "target": "doi:10.1109/access.2019.2892308",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.04123",
+          "target": "doi:10.1109/jstars.2018.2869697",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.04123",
+          "target": "doi:10.1109/tetc.2018.2854412",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.04123",
+          "target": "doi:10.1109/aero.2016.7500697",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.04123",
+          "target": "doi:10.3390/rs9100973",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.04123",
+          "target": "doi:10.1109/tvlsi.2020.3020164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.04123",
+          "target": "doi:10.3390/rs11060673",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01244",
+          "target": "arxiv:2205.04123",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01244",
+          "target": "doi:10.1109/tgrs.2022.3160646",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01244",
+          "target": "doi:10.1109/tetc.2018.2854412",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.01244",
+          "target": "doi:10.3390/rs13214388",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2019.2892308",
+          "target": "doi:10.1109/jstars.2018.2869697",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2019.2892308",
+          "target": "doi:10.1109/tetc.2018.2854412",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.06894",
+          "target": "doi:10.1109/ahs.2018.8541473",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.06894",
+          "target": "doi:10.1109/tip.2003.819861",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2026.3733833",
+          "target": "doi:10.1109/tip.2003.819861",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2026.3682344",
+          "target": "doi:10.3390/rs13214388",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2026.3682344",
+          "target": "doi:10.1109/tcsi.2025.3545127",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2026.3682344",
+          "target": "arxiv:2205.04123",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2026.3682344",
+          "target": "doi:10.1109/lgrs.2022.3213975",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2026.3682344",
+          "target": "doi:10.1109/tgrs.2022.3160646",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 10,
+      "errors": []
+    }
+  ]
+}

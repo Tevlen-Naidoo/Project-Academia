@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:21:56.958637Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2611.37898",
+      "pick_title": "AnyStitch: Generative Large Parallax Image Stitching",
+      "source": "openalex",
+      "references_seen": 44,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1109/tip.2003.819861",
+            "ids": {
+              "doi": "10.1109/tip.2003.819861",
+              "openalex": "W2133665775"
+            },
+            "title": "Image quality assessment: from error visibility to structural similarity",
+            "year": 2004,
+            "venue": "IEEE Transactions on Image Processing",
+            "citations": 70206,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2133665775",
+              "doi": "https://doi.org/10.1109/tip.2003.819861"
+            }
+          },
+          "label": "background",
+          "score": 5.377,
+          "reasons": [
+            "70k citations",
+            "Also a reference of 1 other pick"
+          ],
+          "supports": [
+            "arxiv:2611.37898",
+            "arxiv:2612.01224"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2106.09685",
+            "ids": {
+              "arxiv": "2106.09685",
+              "doi": "10.48550/arxiv.2106.09685",
+              "openalex": "W3168867926"
+            },
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "year": 2022,
+            "venue": "International Conference on Learning Representations",
+            "citations": 40237,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2106.09685",
+              "pdf": "https://arxiv.org/pdf/2106.09685",
+              "doi": "https://doi.org/10.48550/arxiv.2106.09685"
+            }
+          },
+          "label": "background",
+          "score": 3.684,
+          "reasons": [
+            "40k citations"
+          ],
+          "supports": [
+            "arxiv:2611.37898"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3592433",
+            "ids": {
+              "doi": "10.1145/3592433",
+              "openalex": "W4385318467"
+            },
+            "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+            "year": 2023,
+            "venue": "ACM Transactions on Graphics",
+            "citations": 13011,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4385318467",
+              "doi": "https://doi.org/10.1145/3592433"
+            }
+          },
+          "label": "background",
+          "score": 3.291,
+          "reasons": [
+            "13k citations"
+          ],
+          "supports": [
+            "arxiv:2611.37898"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": [
+        "S2 references for 6677297d093b41959e21300e4270725ffe95d454: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/6677297d093b41959e21300e4270725ffe95d454/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2611.40473",
+      "pick_title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+      "source": "s2",
+      "references_seen": 77,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1007/s12369-008-0001-3",
+            "ids": {
+              "doi": "10.1007/s12369-008-0001-3",
+              "s2": "b3f6067a627b2c8952536c52414fddf892d735c6"
+            },
+            "title": "Measurement Instruments for the Anthropomorphism, Animacy, Likeability, Perceived Intelligence, and Perceived Safety of Robots",
+            "year": 2009,
+            "venue": "Int. J. Soc. Robotics",
+            "citations": 3301,
+            "influential_citations": 266,
+            "is_review": true,
+            "tldr": "A literature review has been performed on the measurements of five key concepts in HRI: anthropomorphism, animacy, likeability, perceived intelligence, and perceived safety, distilled into five consistent questionnaires using semantic differential scales.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b3f6067a627b2c8952536c52414fddf892d735c6",
+              "doi": "https://doi.org/10.1007/s12369-008-0001-3"
+            }
+          },
+          "label": "background",
+          "score": 7.528,
+          "reasons": [
+            "Influential reference for this paper",
+            "3.3k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "In both conditions, participants experienced three failures during a collaborative task, occurring at predetermined points in the interaction (Puzzles 2, 4, and 6).",
+          "supports": [
+            "arxiv:2611.40473"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/s1071-5819(03)00038-7",
+            "ids": {
+              "doi": "10.1016/s1071-5819(03)00038-7",
+              "s2": "b0e89da3eb67767b63ca5c23c233238f70263ae7"
+            },
+            "title": "The role of trust in automation reliance",
+            "year": 2003,
+            "venue": "Int. J. Hum. Comput. Stud.",
+            "citations": 1374,
+            "influential_citations": 90,
+            "is_review": false,
+            "tldr": "A need for future research focused on understanding automation use, examining individual differences in automation reliance, and developing valid and reliable self-report measures of trust in automation is suggested.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b0e89da3eb67767b63ca5c23c233238f70263ae7",
+              "doi": "https://doi.org/10.1016/s1071-5819(03)00038-7"
+            }
+          },
+          "label": "background",
+          "score": 3.49,
+          "reasons": [
+            "1.4k citations"
+          ],
+          "quote": "Trust is dynamic and context-sensitive [17, 37]; it builds through consistent, reliable behaviour and can degrade rapidly when the robot fails to meet user expectations [15, 18, 64].",
+          "supports": [
+            "arxiv:2611.40473"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1407.3501",
+            "ids": {
+              "arxiv": "1407.3501",
+              "doi": "10.1038/nature14422",
+              "s2": "1a632fb89b6b05dc16fbc026d86e390e22ca6ac3"
+            },
+            "title": "Robots that can adapt like animals",
+            "year": 2014,
+            "venue": "Nature",
+            "citations": 1219,
+            "influential_citations": 102,
+            "is_review": false,
+            "tldr": "An intelligent trial-and-error algorithm is introduced that allows robots to adapt to damage in less than two minutes in large search spaces without requiring self-diagnosis or pre-specified contingency plans, and may shed light on the principles that animals use to adaptation to injury.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1407.3501",
+              "pdf": "https://arxiv.org/pdf/1407.3501",
+              "doi": "https://doi.org/10.1038/nature14422"
+            }
+          },
+          "label": "background",
+          "score": 3.476,
+          "reasons": [
+            "1.2k citations"
+          ],
+          "quote": "In some instances, robots may rely on internal diagnostic systems to explicitly detect specific errors [13].",
+          "supports": [
+            "arxiv:2611.40473"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.01224",
+      "pick_title": "A Parallel Architecture and Implementation for Near-Lossless Hyperspectral Image Compression Based on CCSDS 123.0-B-2 With Scalable Data-Rate Performance",
+      "source": "s2",
+      "references_seen": 27,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1163/ej.9789004163300.i-1081.440",
+            "ids": {
+              "doi": "10.1163/ej.9789004163300.i-1081.440",
+              "s2": "497d3e9006db04242649672eb5fd9ca41f95b89a"
+            },
+            "title": "Consultative Committee For Space Data Systems",
+            "year": 2009,
+            "citations": 853,
+            "influential_citations": 47,
+            "is_review": false,
+            "tldr": "The article describes the work of CCSDS till its beginning in the 80s till today, when the committee was incorporated as a subcommittee of the International Organization for Standardization (ISO).",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/497d3e9006db04242649672eb5fd9ca41f95b89a",
+              "doi": "https://doi.org/10.1163/ej.9789004163300.i-1081.440"
+            }
+          },
+          "label": "read_first",
+          "score": 8.186,
+          "reasons": [
+            "Influential reference for this paper",
+            "Cited for its method",
+            "853 citations"
+          ],
+          "quote": "The recommended standard [1] does not directly address image segmentation; however, the working group’s informational report [8] suggests the use of segmentation to improve data-rate performance and robustness to data corruption.",
+          "supports": [
+            "arxiv:2612.01224"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tip.2003.819861",
+            "ids": {
+              "doi": "10.1109/tip.2003.819861",
+              "s2": "eae2e0fa72e898c289365c0af16daf57a7a6cf40"
+            },
+            "title": "Image quality assessment: from error visibility to structural similarity",
+            "year": 2004,
+            "venue": "IEEE Transactions on Image Processing",
+            "citations": 62866,
+            "influential_citations": 9193,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/eae2e0fa72e898c289365c0af16daf57a7a6cf40",
+              "doi": "https://doi.org/10.1109/tip.2003.819861"
+            }
+          },
+          "label": "background",
+          "score": 7.32,
+          "reasons": [
+            "63k citations",
+            "Also a reference of 1 other pick"
+          ],
+          "quote": "6 demonstrate the effect of compression to the quality of the restored hyperspectral image using the peak signal-to-noise ratio (PSNR) and structural similarity index measure (SSIM) [29] metrics.",
+          "supports": [
+            "arxiv:2611.37898",
+            "arxiv:2612.01224"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tetc.2018.2854412",
+            "ids": {
+              "doi": "10.1109/tetc.2018.2854412",
+              "s2": "1e1bb681e3b7e18e61d77fb577e2802558690cd6"
+            },
+            "title": "A 3.3 Gbps CCSDS 123.0-B-1 Multispectral & Hyperspectral Image Compression Hardware Accelerator on a Space-Grade SRAM FPGA",
+            "year": 2018,
+            "venue": "IEEE Transactions on Emerging Topics in Computing",
+            "citations": 36,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1e1bb681e3b7e18e61d77fb577e2802558690cd6",
+              "doi": "https://doi.org/10.1109/tetc.2018.2854412"
+            }
+          },
+          "label": "background",
+          "score": 7.232,
+          "reasons": [
+            "Influential reference for this paper",
+            "Cited for its method",
+            "36 citations"
+          ],
+          "quote": "Finally, the parallel implementation of the CCSDS 123.0-B-1 standard presented by Tsigkanos et al. [18], building from their previous work [17], offers the fastest implementation of the standard to-date.",
+          "supports": [
+            "arxiv:2612.01224"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:6ffded40b714f22a8a1477224f74c7174f2881f2",
+            "ids": {
+              "s2": "6ffded40b714f22a8a1477224f74c7174f2881f2"
+            },
+            "title": "Low-complexity lossless compression of hyperspectral imagery via adaptive filtering",
+            "year": 2005,
+            "citations": 75,
+            "influential_citations": 10,
+            "is_review": false,
+            "tldr": "A low-complexity, adaptive predictive technique for lossless compression of hyperspectral data is presented, which relies on the sign algorithm from the repertoire of adaptive filtering.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6ffded40b714f22a8a1477224f74c7174f2881f2"
+            }
+          },
+          "label": "background",
+          "score": 7.025,
+          "reasons": [
+            "Influential reference for this paper",
+            "Cited for its method",
+            "75 citations"
+          ],
+          "quote": "The FLEX algorithm [22], [23], [24], is the algorithmic predecessor of CCSDS 123.0-B-2 with the Hybrid Entropy Coder being an extension of the FLEX’s original Hybrid Entropy Coder, therefore, implementations of FLEX can be considered for comparison purposes.",
+          "supports": [
+            "arxiv:2612.01224"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
