@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:23:15.043961Z",
+  "candidates_file": "candidates/2026-12-04.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "history",
+      "funnel": "waves",
+      "score": 0.9106,
+      "adjusted": 0.9106,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9583,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.2,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "361 citations, about 24 a month · Published in Modern Science",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.3724/j.issn.1671-4342.20250090",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.3724/j.issn.1671-4342.20250090",
+          "s2": null,
+          "openalex": "W7127053786"
+        },
+        "title": "Research on the development strategy of science museums in the context of ICOM's new museum definition",
+        "authors": [
+          {
+            "name": "Min Li",
+            "affiliation": null
+          }
+        ],
+        "abstract": "The release of the new museum definition by the International Council of Museums (ICOM) in 2022 signifies a profound paradigm shift within the global museum sector. Using this new definition as a theoretical lens, this study focuses on science museums. By constructing an analytical model comprising five dimensions-\"community participation, accessibility and inclusion, interpretation, diversity and sustainability, and education, enjoyment, reflection, and knowledge sharing\", the paper conducts case studies of three innovative projects at the China Science and Technology Museum, which are The Glory of China: The Candlelight of Civilization, Polaris Dialogue, and Hands-On Science and Technology. The findings indicate that, through their practice, these projects systematically address the core requirements of the new definition, culminating in three referential \"Science and Technology Museum Solutions\": the \"deep co-creation model\", the \"public forum model\", and the \"resource-inclusive model\". The study further reveals three strategic shifts in the future development of science and technology museums: the functional orientation is elevating from a \"venue for knowledge dissemination\" to a \"platform for scientific and cultural innovation\"; the organizational model is evolving from an \"independently operating institution\" to a \"hub within an ecological network\"; and the service paradigm is iterating from \"standardized provision\" toward \"personalized experiences\". By delineating practical pathways and industry trends, this research offers empirical support and actionable references for the new definition, aiming to provide theoretical underpinnings and practical guidance for the transformation and upgrading of science and Technology museums in the new era.",
+        "tldr": null,
+        "topics": [
+          "history",
+          "art"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-04",
+          "submitted": null,
+          "published": "2025-09-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Modern Science",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 361,
+          "influential": null,
+          "last_12_months": 264,
+          "per_month": 23.941,
+          "by_year": {
+            "2026": 256,
+            "2025": 105
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.3724/j.issn.1671-4342.20250090",
+          "pdf": null,
+          "doi": "https://doi.org/10.3724/j.issn.1671-4342.20250090",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-04T04:15:31.100103Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "waves",
+      "score": 0.8823,
+      "adjusted": 0.8823,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9079,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.2,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "44 citations, about 5 a month · Published in Philosophy & Technology",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2508.19588",
+        "ids": {
+          "arxiv": "2508.19588",
+          "doi": "10.1007/s13347-026-01034-3",
+          "s2": null,
+          "openalex": "W7128592265"
+        },
+        "title": "Hallucinating with AI: Distributed Delusions and “AI Psychosis”",
+        "authors": [
+          {
+            "name": "Lucy Osler",
+            "affiliation": null
+          }
+        ],
+        "abstract": "There is much discussion of the false outputs that generative AI systems such as ChatGPT, Claude, Gemini, DeepSeek, and Grok create. In popular terminology, these have been dubbed “AI hallucinations”. However, deeming these AI outputs “hallucinations” is controversial, with many claiming this is a metaphorical misnomer. Nevertheless, in this paper, I argue that when viewed through the lens of distributed cognition theory, we can better see the dynamic ways in which inaccurate beliefs, distorted memories and self-narratives, and delusional thinking can emerge through human-AI interactions; extreme examples of which are sometimes referred to as “AI(-induced) psychosis”. In such cases, I suggest we move away from thinking about how an AI system might hallucinate at us, by generating false outputs, to thinking about how, when we routinely rely on generative AI to help us think, remember, and narrate, we can come to hallucinate with AI. This can happen when AI introduces errors into the distributed cognitive process, but it can also happen when AI sustains, affirms, and elaborates on our own delusional thinking and self-narratives. In particular, I suggest that the social conversational style of chatbots can lead them to play a dual-function—both as a cognitive artefact and a quasi-Other with whom we co-construct our sense of reality. It is this dual function, I suggest, that makes generative AI an unusual, and particularly seductive, case of distributed delusion.",
+        "tldr": null,
+        "topics": [
+          "ai",
+          "history"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-04",
+          "submitted": null,
+          "published": "2026-02-11"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Philosophy & Technology",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 44,
+          "influential": null,
+          "last_12_months": 41,
+          "per_month": 4.525,
+          "by_year": {
+            "2026": 41,
+            "2025": 3
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2508.19588",
+          "pdf": "https://arxiv.org/pdf/2508.19588",
+          "doi": "https://doi.org/10.1007/s13347-026-01034-3",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-04T04:15:31.100103Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "nlp",
+      "funnel": "fresh",
+      "score": 0.7672,
+      "adjusted": 0.7672,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9375,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in IEEE Transactions on Information Forensics and Security · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.02279",
+        "ids": {
+          "arxiv": "2612.02279",
+          "doi": "10.1109/TIFS.2016.2604213",
+          "s2": "9543cd1c76ccc105ed0ab8a91e733a5f6fb844c5",
+          "openalex": "W2510178217"
+        },
+        "title": "Cognitive-Biometric Recognition from Language Usage: A Feasibility Study",
+        "authors": [
+          {
+            "name": "Neeti Pokhriyal",
+            "affiliation": null
+          },
+          {
+            "name": "Kshitij Tayal",
+            "affiliation": null
+          },
+          {
+            "name": "Ifeoma Nwogu",
+            "affiliation": null
+          },
+          {
+            "name": "Venu Govindaraju",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We propose a novel cognitive biometrics modality based on written language-usage of an individual. This is a feasibility study using Internet-scale blogs, with tens of thousands of authors to create a cognitive fingerprint for an individual. Existing cognitive biometric modalities involve learning from obtrusive sensors placed on human body. Our modality is based on the characteristic pattern of how individuals express their thoughts through written language. The problems of cognitive authentication (1:1 comparison of genuine versus impostor) and identification (1:n search) are formulated. We detail the algorithms to learn a classifier to distinguish between genuine and impostor classes (for authentication) and multiple classes (for identification). We conclude that a cognitive fingerprint can be successfully learnt, using stylistic (writing style), semantic (themes), and syntactic (grammatical) features extracted from blogs. Our methodology shows promising results (with 79% as the area under the ROC (AUC) in case of authentication). For identification, the individual class accuracies are up to 90%. We performed stricter tests to see how our system performs for unseen user, and report accuracies of 72% (genuine), and 71% (impostor). Such a study lays the groundwork for building alternative cognitive systems. The modality, presented here, is easy to obtain, unobtrusive and needs no additional hardware.",
+        "tldr": "A novel cognitive biometrics modality based on written language-usage of an individual can be successfully learnt, using stylistic (writing style), semantic (themes), and syntactic (grammatical) features extracted from blogs.",
+        "topics": [
+          "nlp",
+          "ml",
+          "ai"
+        ],
+        "source_categories": [
+          "cs.CL",
+          "cs.CR"
+        ],
+        "dates": {
+          "first_seen": "2026-12-04",
+          "submitted": "2026-12-01",
+          "published": "2026-12-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "IEEE Transactions on Information Forensics and Security",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 26,
+          "influential": 3,
+          "last_12_months": 1,
+          "per_month": 26.0,
+          "by_year": {
+            "2026": 1,
+            "2025": 1,
+            "2024": 3,
+            "2023": 4,
+            "2022": 4,
+            "2021": 5,
+            "2020": 3,
+            "2019": 3,
+            "2018": 3,
+            "2017": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.02279",
+          "pdf": "https://arxiv.org/pdf/2612.02279",
+          "doi": "https://doi.org/10.1109/TIFS.2016.2604213",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-04T04:15:31.100103Z"
+      }
+    }
+  ]
+}

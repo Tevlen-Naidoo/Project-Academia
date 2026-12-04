@@ -1,0 +1,1368 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:23:36.324561Z",
+  "graphs": [
+    {
+      "pick_id": "doi:10.3724/j.issn.1671-4342.20250090",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.3724/j.issn.1671-4342.20250090",
+            "ids": {
+              "doi": "10.3724/j.issn.1671-4342.20250090",
+              "openalex": "W7127053786"
+            },
+            "title": "Research on the development strategy of science museums in the context of ICOM's new museum definition",
+            "year": 2025,
+            "venue": "Modern Science",
+            "citations": 361,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://doi.org/10.3724/j.issn.1671-4342.20250090",
+              "doi": "https://doi.org/10.3724/j.issn.1671-4342.20250090"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for DOI:10.3724/j.issn.1671-4342.20250090: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/DOI:10.3724/j.issn.1671-4342.20250090/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2508.19588",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2508.19588",
+            "ids": {
+              "arxiv": "2508.19588",
+              "doi": "10.1007/s13347-026-01034-3",
+              "openalex": "W7128592265"
+            },
+            "title": "Hallucinating with AI: Distributed Delusions and “AI Psychosis”",
+            "year": 2026,
+            "venue": "Philosophy & Technology",
+            "citations": 44,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.19588",
+              "pdf": "https://arxiv.org/pdf/2508.19588",
+              "doi": "https://doi.org/10.1007/s13347-026-01034-3"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1176/appi.books.9780890425596",
+            "ids": {
+              "doi": "10.1176/appi.books.9780890425596",
+              "openalex": "W4247665917"
+            },
+            "title": "Diagnostic and Statistical Manual of Mental Disorders",
+            "year": 2013,
+            "venue": "American Psychiatric Association Publishing eBooks",
+            "citations": 116194,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4247665917",
+              "doi": "https://doi.org/10.1176/appi.books.9780890425596"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3442188.3445922",
+            "ids": {
+              "doi": "10.1145/3442188.3445922",
+              "openalex": "W3133702157"
+            },
+            "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? 🦜",
+            "year": 2021,
+            "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+            "citations": 15963,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3133702157",
+              "doi": "https://doi.org/10.1145/3442188.3445922"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.13548",
+            "ids": {
+              "arxiv": "2310.13548",
+              "doi": "10.48550/arxiv.2310.13548",
+              "openalex": "W4387892136"
+            },
+            "title": "Towards Understanding Sycophancy in Language Models",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 2618,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.13548",
+              "pdf": "https://arxiv.org/pdf/2310.13548",
+              "doi": "https://doi.org/10.48550/arxiv.2310.13548"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/s2215-0366(25)00396-7",
+            "ids": {
+              "doi": "10.1016/s2215-0366(25)00396-7",
+              "openalex": "W7133792963"
+            },
+            "title": "Artificial intelligence-associated delusions and large language models: risks, mechanisms of delusion co-creation, and safeguarding strategies",
+            "year": 2026,
+            "venue": "The Lancet Psychiatry",
+            "citations": 213,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://openalex.org/W7133792963",
+              "doi": "https://doi.org/10.1016/s2215-0366(25)00396-7"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s10676-024-09775-5",
+            "ids": {
+              "doi": "10.1007/s10676-024-09775-5",
+              "openalex": "W4399465031"
+            },
+            "title": "ChatGPT is bullshit",
+            "year": 2024,
+            "venue": "Ethics and Information Technology",
+            "citations": 824,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4399465031",
+              "doi": "https://doi.org/10.1007/s10676-024-09775-5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/afgr.2000.840616",
+            "ids": {
+              "doi": "10.1109/afgr.2000.840616",
+              "openalex": "W2295477204"
+            },
+            "title": "Hallucinating faces",
+            "year": 2002,
+            "venue": "International Conference on Automatic Face and Gesture Recognition",
+            "citations": 562,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2295477204",
+              "doi": "https://doi.org/10.1109/afgr.2000.840616"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.56021/9780801858154",
+            "ids": {
+              "doi": "10.56021/9780801858154",
+              "openalex": "W4319589220"
+            },
+            "title": "General Psychopathology",
+            "year": 1997,
+            "venue": "Johns Hopkins University Press eBooks",
+            "citations": 465,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4319589220",
+              "doi": "https://doi.org/10.56021/9780801858154"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cai59869.2024.00033",
+            "ids": {
+              "doi": "10.1109/cai59869.2024.00033",
+              "openalex": "W4401110692"
+            },
+            "title": "AI Hallucinations: A Misnomer Worth Clarifying",
+            "year": 2024,
+            "venue": "IEEE Conference on Artificial Intelligence (CAI)",
+            "citations": 374,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4401110692",
+              "doi": "https://doi.org/10.1109/cai59869.2024.00033"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s11920-007-0019-5",
+            "ids": {
+              "doi": "10.1007/s11920-007-0019-5",
+              "openalex": "W1998749001"
+            },
+            "title": "Folie à Deux and shared psychotic disorder",
+            "year": 2007,
+            "venue": "Current Psychiatry Reports",
+            "citations": 87,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://openalex.org/W1998749001",
+              "doi": "https://doi.org/10.1007/s11920-007-0019-5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-031-92611-2_5",
+            "ids": {
+              "doi": "10.1007/978-3-031-92611-2_5",
+              "openalex": "W4413240600"
+            },
+            "title": "Sycophancy in Large Language Models: Causes and Mitigations",
+            "year": 2025,
+            "venue": "Lecture notes in networks and systems",
+            "citations": 343,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4413240600",
+              "doi": "https://doi.org/10.1007/978-3-031-92611-2_5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1353/shq.2005.0065",
+            "ids": {
+              "doi": "10.1353/shq.2005.0065",
+              "openalex": "W2127427454"
+            },
+            "title": "Distributing Cognition in the Globe",
+            "year": 2005,
+            "venue": "Shakespeare Quarterly",
+            "citations": 203,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2127427454",
+              "doi": "https://doi.org/10.1353/shq.2005.0065"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.56021/9780801857751",
+            "ids": {
+              "doi": "10.56021/9780801857751",
+              "openalex": "W4319589168"
+            },
+            "title": "General Psychopathology",
+            "year": 1997,
+            "venue": "Johns Hopkins University Press eBooks",
+            "citations": 199,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4319589168",
+              "doi": "https://doi.org/10.56021/9780801857751"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3306618.3314238",
+            "ids": {
+              "doi": "10.1145/3306618.3314238",
+              "openalex": "W2962564927"
+            },
+            "title": "AI Extenders: The Ethical and Societal Implications of Humans Cognitively Extended by AI",
+            "year": 2019,
+            "venue": "Proceedings of the AAAI/ACM Conference on AI Ethics and Society",
+            "citations": 148,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2962564927",
+              "doi": "https://doi.org/10.1145/3306618.3314238"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.2307/jj.29895259",
+            "ids": {
+              "doi": "10.2307/jj.29895259",
+              "openalex": "W4402304442"
+            },
+            "title": "AI Snake Oil: What Artificial Intelligence Can Do, What It Can’t, and How to Tell the Difference",
+            "year": 2024,
+            "venue": "Princeton University Press eBooks",
+            "citations": 141,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4402304442",
+              "doi": "https://doi.org/10.2307/jj.29895259"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s00146-017-0773-9",
+            "ids": {
+              "doi": "10.1007/s00146-017-0773-9",
+              "openalex": "W2769970021"
+            },
+            "title": "The rise of the robots and the crisis of moral patiency",
+            "year": 2017,
+            "venue": "AI & Society",
+            "citations": 138,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2769970021",
+              "doi": "https://doi.org/10.1007/s00146-017-0773-9"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s13347-014-0153-z",
+            "ids": {
+              "doi": "10.1007/s13347-014-0153-z",
+              "openalex": "W2063745429"
+            },
+            "title": "Thinking in the Cloud: The Cognitive Incorporation of Cloud-Based Technology",
+            "year": 2014,
+            "venue": "Philosophy & Technology",
+            "citations": 118,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2063745429",
+              "doi": "https://doi.org/10.1007/s13347-014-0153-z"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s11097-015-9448-5",
+            "ids": {
+              "doi": "10.1007/s11097-015-9448-5",
+              "openalex": "W2182376201"
+            },
+            "title": "Extended mind and cognitive enhancement: moral aspects of cognitive artifacts",
+            "year": 2015,
+            "venue": "Phenomenology and the Cognitive Sciences",
+            "citations": 112,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2182376201",
+              "doi": "https://doi.org/10.1007/s11097-015-9448-5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3998/ergo.4668",
+            "ids": {
+              "doi": "10.3998/ergo.4668",
+              "openalex": "W4388751616"
+            },
+            "title": "Fictionalism about Chatbots",
+            "year": 2023,
+            "venue": "Ergo an Open Access Journal of Philosophy",
+            "citations": 102,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4388751616",
+              "doi": "https://doi.org/10.3998/ergo.4668"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.25019/vhx3n085",
+            "ids": {
+              "doi": "10.25019/vhx3n085",
+              "s2": "4ddb77d662746b779e38385a7dff0bda77859f1e"
+            },
+            "title": "Fenomenul AI psychosis și posibilele efecte ale interacțiunii cu ChatGPT",
+            "year": 2025,
+            "venue": "All in on Tech (AIoT)",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4ddb77d662746b779e38385a7dff0bda77859f1e",
+              "doi": "https://doi.org/10.25019/vhx3n085"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s10676-025-09871-0",
+            "ids": {
+              "doi": "10.1007/s10676-025-09871-0",
+              "s2": "d19c1b6c71cbab216c4c4632513101c12b7e423a"
+            },
+            "title": "AI gossip",
+            "year": 2025,
+            "venue": "Ethics and Information Technology",
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d19c1b6c71cbab216c4c4632513101c12b7e423a",
+              "doi": "https://doi.org/10.1007/s10676-025-09871-0"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.2196/85419",
+            "ids": {
+              "doi": "10.2196/85419",
+              "s2": "351589ba3bdfeaa5433693f40168e0c5a2cf400d"
+            },
+            "title": "Artificial Intelligence Discontinuation Effects (AI-DICE): An Emerging Phenomenon in Mental Health Applications",
+            "year": 2025,
+            "venue": "JMIR AI",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/351589ba3bdfeaa5433693f40168e0c5a2cf400d",
+              "doi": "https://doi.org/10.2196/85419"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.chbah.2026.100430",
+            "ids": {
+              "doi": "10.1016/j.chbah.2026.100430",
+              "s2": "888dda48f49c2f37770860a785779e444c62df68"
+            },
+            "title": "Recursive entanglement drift: Arbitration shift as a candidate mechanism of relational-epistemic risk in human–AI interaction",
+            "year": 2026,
+            "venue": "Computers in Human Behavior",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/888dda48f49c2f37770860a785779e444c62df68",
+              "doi": "https://doi.org/10.1016/j.chbah.2026.100430"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1176/appi.books.9780890425596",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1145/3442188.3445922",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "arxiv:2310.13548",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1016/s2215-0366(25)00396-7",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1007/s10676-024-09775-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1109/afgr.2000.840616",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.56021/9780801858154",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1109/cai59869.2024.00033",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1007/s11920-007-0019-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1007/978-3-031-92611-2_5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1353/shq.2005.0065",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.56021/9780801857751",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1145/3306618.3314238",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.2307/jj.29895259",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1007/s00146-017-0773-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1007/s13347-014-0153-z",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.1007/s11097-015-9448-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19588",
+          "target": "doi:10.3998/ergo.4668",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.25019/vhx3n085",
+          "target": "arxiv:2508.19588",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s10676-025-09871-0",
+          "target": "arxiv:2508.19588",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.2196/85419",
+          "target": "arxiv:2508.19588",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.chbah.2026.100430",
+          "target": "arxiv:2508.19588",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 4,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.02279",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.02279",
+            "ids": {
+              "arxiv": "2612.02279",
+              "doi": "10.1109/TIFS.2016.2604213",
+              "s2": "9543cd1c76ccc105ed0ab8a91e733a5f6fb844c5",
+              "openalex": "W2510178217"
+            },
+            "title": "Cognitive-Biometric Recognition from Language Usage: A Feasibility Study",
+            "year": 2026,
+            "venue": "IEEE Transactions on Information Forensics and Security",
+            "citations": 26,
+            "influential_citations": 3,
+            "is_review": false,
+            "tldr": "A novel cognitive biometrics modality based on written language-usage of an individual can be successfully learnt, using stylistic (writing style), semantic (themes), and syntactic (grammatical) features extracted from blogs.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.02279",
+              "pdf": "https://arxiv.org/pdf/2612.02279",
+              "doi": "https://doi.org/10.1109/TIFS.2016.2604213"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/1656274.1656278",
+            "ids": {
+              "doi": "10.1145/1656274.1656278",
+              "s2": "6d8c9fcce8177d6f8d122d653c7d32d7624d6714"
+            },
+            "title": "The WEKA data mining software: an update",
+            "year": 2009,
+            "venue": "SKDD",
+            "citations": 21099,
+            "influential_citations": 2213,
+            "is_review": true,
+            "tldr": "This paper provides an introduction to the WEKA workbench, reviews the history of the project, and, in light of the recent 3.6 stable release, briefly discusses what has been added since the last stable version (Weka 3.4) released in 2003.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6d8c9fcce8177d6f8d122d653c7d32d7624d6714",
+              "doi": "https://doi.org/10.1145/1656274.1656278"
+            }
+          },
+          "role": "read_first"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1023/a:1010933404324",
+            "ids": {
+              "doi": "10.1023/a:1010933404324",
+              "s2": "8e0be569ea77b8cb29bb0e8b031887630fe7a96c"
+            },
+            "title": "Random Forests",
+            "year": 2001,
+            "venue": "Machine-mediated learning",
+            "citations": 132495,
+            "influential_citations": 7934,
+            "is_review": false,
+            "tldr": "Internal estimates monitor error, strength, and correlation and these are used to show the response to increasing the number of features used in the forest, and are also applicable to regression.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8e0be569ea77b8cb29bb0e8b031887630fe7a96c",
+              "doi": "https://doi.org/10.1023/a:1010933404324"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:4574d77fff19e093782178595a8988a7f3aa1969",
+            "ids": {
+              "s2": "4574d77fff19e093782178595a8988a7f3aa1969"
+            },
+            "title": "Latent Dirichlet Allocation",
+            "year": 2009,
+            "citations": 42027,
+            "influential_citations": 6884,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4574d77fff19e093782178595a8988a7f3aa1969"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/1344411.1344413",
+            "ids": {
+              "doi": "10.1145/1344411.1344413",
+              "s2": "c2aa3806c3bc190e0d4fa5a229a115552b343c41"
+            },
+            "title": "Writeprints: A stylometric approach to identity-level identification and similarity detection in cyberspace",
+            "year": 2008,
+            "venue": "TOIS",
+            "citations": 529,
+            "influential_citations": 59,
+            "is_review": false,
+            "tldr": "This study proposed the use of stylometric analysis techniques to help identify individuals based on writing style, and incorporated a rich set of stylistic features, including lexical, syntactic, structural, content-specific, and idiosyncratic attributes.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c2aa3806c3bc190e0d4fa5a229a115552b343c41",
+              "doi": "https://doi.org/10.1145/1344411.1344413"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/2133806.2133826",
+            "ids": {
+              "doi": "10.1145/2133806.2133826",
+              "s2": "8deeb6091710caab295d66a1d9fa2485a83b7eac"
+            },
+            "title": "Probabilistic topic models",
+            "year": 2012,
+            "venue": "Communications of the ACM",
+            "citations": 7034,
+            "influential_citations": 543,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8deeb6091710caab295d66a1d9fa2485a83b7eac",
+              "doi": "https://doi.org/10.1145/2133806.2133826"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-642-39314-3_1",
+            "ids": {
+              "doi": "10.1007/978-3-642-39314-3_1",
+              "s2": "ea67efe9866b245ea2b0bbb526239fbd7070f635"
+            },
+            "title": "An Introduction to Information Retrieval",
+            "year": 2013,
+            "citations": 14237,
+            "influential_citations": 1553,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ea67efe9866b245ea2b0bbb526239fbd7070f635",
+              "doi": "https://doi.org/10.1007/978-3-642-39314-3_1"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:bf2827963894ed234db7d5a0d9474e1046531ad8",
+            "ids": {
+              "s2": "bf2827963894ed234db7d5a0d9474e1046531ad8"
+            },
+            "title": "Ensemble Methods in Machine Learning",
+            "year": 2007,
+            "citations": 3453,
+            "influential_citations": 131,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bf2827963894ed234db7d5a0d9474e1046531ad8"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3115/1075096.1075150",
+            "ids": {
+              "doi": "10.3115/1075096.1075150",
+              "s2": "a600850ac0120cb09a0b7de7da80bb6a7a76de06"
+            },
+            "title": "Accurate Unlexicalized Parsing",
+            "year": 2003,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 3528,
+            "influential_citations": 307,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a600850ac0120cb09a0b7de7da80bb6a7a76de06",
+              "doi": "https://doi.org/10.3115/1075096.1075150"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1002/asi.21001",
+            "ids": {
+              "doi": "10.1002/asi.21001",
+              "s2": "d25c27c7a3e9f41f150e8eadbad34c1c05d67510"
+            },
+            "title": "A survey of modern authorship attribution methods",
+            "year": 2009,
+            "venue": "J. Assoc. Inf. Sci. Technol.",
+            "citations": 1066,
+            "influential_citations": 105,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d25c27c7a3e9f41f150e8eadbad34c1c05d67510",
+              "doi": "https://doi.org/10.1002/asi.21001"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1609/aimag.v18i4.1320",
+            "ids": {
+              "doi": "10.1609/aimag.v18i4.1320",
+              "s2": "29fdbbd3bb0b3c798a57e10576d318281d37dd2a"
+            },
+            "title": "Statistical Techniques for Natural Language Parsing",
+            "year": 1997,
+            "venue": "The AI Magazine",
+            "citations": 278,
+            "influential_citations": 18,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/29fdbbd3bb0b3c798a57e10576d318281d37dd2a",
+              "doi": "https://doi.org/10.1609/aimag.v18i4.1320"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/604264.604272",
+            "ids": {
+              "doi": "10.1145/604264.604272",
+              "s2": "67a09f2a68726f676b05a6f15635c566218db373"
+            },
+            "title": "Mining e-mail content for author identification forensics",
+            "year": 2001,
+            "venue": "SGMD",
+            "citations": 611,
+            "influential_citations": 39,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/67a09f2a68726f676b05a6f15635c566218db373",
+              "doi": "https://doi.org/10.1145/604264.604272"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1002/asi.20961",
+            "ids": {
+              "doi": "10.1002/asi.20961",
+              "s2": "8752434bf4383fbf1422b86e5632d51606856bb2"
+            },
+            "title": "Computational methods in authorship attribution",
+            "year": 2009,
+            "venue": "J. Assoc. Inf. Sci. Technol.",
+            "citations": 420,
+            "influential_citations": 26,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8752434bf4383fbf1422b86e5632d51606856bb2",
+              "doi": "https://doi.org/10.1002/asi.20961"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/sp.2012.46",
+            "ids": {
+              "doi": "10.1109/sp.2012.46",
+              "s2": "68930f06c3444d00731fd01b6eb5f5c0b9cc6f1f"
+            },
+            "title": "On the Feasibility of Internet-Scale Author Identification",
+            "year": 2012,
+            "venue": "IEEE Symposium on Security and Privacy",
+            "citations": 331,
+            "influential_citations": 32,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/68930f06c3444d00731fd01b6eb5f5c0b9cc6f1f",
+              "doi": "https://doi.org/10.1109/sp.2012.46"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s10579-009-9111-2",
+            "ids": {
+              "doi": "10.1007/s10579-009-9111-2",
+              "s2": "71e1471c4b5754cf95411311b97f50f738bda0ca"
+            },
+            "title": "Authorship attribution in the wild",
+            "year": 2010,
+            "venue": "Language Resources and Evaluation",
+            "citations": 292,
+            "influential_citations": 27,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/71e1471c4b5754cf95411311b97f50f738bda0ca",
+              "doi": "https://doi.org/10.1007/s10579-009-9111-2"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5555/1314498.1314541",
+            "ids": {
+              "doi": "10.5555/1314498.1314541",
+              "s2": "170e9f2d5614d40f12363fa7c33db14ac060c5a3"
+            },
+            "title": "Measuring Differentiability: Unmasking Pseudonymous Authors",
+            "year": 2007,
+            "venue": "Journal of machine learning research",
+            "citations": 244,
+            "influential_citations": 26,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/170e9f2d5614d40f12363fa7c33db14ac060c5a3",
+              "doi": "https://doi.org/10.5555/1314498.1314541"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5210/fm.v12i9.2003",
+            "ids": {
+              "doi": "10.5210/fm.v12i9.2003",
+              "s2": "e3012163f5b04bbecb6c4dbec01c23cbdfa1eabd"
+            },
+            "title": "Mining the Blogosphere: Age, gender and the varieties of self-expression",
+            "year": 2007,
+            "venue": "First Monday",
+            "citations": 239,
+            "influential_citations": 21,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e3012163f5b04bbecb6c4dbec01c23cbdfa1eabd",
+              "doi": "https://doi.org/10.5210/fm.v12i9.2003"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:546924d55482cc724f0b6feb67185bc295884982",
+            "ids": {
+              "s2": "546924d55482cc724f0b6feb67185bc295884982"
+            },
+            "title": "Exploiting Stylistic Idiosyncrasies for Authorship Attribution",
+            "year": 2003,
+            "citations": 215,
+            "influential_citations": 16,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/546924d55482cc724f0b6feb67185bc295884982"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3115/1220355.1220443",
+            "ids": {
+              "doi": "10.3115/1220355.1220443",
+              "s2": "df0edbfbc651d6e077a5e70bafc1fec23b174f30"
+            },
+            "title": "Linguistic correlates of style: authorship classification with deep linguistic analysis features",
+            "year": 2004,
+            "venue": "International Conference on Computational Linguistics",
+            "citations": 220,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/df0edbfbc651d6e077a5e70bafc1fec23b174f30",
+              "doi": "https://doi.org/10.3115/1220355.1220443"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:ad9ecce207b886b285c32ba5a45ce40692b4e50b",
+            "ids": {
+              "s2": "ad9ecce207b886b285c32ba5a45ce40692b4e50b"
+            },
+            "title": "The ICWSM 2009 Spinn3r Dataset",
+            "year": 2009,
+            "citations": 170,
+            "influential_citations": 18,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ad9ecce207b886b285c32ba5a45ce40692b4e50b"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/s19040935",
+            "ids": {
+              "doi": "10.3390/s19040935",
+              "s2": "dc9b087314c0adeaa7911b9719df09e3fff3c85c"
+            },
+            "title": "Intelligent Deep Models Based on Scalograms of Electrocardiogram Signals for Biometrics",
+            "year": 2019,
+            "venue": "Italian National Conference on Sensors",
+            "citations": 102,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/dc9b087314c0adeaa7911b9719df09e3fff3c85c",
+              "doi": "https://doi.org/10.3390/s19040935"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.eswa.2023.122704",
+            "ids": {
+              "doi": "10.1016/j.eswa.2023.122704",
+              "s2": "2848567bf20c35fe4f20392f196a7aabc1ec3ff3"
+            },
+            "title": "DT2F-TLNet: A novel text-independent writer identification and verification model using a combination of deep type-2 fuzzy architecture and Transfer Learning networks based on handwriting data",
+            "year": 2023,
+            "venue": "Expert systems with applications",
+            "citations": 37,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2848567bf20c35fe4f20392f196a7aabc1ec3ff3",
+              "doi": "https://doi.org/10.1016/j.eswa.2023.122704"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/icb2018.2018.00048",
+            "ids": {
+              "doi": "10.1109/icb2018.2018.00048",
+              "s2": "29e9ec7cbc0af78e340aa08db181df71911b9a5f"
+            },
+            "title": "Exploiting Linguistic Style as a Cognitive Biometric for Continuous Verification",
+            "year": 2018,
+            "venue": "International Conference on Biometrics",
+            "citations": 22,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/29e9ec7cbc0af78e340aa08db181df71911b9a5f",
+              "doi": "https://doi.org/10.1109/icb2018.2018.00048"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/app9224810",
+            "ids": {
+              "doi": "10.3390/app9224810",
+              "s2": "53c7ecb04bc6f481bd30f564acf4d007b6370cd9"
+            },
+            "title": "Pre-Configured Deep Convolutional Neural Networks with Various Time-Frequency Representations for Biometrics from ECG Signals",
+            "year": 2019,
+            "venue": "Applied Sciences",
+            "citations": 21,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/53c7ecb04bc6f481bd30f564acf4d007b6370cd9",
+              "doi": "https://doi.org/10.3390/app9224810"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s12652-021-03253-2",
+            "ids": {
+              "doi": "10.1007/s12652-021-03253-2",
+              "s2": "5cafd610531c7eab7669454da022572060b152f5"
+            },
+            "title": "Deep neural networks-based offline writer identification using heterogeneous handwriting data: an evaluation via a novel standard dataset",
+            "year": 2021,
+            "venue": "Journal of Ambient Intelligence and Humanized Computing",
+            "citations": 15,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5cafd610531c7eab7669454da022572060b152f5",
+              "doi": "https://doi.org/10.1007/s12652-021-03253-2"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.18653/v1/2020.coling-industry.22",
+            "ids": {
+              "doi": "10.18653/v1/2020.coling-industry.22",
+              "s2": "571c77f2f6be6a326270342cd84e9f0b346eb0d3"
+            },
+            "title": "Regularized Graph Convolutional Networks for Short Text Classification",
+            "year": 2020,
+            "venue": "International Conference on Computational Linguistics",
+            "citations": 15,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/571c77f2f6be6a326270342cd84e9f0b346eb0d3",
+              "doi": "https://doi.org/10.18653/v1/2020.coling-industry.22"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/wacvw.2017.8",
+            "ids": {
+              "doi": "10.1109/wacvw.2017.8",
+              "s2": "b839bc95794dc65340b6e5fea098fa6e6ea5e430"
+            },
+            "title": "Soft Biometrics in Online Social Networks: A Case Study on Twitter User Gender Recognition",
+            "year": 2017,
+            "venue": "2017 IEEE Winter Applications of Computer Vision Workshops (WACVW)",
+            "citations": 15,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b839bc95794dc65340b6e5fea098fa6e6ea5e430",
+              "doi": "https://doi.org/10.1109/wacvw.2017.8"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/access.2021.3098192",
+            "ids": {
+              "doi": "10.1109/access.2021.3098192",
+              "s2": "683d683cdd17cf1d53ae464d8fde4ddd0f12ff4a"
+            },
+            "title": "Authorship Identification of Electronic Texts",
+            "year": 2021,
+            "venue": "IEEE Access",
+            "citations": 7,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/683d683cdd17cf1d53ae464d8fde4ddd0f12ff4a",
+              "doi": "https://doi.org/10.1109/access.2021.3098192"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/electronics12204192",
+            "ids": {
+              "doi": "10.3390/electronics12204192",
+              "s2": "3fde769326e81abf046e7dea6f12328427d75725"
+            },
+            "title": "Personal Identification Using Long Short-Term Memory with Efficient Features of Electromyogram Biomedical Signals",
+            "year": 2023,
+            "venue": "Electronics",
+            "citations": 6,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3fde769326e81abf046e7dea6f12328427d75725",
+              "doi": "https://doi.org/10.3390/electronics12204192"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.18653/v1/2020.coling-industry.19",
+            "ids": {
+              "doi": "10.18653/v1/2020.coling-industry.19",
+              "s2": "ecefe890e4a12fb914afa62fc89b6ac06c888877"
+            },
+            "title": "Model-agnostic Methods for Text Classification with Inherent Noise",
+            "year": 2020,
+            "venue": "International Conference on Computational Linguistics",
+            "citations": 6,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ecefe890e4a12fb914afa62fc89b6ac06c888877",
+              "doi": "https://doi.org/10.18653/v1/2020.coling-industry.19"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1145/1656274.1656278",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1023/a:1010933404324",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "s2:4574d77fff19e093782178595a8988a7f3aa1969",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1145/1344411.1344413",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1145/2133806.2133826",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1007/978-3-642-39314-3_1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "s2:bf2827963894ed234db7d5a0d9474e1046531ad8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.3115/1075096.1075150",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1002/asi.21001",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1609/aimag.v18i4.1320",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1145/604264.604272",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1002/asi.20961",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1109/sp.2012.46",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.1007/s10579-009-9111-2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.5555/1314498.1314541",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.5210/fm.v12i9.2003",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "s2:546924d55482cc724f0b6feb67185bc295884982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "doi:10.3115/1220355.1220443",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02279",
+          "target": "s2:ad9ecce207b886b285c32ba5a45ce40692b4e50b",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s19040935",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.eswa.2023.122704",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/icb2018.2018.00048",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/app9224810",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s12652-021-03253-2",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2020.coling-industry.22",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/wacvw.2017.8",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2021.3098192",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/electronics12204192",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2020.coling-industry.19",
+          "target": "arxiv:2612.02279",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2021.3098192",
+          "target": "doi:10.1002/asi.20961",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2021.3098192",
+          "target": "doi:10.5555/1314498.1314541",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2021.3098192",
+          "target": "doi:10.1145/604264.604272",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2021.3098192",
+          "target": "doi:10.1002/asi.21001",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 26,
+      "errors": []
+    }
+  ]
+}
