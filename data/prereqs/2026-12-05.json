@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:04:02.371666Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.02439",
+      "pick_title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+      "source": "s2",
+      "references_seen": 32,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2306.05685",
+            "ids": {
+              "arxiv": "2306.05685",
+              "doi": "10.52202/075280-2020",
+              "s2": "a0a79dad89857a96f8f71b14238e5237cbfc4787"
+            },
+            "title": "Judging LLM-as-a-judge with MT-Bench and Chatbot Arena",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 13968,
+            "influential_citations": 1603,
+            "is_review": false,
+            "tldr": "The results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans, and LLM-as-a-judge is a scalable and explainable way to approximate human preferences, which are otherwise very expensive to obtain.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.05685",
+              "pdf": "https://arxiv.org/pdf/2306.05685",
+              "doi": "https://doi.org/10.52202/075280-2020"
+            }
+          },
+          "label": "background",
+          "score": 4.919,
+          "reasons": [
+            "14k citations"
+          ],
+          "supports": [
+            "arxiv:2612.02439"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.17651",
+            "ids": {
+              "arxiv": "2303.17651",
+              "doi": "10.48550/arxiv.2303.17651",
+              "s2": "3aaf6a2cbad5850ad81ab5c163599cb3d523436f"
+            },
+            "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 5944,
+            "influential_citations": 357,
+            "is_review": false,
+            "tldr": "Self-Refine is introduced, an approach for improving initial outputs from LLMs through iterative feedback and refinement that demonstrates that even state-of-the-art LLMs like GPT-4 can be further improved at test time using this simple, standalone approach.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.17651",
+              "pdf": "https://arxiv.org/pdf/2303.17651",
+              "doi": "https://doi.org/10.48550/arxiv.2303.17651"
+            }
+          },
+          "label": "background",
+          "score": 4.296,
+          "reasons": [
+            "5.9k citations"
+          ],
+          "supports": [
+            "arxiv:2612.02439"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1179/000870403235002042",
+            "ids": {
+              "doi": "10.1179/000870403235002042",
+              "s2": "b9e0a0adf6be60db53e10adc1cb37c4e0e485e3e"
+            },
+            "title": "ColorBrewer.org: An Online Tool for Selecting Colour Schemes for Maps",
+            "year": 2003,
+            "citations": 1369,
+            "influential_citations": 92,
+            "is_review": true,
+            "tldr": "colorBrewer is an online tool designed to take some of the guesswork out of this process by helping users select appropriate colour schemes for their specific mapping needs by considering the number of data classes, nature of their data, and the end-use environment for the map.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b9e0a0adf6be60db53e10adc1cb37c4e0e485e3e",
+              "doi": "https://doi.org/10.1179/000870403235002042"
+            }
+          },
+          "label": "background",
+          "score": 3.994,
+          "reasons": [
+            "1.4k citations",
+            "Survey: a good entry point"
+          ],
+          "supports": [
+            "arxiv:2612.02439"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.05086",
+      "pick_title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "OpenAlex references for doi:10.48550/arXiv.2612.05086: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.05086?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.05731",
+      "pick_title": "A Mechanical Proof of Stirling's Approximation in ACL2(r)",
+      "source": "s2",
+      "references_seen": 6,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "s2:23a31f1dec3a145115649d58c4c3cd2f39711bc3",
+            "ids": {
+              "s2": "23a31f1dec3a145115649d58c4c3cd2f39711bc3"
+            },
+            "title": "Mechanically verifying real-valued algorithms in acl2",
+            "year": 1999,
+            "citations": 28,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "This research extends ACL2 to allow reasoning about the real and complex irrational numbers, and modifications are based on non-standard analysis, since infinitesimals are more natural than limits in a quantifier-free context.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/23a31f1dec3a145115649d58c4c3cd2f39711bc3"
+            }
+          },
+          "label": "background",
+          "score": 1.32,
+          "reasons": [
+            "28 citations"
+          ],
+          "quote": "This is done using the previously formalized theory of differentiation in ACL2(r) [2, 5, 8].",
+          "supports": [
+            "arxiv:2612.05731"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-642-22863-6_23",
+            "ids": {
+              "doi": "10.1007/978-3-642-22863-6_23",
+              "s2": "9473d7790f0ca3fc86b3ea55889cb1035889ee67"
+            },
+            "title": "Automatic Differentiation in ACL2",
+            "year": 2011,
+            "venue": "International Conference on Interactive Theorem Proving",
+            "citations": 12,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "Recent improvements to the theory of differentiation that is formalized in ACL2(r) are described, which shows a formalization of the derivatives of familiar functions from calculus, such as the exponential, logarithmic, power, and trigonometric functions.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9473d7790f0ca3fc86b3ea55889cb1035889ee67",
+              "doi": "https://doi.org/10.1007/978-3-642-22863-6_23"
+            }
+          },
+          "label": "background",
+          "score": 1.042,
+          "reasons": [
+            "12 citations"
+          ],
+          "quote": "This is done using the previously formalized theory of differentiation in ACL2(r) [2, 5, 8].",
+          "supports": [
+            "arxiv:2612.05731"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-1-4757-3188-0",
+            "ids": {
+              "doi": "10.1007/978-1-4757-3188-0",
+              "s2": "664d0ec150decdb704e41493a41eb0e043275629"
+            },
+            "title": "Computer-Aided Reasoning",
+            "year": 2000,
+            "venue": "Advances in Formal Methods",
+            "citations": 17,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This chapter defines a function that finds a path between two given nodes of a given directed graph, if such a path exists, and proves the function terminates and it is proved that it is correct.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/664d0ec150decdb704e41493a41eb0e043275629",
+              "doi": "https://doi.org/10.1007/978-1-4757-3188-0"
+            }
+          },
+          "label": "background",
+          "score": 1.004,
+          "reasons": [
+            "17 citations"
+          ],
+          "quote": "The FTC was formalized previously in ACL2(r) [6].",
+          "supports": [
+            "arxiv:2612.05731"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

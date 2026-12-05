@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:03:41.426119Z",
+  "candidates_file": "candidates/2026-12-05.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.85,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7933,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "11 upvotes on Hugging Face · Accepted at AAAI 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.02439",
+        "ids": {
+          "arxiv": "2612.02439",
+          "doi": null,
+          "s2": "630a5e22cd7d7ec34c3fabc6b2df4e2c73105a00",
+          "openalex": "W7242176401"
+        },
+        "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+        "authors": [
+          {
+            "name": "Guian Fang",
+            "affiliation": null
+          },
+          {
+            "name": "Mengsha Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Mike Zheng Shou",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existing approaches fall into two families: one directly produces non-editable raster images, while the other generates vector code but asks the model to predict absolute coordinates, which is where layout errors originate and where they are hardest to repair automatically. We propose Agent2Figure, which reformulates method-figure generation as a compilation process that separates semantic decisions from geometric solving. A language model first produces FigureSpec, a typed, evidence-grounded intermediate representation that describes visual elements, semantic relations, grouping constraints, and their source text in the paper, but contains no coordinates. A deterministic geometry compiler then solves all element positions, connection anchors, and orthogonal paths, so that alignment, non-overlap, and port-to-port connection hold by construction for every object it constrains and every relation FigureSpec declares. A geometry checker and a vision-language reviewer diagnose residual issues, after which the system patches FigureSpec and recompiles rather than editing the final image. On PaperBananaBench (292 samples), Agent2Figure reaches an overall score of 63.9 against 57.4 for PaperBanana under the same judge, on a scale where the author's own figure is 50 by construction, and lowers the alignment, non-orthogonality, and connector-crossing error rates to 3.4%, 7.2%, and 1.7%.",
+        "tldr": "Agent2Figure is proposed, which reformulates method-figure generation as a compilation process that separates semantic decisions from geometric solving and reaches an overall score of 63.9 against 57.4 for PaperBanana under the same judge.",
+        "topics": [
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-05",
+          "submitted": "2026-12-01",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "AAAI 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 11,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.02439",
+          "pdf": "https://arxiv.org/pdf/2612.02439",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-05T11:56:41.261067Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 0.8211,
+      "adjusted": 0.8211,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9629,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "90 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.05086",
+        "ids": {
+          "arxiv": "2612.05086",
+          "doi": null,
+          "s2": "0e4e771e3d04c34b690da4053591ea416fde8212",
+          "openalex": null
+        },
+        "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+        "authors": [
+          {
+            "name": "Geon Yeong Park",
+            "affiliation": null
+          },
+          {
+            "name": "Gayoung Lee",
+            "affiliation": null
+          },
+          {
+            "name": "Jungho Lee",
+            "affiliation": null
+          },
+          {
+            "name": "Minhyeok Heo",
+            "affiliation": null
+          },
+          {
+            "name": "Minkyung Kwon",
+            "affiliation": null
+          },
+          {
+            "name": "Hyunwook Choi",
+            "affiliation": null
+          },
+          {
+            "name": "Junho Kim",
+            "affiliation": null
+          },
+          {
+            "name": "Jong Chul Ye",
+            "affiliation": null
+          },
+          {
+            "name": "Sujung Kim",
+            "affiliation": null
+          },
+          {
+            "name": "Jin-Hwa Kim",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.",
+        "tldr": "Seoul World Model 2 (SWM2), an agentic world simulator that makes decisions from a natural-language query and observes the city from street level to aerial views, achieves the best simulation performance among the evaluated video world models and video editing models.",
+        "topics": [
+          "ml",
+          "vision"
+        ],
+        "source_categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "dates": {
+          "first_seen": "2026-12-05",
+          "submitted": "2026-12-03",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 90,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.05086",
+          "pdf": "https://arxiv.org/pdf/2612.05086",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-05T11:56:41.261067Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "fresh",
+      "score": 0.7912,
+      "adjusted": 0.7912,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.6591,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in Electronic Proceedings in Theoretical Computer Science · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.05731",
+        "ids": {
+          "arxiv": "2612.05731",
+          "doi": "10.4204/EPTCS.459.1",
+          "s2": "97936d56b5233ab6f91dda5119553030220642b4",
+          "openalex": "W7242307202"
+        },
+        "title": "A Mechanical Proof of Stirling's Approximation in ACL2(r)",
+        "authors": [
+          {
+            "name": "Ruben Gamboa",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Stirling's approximation to the factorial function is used extensively in science, appearing, for example, in thermal physics, where it is used to calculate entropy. It is also relevant to computer science, where it can be used to estimate the log of the factorial function, resulting in the familiar O(n log n) bound for sorting. This paper describes a formalization in ACL2(r) of Stirling's approximation to the factorial function and its logarithm. Following the original mathematical derivation, the proofs proceed by first showing that Stirling's formula is correct up to a constant factor, then showing what the value of the constant must be. Along the way, an important equation due to Wallis is needed. This equation is especially significant to the ACL2 community, since its proof relies heavily on induction. The proof of Stirling's theorem and Wallis's formula also rely on the calculation of many integrals and the principle of integration by parts. As such, this formal proof serves both to validate ACL2(r)'s theory of integration, and to suggest some possible improvements.",
+        "tldr": "This paper describes a formalization in ACL2(r) of Stirling's approximation to the factorial function and its logarithm, serving both to validate ACL2(r)'s theory of integration, and to suggest some possible improvements.",
+        "topics": [
+          "theory"
+        ],
+        "source_categories": [
+          "cs.LO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-05",
+          "submitted": "2026-12-03",
+          "published": "2026-12-03"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Electronic Proceedings in Theoretical Computer Science",
+          "venue_type": null,
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 1,
+          "influential": 0,
+          "last_12_months": 1,
+          "per_month": 1.0,
+          "by_year": {
+            "2026": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.05731",
+          "pdf": "https://arxiv.org/pdf/2612.05731",
+          "doi": "https://doi.org/10.4204/EPTCS.459.1",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-05T11:56:41.261067Z"
+      }
+    }
+  ]
+}

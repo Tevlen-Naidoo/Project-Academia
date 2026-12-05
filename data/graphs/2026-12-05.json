@@ -1,0 +1,713 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:04:02.371666Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.02439",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.02439",
+            "ids": {
+              "arxiv": "2612.02439",
+              "s2": "630a5e22cd7d7ec34c3fabc6b2df4e2c73105a00",
+              "openalex": "W7242176401"
+            },
+            "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+            "year": 2026,
+            "venue": "AAAI 2027",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "Agent2Figure is proposed, which reformulates method-figure generation as a compilation process that separates semantic decisions from geometric solving and reaches an overall score of 63.9 against 57.4 for PaperBanana under the same judge.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.02439",
+              "pdf": "https://arxiv.org/pdf/2612.02439"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.05685",
+            "ids": {
+              "arxiv": "2306.05685",
+              "doi": "10.52202/075280-2020",
+              "s2": "a0a79dad89857a96f8f71b14238e5237cbfc4787"
+            },
+            "title": "Judging LLM-as-a-judge with MT-Bench and Chatbot Arena",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 13968,
+            "influential_citations": 1603,
+            "is_review": false,
+            "tldr": "The results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans, and LLM-as-a-judge is a scalable and explainable way to approximate human preferences, which are otherwise very expensive to obtain.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.05685",
+              "pdf": "https://arxiv.org/pdf/2306.05685",
+              "doi": "https://doi.org/10.52202/075280-2020"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.17651",
+            "ids": {
+              "arxiv": "2303.17651",
+              "doi": "10.48550/arxiv.2303.17651",
+              "s2": "3aaf6a2cbad5850ad81ab5c163599cb3d523436f"
+            },
+            "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 5944,
+            "influential_citations": 357,
+            "is_review": false,
+            "tldr": "Self-Refine is introduced, an approach for improving initial outputs from LLMs through iterative feedback and refinement that demonstrates that even state-of-the-art LLMs like GPT-4 can be further improved at test time using this simple, standalone approach.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.17651",
+              "pdf": "https://arxiv.org/pdf/2303.17651",
+              "doi": "https://doi.org/10.48550/arxiv.2303.17651"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1179/000870403235002042",
+            "ids": {
+              "doi": "10.1179/000870403235002042",
+              "s2": "b9e0a0adf6be60db53e10adc1cb37c4e0e485e3e"
+            },
+            "title": "ColorBrewer.org: An Online Tool for Selecting Colour Schemes for Maps",
+            "year": 2003,
+            "citations": 1369,
+            "influential_citations": 92,
+            "is_review": true,
+            "tldr": "colorBrewer is an online tool designed to take some of the guesswork out of this process by helping users select appropriate colour schemes for their specific mapping needs by considering the number of data classes, nature of their data, and the end-use environment for the map.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b9e0a0adf6be60db53e10adc1cb37c4e0e485e3e",
+              "doi": "https://doi.org/10.1179/000870403235002042"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/01621459.1984.10478080",
+            "ids": {
+              "doi": "10.1080/01621459.1984.10478080",
+              "s2": "fa459de6552f5cd0cbe28539c0c7c65bc112a164"
+            },
+            "title": "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods",
+            "year": 1984,
+            "citations": 2036,
+            "influential_citations": 196,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/fa459de6552f5cd0cbe28539c0c7c65bc112a164",
+              "doi": "https://doi.org/10.1080/01621459.1984.10478080"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.17926",
+            "ids": {
+              "arxiv": "2305.17926",
+              "doi": "10.48550/arxiv.2305.17926",
+              "s2": "38d64919ba526868a850a0e5f6239d4c474b7e7e"
+            },
+            "title": "Large Language Models are not Fair Evaluators",
+            "year": 2023,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 1631,
+            "influential_citations": 95,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.17926",
+              "pdf": "https://arxiv.org/pdf/2305.17926",
+              "doi": "https://doi.org/10.48550/arxiv.2305.17926"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tsmc.1981.4308636",
+            "ids": {
+              "doi": "10.1109/tsmc.1981.4308636",
+              "s2": "34c4e6af91b25f426fde84d1c4556256f07e6e81"
+            },
+            "title": "Methods for Visual Understanding of Hierarchical System Structures",
+            "year": 1981,
+            "venue": "IEEE Transactions on Systems, Man and Cybernetics",
+            "citations": 1433,
+            "influential_citations": 89,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/34c4e6af91b25f426fde84d1c4556256f07e6e81",
+              "doi": "https://doi.org/10.1109/tsmc.1981.4308636"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.11738",
+            "ids": {
+              "arxiv": "2305.11738",
+              "doi": "10.48550/arxiv.2305.11738",
+              "s2": "bcdaf6c98ddbd6809cf6241aa77200d7394db163"
+            },
+            "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1170,
+            "influential_citations": 67,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.11738",
+              "pdf": "https://arxiv.org/pdf/2305.11738",
+              "doi": "https://doi.org/10.48550/arxiv.2305.11738"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/32.221135",
+            "ids": {
+              "doi": "10.1109/32.221135",
+              "s2": "3d41015569bf4299ac83451c3f42b13a02ce29fb"
+            },
+            "title": "A Technique for Drawing Directed Graphs",
+            "year": 1993,
+            "venue": "IEEE Trans. Software Eng.",
+            "citations": 829,
+            "influential_citations": 48,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3d41015569bf4299ac83451c3f42b13a02ce29fb",
+              "doi": "https://doi.org/10.1109/32.221135"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.04788",
+            "ids": {
+              "arxiv": "2402.04788",
+              "s2": "1036f6dfe75af06fbcdb3447dbe9be8613bf857c"
+            },
+            "title": "MLLM-as-a-Judge: Assessing Multimodal LLM-as-a-Judge with Vision-Language Benchmark",
+            "year": 2024,
+            "venue": "International Conference on Machine Learning",
+            "citations": 567,
+            "influential_citations": 64,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.04788",
+              "pdf": "https://arxiv.org/pdf/2402.04788"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.08137",
+            "ids": {
+              "arxiv": "2303.08137",
+              "doi": "10.1109/cvpr52729.2023.00980",
+              "s2": "29f791191ef3c6fcabe33f776484a243fa10ab24"
+            },
+            "title": "LayoutDM: Discrete Diffusion Model for Controllable Layout Generation",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 219,
+            "influential_citations": 32,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.08137",
+              "pdf": "https://arxiv.org/pdf/2303.08137",
+              "doi": "https://doi.org/10.1109/cvpr52729.2023.00980"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/11618058_15",
+            "ids": {
+              "doi": "10.1007/11618058_15",
+              "s2": "ce8519828e842d711d38ba278bde2a2f9f41d6cb"
+            },
+            "title": "Fast Node Overlap Removal",
+            "year": 2005,
+            "venue": "International Symposium Graph Drawing and Network Visualization",
+            "citations": 156,
+            "influential_citations": 18,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ce8519828e842d711d38ba278bde2a2f9f41d6cb",
+              "doi": "https://doi.org/10.1007/11618058_15"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.00367",
+            "ids": {
+              "arxiv": "2310.00367",
+              "doi": "10.48550/arxiv.2310.00367",
+              "s2": "9486179c5ab6e0cff0ef919c34080a882bb9fe9f"
+            },
+            "title": "AutomaTikZ: Text-Guided Synthesis of Scientific Vector Graphics with TikZ",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 100,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.00367",
+              "pdf": "https://arxiv.org/pdf/2310.00367",
+              "doi": "https://doi.org/10.48550/arxiv.2310.00367"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2208.08037",
+            "ids": {
+              "arxiv": "2208.08037",
+              "doi": "10.1109/cvpr52729.2023.01765",
+              "s2": "a1fc0267b617fff8235ecbc7e5fe2ffe9e9449d4"
+            },
+            "title": "LayoutFormer++: Conditional Graphic Layout Generation via Constraint Serialization and Decoding Space Restriction",
+            "year": 2022,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 79,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2208.08037",
+              "pdf": "https://arxiv.org/pdf/2208.08037",
+              "doi": "https://doi.org/10.1109/cvpr52729.2023.01765"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.21497",
+            "ids": {
+              "arxiv": "2505.21497",
+              "doi": "10.48550/arxiv.2505.21497",
+              "s2": "3604ba005e17121404c733099856df27c8942609"
+            },
+            "title": "Paper2Poster: Towards Multimodal Poster Automation from Scientific Papers",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 75,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.21497",
+              "pdf": "https://arxiv.org/pdf/2505.21497",
+              "doi": "https://doi.org/10.48550/arxiv.2505.21497"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.23265",
+            "ids": {
+              "arxiv": "2601.23265",
+              "doi": "10.48550/arxiv.2601.23265",
+              "s2": "bb92e968cbad06011ef8656e81a685c5d1aa8ec1"
+            },
+            "title": "PaperBanana: Automating Academic Illustration for AI Scientists",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 42,
+            "influential_citations": 11,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.23265",
+              "pdf": "https://arxiv.org/pdf/2601.23265",
+              "doi": "https://doi.org/10.48550/arxiv.2601.23265"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.11509",
+            "ids": {
+              "arxiv": "2503.11509",
+              "doi": "10.1109/iccv51701.2025.01653",
+              "s2": "a1959c96206a3248863bdb23c532f9c10601e567"
+            },
+            "title": "Tikzero: Zero-Shot Text-Guided Graphics Program Synthesis",
+            "year": 2025,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 34,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.11509",
+              "pdf": "https://arxiv.org/pdf/2503.11509",
+              "doi": "https://doi.org/10.1109/iccv51701.2025.01653"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.12128",
+            "ids": {
+              "arxiv": "2310.12128",
+              "doi": "10.48550/arxiv.2310.12128",
+              "s2": "ba7f09d76f465c7d5fefc87de859a491d6c5e145"
+            },
+            "title": "DiagrammerGPT: Generating Open-Domain, Open-Platform Diagrams via LLM Planning",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 53,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.12128",
+              "pdf": "https://arxiv.org/pdf/2310.12128",
+              "doi": "https://doi.org/10.48550/arxiv.2310.12128"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-642-11805-0_22",
+            "ids": {
+              "doi": "10.1007/978-3-642-11805-0_22",
+              "s2": "9f606a3b611e6ab7c2bcd4c1f79fb8585dda8be2"
+            },
+            "title": "Orthogonal Connector Routing",
+            "year": 2009,
+            "venue": "International Symposium Graph Drawing and Network Visualization",
+            "citations": 37,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9f606a3b611e6ab7c2bcd4c1f79fb8585dda8be2",
+              "doi": "https://doi.org/10.1007/978-3-642-11805-0_22"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2306.05685",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2303.17651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "doi:10.1179/000870403235002042",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "doi:10.1080/01621459.1984.10478080",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2305.17926",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "doi:10.1109/tsmc.1981.4308636",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2305.11738",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "doi:10.1109/32.221135",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2402.04788",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2303.08137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "doi:10.1007/11618058_15",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2310.00367",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2208.08037",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2505.21497",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2601.23265",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2503.11509",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "arxiv:2310.12128",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02439",
+          "target": "doi:10.1007/978-3-642-11805-0_22",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 cross-links: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=references.paperId"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.05086",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.05086",
+            "ids": {
+              "arxiv": "2612.05086",
+              "s2": "0e4e771e3d04c34b690da4053591ea416fde8212"
+            },
+            "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "Seoul World Model 2 (SWM2), an agentic world simulator that makes decisions from a natural-language query and observes the city from street level to aerial views, achieves the best simulation performance among the evaluated video world models and video editing models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.05086",
+              "pdf": "https://arxiv.org/pdf/2612.05086"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.05731",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.05731",
+            "ids": {
+              "arxiv": "2612.05731",
+              "doi": "10.4204/EPTCS.459.1",
+              "s2": "97936d56b5233ab6f91dda5119553030220642b4",
+              "openalex": "W7242307202"
+            },
+            "title": "A Mechanical Proof of Stirling's Approximation in ACL2(r)",
+            "year": 2026,
+            "venue": "Electronic Proceedings in Theoretical Computer Science",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This paper describes a formalization in ACL2(r) of Stirling's approximation to the factorial function and its logarithm, serving both to validate ACL2(r)'s theory of integration, and to suggest some possible improvements.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.05731",
+              "pdf": "https://arxiv.org/pdf/2612.05731",
+              "doi": "https://doi.org/10.4204/EPTCS.459.1"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "s2:23a31f1dec3a145115649d58c4c3cd2f39711bc3",
+            "ids": {
+              "s2": "23a31f1dec3a145115649d58c4c3cd2f39711bc3"
+            },
+            "title": "Mechanically verifying real-valued algorithms in acl2",
+            "year": 1999,
+            "citations": 28,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "This research extends ACL2 to allow reasoning about the real and complex irrational numbers, and modifications are based on non-standard analysis, since infinitesimals are more natural than limits in a quantifier-free context.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/23a31f1dec3a145115649d58c4c3cd2f39711bc3"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-642-22863-6_23",
+            "ids": {
+              "doi": "10.1007/978-3-642-22863-6_23",
+              "s2": "9473d7790f0ca3fc86b3ea55889cb1035889ee67"
+            },
+            "title": "Automatic Differentiation in ACL2",
+            "year": 2011,
+            "venue": "International Conference on Interactive Theorem Proving",
+            "citations": 12,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "Recent improvements to the theory of differentiation that is formalized in ACL2(r) are described, which shows a formalization of the derivatives of familiar functions from calculus, such as the exponential, logarithmic, power, and trigonometric functions.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9473d7790f0ca3fc86b3ea55889cb1035889ee67",
+              "doi": "https://doi.org/10.1007/978-3-642-22863-6_23"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-1-4757-3188-0",
+            "ids": {
+              "doi": "10.1007/978-1-4757-3188-0",
+              "s2": "664d0ec150decdb704e41493a41eb0e043275629"
+            },
+            "title": "Computer-Aided Reasoning",
+            "year": 2000,
+            "venue": "Advances in Formal Methods",
+            "citations": 17,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This chapter defines a function that finds a path between two given nodes of a given directed graph, if such a path exists, and proves the function terminates and it is proved that it is correct.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/664d0ec150decdb704e41493a41eb0e043275629",
+              "doi": "https://doi.org/10.1007/978-1-4757-3188-0"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1509.06079",
+            "ids": {
+              "arxiv": "1509.06079",
+              "doi": "10.4204/eptcs.192.2",
+              "s2": "097c982530c9cfc609d9198128459398dadb6623"
+            },
+            "title": "Fix Your Types",
+            "year": 2015,
+            "venue": "International Workshop on the ACL2 Theorem Prover and Its Applications",
+            "citations": 12,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1509.06079",
+              "pdf": "https://arxiv.org/pdf/1509.06079",
+              "doi": "https://doi.org/10.4204/eptcs.192.2"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.05734",
+            "ids": {
+              "arxiv": "2612.05734",
+              "doi": "10.4204/eptcs.459.2",
+              "s2": "546181f7e9f5fbd37c90e136d8458d64d06119d6"
+            },
+            "title": "An Alternative Proof in ACL2(r) of Euler's Solution to the Basel Problem",
+            "year": 2026,
+            "venue": "Electronic Proceedings in Theoretical Computer Science",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.05734",
+              "pdf": "https://arxiv.org/pdf/2612.05734",
+              "doi": "https://doi.org/10.4204/eptcs.459.2"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.05731",
+          "target": "s2:23a31f1dec3a145115649d58c4c3cd2f39711bc3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05731",
+          "target": "doi:10.1007/978-3-642-22863-6_23",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05731",
+          "target": "doi:10.1007/978-1-4757-3188-0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05731",
+          "target": "arxiv:1509.06079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05731",
+          "target": "arxiv:2612.05734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05734",
+          "target": "s2:23a31f1dec3a145115649d58c4c3cd2f39711bc3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05734",
+          "target": "arxiv:2612.05731",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 1,
+      "errors": []
+    }
+  ]
+}
