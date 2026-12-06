@@ -1,0 +1,1925 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T11:59:35.863803Z",
+  "graphs": [
+    {
+      "pick_id": "doi:10.68366/d0507356",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.68366/d0507356",
+            "ids": {
+              "doi": "10.68366/d0507356",
+              "openalex": "W7238305451"
+            },
+            "title": "Composite Node–Element Networks on the Substituted-Chrysene Lattice: Reachability Obstructions, Lineage Invariants, and Crossed-Product Realization",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://doi.org/10.68366/d0507356",
+              "doi": "https://doi.org/10.68366/d0507356"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/f5d1eh19",
+            "ids": {
+              "doi": "10.68366/f5d1eh19",
+              "s2": "96648f93b2fa7ac2cb65760ac1079644f3ddfdd5"
+            },
+            "title": "A Node–Element Framework for Fibrated Chrysene Networks: Assembly, Existence, Rigidity Classification, and Derived Kinetics",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 17,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/96648f93b2fa7ac2cb65760ac1079644f3ddfdd5",
+              "doi": "https://doi.org/10.68366/f5d1eh19"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/qn0sab53",
+            "ids": {
+              "doi": "10.68366/qn0sab53",
+              "s2": "d803063c09a6e4f15b8792ffbc98ae957174fea7"
+            },
+            "title": "Higher-Order Geometry of the Abiotic Loom: Axis Alignment, Pore Tethering, and Side-Chain Packing of Secondary-Structure Elements in the Chrysene Tensor Space",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 17,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d803063c09a6e4f15b8792ffbc98ae957174fea7",
+              "doi": "https://doi.org/10.68366/qn0sab53"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/s8x6yh95",
+            "ids": {
+              "doi": "10.68366/s8x6yh95",
+              "s2": "c2148aaf4b1fb20d5129bef85344864176aff621"
+            },
+            "title": "Driven Registry Machines on Pure Chrysene Networks: Symmetry Selection, Redox-Gated Stepping, and Exact Thermodynamic Certificates",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 12,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c2148aaf4b1fb20d5129bef85344864176aff621",
+              "doi": "https://doi.org/10.68366/s8x6yh95"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/5jctze12",
+            "ids": {
+              "doi": "10.68366/5jctze12",
+              "s2": "0013e0ea88818c58e0b9f92ca4af9851e88b93f4"
+            },
+            "title": "The Chrysene Formalism Revisited: A Twelve-Axiom Foundation for Molecular Characterization, Tensorial Noncommutative Geometry, and Operator Response",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 38,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0013e0ea88818c58e0b9f92ca4af9851e88b93f4",
+              "doi": "https://doi.org/10.68366/5jctze12"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/2kkrhm64",
+            "ids": {
+              "doi": "10.68366/2kkrhm64",
+              "s2": "0e4e00da5010f2864cf99868261b4fbaa9692c3c"
+            },
+            "title": "The Interior Chrysene Lattice: Mathematical Necessity, Distributed Inheritance, and Catalytic Organization in the Protocell",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 20,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0e4e00da5010f2864cf99868261b4fbaa9692c3c",
+              "doi": "https://doi.org/10.68366/2kkrhm64"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/m62wdb27",
+            "ids": {
+              "doi": "10.68366/m62wdb27",
+              "s2": "6061a6dd4769075ed711891136aea7dac72d973b"
+            },
+            "title": "From Driven Chrysene Towers to Hybrid Molecular Steppers: Constructive Accretive Development of Peptide-Coupled Motor–Track Interfaces",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 8,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6061a6dd4769075ed711891136aea7dac72d973b",
+              "doi": "https://doi.org/10.68366/m62wdb27"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/tk62gd83",
+            "ids": {
+              "doi": "10.68366/tk62gd83",
+              "s2": "63c60c06d158dc15b8878576ca173979880055b6"
+            },
+            "title": "From Hybrid Steppers to Peptide-Only Motor–Track Systems: Scaffold Release, Functional Transfer, and Constructive Existence",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 8,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/63c60c06d158dc15b8878576ca173979880055b6",
+              "doi": "https://doi.org/10.68366/tk62gd83"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/sc7jgw45",
+            "ids": {
+              "doi": "10.68366/sc7jgw45",
+              "s2": "0a2405a5feb25beaa6498ed86dd8146ab147ef63"
+            },
+            "title": "From Fibrated Chrysene Networks to Molecular Machines: Registry-Programmed Geometry, Electromechanical Realization, and Constructive Existence",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 7,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0a2405a5feb25beaa6498ed86dd8146ab147ef63",
+              "doi": "https://doi.org/10.68366/sc7jgw45"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/z6697407",
+            "ids": {
+              "doi": "10.68366/z6697407",
+              "s2": "155953e4c2fbea45700e41a24d04ab071e667469"
+            },
+            "title": "Tethered Rotor Rings of Substituted-Chrysene Cores: Symmetry, Registry Escapement, and Column Registry",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 11,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/155953e4c2fbea45700e41a24d04ab071e667469",
+              "doi": "https://doi.org/10.68366/z6697407"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/0f14d605",
+            "ids": {
+              "doi": "10.68366/0f14d605",
+              "s2": "211b6da8a4035bc8ec2757126e65cc158ddd485a"
+            },
+            "title": "Driven Hinges: Bounded Coordinates, Gated Strokes, and Registry Stepping on the Substituted-Chrysene Lattice",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 9,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/211b6da8a4035bc8ec2757126e65cc158ddd485a",
+              "doi": "https://doi.org/10.68366/0f14d605"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/dbj2vt90",
+            "ids": {
+              "doi": "10.68366/dbj2vt90",
+              "s2": "355877d03f797eaf101987c8a72d4d8a2a44e53e"
+            },
+            "title": "From Registry Escapements to Hybrid Rotors and Helicase-Like Machines: Accretive Peptide Development and Certified Functional Improvement",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 8,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/355877d03f797eaf101987c8a72d4d8a2a44e53e",
+              "doi": "https://doi.org/10.68366/dbj2vt90"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/d2w5st13",
+            "ids": {
+              "doi": "10.68366/d2w5st13",
+              "s2": "8fa63bd8c3f3e1317fd2433e9f0fe037c1f8496d"
+            },
+            "title": "Core-Free Peptide Rotors and Helicase-Like Machines: Independent Support, Functional Transfer, and Scaffold Release",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 6,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8fa63bd8c3f3e1317fd2433e9f0fe037c1f8496d",
+              "doi": "https://doi.org/10.68366/d2w5st13"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/navbgz31",
+            "ids": {
+              "doi": "10.68366/navbgz31",
+              "s2": "2b712d61c637b63b5bb25d1a7979f7f69bb2fdf7"
+            },
+            "title": "Proofreading Machines: Reachability of a Template Reader on the Substituted-Chrysene Lattice, and the Information Bought with Fuel",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 5,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2b712d61c637b63b5bb25d1a7979f7f69bb2fdf7",
+              "doi": "https://doi.org/10.68366/navbgz31"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/7j3qg827",
+            "ids": {
+              "doi": "10.68366/7j3qg827",
+              "s2": "37d0ae5e622c16064023163bdc2d6e7293915c31"
+            },
+            "title": "Gated Pumps: Alternating Access, Coupling Ratios, and Leak Cycles on the Substituted-Chrysene Lattice",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 5,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/37d0ae5e622c16064023163bdc2d6e7293915c31",
+              "doi": "https://doi.org/10.68366/7j3qg827"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/52rhgh54",
+            "ids": {
+              "doi": "10.68366/52rhgh54",
+              "s2": "4d495e9bdbc43c34b6246218a8f160dded2d5fa8"
+            },
+            "title": "Reachability of a Networked Component Chain on the Substituted-Chrysene Lattice, I: Locant Packing, Register Indexing, and a Deferred-Theorem Register for a DNA-Templated RNA Polymerase",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4d495e9bdbc43c34b6246218a8f160dded2d5fa8",
+              "doi": "https://doi.org/10.68366/52rhgh54"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/8wcm2y66",
+            "ids": {
+              "doi": "10.68366/8wcm2y66",
+              "s2": "2ee90dbade3370bf3b09ca558a2deca0c0fde2a5"
+            },
+            "title": "Reachability of a Networked Component Chain on the Substituted-Chrysene Lattice, III: A Reverse Transcriptase on a Hybrid Platform, the Steric Gate, the Two-Site Register, and a Second Use of the Two-Metal Site",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2ee90dbade3370bf3b09ca558a2deca0c0fde2a5",
+              "doi": "https://doi.org/10.68366/8wcm2y66"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "doi:10.68366/d0507356",
+          "target": "doi:10.68366/f5d1eh19",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d0507356",
+          "target": "doi:10.68366/qn0sab53",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d0507356",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d0507356",
+          "target": "doi:10.68366/5jctze12",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d0507356",
+          "target": "doi:10.68366/2kkrhm64",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d0507356",
+          "target": "doi:10.68366/m62wdb27",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d0507356",
+          "target": "doi:10.68366/tk62gd83",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d0507356",
+          "target": "doi:10.68366/sc7jgw45",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/z6697407",
+          "target": "doi:10.68366/d0507356",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/0f14d605",
+          "target": "doi:10.68366/d0507356",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/dbj2vt90",
+          "target": "doi:10.68366/d0507356",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d2w5st13",
+          "target": "doi:10.68366/d0507356",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/navbgz31",
+          "target": "doi:10.68366/d0507356",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/7j3qg827",
+          "target": "doi:10.68366/d0507356",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/52rhgh54",
+          "target": "doi:10.68366/d0507356",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/8wcm2y66",
+          "target": "doi:10.68366/d0507356",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/f5d1eh19",
+          "target": "doi:10.68366/sc7jgw45",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/s8x6yh95",
+          "target": "doi:10.68366/sc7jgw45",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/s8x6yh95",
+          "target": "doi:10.68366/f5d1eh19",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/s8x6yh95",
+          "target": "doi:10.68366/5jctze12",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/m62wdb27",
+          "target": "doi:10.68366/f5d1eh19",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/m62wdb27",
+          "target": "doi:10.68366/qn0sab53",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/m62wdb27",
+          "target": "doi:10.68366/sc7jgw45",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/m62wdb27",
+          "target": "doi:10.68366/2kkrhm64",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/m62wdb27",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/tk62gd83",
+          "target": "doi:10.68366/f5d1eh19",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/tk62gd83",
+          "target": "doi:10.68366/m62wdb27",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/tk62gd83",
+          "target": "doi:10.68366/qn0sab53",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/tk62gd83",
+          "target": "doi:10.68366/sc7jgw45",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/tk62gd83",
+          "target": "doi:10.68366/2kkrhm64",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/tk62gd83",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/sc7jgw45",
+          "target": "doi:10.68366/5jctze12",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/z6697407",
+          "target": "doi:10.68366/f5d1eh19",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/z6697407",
+          "target": "doi:10.68366/m62wdb27",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/z6697407",
+          "target": "doi:10.68366/tk62gd83",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/z6697407",
+          "target": "doi:10.68366/2kkrhm64",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/z6697407",
+          "target": "doi:10.68366/5jctze12",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/z6697407",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/0f14d605",
+          "target": "doi:10.68366/f5d1eh19",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/0f14d605",
+          "target": "doi:10.68366/2kkrhm64",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/0f14d605",
+          "target": "doi:10.68366/z6697407",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/0f14d605",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/dbj2vt90",
+          "target": "doi:10.68366/f5d1eh19",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/dbj2vt90",
+          "target": "doi:10.68366/m62wdb27",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/dbj2vt90",
+          "target": "doi:10.68366/tk62gd83",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/dbj2vt90",
+          "target": "doi:10.68366/2kkrhm64",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/dbj2vt90",
+          "target": "doi:10.68366/z6697407",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/dbj2vt90",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d2w5st13",
+          "target": "doi:10.68366/tk62gd83",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d2w5st13",
+          "target": "doi:10.68366/z6697407",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/d2w5st13",
+          "target": "doi:10.68366/dbj2vt90",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/navbgz31",
+          "target": "doi:10.68366/z6697407",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/navbgz31",
+          "target": "doi:10.68366/0f14d605",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/navbgz31",
+          "target": "doi:10.68366/2kkrhm64",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/navbgz31",
+          "target": "doi:10.68366/7j3qg827",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/navbgz31",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/navbgz31",
+          "target": "doi:10.68366/f5d1eh19",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/7j3qg827",
+          "target": "doi:10.68366/z6697407",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/7j3qg827",
+          "target": "doi:10.68366/0f14d605",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/7j3qg827",
+          "target": "doi:10.68366/2kkrhm64",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/7j3qg827",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/7j3qg827",
+          "target": "doi:10.68366/f5d1eh19",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/52rhgh54",
+          "target": "doi:10.68366/navbgz31",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/52rhgh54",
+          "target": "doi:10.68366/z6697407",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/52rhgh54",
+          "target": "doi:10.68366/7j3qg827",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/52rhgh54",
+          "target": "doi:10.68366/0f14d605",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/52rhgh54",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/8wcm2y66",
+          "target": "doi:10.68366/52rhgh54",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/8wcm2y66",
+          "target": "doi:10.68366/z6697407",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/8wcm2y66",
+          "target": "doi:10.68366/0f14d605",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/8wcm2y66",
+          "target": "doi:10.68366/navbgz31",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/8wcm2y66",
+          "target": "doi:10.68366/s8x6yh95",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.68366/8wcm2y66",
+          "target": "doi:10.68366/dbj2vt90",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 8,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.02442",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.02442",
+            "ids": {
+              "arxiv": "2612.02442",
+              "openalex": "W7242212342"
+            },
+            "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+            "year": 2026,
+            "citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.02442",
+              "pdf": "https://arxiv.org/pdf/2612.02442"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2210.03629",
+            "ids": {
+              "arxiv": "2210.03629",
+              "s2": "99832586d55f540f603637e458a292406a0ed75d"
+            },
+            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+            "year": 2022,
+            "venue": "International Conference on Learning Representations",
+            "citations": 14870,
+            "influential_citations": 1373,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2210.03629",
+              "pdf": "https://arxiv.org/pdf/2210.03629"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2405.15793",
+            "ids": {
+              "arxiv": "2405.15793",
+              "doi": "10.48550/arxiv.2405.15793",
+              "s2": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa"
+            },
+            "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2802,
+            "influential_citations": 231,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2405.15793",
+              "pdf": "https://arxiv.org/pdf/2405.15793",
+              "doi": "https://doi.org/10.48550/arxiv.2405.15793"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2404.07972",
+            "ids": {
+              "arxiv": "2404.07972",
+              "doi": "10.48550/arxiv.2404.07972",
+              "s2": "ff3e4f7c2481fb6df539f02be5945235101cbc19"
+            },
+            "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1656,
+            "influential_citations": 236,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2404.07972",
+              "pdf": "https://arxiv.org/pdf/2404.07972",
+              "doi": "https://doi.org/10.48550/arxiv.2404.07972"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2407.16741",
+            "ids": {
+              "arxiv": "2407.16741",
+              "s2": "1d07e5b6f978cf69c0186f3d5f434fa92d471e46"
+            },
+            "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1483,
+            "influential_citations": 136,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2407.16741",
+              "pdf": "https://arxiv.org/pdf/2407.16741"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.11868",
+            "ids": {
+              "arxiv": "2601.11868",
+              "doi": "10.48550/arxiv.2601.11868",
+              "s2": "ef0fcf2f99c74918ceed21f529c1b99f782ac33e"
+            },
+            "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 846,
+            "influential_citations": 254,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.11868",
+              "pdf": "https://arxiv.org/pdf/2601.11868",
+              "doi": "https://doi.org/10.48550/arxiv.2601.11868"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.28052",
+            "ids": {
+              "arxiv": "2603.28052",
+              "doi": "10.48550/arxiv.2603.28052",
+              "s2": "64cd8a551607d5d004e37bb0c6cbd6d65241fbfb"
+            },
+            "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 446,
+            "influential_citations": 84,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.28052",
+              "pdf": "https://arxiv.org/pdf/2603.28052",
+              "doi": "https://doi.org/10.48550/arxiv.2603.28052"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.23904",
+            "ids": {
+              "arxiv": "2605.23904",
+              "doi": "10.48550/arxiv.2605.23904",
+              "s2": "762c4ad2d83c4a6cf476eacac80a7452a8ab4586"
+            },
+            "title": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 216,
+            "influential_citations": 45,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.23904",
+              "pdf": "https://arxiv.org/pdf/2605.23904",
+              "doi": "https://doi.org/10.48550/arxiv.2605.23904"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.25850",
+            "ids": {
+              "arxiv": "2604.25850",
+              "doi": "10.48550/arxiv.2604.25850",
+              "s2": "40dd05a8a95d0dd76ecdf43b5e66b92f6e315871"
+            },
+            "title": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 204,
+            "influential_citations": 35,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.25850",
+              "pdf": "https://arxiv.org/pdf/2604.25850",
+              "doi": "https://doi.org/10.48550/arxiv.2604.25850"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.08164",
+            "ids": {
+              "arxiv": "2410.08164",
+              "doi": "10.48550/arxiv.2410.08164",
+              "s2": "5e6799c927dd3ed46b338801da12115b8236746e"
+            },
+            "title": "Agent S: An Open Agentic Framework that Uses Computers Like a Human",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 255,
+            "influential_citations": 24,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.08164",
+              "pdf": "https://arxiv.org/pdf/2410.08164",
+              "doi": "https://doi.org/10.48550/arxiv.2410.08164"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.05405",
+            "ids": {
+              "arxiv": "2606.05405",
+              "doi": "10.48550/arxiv.2606.05405",
+              "s2": "82af4e4311d2297b1ea1631d2c2f6a290446238d"
+            },
+            "title": "Agents' Last Exam",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 52,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.05405",
+              "pdf": "https://arxiv.org/pdf/2606.05405",
+              "doi": "https://doi.org/10.48550/arxiv.2606.05405"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.23950",
+            "ids": {
+              "arxiv": "2605.23950",
+              "doi": "10.48550/arxiv.2605.23950",
+              "s2": "09d1abb38bdba3a5c1bb8e8a646b2a1cab513512"
+            },
+            "title": "Stop Comparing LLM Agents Without Disclosing the Harness",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 53,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.23950",
+              "pdf": "https://arxiv.org/pdf/2605.23950",
+              "doi": "https://doi.org/10.48550/arxiv.2605.23950"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.18934",
+            "ids": {
+              "arxiv": "2604.18934",
+              "doi": "10.48550/arxiv.2604.18934",
+              "s2": "77fa23248b422b4e6fb22088fb29e9b1d3346ab9"
+            },
+            "title": "AutomationBench",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 30,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.18934",
+              "pdf": "https://arxiv.org/pdf/2604.18934",
+              "doi": "https://doi.org/10.48550/arxiv.2604.18934"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.00917",
+            "ids": {
+              "arxiv": "2610.00917",
+              "s2": "ea4472a226f09541a90c226ef957e9488dec20cf"
+            },
+            "title": "Finding the Right Fit: Model-Harness Interactions across Agent Tasks",
+            "year": 2026,
+            "citations": 11,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.00917",
+              "pdf": "https://arxiv.org/pdf/2610.00917"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.40303",
+            "ids": {
+              "arxiv": "2609.40303",
+              "doi": "10.48550/arxiv.2609.40303",
+              "s2": "63882b07cbeefccfc077485cb1cd1551d51cc085"
+            },
+            "title": "How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 6,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.40303",
+              "pdf": "https://arxiv.org/pdf/2609.40303",
+              "doi": "https://doi.org/10.48550/arxiv.2609.40303"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.32459",
+            "ids": {
+              "arxiv": "2609.32459",
+              "s2": "b1dcbd52547bd52f705103b2c81309012bb9a7cc"
+            },
+            "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+            "year": 2026,
+            "citations": 9,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.32459",
+              "pdf": "https://arxiv.org/pdf/2609.32459"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.34577",
+            "ids": {
+              "arxiv": "2610.34577",
+              "s2": "06e81f83cfde316e76a4629795026f0030255159"
+            },
+            "title": "Rethinking Verification in Agent Harnesses",
+            "year": 2026,
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.34577",
+              "pdf": "https://arxiv.org/pdf/2610.34577"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.03141",
+            "ids": {
+              "arxiv": "2609.03141",
+              "doi": "10.48550/arxiv.2609.03141",
+              "s2": "ea3497b1681dfd88223905fa06808c169025f258"
+            },
+            "title": "What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 4,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.03141",
+              "pdf": "https://arxiv.org/pdf/2609.03141",
+              "doi": "https://doi.org/10.48550/arxiv.2609.03141"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.39982",
+            "ids": {
+              "arxiv": "2609.39982",
+              "doi": "10.48550/arxiv.2609.39982",
+              "s2": "8dc9ac99c7676c4961712f299842c4fe8e95a359"
+            },
+            "title": "Mid-Harness: Scaling Actions Between Model and Harness for Terminal Agents",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.39982",
+              "pdf": "https://arxiv.org/pdf/2609.39982",
+              "doi": "https://doi.org/10.48550/arxiv.2609.39982"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2404.07972",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2407.16741",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2603.28052",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2605.23904",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2604.25850",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2410.08164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2606.05405",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2605.23950",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2604.18934",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2610.00917",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2609.40303",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2609.32459",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2610.34577",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2609.03141",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.02442",
+          "target": "arxiv:2609.39982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2407.16741",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2407.16741",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.28052",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.23904",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.23904",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2407.16741",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2603.28052",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.08164",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.08164",
+          "target": "arxiv:2404.07972",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.08164",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05405",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05405",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05405",
+          "target": "arxiv:2407.16741",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05405",
+          "target": "arxiv:2404.07972",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05405",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.23950",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.23950",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.23950",
+          "target": "arxiv:2407.16741",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.23950",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.23950",
+          "target": "arxiv:2603.28052",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.23950",
+          "target": "arxiv:2604.25850",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.18934",
+          "target": "arxiv:2404.07972",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00917",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00917",
+          "target": "arxiv:2606.05405",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00917",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00917",
+          "target": "arxiv:2407.16741",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00917",
+          "target": "arxiv:2404.07972",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00917",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.32459",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.32459",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.32459",
+          "target": "arxiv:2604.25850",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.39982",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.39982",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.39982",
+          "target": "arxiv:2405.15793",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.39982",
+          "target": "arxiv:2603.28052",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.39982",
+          "target": "arxiv:2407.16741",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.39982",
+          "target": "arxiv:2404.07972",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.02442: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.02442/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2506.07044",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2506.07044",
+            "ids": {
+              "arxiv": "2506.07044",
+              "doi": "10.1109/tpami.2026.3730310",
+              "openalex": "W7206206818"
+            },
+            "title": "Lingshu: Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning",
+            "year": 2026,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 394,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.07044",
+              "pdf": "https://arxiv.org/pdf/2506.07044",
+              "doi": "https://doi.org/10.1109/tpami.2026.3730310"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.2307/2529310",
+            "ids": {
+              "doi": "10.2307/2529310",
+              "s2": "7e7343a5608fff1c68c5259db0c77b9193f1546d"
+            },
+            "title": "The measurement of observer agreement for categorical data.",
+            "year": 1977,
+            "venue": "Biometrics",
+            "citations": 85264,
+            "influential_citations": 15585,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7e7343a5608fff1c68c5259db0c77b9193f1546d",
+              "doi": "https://doi.org/10.2307/2529310"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.13923",
+            "ids": {
+              "arxiv": "2502.13923",
+              "doi": "10.48550/arxiv.2502.13923",
+              "s2": "f61cc9b5583c6295d5cd756ec0f34e4c003aab29"
+            },
+            "title": "Qwen2.5-VL Technical Report",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 7079,
+            "influential_citations": 1535,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.13923",
+              "pdf": "https://arxiv.org/pdf/2502.13923",
+              "doi": "https://doi.org/10.48550/arxiv.2502.13923"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1411.5726",
+            "ids": {
+              "arxiv": "1411.5726",
+              "doi": "10.1109/cvpr.2015.7299087",
+              "s2": "258986132bf17755fe8263e42429fe73218c1534"
+            },
+            "title": "CIDEr: Consensus-based image description evaluation",
+            "year": 2014,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 6006,
+            "influential_citations": 998,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1411.5726",
+              "pdf": "https://arxiv.org/pdf/1411.5726",
+              "doi": "https://doi.org/10.1109/cvpr.2015.7299087"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.48550/arxiv.2501.12948",
+            "ids": {
+              "doi": "10.48550/arxiv.2501.12948",
+              "s2": "bf76cb3bd7a54c60138f9523ffb462a486c4807b"
+            },
+            "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 6905,
+            "influential_citations": 1082,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bf76cb3bd7a54c60138f9523ffb462a486c4807b",
+              "doi": "https://doi.org/10.48550/arxiv.2501.12948"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1901.07031",
+            "ids": {
+              "arxiv": "1901.07031",
+              "doi": "10.48550/arxiv.1901.07031",
+              "s2": "89a816719613e220a64ab2590c938c23bbfe187e"
+            },
+            "title": "CheXpert: A Large Chest Radiograph Dataset with Uncertainty Labels and Expert Comparison",
+            "year": 2019,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 4130,
+            "influential_citations": 530,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1901.07031",
+              "pdf": "https://arxiv.org/pdf/1901.07031",
+              "doi": "https://doi.org/10.48550/arxiv.1901.07031"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.00890",
+            "ids": {
+              "arxiv": "2306.00890",
+              "doi": "10.48550/arxiv.2306.00890",
+              "s2": "f22d71c7ce9720ba1f717a4f1181488200e78198"
+            },
+            "title": "LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2429,
+            "influential_citations": 283,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.00890",
+              "pdf": "https://arxiv.org/pdf/2306.00890",
+              "doi": "https://doi.org/10.48550/arxiv.2306.00890"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2412.05271",
+            "ids": {
+              "arxiv": "2412.05271",
+              "doi": "10.48550/arxiv.2412.05271",
+              "s2": "5f49ec9560ca9e03eff32a607f6caabc08f98926"
+            },
+            "title": "Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 1910,
+            "influential_citations": 296,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2412.05271",
+              "pdf": "https://arxiv.org/pdf/2412.05271",
+              "doi": "https://doi.org/10.48550/arxiv.2412.05271"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2407.11691",
+            "ids": {
+              "arxiv": "2407.11691",
+              "doi": "10.1145/3664647.3685520",
+              "s2": "24a91683b4011fd24d9593ae9a48783234bc9819"
+            },
+            "title": "VLMEvalKit: An Open-Source ToolKit for Evaluating Large Multi-Modality Models",
+            "year": 2024,
+            "venue": "ACM Multimedia",
+            "citations": 701,
+            "influential_citations": 49,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2407.11691",
+              "pdf": "https://arxiv.org/pdf/2407.11691",
+              "doi": "https://doi.org/10.1145/3664647.3685520"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.10415",
+            "ids": {
+              "arxiv": "2305.10415",
+              "doi": "10.48550/arxiv.2305.10415",
+              "s2": "f4793adffd6f67ffcb93ccfc5672ab301b8a2b96"
+            },
+            "title": "PMC-VQA: Visual Instruction Tuning for Medical Visual Question Answering",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 439,
+            "influential_citations": 43,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.10415",
+              "pdf": "https://arxiv.org/pdf/2305.10415",
+              "doi": "https://doi.org/10.48550/arxiv.2305.10415"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.19280",
+            "ids": {
+              "arxiv": "2406.19280",
+              "doi": "10.48550/arxiv.2406.19280",
+              "s2": "d4f15d9ffb118dacca60bbac0b4f91a0a8b0aaea"
+            },
+            "title": "HuatuoGPT-Vision, Towards Injecting Medical Visual Knowledge into Multimodal LLMs at Scale",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 252,
+            "influential_citations": 47,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.19280",
+              "pdf": "https://arxiv.org/pdf/2406.19280",
+              "doi": "https://doi.org/10.48550/arxiv.2406.19280"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.19634",
+            "ids": {
+              "arxiv": "2502.19634",
+              "doi": "10.48550/arxiv.2502.19634",
+              "s2": "00cbeb2fdfc7b81a4ddf70056fbe8fefea9db9b1"
+            },
+            "title": "MedVLM-R1: Incentivizing Medical Reasoning Capability of Vision-Language Models (VLMs) via Reinforcement Learning",
+            "year": 2025,
+            "venue": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+            "citations": 258,
+            "influential_citations": 25,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.19634",
+              "pdf": "https://arxiv.org/pdf/2502.19634",
+              "doi": "https://doi.org/10.48550/arxiv.2502.19634"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.13939",
+            "ids": {
+              "arxiv": "2503.13939",
+              "doi": "10.1109/tmi.2026.3661001",
+              "s2": "3fb0c6a5bfe25de2f65c8009ecd25f22bbb4407b"
+            },
+            "title": "Med-R1: Reinforcement Learning for Generalizable Medical Reasoning in Vision-Language Models",
+            "year": 2025,
+            "venue": "IEEE Transactions on Medical Imaging",
+            "citations": 177,
+            "influential_citations": 21,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.13939",
+              "pdf": "https://arxiv.org/pdf/2503.13939",
+              "doi": "https://doi.org/10.1109/tmi.2026.3661001"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2312.04746",
+            "ids": {
+              "arxiv": "2312.04746",
+              "doi": "10.1109/cvpr52733.2024.01252",
+              "s2": "e1a083f8a8faa6b86a381c4a76fc5f4d16308bb5"
+            },
+            "title": "Quilt-LLaVA: Visual Instruction Tuning by Extracting Localized Narratives from Open-Source Histopathology Videos",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 163,
+            "influential_citations": 24,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2312.04746",
+              "pdf": "https://arxiv.org/pdf/2312.04746",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.01252"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.09838",
+            "ids": {
+              "arxiv": "2502.09838",
+              "doi": "10.48550/arxiv.2502.09838",
+              "s2": "c618b27700eff3f59abaaa926922369b95ec7f78"
+            },
+            "title": "HealthGPT: A Medical Large Vision-Language Model for Unifying Comprehension and Generation via Heterogeneous Knowledge Adaptation",
+            "year": 2025,
+            "venue": "International Conference on Machine Learning",
+            "citations": 165,
+            "influential_citations": 18,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.09838",
+              "pdf": "https://arxiv.org/pdf/2502.09838",
+              "doi": "https://doi.org/10.48550/arxiv.2502.09838"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:60b05f32c32519a809f21642ef1eb3eaf3848008",
+            "ids": {
+              "s2": "60b05f32c32519a809f21642ef1eb3eaf3848008"
+            },
+            "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+            "year": 2004,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 23349,
+            "influential_citations": 3631,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/60b05f32c32519a809f21642ef1eb3eaf3848008"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2407.21783",
+            "ids": {
+              "arxiv": "2407.21783",
+              "s2": "9da8ea6466d7142703d8771d8dcea44e19304abb"
+            },
+            "title": "The Llama 3 Herd of Models",
+            "year": 2024,
+            "citations": 21805,
+            "influential_citations": 3957,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2407.21783",
+              "pdf": "https://arxiv.org/pdf/2407.21783"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.03300",
+            "ids": {
+              "arxiv": "2402.03300",
+              "doi": "10.48550/arxiv.2402.03300",
+              "s2": "35b142ea69598e6241f0011312128031df55895c"
+            },
+            "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 11683,
+            "influential_citations": 3364,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.03300",
+              "pdf": "https://arxiv.org/pdf/2402.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2402.03300"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1710.01766",
+            "ids": {
+              "arxiv": "1710.01766",
+              "doi": "10.48550/arxiv.1710.01766",
+              "s2": "4cfd15e9d3c01028bcda22e68791a95aa54c2a7c"
+            },
+            "title": "DeepLesion: Automated Deep Mining, Categorization and Detection of Significant Radiology Image Findings using Large-Scale Clinical Lesion Annotations",
+            "year": 2017,
+            "venue": "arXiv.org",
+            "citations": 81,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1710.01766",
+              "pdf": "https://arxiv.org/pdf/1710.01766",
+              "doi": "https://doi.org/10.48550/arxiv.1710.01766"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2506.07044",
+          "target": "doi:10.2307/2529310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2502.13923",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:1411.5726",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "doi:10.48550/arxiv.2501.12948",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:1901.07031",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2306.00890",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2412.05271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2407.11691",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2305.10415",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2406.19280",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2502.19634",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2503.13939",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2312.04746",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2502.09838",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "s2:60b05f32c32519a809f21642ef1eb3eaf3848008",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2407.21783",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.07044",
+          "target": "arxiv:1710.01766",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2506.07044: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/ARXIV:2506.07044/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000",
+        "S2 cross-links: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=references.paperId"
+      ]
+    }
+  ]
+}

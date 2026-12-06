@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T11:59:35.863803Z",
+  "picks": [
+    {
+      "pick_id": "doi:10.68366/d0507356",
+      "pick_title": "Composite Node–Element Networks on the Substituted-Chrysene Lattice: Reachability Obstructions, Lineage Invariants, and Crossed-Product Realization",
+      "source": "s2",
+      "references_seen": 9,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.68366/f5d1eh19",
+            "ids": {
+              "doi": "10.68366/f5d1eh19",
+              "s2": "96648f93b2fa7ac2cb65760ac1079644f3ddfdd5"
+            },
+            "title": "A Node–Element Framework for Fibrated Chrysene Networks: Assembly, Existence, Rigidity Classification, and Derived Kinetics",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 17,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/96648f93b2fa7ac2cb65760ac1079644f3ddfdd5",
+              "doi": "https://doi.org/10.68366/f5d1eh19"
+            }
+          },
+          "label": "background",
+          "score": 4.004,
+          "reasons": [
+            "Influential reference for this paper",
+            "17 citations"
+          ],
+          "quote": "□ The three numbers 37 , 13 , 7 are the directional data of [Sch26h, §2].",
+          "supports": [
+            "doi:10.68366/d0507356"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/qn0sab53",
+            "ids": {
+              "doi": "10.68366/qn0sab53",
+              "s2": "d803063c09a6e4f15b8792ffbc98ae957174fea7"
+            },
+            "title": "Higher-Order Geometry of the Abiotic Loom: Axis Alignment, Pore Tethering, and Side-Chain Packing of Secondary-Structure Elements in the Chrysene Tensor Space",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 17,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d803063c09a6e4f15b8792ffbc98ae957174fea7",
+              "doi": "https://doi.org/10.68366/qn0sab53"
+            }
+          },
+          "label": "background",
+          "score": 4.004,
+          "reasons": [
+            "Influential reference for this paper",
+            "17 citations"
+          ],
+          "quote": "The half-column-shifted lattice adopted in [Sch26f] is the second of these.",
+          "supports": [
+            "doi:10.68366/d0507356"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.68366/s8x6yh95",
+            "ids": {
+              "doi": "10.68366/s8x6yh95",
+              "s2": "c2148aaf4b1fb20d5129bef85344864176aff621"
+            },
+            "title": "Driven Registry Machines on Pure Chrysene Networks: Symmetry Selection, Redox-Gated Stepping, and Exact Thermodynamic Certificates",
+            "year": 2026,
+            "venue": "Annals of the Chrysene Formalism",
+            "citations": 12,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c2148aaf4b1fb20d5129bef85344864176aff621",
+              "doi": "https://doi.org/10.68366/s8x6yh95"
+            }
+          },
+          "label": "background",
+          "score": 3.891,
+          "reasons": [
+            "Influential reference for this paper",
+            "12 citations"
+          ],
+          "quote": "A pure composite is not a pure design in the sense of [Sch26b, Def.",
+          "supports": [
+            "doi:10.68366/d0507356"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": [
+        "TLDR lookup: batch at 0: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=paperId%2CexternalIds%2Cvenue%2CpublicationVenue%2CpublicationTypes%2Cjournal%2CpublicationDate%2CcitationCount%2CinfluentialCitationCount%2Ctldr"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.02442",
+      "pick_title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "source": "s2",
+      "references_seen": 23,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2210.03629",
+            "ids": {
+              "arxiv": "2210.03629",
+              "s2": "99832586d55f540f603637e458a292406a0ed75d"
+            },
+            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+            "year": 2022,
+            "venue": "International Conference on Learning Representations",
+            "citations": 14870,
+            "influential_citations": 1373,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2210.03629",
+              "pdf": "https://arxiv.org/pdf/2210.03629"
+            }
+          },
+          "label": "background",
+          "score": 7.907,
+          "reasons": [
+            "Influential reference for this paper",
+            "15k citations"
+          ],
+          "quote": "Built on the observe–reason–act loop [6], mainstream agent research largely improves capability by engineering richer external priors and preset abstractions around the model: specialized agent–computer interfaces [10], multi-tool coding and hierarchical GUI platforms [20, 21], step-level action…",
+          "supports": [
+            "arxiv:2612.02442"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2405.15793",
+            "ids": {
+              "arxiv": "2405.15793",
+              "doi": "10.48550/arxiv.2405.15793",
+              "s2": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa"
+            },
+            "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2802,
+            "influential_citations": 231,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2405.15793",
+              "pdf": "https://arxiv.org/pdf/2405.15793",
+              "doi": "https://doi.org/10.48550/arxiv.2405.15793"
+            }
+          },
+          "label": "background",
+          "score": 3.941,
+          "reasons": [
+            "2.8k citations"
+          ],
+          "quote": "Such wrappers aim to give the model a safer, more digestible interface than a raw terminal [10]: replacing free-form command scripting with pre-defined operations to lower exploration overhead, trial-and-error cost, and invocation mistakes, while curating outputs to shield context from raw system…",
+          "supports": [
+            "arxiv:2612.02442"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2404.07972",
+            "ids": {
+              "arxiv": "2404.07972",
+              "doi": "10.48550/arxiv.2404.07972",
+              "s2": "ff3e4f7c2481fb6df539f02be5945235101cbc19"
+            },
+            "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1656,
+            "influential_citations": 236,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2404.07972",
+              "pdf": "https://arxiv.org/pdf/2404.07972",
+              "doi": "https://doi.org/10.48550/arxiv.2404.07972"
+            }
+          },
+          "label": "background",
+          "score": 3.763,
+          "reasons": [
+            "1.7k citations"
+          ],
+          "supports": [
+            "arxiv:2612.02442"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2506.07044",
+      "pick_title": "Lingshu: Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning",
+      "source": "s2",
+      "references_seen": 108,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.2307/2529310",
+            "ids": {
+              "doi": "10.2307/2529310",
+              "s2": "7e7343a5608fff1c68c5259db0c77b9193f1546d"
+            },
+            "title": "The measurement of observer agreement for categorical data.",
+            "year": 1977,
+            "venue": "Biometrics",
+            "citations": 85264,
+            "influential_citations": 15585,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7e7343a5608fff1c68c5259db0c77b9193f1546d",
+              "doi": "https://doi.org/10.2307/2529310"
+            }
+          },
+          "label": "background",
+          "score": 9.041,
+          "reasons": [
+            "Influential reference for this paper",
+            "85k citations"
+          ],
+          "quote": "However, given the relatively small performance variance across these ratios (ranging from 0.9% to 1.0% on average), we forgo exhaustive exploration of data mixing strategies and instead utilize all available general-domain data for training.",
+          "supports": [
+            "arxiv:2506.07044"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.13923",
+            "ids": {
+              "arxiv": "2502.13923",
+              "doi": "10.48550/arxiv.2502.13923",
+              "s2": "f61cc9b5583c6295d5cd756ec0f34e4c003aab29"
+            },
+            "title": "Qwen2.5-VL Technical Report",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 7079,
+            "influential_citations": 1535,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.13923",
+              "pdf": "https://arxiv.org/pdf/2502.13923",
+              "doi": "https://doi.org/10.48550/arxiv.2502.13923"
+            }
+          },
+          "label": "background",
+          "score": 7.673,
+          "reasons": [
+            "Influential reference for this paper",
+            "7.1k citations"
+          ],
+          "quote": "This stage aims to establish an effective alignment between diverse medical imaging modalities and their corresponding descriptions.",
+          "supports": [
+            "arxiv:2506.07044"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1411.5726",
+            "ids": {
+              "arxiv": "1411.5726",
+              "doi": "10.1109/cvpr.2015.7299087",
+              "s2": "258986132bf17755fe8263e42429fe73218c1534"
+            },
+            "title": "CIDEr: Consensus-based image description evaluation",
+            "year": 2014,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 6006,
+            "influential_citations": 998,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1411.5726",
+              "pdf": "https://arxiv.org/pdf/1411.5726",
+              "doi": "https://doi.org/10.1109/cvpr.2015.7299087"
+            }
+          },
+          "label": "background",
+          "score": 7.523,
+          "reasons": [
+            "Influential reference for this paper",
+            "6.0k citations"
+          ],
+          "quote": "As shown in Table XXVII, the Lingshu-Med pipeline improves the average performance and most individual medical benchmarks for InternVL3-8B, while potentially trading off performance on MMMU-Med.",
+          "supports": [
+            "arxiv:2506.07044"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

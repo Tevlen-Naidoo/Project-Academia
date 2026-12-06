@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T11:59:24.885756Z",
+  "candidates_file": "candidates/2026-12-06.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "graph-theory",
+      "funnel": "waves",
+      "score": 0.9991,
+      "adjusted": 0.9991,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9857,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.2,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "9 citations, about 9 a month · Published in Annals of the Chrysene Formalism",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.68366/d0507356",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.68366/d0507356",
+          "s2": null,
+          "openalex": "W7238305451"
+        },
+        "title": "Composite Node–Element Networks on the Substituted-Chrysene Lattice: Reachability Obstructions, Lineage Invariants, and Crossed-Product Realization",
+        "authors": [
+          {
+            "name": "Charles D. Schaper",
+            "affiliation": null
+          }
+        ],
+        "abstract": "A substituted-chrysene core carries four attachment arms on a fixed oblique registry lattice. Joining such cores through those arms generates composite assemblies (hinges, chains, rings, pores, and stacked towers) whose admissible geometries are decided by the lattice rather than by the chemistry. This article classifies those composites and determines which assembled geometries exist at all. It builds no machine; it proves what the geometry reaches and what it forbids. The resulting geometric bounds and reachability conditions are explicit. Every equilateral triangle with vertices in the registry lattice has its edge in the coincidence sublattice, hence length at least $66$ bond units, so a small equilateral pore cannot occupy a single registered sheet. Linker-mediated closure and laterally shifted rows are two alternatives. The four arms partition into two antipodal pairs, of which one may carry a through-chain while its conjugate stays free, so connectivity and interfacial chemistry coexist on a single layer. A tether network bisecting the stacking period reaches exactly the pitches $nh/2$, which for $h$ in an interval fall in windows that can leave gaps unattainable at any admissible stacking. A tower of superhelical pitch $P$ is periodic exactly when $P/h$ is rational. In the integer case $P=Nh$, registry recurs only at separations divisible by $N/\\gcd(N,2)$. A lineage theorem preserves the symmetry group, cycle winding, interfacial sites, and handedness along fixed-graph paths satisfying equivariance, site and marked-face conditions, and tie avoidance. The coordinate type is constant under a further soft-mode hypothesis. Rates, step length, and efficiency remain unconstrained. Finally, each core is a model of the twelve-axiom molecular reduct, so an assembly is a network whose sites are themselves structured: the arm partition is a reading of the anisotropy axiom, and the assembly algebra is constructed as a crossed product by the assembly's own symmetry. Where a ring closes through the carbon lattice, commensurability restricts its order to $2$, $3$, or $6$, while a twisted tower falls outside the original single-layer registry translation class. The lattice bounds are proved exactly; pitch and steric estimates depend on declared inputs. Exhaustiveness of the join list is conjectural.",
+        "tldr": null,
+        "topics": [
+          "graph-theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-06",
+          "submitted": null,
+          "published": "2026-11-22"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Annals of the Chrysene Formalism",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 9,
+          "influential": null,
+          "last_12_months": 9,
+          "per_month": 9.0,
+          "by_year": {
+            "2026": 9
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.68366/d0507356",
+          "pdf": null,
+          "doi": "https://doi.org/10.68366/d0507356",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-06T11:52:47.417516Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.85,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9875,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.7297,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.2857,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "184 upvotes on Hugging Face · 9 points on Hacker News · 1 citation, about 1 a month",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.02442",
+        "ids": {
+          "arxiv": "2612.02442",
+          "doi": null,
+          "s2": null,
+          "openalex": "W7242212342"
+        },
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "authors": [
+          {
+            "name": "Zezi Zeng",
+            "affiliation": null
+          },
+          {
+            "name": "Yuke Zhao",
+            "affiliation": null
+          },
+          {
+            "name": "Muzhao Tian",
+            "affiliation": null
+          },
+          {
+            "name": "Yifan Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Qi Dai",
+            "affiliation": null
+          },
+          {
+            "name": "Bei Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Kai Qiu",
+            "affiliation": null
+          },
+          {
+            "name": "Bohan Zhuang",
+            "affiliation": null
+          },
+          {
+            "name": "Jihua Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Chong Luo",
+            "affiliation": null
+          }
+        ],
+        "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+        "tldr": null,
+        "topics": [
+          "ai",
+          "nlp",
+          "ml"
+        ],
+        "source_categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.SE"
+        ],
+        "dates": {
+          "first_seen": "2026-12-06",
+          "submitted": "2026-12-01",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 1,
+          "influential": null,
+          "last_12_months": 1,
+          "per_month": 1.0,
+          "by_year": {
+            "2026": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": 184,
+          "hf_comments": 4,
+          "hn_points": 9,
+          "hn_comments": 1,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.02442",
+          "pdf": "https://arxiv.org/pdf/2612.02442",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-06T11:52:47.417516Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "waves",
+      "score": 0.9713,
+      "adjusted": 0.8256,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9397,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.2,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "394 citations, about 126 a month · Published in IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2506.07044",
+        "ids": {
+          "arxiv": "2506.07044",
+          "doi": "10.1109/tpami.2026.3730310",
+          "s2": null,
+          "openalex": "W7206206818"
+        },
+        "title": "Lingshu: Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning",
+        "authors": [
+          {
+            "name": "Weiwen Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Hou Pong Chan",
+            "affiliation": null
+          },
+          {
+            "name": "Long Li",
+            "affiliation": null
+          },
+          {
+            "name": "Mahani Aljunied",
+            "affiliation": null
+          },
+          {
+            "name": "Ruifeng Yuan",
+            "affiliation": null
+          },
+          {
+            "name": "Jianyu Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Chenghao Xiao",
+            "affiliation": null
+          },
+          {
+            "name": "陈贵珍",
+            "affiliation": null
+          },
+          {
+            "name": "Chaoqun Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Zhaodonghui Li",
+            "affiliation": null
+          },
+          {
+            "name": "Yu Sun",
+            "affiliation": null
+          },
+          {
+            "name": "Junao Shen",
+            "affiliation": null
+          },
+          {
+            "name": "Chaojun Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Can Hu",
+            "affiliation": null
+          },
+          {
+            "name": "Siwei Pan",
+            "affiliation": null
+          },
+          {
+            "name": "Jie Tan",
+            "affiliation": null
+          },
+          {
+            "name": "Tingyang Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Deli Zhao",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Yu Rong",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Multimodal Large Language Models (MLLMs) excel at understanding generic visual content, such as landscapes, objects, and events, thanks to extensive datasets and advanced training regimes. However, their effectiveness in medical applications remains limited due to the inherent discrepancies between data and tasks in medical scenarios and those in the general domain. Existing medical MLLMs face the following critical deficiencies: 1) inadequate coverage of medical knowledge beyond imaging; 2) elevated propensity for hallucinations due to suboptimal data curation; and 3) limited reasoning capacity tailored to complex medical tasks. To address these challenges, we first propose a comprehensive data-curation procedure that 1) efficiently acquires rich medical knowledge data not only from medical imaging but also from extensive medical texts and general domain data; and 2) synthesizes high-quality medical captions, visual question answering, and reasoning samples. Leveraging the curated data, we build a multimodal dataset imbued with extensive medical knowledge and develop our medical-specialized MLLM, Lingshu-Med, which undergoes multi-stage training to embed the medical expertise and enhance task-solving capabilities progressively. We also investigate reinforcement learning with verifiable rewards to further refine Lingshu-Med's medical reasoning abilities. For rigorous assessment, we introduce MedEvalKit, a unified evaluation framework that consolidates the leading multimodal and textual medical benchmarks for standardized, fair, and efficient model assessment. On three core medical tasks-multimodal QA, textual QA, and radiology report generation, Lingshu-Medconsistently outperforms existing multimodal baselines in most tasks. Moreover, we conduct five case studies drawn from real-world clinical scenarios that illustrate its practical utility in medical contexts.",
+        "tldr": null,
+        "topics": [
+          "ml",
+          "ai",
+          "vision",
+          "nlp"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-06",
+          "submitted": null,
+          "published": "2026-09-02"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 394,
+          "influential": null,
+          "last_12_months": 351,
+          "per_month": 126.246,
+          "by_year": {
+            "2026": 348,
+            "2025": 46
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2506.07044",
+          "pdf": "https://arxiv.org/pdf/2506.07044",
+          "doi": "https://doi.org/10.1109/tpami.2026.3730310",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-06T11:52:47.417516Z"
+      }
+    }
+  ]
+}
