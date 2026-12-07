@@ -1,0 +1,812 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T13:29:47.679513Z",
+  "candidates_file": "candidates/2026-12-07.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "astronomy",
+      "funnel": "waves",
+      "score": 0.8919,
+      "adjusted": 0.8919,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9595,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.2,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "85 citations, about 85 a month · Published in The Astrophysical Journal",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2602.20247",
+        "ids": {
+          "arxiv": "2602.20247",
+          "doi": "10.3847/1538-4357/aeb37e",
+          "s2": null,
+          "openalex": "W7131401213"
+        },
+        "title": "Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity",
+        "authors": [
+          {
+            "name": "Pablo G. Pérez‐González",
+            "affiliation": null
+          },
+          {
+            "name": "Guillermo Barro",
+            "affiliation": null
+          },
+          {
+            "name": "Stefano Carniani",
+            "affiliation": null
+          },
+          {
+            "name": "Francesco D’Eugenio",
+            "affiliation": null
+          },
+          {
+            "name": "George H. Rieke",
+            "affiliation": null
+          },
+          {
+            "name": "Roberta Tripodi",
+            "affiliation": null
+          },
+          {
+            "name": "Andrew J. Bunker",
+            "affiliation": null
+          },
+          {
+            "name": "Xihan Ji",
+            "affiliation": null
+          },
+          {
+            "name": "R. Marques-Chaves",
+            "affiliation": null
+          },
+          {
+            "name": "D. Schaerer",
+            "affiliation": null
+          },
+          {
+            "name": "Giacomo Venturi",
+            "affiliation": null
+          },
+          {
+            "name": "Flor Arévalo-González",
+            "affiliation": null
+          },
+          {
+            "name": "Santiago Arribas",
+            "affiliation": null
+          },
+          {
+            "name": "Pierluigi Rinaldi",
+            "affiliation": null
+          },
+          {
+            "name": "Bruno Rodríguez Del Pino",
+            "affiliation": null
+          },
+          {
+            "name": "Joris Witstok",
+            "affiliation": null
+          },
+          {
+            "name": "Rachana Bhatawdekar",
+            "affiliation": null
+          },
+          {
+            "name": "Leindert Boogaard",
+            "affiliation": null
+          },
+          {
+            "name": "S. Charlot",
+            "affiliation": null
+          },
+          {
+            "name": "Jacopo Chevallard",
+            "affiliation": null
+          },
+          {
+            "name": "Luca Costantin",
+            "affiliation": null
+          },
+          {
+            "name": "Mirko Curti",
+            "affiliation": null
+          },
+          {
+            "name": "Emma Curtis-Lake",
+            "affiliation": null
+          },
+          {
+            "name": "Emanuele Daddi",
+            "affiliation": null
+          },
+          {
+            "name": "Kelcey Davis",
+            "affiliation": null
+          },
+          {
+            "name": "T. Díaz-Santos",
+            "affiliation": null
+          },
+          {
+            "name": "Mark Dickinson",
+            "affiliation": null
+          },
+          {
+            "name": "Callum T. Donnan",
+            "affiliation": null
+          },
+          {
+            "name": "Fergus R. Donnan",
+            "affiliation": null
+          },
+          {
+            "name": "J. S. Dunlop",
+            "affiliation": null
+          },
+          {
+            "name": "Henry C. Ferguson",
+            "affiliation": null
+          },
+          {
+            "name": "Henry C. Ferguson",
+            "affiliation": null
+          },
+          {
+            "name": "Román Fernández Aranda",
+            "affiliation": null
+          },
+          {
+            "name": "Steven L. Finkelstein",
+            "affiliation": null
+          },
+          {
+            "name": "Seiji Fujimoto",
+            "affiliation": null
+          },
+          {
+            "name": "Giovanni Gandolfi",
+            "affiliation": null
+          },
+          {
+            "name": "Mauro Giavalisco",
+            "affiliation": null
+          },
+          {
+            "name": "Norman A. Grogin",
+            "affiliation": null
+          },
+          {
+            "name": "Mahmoud Hamed",
+            "affiliation": null
+          },
+          {
+            "name": "Michaela Hirschmann",
+            "affiliation": null
+          },
+          {
+            "name": "Jeyhan S. Kartaltepe",
+            "affiliation": null
+          },
+          {
+            "name": "Dale D. Kocevski",
+            "affiliation": null
+          },
+          {
+            "name": "Gene C. K. Leung",
+            "affiliation": null
+          },
+          {
+            "name": "Cristina Maria Lofaro",
+            "affiliation": null
+          },
+          {
+            "name": "Ray A. Lucas",
+            "affiliation": null
+          },
+          {
+            "name": "Jianwei Lyu",
+            "affiliation": null
+          },
+          {
+            "name": "Derek J. McLeod",
+            "affiliation": null
+          },
+          {
+            "name": "Jens Melinder",
+            "affiliation": null
+          },
+          {
+            "name": "Göran Östlin",
+            "affiliation": null
+          },
+          {
+            "name": "Casey Papovich",
+            "affiliation": null
+          },
+          {
+            "name": "L. Pentericci",
+            "affiliation": null
+          },
+          {
+            "name": "Borja Pérez-Díaz",
+            "affiliation": null
+          },
+          {
+            "name": "Marcia J. Rieke",
+            "affiliation": null
+          },
+          {
+            "name": "Jan Scholtz",
+            "affiliation": null
+          },
+          {
+            "name": "Irene Shivaei",
+            "affiliation": null
+          },
+          {
+            "name": "Rachel S. Somerville",
+            "affiliation": null
+          },
+          {
+            "name": "T. M. Stanton",
+            "affiliation": null
+          },
+          {
+            "name": "Struan D Stevenson",
+            "affiliation": null
+          },
+          {
+            "name": "Sandro Tacchella",
+            "affiliation": null
+          },
+          {
+            "name": "Jonathan R. Trump",
+            "affiliation": null
+          },
+          {
+            "name": "Hannah Übler",
+            "affiliation": null
+          },
+          {
+            "name": "Xin Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Christina C. Williams",
+            "affiliation": null
+          },
+          {
+            "name": "Christopher N. A. Willmer",
+            "affiliation": null
+          },
+          {
+            "name": "L. Y. Aaron Yung",
+            "affiliation": null
+          },
+          {
+            "name": "Yongda Zhu",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We compile JWST/NIRSpec prism and MIRI data for 249 Little Red Dots (LRDs) at 2.3 < z < 9.3, forming a representative spectroscopic subset of NIRCam-selected LRDs. We derive a median stacked spectrum covering rest-frame 0.09–1.2 μ m, with MIRI photometry extending the spectral energy distribution to 4 μ m. 49 49 Downloadable from Zenodo: doi: 10.5281/zenodo.22206191. Four additional stacks for subsamples defined by optical-to-UV luminosity ratios show that LRDs form a heterogeneous population spanning diverse continuum slopes and line properties. Assuming LRDs host supermassive black holes (BHs) surrounded by dense gas clouds, and stars accompany this core, we infer masses of M BH ∼ 10 6.0−6.5 M ⊙ and M ⋆ ∼ 10 8.3 M ⊙, corresponding to BH-to-stellar mass ratios of 1%–2%. The stacks show ubiquitous UV and optical Fe II emission, indicating a direct view of the broad-line region and high (but sub-Eddington) accretion (λ Edd = 0.6 ± 0.2). We find a significant stellar contribution in the far-UV, reaching ∼80% in the bluest systems. Possible Wolf–Rayet features (He II λ 4687, nitrogen lines) are identified, tracing a young (3–7 Myr) compact starburst event. We also detect strong Balmer breaks and atypical Balmer, Paschen, [O III], and optical and near-infrared He I line ratios, and an absorption at ∼4550 Å (probably linked to Fe II), all consistent with radiative-transfer effects in high-density gas with warm temperatures (4000–7000 K). We find a diversity of LRD flavors modulated by the luminosity ratio between a short (≲20 Myr) and intense phase of BH activity, the most extreme stage lasting ∼3–7 Myr, characterized by near-Eddington-limit radiation, and a nuclear and compact starburst dominated by massive stars (even supermassive, M SMS ∼ 10 5 M ⊙), all embedded in dense gas with modest dust content producing a variety of optical depths.",
+        "tldr": null,
+        "topics": [
+          "astronomy"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-07",
+          "submitted": null,
+          "published": "2026-11-25"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "The Astrophysical Journal",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 85,
+          "influential": null,
+          "last_12_months": 85,
+          "per_month": 85.0,
+          "by_year": {
+            "2026": 85
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2602.20247",
+          "pdf": "https://arxiv.org/pdf/2602.20247",
+          "doi": "https://doi.org/10.3847/1538-4357/aeb37e",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-07T13:22:36.724565Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.8649,
+      "adjusted": 0.8649,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9911,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.2857,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "219 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.04362",
+        "ids": {
+          "arxiv": "2612.04362",
+          "doi": null,
+          "s2": null,
+          "openalex": "W7242521369"
+        },
+        "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+        "authors": [
+          {
+            "name": "Chengyang Li",
+            "affiliation": null
+          },
+          {
+            "name": "Bai Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Chi Su",
+            "affiliation": null
+          },
+          {
+            "name": "Anqi Li",
+            "affiliation": null
+          },
+          {
+            "name": "Haowen Sun",
+            "affiliation": null
+          },
+          {
+            "name": "Kui Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Li Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Yiming Shi",
+            "affiliation": null
+          },
+          {
+            "name": "Jinshan Ren",
+            "affiliation": null
+          },
+          {
+            "name": "Fengrui Tian",
+            "affiliation": null
+          },
+          {
+            "name": "Chenhao Li",
+            "affiliation": null
+          },
+          {
+            "name": "Maximilian Schmitz",
+            "affiliation": null
+          },
+          {
+            "name": "Zhiyang Dou",
+            "affiliation": null
+          },
+          {
+            "name": "Zhen Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Zihan Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Shuangyu Xie",
+            "affiliation": null
+          },
+          {
+            "name": "Kaiyuan Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Yuxin Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Thomas Tian",
+            "affiliation": null
+          },
+          {
+            "name": "Boris Ivanovic",
+            "affiliation": null
+          },
+          {
+            "name": "Yi Ru Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Kolento Hou",
+            "affiliation": null
+          },
+          {
+            "name": "Yuxuan Kuang",
+            "affiliation": null
+          },
+          {
+            "name": "Xiangtong Yao",
+            "affiliation": null
+          },
+          {
+            "name": "Yi Xie",
+            "affiliation": null
+          },
+          {
+            "name": "Jiahui Lei",
+            "affiliation": null
+          },
+          {
+            "name": "Wentao Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Yizhou Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Yueqi Duan",
+            "affiliation": null
+          },
+          {
+            "name": "Mingsheng Long",
+            "affiliation": null
+          },
+          {
+            "name": "Mingyu Ding",
+            "affiliation": null
+          },
+          {
+            "name": "Alois Knoll",
+            "affiliation": null
+          },
+          {
+            "name": "Jan Peters",
+            "affiliation": null
+          },
+          {
+            "name": "Danica Kragic",
+            "affiliation": null
+          },
+          {
+            "name": "Aude Billard",
+            "affiliation": null
+          },
+          {
+            "name": "Robert Katzschmann",
+            "affiliation": null
+          },
+          {
+            "name": "Dhruv Shah",
+            "affiliation": null
+          },
+          {
+            "name": "Wojciech Matusik",
+            "affiliation": null
+          },
+          {
+            "name": "Marco Pavone",
+            "affiliation": null
+          },
+          {
+            "name": "Abhishek Gupta",
+            "affiliation": null
+          },
+          {
+            "name": "Dieter Fox",
+            "affiliation": null
+          },
+          {
+            "name": "Masayoshi Tomizuka",
+            "affiliation": null
+          },
+          {
+            "name": "Ken Goldberg",
+            "affiliation": null
+          },
+          {
+            "name": "Jitendra Malik",
+            "affiliation": null
+          },
+          {
+            "name": "Zhaoshuo Li",
+            "affiliation": null
+          },
+          {
+            "name": "C. Karen Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Jiajun Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Jianfei Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Shuran Song",
+            "affiliation": null
+          },
+          {
+            "name": "Linxi \"Jim\" Fan",
+            "affiliation": null
+          },
+          {
+            "name": "Ming-Yu Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Pieter Abbeel",
+            "affiliation": null
+          },
+          {
+            "name": "Jialong Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Fangfu Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Jiangran Lyu",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+        "tldr": null,
+        "topics": [
+          "robotics",
+          "ml",
+          "ai"
+        ],
+        "source_categories": [
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-07",
+          "submitted": "2026-12-02",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 219,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.04362",
+          "pdf": "https://arxiv.org/pdf/2612.04362",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-07T13:22:36.724565Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 0.9236,
+      "adjusted": 0.7851,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9865,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.6552,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in Computer Vision and Image Understanding · 105 citations, about 105 a month",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.05421",
+        "ids": {
+          "arxiv": "2612.05421",
+          "doi": "10.1006/cviu.1998.0717",
+          "s2": "ba165afe85e7baf506450cb84590268cdf9f0f58",
+          "openalex": "W2027398491"
+        },
+        "title": "Iterative Pose Computation from Line Correspondences",
+        "authors": [
+          {
+            "name": "Stéphane Christy",
+            "affiliation": null
+          },
+          {
+            "name": "Radu Horaud",
+            "affiliation": null
+          }
+        ],
+        "abstract": "This paper presents a method for estimating the position and orientation of a camera with respect to a known 3-D object from line correspondences. The main idea of the method is to estimate a pose with either a weak perspective or a paraperspective camera model and to improve this pose iteratively. At convergence the result is compatible with a perspective camera model. This iterative improvement of a linear (affine) camera model has already been used for points but has never been extended to lines. Known methods which compute pose from line correspondences deal with a set of nonlinear equations which are solved either in closed-form or using minimization techniques. These methods have to deal with multiple solutions. In contrast our method starts with a solution which is very close to the true solution and converges in very few iterations (typically three to five iterations). The rank analysis of the linear system to be solved at each iteration allows us to characterize geometric configurations which defeat the algorithm.",
+        "tldr": "The main idea of the method is to estimate a pose with either a weak perspective or a paraperspective camera model and to improve this pose iteratively and at convergence the result is compatible with a perspective camera model.",
+        "topics": [
+          "vision",
+          "robotics"
+        ],
+        "source_categories": [
+          "cs.CV",
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-07",
+          "submitted": "2026-12-03",
+          "published": "2026-12-03"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Computer Vision and Image Understanding",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 105,
+          "influential": 2,
+          "last_12_months": 2,
+          "per_month": 105.0,
+          "by_year": {
+            "2026": 2,
+            "2025": 1,
+            "2024": 1,
+            "2023": 1,
+            "2021": 1,
+            "2020": 2,
+            "2019": 2,
+            "2018": 2,
+            "2017": 5,
+            "2016": 6,
+            "2015": 8,
+            "2014": 4,
+            "2013": 4,
+            "2012": 10
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.05421",
+          "pdf": "https://arxiv.org/pdf/2612.05421",
+          "doi": "https://doi.org/10.1006/cviu.1998.0717",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-07T13:22:36.724565Z"
+      }
+    }
+  ]
+}

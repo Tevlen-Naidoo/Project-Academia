@@ -1,0 +1,2225 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T13:30:21.001771Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2602.20247",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2602.20247",
+            "ids": {
+              "arxiv": "2602.20247",
+              "doi": "10.3847/1538-4357/aeb37e",
+              "openalex": "W7131401213"
+            },
+            "title": "Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity",
+            "year": 2026,
+            "venue": "The Astrophysical Journal",
+            "citations": 85,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2602.20247",
+              "pdf": "https://arxiv.org/pdf/2602.20247",
+              "doi": "https://doi.org/10.3847/1538-4357/aeb37e"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:astro-ph/0304382",
+            "ids": {
+              "arxiv": "astro-ph/0304382",
+              "doi": "10.1086/376392",
+              "s2": "664470451283ee91d53969be99b5179c7c0e9c1d"
+            },
+            "title": "Galactic Stellar and Substellar Initial Mass Function",
+            "year": 2003,
+            "citations": 6885,
+            "influential_citations": 2567,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/astro-ph/0304382",
+              "pdf": "https://arxiv.org/pdf/astro-ph/0304382",
+              "doi": "https://doi.org/10.1086/376392"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.11946",
+            "ids": {
+              "arxiv": "2303.11946",
+              "doi": "10.3847/1538-4357/ad029e",
+              "s2": "b4e7e04b48ffdfedfb10a83c61d7a7df5030e19b"
+            },
+            "title": "A JWST/NIRSpec First Census of Broad-line AGNs at z = 4–7: Detection of 10 Faint AGNs with M BH ∼ 106–108 M ⊙ and Their Host Galaxy Properties",
+            "year": 2023,
+            "venue": "Astrophysical Journal",
+            "citations": 366,
+            "influential_citations": 58,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.11946",
+              "pdf": "https://arxiv.org/pdf/2303.11946",
+              "doi": "https://doi.org/10.3847/1538-4357/ad029e"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2208.01612",
+            "ids": {
+              "arxiv": "2208.01612",
+              "doi": "10.3847/1538-4365/acaaa9",
+              "s2": "45f8a15d72637aa34b55022162585e2829cbd35f"
+            },
+            "title": "A Comprehensive Study of Galaxies at z ∼ 9–16 Found in the Early JWST Data: Ultraviolet Luminosity Functions and Cosmic Star Formation History at the Pre-reionization Epoch",
+            "year": 2022,
+            "venue": "Astrophysical Journal Supplement Series",
+            "citations": 346,
+            "influential_citations": 47,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2208.01612",
+              "pdf": "https://arxiv.org/pdf/2208.01612",
+              "doi": "https://doi.org/10.3847/1538-4365/acaaa9"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:astro-ph/9911459",
+            "ids": {
+              "arxiv": "astro-ph/9911459",
+              "doi": "10.1086/308692",
+              "s2": "09c9dc30279b72ff48ce5ab77161709e2ffcf282"
+            },
+            "title": "The Dust Content and Opacity of Actively Star-forming Galaxies",
+            "year": 1999,
+            "citations": 4373,
+            "influential_citations": 1494,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/astro-ph/9911459",
+              "pdf": "https://arxiv.org/pdf/astro-ph/9911459",
+              "doi": "https://doi.org/10.1086/308692"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2202.03305",
+            "ids": {
+              "arxiv": "2202.03305",
+              "doi": "10.1051/0004-6361/202142663",
+              "s2": "ebff196063f33a8b08028d162f8e7bfc03df076c"
+            },
+            "title": "The Near-Infrared Spectrograph (NIRSpec) on the James Webb Space Telescope. I. Overview of the instrument and its capabilities",
+            "year": 2022,
+            "venue": "Astronomy & Astrophysics",
+            "citations": 491,
+            "influential_citations": 69,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2202.03305",
+              "pdf": "https://arxiv.org/pdf/2202.03305",
+              "doi": "https://doi.org/10.1051/0004-6361/202142663"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2207.12446",
+            "ids": {
+              "arxiv": "2207.12446",
+              "doi": "10.1038/s41586-023-05786-2",
+              "s2": "f301f4d97e8e509f1cf7f00c6f251e2a85737d66"
+            },
+            "title": "A population of red candidate massive galaxies ~600 Myr after the Big Bang",
+            "year": 2022,
+            "venue": "Nature",
+            "citations": 438,
+            "influential_citations": 32,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2207.12446",
+              "pdf": "https://arxiv.org/pdf/2207.12446",
+              "doi": "https://doi.org/10.1038/s41586-023-05786-2"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.01230",
+            "ids": {
+              "arxiv": "2308.01230",
+              "doi": "10.1051/0004-6361/202347640",
+              "s2": "70e12ad30aa97e23040093ff181cb916b596dad4"
+            },
+            "title": "JADES. The diverse population of infant black holes at 4",
+            "year": 2023,
+            "venue": "Astronomy &amp; Astrophysics",
+            "citations": 279,
+            "influential_citations": 27,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.01230",
+              "pdf": "https://arxiv.org/pdf/2308.01230",
+              "doi": "https://doi.org/10.1051/0004-6361/202347640"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3847/2041-8213/ace5a0",
+            "ids": {
+              "doi": "10.3847/2041-8213/ace5a0",
+              "s2": "e4790114df48e2b248086c745332c64cb6de9a14"
+            },
+            "title": "Hidden Little Monsters: Spectroscopic Identification of Low-mass, Broad-line AGNs at z > 5 with CEERS",
+            "year": 2023,
+            "venue": "Astrophysical Journal Letters",
+            "citations": 309,
+            "influential_citations": 13,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e4790114df48e2b248086c745332c64cb6de9a14",
+              "doi": "https://doi.org/10.3847/2041-8213/ace5a0"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.08918",
+            "ids": {
+              "arxiv": "2303.08918",
+              "doi": "10.3847/2041-8213/ace619",
+              "s2": "67fd4bf58cadc738b2a19ab4b55d42394ede77ce"
+            },
+            "title": "A CEERS Discovery of an Accreting Supermassive Black Hole 570 Myr after the Big Bang: Identifying a Progenitor of Massive z > 6 Quasars",
+            "year": 2023,
+            "venue": "Astrophysical Journal Letters",
+            "citations": 262,
+            "influential_citations": 16,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.08918",
+              "pdf": "https://arxiv.org/pdf/2303.08918",
+              "doi": "https://doi.org/10.3847/2041-8213/ace619"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3847/1538-4357/adbc7d",
+            "ids": {
+              "doi": "10.3847/1538-4357/adbc7d",
+              "s2": "d15f623a2822352c3f2e932444178b93c25efc85"
+            },
+            "title": "The Rise of Faint, Red Active Galactic Nuclei at z > 4: A Sample of Little Red Dots in the JWST Extragalactic Legacy Fields",
+            "year": 2025,
+            "venue": "Astrophysical Journal",
+            "citations": 184,
+            "influential_citations": 16,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d15f623a2822352c3f2e932444178b93c25efc85",
+              "doi": "https://doi.org/10.3847/1538-4357/adbc7d"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3847/1538-4357/ad1e5f",
+            "ids": {
+              "doi": "10.3847/1538-4357/ad1e5f",
+              "s2": "ad00672c5740722fc6649848a85cdba84d625c25"
+            },
+            "title": "UNCOVER Spectroscopy Confirms the Surprising Ubiquity of Active Galactic Nuclei in Red Sources at z > 5",
+            "year": 2024,
+            "venue": "Astrophysical Journal",
+            "citations": 347,
+            "influential_citations": 44,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ad00672c5740722fc6649848a85cdba84d625c25",
+              "doi": "https://doi.org/10.3847/1538-4357/ad1e5f"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.10341",
+            "ids": {
+              "arxiv": "2406.10341",
+              "doi": "10.3847/1538-4357/ade984",
+              "s2": "db10c95000b1341b95134e64d9d86976840aa7ce"
+            },
+            "title": "COSMOS-Web: The Overabundance and Physical Nature of “Little Red Dots”—Implications for Early Galaxy and SMBH Assembly",
+            "year": 2024,
+            "citations": 150,
+            "influential_citations": 12,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.10341",
+              "pdf": "https://arxiv.org/pdf/2406.10341",
+              "doi": "https://doi.org/10.3847/1538-4357/ade984"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.11610",
+            "ids": {
+              "arxiv": "2308.11610",
+              "doi": "10.3847/2041-8213/ad037a",
+              "s2": "6b2c7ac0284ca65adfd09ae006a677787dbee3ac"
+            },
+            "title": "UNCOVER: A NIRSpec Identification of a Broad-line AGN at z = 8.50",
+            "year": 2023,
+            "venue": "Astrophysical Journal Letters",
+            "citations": 146,
+            "influential_citations": 11,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.11610",
+              "pdf": "https://arxiv.org/pdf/2308.11610",
+              "doi": "https://doi.org/10.3847/2041-8213/ad037a"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2401.08782",
+            "ids": {
+              "arxiv": "2401.08782",
+              "doi": "10.3847/1538-4357/ad38bb",
+              "s2": "4b12ca5c5eb2907fe034949d65d5e8d2517418f9"
+            },
+            "title": "What Is the Nature of Little Red Dots and what Is Not, MIRI SMILES Edition",
+            "year": 2024,
+            "venue": "Astrophysical Journal",
+            "citations": 139,
+            "influential_citations": 10,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2401.08782",
+              "pdf": "https://arxiv.org/pdf/2401.08782",
+              "doi": "https://doi.org/10.3847/1538-4357/ad38bb"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.02468",
+            "ids": {
+              "arxiv": "2306.02468",
+              "doi": "10.3847/1538-4357/ad1ee4",
+              "s2": "c0f5d91469968d62c5036206dfe6767189a05ec4"
+            },
+            "title": "The Cosmos in Its Infancy: JADES Galaxy Candidates at z > 8 in GOODS-S and GOODS-N",
+            "year": 2023,
+            "venue": "Astrophysical Journal",
+            "citations": 115,
+            "influential_citations": 9,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.02468",
+              "pdf": "https://arxiv.org/pdf/2306.02468",
+              "doi": "https://doi.org/10.3847/1538-4357/ad1ee4"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3847/1538-4365/ada148",
+            "ids": {
+              "doi": "10.3847/1538-4365/ada148",
+              "s2": "17348f334b233c9adcd08f96e8d21afa0352bfdc"
+            },
+            "title": "JADES Data Release 3: NIRSpec/Microshutter Assembly Spectroscopy for 4000 Galaxies in the GOODS Fields",
+            "year": 2025,
+            "venue": "Astrophysical Journal Supplement Series",
+            "citations": 106,
+            "influential_citations": 10,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/17348f334b233c9adcd08f96e8d21afa0352bfdc",
+              "doi": "https://doi.org/10.3847/1538-4365/ada148"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3847/1538-4357/ad167e",
+            "ids": {
+              "doi": "10.3847/1538-4357/ad167e",
+              "s2": "ca83cfc6ba95617f85803718e615d76f9245c217"
+            },
+            "title": "Extremely Red Galaxies at z = 5–9 with MIRI and NIRSpec: Dusty Galaxies or Obscured Active Galactic Nuclei?",
+            "year": 2024,
+            "venue": "Astrophysical Journal",
+            "citations": 117,
+            "influential_citations": 6,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ca83cfc6ba95617f85803718e615d76f9245c217",
+              "doi": "https://doi.org/10.3847/1538-4357/ad167e"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2401.09981",
+            "ids": {
+              "arxiv": "2401.09981",
+              "doi": "10.3847/1538-4357/ad4265",
+              "s2": "63abb116cd47caf56bf0ebb7e7c3dddffd0811ee"
+            },
+            "title": "A Census of Photometrically Selected Little Red Dots at 4 < z < 9 in JWST Blank Fields",
+            "year": 2024,
+            "venue": "Astrophysical Journal",
+            "citations": 187,
+            "influential_citations": 30,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2401.09981",
+              "pdf": "https://arxiv.org/pdf/2401.09981",
+              "doi": "https://doi.org/10.3847/1538-4357/ad4265"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2512.03130",
+            "ids": {
+              "arxiv": "2512.03130",
+              "doi": "10.1038/s41550-026-02934-2",
+              "s2": "0a5fdde279890f273ef7ce0b2e66e43eca44b010"
+            },
+            "title": "A critical evaluation of the physical nature of the little red dots",
+            "year": 2025,
+            "venue": "Nature Astronomy",
+            "citations": 23,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2512.03130",
+              "pdf": "https://arxiv.org/pdf/2512.03130",
+              "doi": "https://doi.org/10.1038/s41550-026-02934-2"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.07027",
+            "ids": {
+              "arxiv": "2611.07027",
+              "s2": "134c9fd73096f640c656f68ee43f6812628302a3"
+            },
+            "title": "Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.07027",
+              "pdf": "https://arxiv.org/pdf/2611.07027"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.18263",
+            "ids": {
+              "arxiv": "2610.18263",
+              "doi": "10.1038/s41550-026-02966-8",
+              "s2": "25de92af8b2c94caf18d3e75ce3a295ca5e208fb"
+            },
+            "title": "Massive black holes in the first billion years with JWST",
+            "year": 2026,
+            "venue": "Nature Astronomy",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.18263",
+              "pdf": "https://arxiv.org/pdf/2610.18263",
+              "doi": "https://doi.org/10.1038/s41550-026-02966-8"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.07006",
+            "ids": {
+              "arxiv": "2611.07006",
+              "s2": "84473cc2538d6317cadfd03a74feec394e23c987"
+            },
+            "title": "Black Hole Seeds and Little Red Dots: Connecting Formation and Growth with a JWST Multi-Cycle Treasury Program",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.07006",
+              "pdf": "https://arxiv.org/pdf/2611.07006"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.20709",
+            "ids": {
+              "arxiv": "2610.20709",
+              "s2": "f03345c1769dc0724c9e8a948d2c6c05191647cd"
+            },
+            "title": "How Little Red Dots Turn Blue: Evolution of Kelvin-Helmholtz Contracting Black Hole Envelopes and Observational Diagnostics",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.20709",
+              "pdf": "https://arxiv.org/pdf/2610.20709"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.29072",
+            "ids": {
+              "arxiv": "2609.29072",
+              "doi": "10.1140/epjp/s13360-026-08201-7",
+              "s2": "c9897b134c640a34bb44c12898235b943c77e96a"
+            },
+            "title": "High-z galaxies with the JWST and the ELT: toward ever-finer detail",
+            "year": 2026,
+            "venue": "The European Physical Journal Plus",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.29072",
+              "pdf": "https://arxiv.org/pdf/2609.29072",
+              "doi": "https://doi.org/10.1140/epjp/s13360-026-08201-7"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:astro-ph/0304382",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2208.01612",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:astro-ph/9911459",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2202.03305",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2308.01230",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2303.08918",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "doi:10.3847/1538-4357/adbc7d",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "doi:10.3847/1538-4357/ad1e5f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2406.10341",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2308.11610",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2401.08782",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2306.02468",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "doi:10.3847/1538-4365/ada148",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "doi:10.3847/1538-4357/ad167e",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.20247",
+          "target": "arxiv:2401.09981",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "arxiv:2602.20247",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07027",
+          "target": "arxiv:2602.20247",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "arxiv:2602.20247",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07006",
+          "target": "arxiv:2602.20247",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.20709",
+          "target": "arxiv:2602.20247",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.29072",
+          "target": "arxiv:2602.20247",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11946",
+          "target": "arxiv:2208.01612",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11946",
+          "target": "arxiv:2308.11610",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11946",
+          "target": "arxiv:astro-ph/9911459",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11946",
+          "target": "arxiv:astro-ph/0304382",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11946",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11946",
+          "target": "arxiv:2303.08918",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.01612",
+          "target": "arxiv:2202.03305",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.01612",
+          "target": "arxiv:astro-ph/9911459",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2208.01612",
+          "target": "arxiv:astro-ph/0304382",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/2041-8213/ace5a0",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/2041-8213/ace5a0",
+          "target": "arxiv:astro-ph/9911459",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/2041-8213/ace5a0",
+          "target": "arxiv:astro-ph/0304382",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.08918",
+          "target": "arxiv:2202.03305",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "doi:10.3847/1538-4357/ad1e5f",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "arxiv:2308.01230",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "arxiv:2401.08782",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "arxiv:astro-ph/9911459",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "arxiv:astro-ph/0304382",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "doi:10.3847/1538-4357/ad167e",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "arxiv:2401.09981",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adbc7d",
+          "target": "arxiv:2303.08918",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad1e5f",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad1e5f",
+          "target": "arxiv:2308.11610",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad1e5f",
+          "target": "arxiv:2202.03305",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad1e5f",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad1e5f",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad1e5f",
+          "target": "arxiv:2303.08918",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.11610",
+          "target": "arxiv:astro-ph/0304382",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.11610",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.11610",
+          "target": "arxiv:2303.08918",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.11610",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.08782",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.08782",
+          "target": "doi:10.3847/1538-4357/ad1e5f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.08782",
+          "target": "arxiv:astro-ph/9911459",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.08782",
+          "target": "arxiv:astro-ph/0304382",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.08782",
+          "target": "doi:10.3847/1538-4357/ad167e",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.08782",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.08782",
+          "target": "arxiv:2306.02468",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.08782",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.08782",
+          "target": "arxiv:2303.08918",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.02468",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.02468",
+          "target": "arxiv:2208.01612",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.02468",
+          "target": "arxiv:2202.03305",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4365/ada148",
+          "target": "arxiv:2202.03305",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4365/ada148",
+          "target": "arxiv:2306.02468",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4365/ada148",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad167e",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad167e",
+          "target": "arxiv:astro-ph/9911459",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad167e",
+          "target": "arxiv:astro-ph/0304382",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad167e",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/ad167e",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.09981",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.09981",
+          "target": "arxiv:2308.11610",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.09981",
+          "target": "doi:10.3847/1538-4357/ad1e5f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.09981",
+          "target": "arxiv:astro-ph/0304382",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.09981",
+          "target": "doi:10.3847/1538-4357/ad167e",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.09981",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.09981",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.09981",
+          "target": "arxiv:2303.08918",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "arxiv:2207.12446",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "doi:10.3847/1538-4357/adbc7d",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "doi:10.3847/1538-4357/ad1e5f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "arxiv:2308.01230",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "arxiv:2401.08782",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "doi:10.3847/1538-4357/ad167e",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "arxiv:2406.10341",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "arxiv:2401.09981",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.03130",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07027",
+          "target": "arxiv:2208.01612",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07027",
+          "target": "doi:10.3847/1538-4357/ad1e5f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07027",
+          "target": "arxiv:2401.08782",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07027",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07027",
+          "target": "arxiv:2401.09981",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "doi:10.3847/1538-4357/adbc7d",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "arxiv:2308.11610",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "arxiv:2202.03305",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "doi:10.3847/1538-4357/ad1e5f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "arxiv:2308.01230",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "arxiv:2512.03130",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18263",
+          "target": "arxiv:2303.08918",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07006",
+          "target": "doi:10.3847/1538-4357/adbc7d",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07006",
+          "target": "arxiv:2611.07027",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07006",
+          "target": "doi:10.3847/1538-4357/ad1e5f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07006",
+          "target": "arxiv:2308.01230",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07006",
+          "target": "arxiv:2406.10341",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07006",
+          "target": "arxiv:2303.11946",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07006",
+          "target": "arxiv:2610.18263",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.07006",
+          "target": "doi:10.3847/2041-8213/ace5a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.20709",
+          "target": "arxiv:2406.10341",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.29072",
+          "target": "arxiv:2208.01612",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.29072",
+          "target": "arxiv:2512.03130",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 6,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.04362",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.04362",
+            "ids": {
+              "arxiv": "2612.04362",
+              "openalex": "W7242521369"
+            },
+            "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+            "year": 2026,
+            "citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.04362",
+              "pdf": "https://arxiv.org/pdf/2612.04362"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2009.03300",
+            "ids": {
+              "arxiv": "2009.03300",
+              "doi": "10.48550/arxiv.2009.03300",
+              "s2": "814a4f680b9ba6baba23b93499f4b48af1a27678"
+            },
+            "title": "Measuring Massive Multitask Language Understanding",
+            "year": 2020,
+            "venue": "International Conference on Learning Representations",
+            "citations": 10863,
+            "influential_citations": 2057,
+            "is_review": false,
+            "tldr": "While most recent models have near random-chance accuracy, the very largest GPT-3 model improves over random chance by almost 20 percentage points on average, however, on every one of the 57 tasks, the best models still need substantial improvements before they can reach expert-level accuracy.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2009.03300",
+              "pdf": "https://arxiv.org/pdf/2009.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2009.03300"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2103.03874",
+            "ids": {
+              "arxiv": "2103.03874",
+              "doi": "10.48550/arxiv.2103.03874",
+              "s2": "57d1e7ac339e783898f2c3b1af55737cbeee9fc5"
+            },
+            "title": "Measuring Mathematical Problem Solving With the MATH Dataset",
+            "year": 2021,
+            "venue": "NeurIPS Datasets and Benchmarks",
+            "citations": 7635,
+            "influential_citations": 1722,
+            "is_review": false,
+            "tldr": "This work introduces MATH, a new dataset of 12,500 challenging competition mathematics problems which can be used to teach models to generate answer derivations and explanations and shows that accuracy remains relatively low, even with enormous Transformer models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2103.03874",
+              "pdf": "https://arxiv.org/pdf/2103.03874",
+              "doi": "https://doi.org/10.48550/arxiv.2103.03874"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/nature14543",
+            "ids": {
+              "doi": "10.1038/nature14543",
+              "s2": "9ba6d7604f06479e64e292dd78d8a48c612dd374"
+            },
+            "title": "Design, fabrication and control of soft robots",
+            "year": 2015,
+            "venue": "Nature",
+            "citations": 5603,
+            "influential_citations": 83,
+            "is_review": true,
+            "tldr": "This Review discusses recent developments in the emerging field of soft robotics, and explores the design and control of soft-bodied robots composed of compliant materials.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9ba6d7604f06479e64e292dd78d8a48c612dd374",
+              "doi": "https://doi.org/10.1038/nature14543"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.06770",
+            "ids": {
+              "arxiv": "2310.06770",
+              "doi": "10.48550/arxiv.2310.06770",
+              "s2": "94a5f96308729e31c1ffbc0f0618db87795092fe"
+            },
+            "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 5353,
+            "influential_citations": 864,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.06770",
+              "pdf": "https://arxiv.org/pdf/2310.06770",
+              "doi": "https://doi.org/10.48550/arxiv.2310.06770"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.09246",
+            "ids": {
+              "arxiv": "2406.09246",
+              "doi": "10.48550/arxiv.2406.09246",
+              "s2": "8f9ceb5ffad8e7a066dfc9d9aaa5153b714740ee"
+            },
+            "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+            "year": 2024,
+            "venue": "Conference on Robot Learning",
+            "citations": 5017,
+            "influential_citations": 648,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.09246",
+              "pdf": "https://arxiv.org/pdf/2406.09246",
+              "doi": "https://doi.org/10.48550/arxiv.2406.09246"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2311.12022",
+            "ids": {
+              "arxiv": "2311.12022",
+              "s2": "210b0a3d76e93079cc51b03c4115fde545eea966"
+            },
+            "title": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 4110,
+            "influential_citations": 757,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2311.12022",
+              "pdf": "https://arxiv.org/pdf/2311.12022"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.24164",
+            "ids": {
+              "arxiv": "2410.24164",
+              "doi": "10.48550/arxiv.2410.24164",
+              "s2": "7e7e59d2e247d99954081080ddd5aae93d10b9e0"
+            },
+            "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 4182,
+            "influential_citations": 686,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.24164",
+              "pdf": "https://arxiv.org/pdf/2410.24164",
+              "doi": "https://doi.org/10.48550/arxiv.2410.24164"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.16054",
+            "ids": {
+              "arxiv": "2504.16054",
+              "doi": "10.48550/arxiv.2504.16054",
+              "s2": "1e2a82ef5e0325a26ca0344c4f8c256c52fae7ec"
+            },
+            "title": "π0.5: a Vision-Language-Action Model with Open-World Generalization",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 3332,
+            "influential_citations": 662,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.16054",
+              "pdf": "https://arxiv.org/pdf/2504.16054",
+              "doi": "https://doi.org/10.48550/arxiv.2504.16054"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.03310",
+            "ids": {
+              "arxiv": "2306.03310",
+              "doi": "10.48550/arxiv.2306.03310",
+              "s2": "98cfd7b1b29453c4e82536f5afdc6ddc58bbb1b3"
+            },
+            "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2687,
+            "influential_citations": 674,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.03310",
+              "pdf": "https://arxiv.org/pdf/2306.03310",
+              "doi": "https://doi.org/10.48550/arxiv.2306.03310"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2204.01691",
+            "ids": {
+              "arxiv": "2204.01691",
+              "s2": "cb5e3f085caefd1f3d5e08637ab55d39e61234fc"
+            },
+            "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+            "year": 2022,
+            "venue": "Conference on Robot Learning",
+            "citations": 4443,
+            "influential_citations": 240,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2204.01691",
+              "pdf": "https://arxiv.org/pdf/2204.01691"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2311.16502",
+            "ids": {
+              "arxiv": "2311.16502",
+              "doi": "10.1109/cvpr52733.2024.00913",
+              "s2": "b50d19c5c298f6562c3b3c6c3822a351bdc89260"
+            },
+            "title": "MMMU: A Massive Multi-Discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 2994,
+            "influential_citations": 370,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2311.16502",
+              "pdf": "https://arxiv.org/pdf/2311.16502",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.00913"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.06281",
+            "ids": {
+              "arxiv": "2307.06281",
+              "doi": "10.48550/arxiv.2307.06281",
+              "s2": "b37b1dc72b1882858f5120f2cd6883134089a6ed"
+            },
+            "title": "MMBench: Is Your Multi-modal Model an All-around Player?",
+            "year": 2023,
+            "venue": "European Conference on Computer Vision",
+            "citations": 2895,
+            "influential_citations": 303,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.06281",
+              "pdf": "https://arxiv.org/pdf/2307.06281",
+              "doi": "https://doi.org/10.48550/arxiv.2307.06281"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.01574",
+            "ids": {
+              "arxiv": "2406.01574",
+              "doi": "10.48550/arxiv.2406.01574",
+              "s2": "1406bb4cb6801bc4767b661308118c888a9b09da"
+            },
+            "title": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2711,
+            "influential_citations": 303,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.01574",
+              "pdf": "https://arxiv.org/pdf/2406.01574",
+              "doi": "https://doi.org/10.48550/arxiv.2406.01574"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.10897",
+            "ids": {
+              "arxiv": "1910.10897",
+              "doi": "10.48550/arxiv.1910.10897",
+              "s2": "0bc855f84668b35cb65618d996d09f6e434d28c9"
+            },
+            "title": "Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning",
+            "year": 2019,
+            "venue": "Conference on Robot Learning",
+            "citations": 2013,
+            "influential_citations": 351,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.10897",
+              "pdf": "https://arxiv.org/pdf/1910.10897",
+              "doi": "https://doi.org/10.48550/arxiv.1910.10897"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2209.07753",
+            "ids": {
+              "arxiv": "2209.07753",
+              "doi": "10.1109/icra48891.2023.10160591",
+              "s2": "91deaf9d324c8feafc189da0da03e60a60287bca"
+            },
+            "title": "Code as Policies: Language Model Programs for Embodied Control",
+            "year": 2022,
+            "venue": "IEEE International Conference on Robotics and Automation",
+            "citations": 2543,
+            "influential_citations": 153,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2209.07753",
+              "pdf": "https://arxiv.org/pdf/2209.07753",
+              "doi": "https://doi.org/10.1109/icra48891.2023.10160591"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2404.07972",
+            "ids": {
+              "arxiv": "2404.07972",
+              "doi": "10.48550/arxiv.2404.07972",
+              "s2": "ff3e4f7c2481fb6df539f02be5945235101cbc19"
+            },
+            "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1660,
+            "influential_citations": 236,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2404.07972",
+              "pdf": "https://arxiv.org/pdf/2404.07972",
+              "doi": "https://doi.org/10.48550/arxiv.2404.07972"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/nature14542",
+            "ids": {
+              "doi": "10.1038/nature14542",
+              "s2": "8b6fef185e1099d548083672c8d199f6f07fc7ef"
+            },
+            "title": "Science, technology and the future of small autonomous drones",
+            "year": 2015,
+            "venue": "Nature",
+            "citations": 1452,
+            "influential_citations": 28,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8b6fef185e1099d548083672c8d199f6f07fc7ef",
+              "doi": "https://doi.org/10.1038/nature14542"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1126/science.1145803",
+            "ids": {
+              "doi": "10.1126/science.1145803",
+              "s2": "3746910ca73028c6091f696c20c8f8bfac302cd2"
+            },
+            "title": "Self-Organization, Embodiment, and Biologically Inspired Robotics",
+            "year": 2007,
+            "venue": "Science",
+            "citations": 1364,
+            "influential_citations": 29,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3746910ca73028c6091f696c20c8f8bfac302cd2",
+              "doi": "https://doi.org/10.1126/science.1145803"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2009.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2103.03874",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "doi:10.1038/nature14543",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2310.06770",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2311.12022",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2504.16054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2204.01691",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2311.16502",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2307.06281",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2406.01574",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:1910.10897",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2209.07753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "arxiv:2404.07972",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "doi:10.1038/nature14542",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.04362",
+          "target": "doi:10.1126/science.1145803",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 cross-links: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=references.paperId"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.05421",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.05421",
+            "ids": {
+              "arxiv": "2612.05421",
+              "doi": "10.1006/cviu.1998.0717",
+              "s2": "ba165afe85e7baf506450cb84590268cdf9f0f58",
+              "openalex": "W2027398491"
+            },
+            "title": "Iterative Pose Computation from Line Correspondences",
+            "year": 2026,
+            "venue": "Computer Vision and Image Understanding",
+            "citations": 105,
+            "influential_citations": 2,
+            "is_review": false,
+            "tldr": "The main idea of the method is to estimate a pose with either a weak perspective or a paraperspective camera model and to improve this pose iteratively and at convergence the result is compatible with a perspective camera model.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.05421",
+              "pdf": "https://arxiv.org/pdf/2612.05421",
+              "doi": "https://doi.org/10.1006/cviu.1998.0717"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1006/cviu.1996.0037",
+            "ids": {
+              "doi": "10.1006/cviu.1996.0037",
+              "s2": "36bc490d902061a27b1c598725cd61ad9f1fd4b5"
+            },
+            "title": "Iterative Pose Estimation Using Coplanar Feature Points",
+            "year": 1996,
+            "venue": "Computer Vision and Image Understanding",
+            "citations": 276,
+            "influential_citations": 11,
+            "is_review": false,
+            "tldr": "This method iteratively refines up to two different pose estimates, and provides an associated quality measure for each pose, when the camera distance is large compared with the object depth, or when the accuracy of feature point extraction is low because of image noise.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/36bc490d902061a27b1c598725cd61ad9f1fd4b5",
+              "doi": "https://doi.org/10.1006/cviu.1996.0037"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/3-540-57132-9_8",
+            "ids": {
+              "doi": "10.1007/3-540-57132-9_8",
+              "s2": "86778c6ae42381fd6620f1ba8c870e3b887285fb"
+            },
+            "title": "A New Approach to Visual Servoing in Robotics",
+            "year": 1992,
+            "venue": "Geometric Reasoning for Perception and Action",
+            "citations": 1815,
+            "influential_citations": 107,
+            "is_review": true,
+            "tldr": "Vision-based control in robotics based on considering a vision system as a specific sensor dedicated to a task and included in a control servo loop is described, and stability and robustness questions arise.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/86778c6ae42381fd6620f1ba8c870e3b887285fb",
+              "doi": "https://doi.org/10.1007/3-540-57132-9_8"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/34.134043",
+            "ids": {
+              "doi": "10.1109/34.134043",
+              "s2": "d11bf8b06cf96d90e1ee3dd6467c5c92ac53e9a1"
+            },
+            "title": "Fitting Parameterized Three-Dimensional Models to Images",
+            "year": 1991,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 1041,
+            "influential_citations": 45,
+            "is_review": false,
+            "tldr": "Current methods of parameter solving are extended to handle objects with arbitrary curved surfaces and with any number of internal parameters representing articulation, variable dimensions, or surface deformations to allow model-based vision to be used for a much wider class of problems than was possible with previous methods.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d11bf8b06cf96d90e1ee3dd6467c5c92ac53e9a1",
+              "doi": "https://doi.org/10.1109/34.134043"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/34.41365",
+            "ids": {
+              "doi": "10.1109/34.41365",
+              "s2": "339149a85a558018c321e21d8446127f4fe65b06"
+            },
+            "title": "Determination of the Attitude of 3D Objects from a Single Perspective View",
+            "year": 1989,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 517,
+            "influential_citations": 11,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/339149a85a558018c321e21d8446127f4fe65b06",
+              "doi": "https://doi.org/10.1109/34.41365"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.1989.37893",
+            "ids": {
+              "doi": "10.1109/cvpr.1989.37893",
+              "s2": "6a5bff8a197a0a9413f462ddf8ccccc59954d583"
+            },
+            "title": "An analytic solution for the perspective 4-point problem",
+            "year": 1989,
+            "venue": "Proceedings CVPR '89: IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+            "citations": 481,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6a5bff8a197a0a9413f462ddf8ccccc59954d583",
+              "doi": "https://doi.org/10.1109/cvpr.1989.37893"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/34.41381",
+            "ids": {
+              "doi": "10.1109/34.41381",
+              "s2": "0d9c80dee032c2033897b21a27a03ed1127ef543"
+            },
+            "title": "Determination of Camera Location from 2-D to 3-D Line and Point Correspondences",
+            "year": 1990,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 344,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0d9c80dee032c2033897b21a27a03ed1127ef543",
+              "doi": "https://doi.org/10.1109/34.41381"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iccv.1990.139554",
+            "ids": {
+              "doi": "10.1109/iccv.1990.139554",
+              "s2": "a1679ee4b0d6bf58e506e643e40d70a0d2a576ae"
+            },
+            "title": "Pose determination from line-to-plane correspondences: existence condition and closed-form solutions",
+            "year": 1990,
+            "venue": "[1990] Proceedings Third International Conference on Computer Vision",
+            "citations": 195,
+            "influential_citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a1679ee4b0d6bf58e506e643e40d70a0d2a576ae",
+              "doi": "https://doi.org/10.1109/iccv.1990.139554"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/70.88034",
+            "ids": {
+              "doi": "10.1109/70.88034",
+              "s2": "e32bea4ca46b5d119c3e5def9d63fde7dc3ae00e"
+            },
+            "title": "A general photogrammetric method for determining object position and orientation",
+            "year": 1989,
+            "venue": "IEEE Trans. Robotics Autom.",
+            "citations": 249,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e32bea4ca46b5d119c3e5def9d63fde7dc3ae00e",
+              "doi": "https://doi.org/10.1109/70.88034"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2311.12660",
+            "ids": {
+              "arxiv": "2311.12660",
+              "doi": "10.1109/70.704214",
+              "s2": "845a6fcf93527dca8f84878316f48670d640e6ea"
+            },
+            "title": "Visually guided object grasping",
+            "year": 1998,
+            "venue": "IEEE Trans. Robotics Autom.",
+            "citations": 168,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2311.12660",
+              "pdf": "https://arxiv.org/pdf/2311.12660",
+              "doi": "https://doi.org/10.1109/70.704214"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tac.2002.808464",
+            "ids": {
+              "doi": "10.1109/tac.2002.808464",
+              "s2": "d9b809bb3bf106761c126b230468e390a36777f9"
+            },
+            "title": "Pose estimation using line-based dynamic vision and inertial sensors",
+            "year": 2003,
+            "venue": "IEEE Transactions on Automatic Control",
+            "citations": 200,
+            "influential_citations": 11,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d9b809bb3bf106761c126b230468e390a36777f9",
+              "doi": "https://doi.org/10.1109/tac.2002.808464"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1006/cviu.2002.0963",
+            "ids": {
+              "doi": "10.1006/cviu.2002.0963",
+              "s2": "30a184d219824aa068fc07ad3940b872e987b8d2"
+            },
+            "title": "Geometry and Texture Recovery of Scenes of Large Scale",
+            "year": 2002,
+            "venue": "Computer Vision and Image Understanding",
+            "citations": 192,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/30a184d219824aa068fc07ad3940b872e987b8d2",
+              "doi": "https://doi.org/10.1006/cviu.2002.0963"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tpami.2016.2582162",
+            "ids": {
+              "doi": "10.1109/tpami.2016.2582162",
+              "s2": "19ee113e1e60187ef4a21f11d685640f1de2b276"
+            },
+            "title": "Pose Estimation from Line Correspondences: A Complete Analysis and a Series of Solutions",
+            "year": 2017,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 174,
+            "influential_citations": 31,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/19ee113e1e60187ef4a21f11d685640f1de2b276",
+              "doi": "https://doi.org/10.1109/tpami.2016.2582162"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.18363",
+            "ids": {
+              "arxiv": "2610.18363",
+              "doi": "10.1109/robot.2000.846334",
+              "s2": "1de5dd87d28b6eba855e8772287281665904b2b3"
+            },
+            "title": "Visual Servoing from Lines",
+            "year": 2000,
+            "venue": "Proceedings 2000 ICRA. Millennium Conference. IEEE International Conference on Robotics and Automation. Symposia Proceedings (Cat. No.00CH37065)",
+            "citations": 166,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.18363",
+              "pdf": "https://arxiv.org/pdf/2610.18363",
+              "doi": "https://doi.org/10.1109/robot.2000.846334"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s11263-007-0089-1",
+            "ids": {
+              "doi": "10.1007/s11263-007-0089-1",
+              "s2": "49deb4b90baf9d96b8c82aff582c9e1eb07c104c"
+            },
+            "title": "Integrating Automated Range Registration with Multiview Geometry for the Photorealistic Modeling of Large-Scale Scenes",
+            "year": 2008,
+            "venue": "International Journal of Computer Vision",
+            "citations": 136,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/49deb4b90baf9d96b8c82aff582c9e1eb07c104c",
+              "doi": "https://doi.org/10.1007/s11263-007-0089-1"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2003.1211499",
+            "ids": {
+              "doi": "10.1109/cvpr.2003.1211499",
+              "s2": "71368dccf5bf6c68b41cb24592696cf227e8292d"
+            },
+            "title": "Simultaneous pose and correspondence determination using line features",
+            "year": 2003,
+            "venue": "2003 IEEE Computer Society Conference on Computer Vision and Pattern Recognition, 2003. Proceedings.",
+            "citations": 122,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/71368dccf5bf6c68b41cb24592696cf227e8292d",
+              "doi": "https://doi.org/10.1109/cvpr.2003.1211499"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2005.80",
+            "ids": {
+              "doi": "10.1109/cvpr.2005.80",
+              "s2": "25c28a96f54e4ce0d4ed306d433bcc378c599c78"
+            },
+            "title": "Automatic 3D to 2D registration for the photorealistic rendering of urban scenes",
+            "year": 2005,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 106,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/25c28a96f54e4ce0d4ed306d433bcc378c599c78",
+              "doi": "https://doi.org/10.1109/cvpr.2005.80"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.ces.2006.11.018",
+            "ids": {
+              "doi": "10.1016/j.ces.2006.11.018",
+              "s2": "7f604ecdf2fa57f7ea811224f26d21db86276158"
+            },
+            "title": "Model-based object recognition to measure crystal size and shape distributions from in situ video images",
+            "year": 2007,
+            "citations": 98,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7f604ecdf2fa57f7ea811224f26d21db86276158",
+              "doi": "https://doi.org/10.1016/j.ces.2006.11.018"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2006.204",
+            "ids": {
+              "doi": "10.1109/cvpr.2006.204",
+              "s2": "b5484489d6de027d08c726e7d1878c3ef49ee60a"
+            },
+            "title": "Multiview Geometry for Texture Mapping 2D Images Onto 3D Range Data",
+            "year": 2006,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 96,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b5484489d6de027d08c726e7d1878c3ef49ee60a",
+              "doi": "https://doi.org/10.1109/cvpr.2006.204"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iccv.2001.937699",
+            "ids": {
+              "doi": "10.1109/iccv.2001.937699",
+              "s2": "d4d31f2bc0debfa9968b570e4207337d3bcfdfbd"
+            },
+            "title": "Automatic registration of 2-D with 3-D imagery in urban environments",
+            "year": 2001,
+            "venue": "Proceedings Eighth IEEE International Conference on Computer Vision. ICCV 2001",
+            "citations": 88,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d4d31f2bc0debfa9968b570e4207337d3bcfdfbd",
+              "doi": "https://doi.org/10.1109/iccv.2001.937699"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.05421",
+          "target": "doi:10.1006/cviu.1996.0037",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05421",
+          "target": "doi:10.1007/3-540-57132-9_8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05421",
+          "target": "doi:10.1109/34.134043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05421",
+          "target": "doi:10.1109/34.41365",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05421",
+          "target": "doi:10.1109/cvpr.1989.37893",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05421",
+          "target": "doi:10.1109/34.41381",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05421",
+          "target": "doi:10.1109/iccv.1990.139554",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05421",
+          "target": "doi:10.1109/70.88034",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.05421",
+          "target": "arxiv:2311.12660",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/tac.2002.808464",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1006/cviu.2002.0963",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/tpami.2016.2582162",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18363",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s11263-007-0089-1",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/cvpr.2003.1211499",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/cvpr.2005.80",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.ces.2006.11.018",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/cvpr.2006.204",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/iccv.2001.937699",
+          "target": "arxiv:2612.05421",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.12660",
+          "target": "doi:10.1109/cvpr.1989.37893",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.12660",
+          "target": "doi:10.1109/34.41365",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.12660",
+          "target": "doi:10.1007/3-540-57132-9_8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.12660",
+          "target": "doi:10.1109/70.88034",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18363",
+          "target": "doi:10.1109/cvpr.1989.37893",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18363",
+          "target": "doi:10.1109/34.134043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18363",
+          "target": "doi:10.1109/34.41365",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18363",
+          "target": "doi:10.1007/3-540-57132-9_8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18363",
+          "target": "doi:10.1109/34.41381",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18363",
+          "target": "arxiv:2311.12660",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18363",
+          "target": "doi:10.1109/iccv.1990.139554",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 105,
+      "errors": []
+    }
+  ]
+}

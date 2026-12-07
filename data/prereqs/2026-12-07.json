@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T13:30:21.001771Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2602.20247",
+      "pick_title": "Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity",
+      "source": "s2",
+      "references_seen": 251,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:astro-ph/0304382",
+            "ids": {
+              "arxiv": "astro-ph/0304382",
+              "doi": "10.1086/376392",
+              "s2": "664470451283ee91d53969be99b5179c7c0e9c1d"
+            },
+            "title": "Galactic Stellar and Substellar Initial Mass Function",
+            "year": 2003,
+            "citations": 6885,
+            "influential_citations": 2567,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/astro-ph/0304382",
+              "pdf": "https://arxiv.org/pdf/astro-ph/0304382",
+              "doi": "https://doi.org/10.1086/376392"
+            }
+          },
+          "label": "background",
+          "score": 8.275,
+          "reasons": [
+            "Influential reference for this paper",
+            "6.9k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "We presume a universal G. Chabrier ( 2003 ) initial mass function ( IMF ) .",
+          "supports": [
+            "arxiv:2602.20247"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.11946",
+            "ids": {
+              "arxiv": "2303.11946",
+              "doi": "10.3847/1538-4357/ad029e",
+              "s2": "b4e7e04b48ffdfedfb10a83c61d7a7df5030e19b"
+            },
+            "title": "A JWST/NIRSpec First Census of Broad-line AGNs at z = 4–7: Detection of 10 Faint AGNs with M BH ∼ 106–108 M ⊙ and Their Host Galaxy Properties",
+            "year": 2023,
+            "venue": "Astrophysical Journal",
+            "citations": 366,
+            "influential_citations": 58,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.11946",
+              "pdf": "https://arxiv.org/pdf/2303.11946",
+              "doi": "https://doi.org/10.3847/1538-4357/ad029e"
+            }
+          },
+          "label": "background",
+          "score": 5.937,
+          "reasons": [
+            "Influential reference for this paper",
+            "366 citations"
+          ],
+          "quote": "Indeed, spectroscopic data have revealed broad components in the emission lines detected in the spectra for many galaxies ( D. D. Kocevski et al. 2023; Y. Harikane et al. 2023b; R. Maiolino et al. 2024; A. J. Taylor et al. 2025a ) .",
+          "supports": [
+            "arxiv:2602.20247"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2208.01612",
+            "ids": {
+              "arxiv": "2208.01612",
+              "doi": "10.3847/1538-4365/acaaa9",
+              "s2": "45f8a15d72637aa34b55022162585e2829cbd35f"
+            },
+            "title": "A Comprehensive Study of Galaxies at z ∼ 9–16 Found in the Early JWST Data: Ultraviolet Luminosity Functions and Cosmic Star Formation History at the Pre-reionization Epoch",
+            "year": 2022,
+            "venue": "Astrophysical Journal Supplement Series",
+            "citations": 346,
+            "influential_citations": 47,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2208.01612",
+              "pdf": "https://arxiv.org/pdf/2208.01612",
+              "doi": "https://doi.org/10.3847/1538-4365/acaaa9"
+            }
+          },
+          "label": "background",
+          "score": 5.873,
+          "reasons": [
+            "Influential reference for this paper",
+            "346 citations"
+          ],
+          "quote": "Indeed, spectroscopic data have revealed broad components in the emission lines detected in the spectra for many galaxies ( D. D. Kocevski et al. 2023; Y. Harikane et al. 2023b; R. Maiolino et al. 2024; A. J. Taylor et al. 2025a ) .",
+          "supports": [
+            "arxiv:2602.20247"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.04362",
+      "pick_title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "source": "s2",
+      "references_seen": 158,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2009.03300",
+            "ids": {
+              "arxiv": "2009.03300",
+              "doi": "10.48550/arxiv.2009.03300",
+              "s2": "814a4f680b9ba6baba23b93499f4b48af1a27678"
+            },
+            "title": "Measuring Massive Multitask Language Understanding",
+            "year": 2020,
+            "venue": "International Conference on Learning Representations",
+            "citations": 10863,
+            "influential_citations": 2057,
+            "is_review": false,
+            "tldr": "While most recent models have near random-chance accuracy, the very largest GPT-3 model improves over random chance by almost 20 percentage points on average, however, on every one of the 57 tasks, the best models still need substantial improvements before they can reach expert-level accuracy.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2009.03300",
+              "pdf": "https://arxiv.org/pdf/2009.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2009.03300"
+            }
+          },
+          "label": "background",
+          "score": 4.886,
+          "reasons": [
+            "11k citations"
+          ],
+          "supports": [
+            "arxiv:2612.04362"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2103.03874",
+            "ids": {
+              "arxiv": "2103.03874",
+              "doi": "10.48550/arxiv.2103.03874",
+              "s2": "57d1e7ac339e783898f2c3b1af55737cbeee9fc5"
+            },
+            "title": "Measuring Mathematical Problem Solving With the MATH Dataset",
+            "year": 2021,
+            "venue": "NeurIPS Datasets and Benchmarks",
+            "citations": 7635,
+            "influential_citations": 1722,
+            "is_review": false,
+            "tldr": "This work introduces MATH, a new dataset of 12,500 challenging competition mathematics problems which can be used to teach models to generate answer derivations and explanations and shows that accuracy remains relatively low, even with enormous Transformer models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2103.03874",
+              "pdf": "https://arxiv.org/pdf/2103.03874",
+              "doi": "https://doi.org/10.48550/arxiv.2103.03874"
+            }
+          },
+          "label": "background",
+          "score": 4.724,
+          "reasons": [
+            "7.6k citations"
+          ],
+          "supports": [
+            "arxiv:2612.04362"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/nature14543",
+            "ids": {
+              "doi": "10.1038/nature14543",
+              "s2": "9ba6d7604f06479e64e292dd78d8a48c612dd374"
+            },
+            "title": "Design, fabrication and control of soft robots",
+            "year": 2015,
+            "venue": "Nature",
+            "citations": 5603,
+            "influential_citations": 83,
+            "is_review": true,
+            "tldr": "This Review discusses recent developments in the emerging field of soft robotics, and explores the design and control of soft-bodied robots composed of compliant materials.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9ba6d7604f06479e64e292dd78d8a48c612dd374",
+              "doi": "https://doi.org/10.1038/nature14543"
+            }
+          },
+          "label": "background",
+          "score": 4.461,
+          "reasons": [
+            "5.6k citations",
+            "Survey: a good entry point"
+          ],
+          "supports": [
+            "arxiv:2612.04362"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.05421",
+      "pick_title": "Iterative Pose Computation from Line Correspondences",
+      "source": "s2",
+      "references_seen": 9,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1006/cviu.1996.0037",
+            "ids": {
+              "doi": "10.1006/cviu.1996.0037",
+              "s2": "36bc490d902061a27b1c598725cd61ad9f1fd4b5"
+            },
+            "title": "Iterative Pose Estimation Using Coplanar Feature Points",
+            "year": 1996,
+            "venue": "Computer Vision and Image Understanding",
+            "citations": 276,
+            "influential_citations": 11,
+            "is_review": false,
+            "tldr": "This method iteratively refines up to two different pose estimates, and provides an associated quality measure for each pose, when the camera distance is large compared with the object depth, or when the accuracy of feature point extraction is low because of image noise.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/36bc490d902061a27b1c598725cd61ad9f1fd4b5",
+              "doi": "https://doi.org/10.1006/cviu.1996.0037"
+            }
+          },
+          "label": "background",
+          "score": 5.494,
+          "reasons": [
+            "Influential reference for this paper",
+            "276 citations"
+          ],
+          "quote": "This paper extends the work on pose estimation from point matches [2, 8, 11] to line matches.",
+          "supports": [
+            "arxiv:2612.05421"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/3-540-57132-9_8",
+            "ids": {
+              "doi": "10.1007/3-540-57132-9_8",
+              "s2": "86778c6ae42381fd6620f1ba8c870e3b887285fb"
+            },
+            "title": "A New Approach to Visual Servoing in Robotics",
+            "year": 1992,
+            "venue": "Geometric Reasoning for Perception and Action",
+            "citations": 1815,
+            "influential_citations": 107,
+            "is_review": true,
+            "tldr": "Vision-based control in robotics based on considering a vision system as a specific sensor dedicated to a task and included in a control servo loop is described, and stability and robustness questions arise.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/86778c6ae42381fd6620f1ba8c870e3b887285fb",
+              "doi": "https://doi.org/10.1007/3-540-57132-9_8"
+            }
+          },
+          "label": "background",
+          "score": 4.124,
+          "reasons": [
+            "1.8k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "If only one camera is being used, pose computation becomes crucial [4] and it must be performed in a few milliseconds.",
+          "supports": [
+            "arxiv:2612.05421"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/34.134043",
+            "ids": {
+              "doi": "10.1109/34.134043",
+              "s2": "d11bf8b06cf96d90e1ee3dd6467c5c92ac53e9a1"
+            },
+            "title": "Fitting Parameterized Three-Dimensional Models to Images",
+            "year": 1991,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 1041,
+            "influential_citations": 45,
+            "is_review": false,
+            "tldr": "Current methods of parameter solving are extended to handle objects with arbitrary curved surfaces and with any number of internal parameters representing articulation, variable dimensions, or surface deformations to allow model-based vision to be used for a much wider class of problems than was possible with previous methods.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d11bf8b06cf96d90e1ee3dd6467c5c92ac53e9a1",
+              "doi": "https://doi.org/10.1109/34.134043"
+            }
+          },
+          "label": "background",
+          "score": 3.246,
+          "reasons": [
+            "1.0k citations"
+          ],
+          "quote": "A large majority of the proposed methods use point correspondences [2, 5, 8, 10, 13].",
+          "supports": [
+            "arxiv:2612.05421"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
