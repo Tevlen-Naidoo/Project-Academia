@@ -1,0 +1,654 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T14:32:21.237638Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.11007",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.11007",
+            "ids": {
+              "arxiv": "2612.11007"
+            },
+            "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+            "year": 2026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.11007",
+              "pdf": "https://arxiv.org/pdf/2612.11007"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.11007: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.11007/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.06851",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.06851",
+            "ids": {
+              "arxiv": "2612.06851",
+              "openalex": "W7247340820"
+            },
+            "title": "Asynchronous Agentic Poisoning",
+            "year": 2026,
+            "venue": "NeurIPS 2026",
+            "citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.06851",
+              "pdf": "https://arxiv.org/pdf/2612.06851"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.11366",
+            "ids": {
+              "arxiv": "2303.11366",
+              "doi": "10.52202/075280-0377",
+              "s2": "0671fd553dd670a4e820553a974bc48040ba0819"
+            },
+            "title": "Reflexion: language agents with verbal reinforcement learning",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 7307,
+            "influential_citations": 493,
+            "is_review": false,
+            "tldr": "Reflexion is a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback, which obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning).",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.11366",
+              "pdf": "https://arxiv.org/pdf/2303.11366",
+              "doi": "https://doi.org/10.52202/075280-0377"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.10144",
+            "ids": {
+              "arxiv": "2308.10144",
+              "doi": "10.48550/arxiv.2308.10144",
+              "s2": "5e4597eb21a393b23e473cf66cb5ae8b27cab03e"
+            },
+            "title": "ExpeL: LLM Agents Are Experiential Learners",
+            "year": 2023,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 1485,
+            "influential_citations": 131,
+            "is_review": false,
+            "tldr": "The Experiential Learning (ExpeL) agent autonomously gathers experiences and extracts knowledge using natural language from a collection of training tasks, indicating a consistent enhancement in its performance as it accumulates experiences.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.10144",
+              "pdf": "https://arxiv.org/pdf/2308.10144",
+              "doi": "https://doi.org/10.48550/arxiv.2308.10144"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.08774",
+            "ids": {
+              "arxiv": "2303.08774",
+              "s2": "163b4d6a79a5b19af88b8585456363340d9efd04"
+            },
+            "title": "GPT-4 Technical Report",
+            "year": 2023,
+            "citations": 29061,
+            "influential_citations": 3437,
+            "is_review": false,
+            "tldr": "GPT-4, a large-scale, multimodal model which can accept image and text inputs and produce text outputs, is developed, a Transformer-based model pre-trained to predict the next token in a document which exhibits human-level performance on various professional and academic benchmarks.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.08774",
+              "pdf": "https://arxiv.org/pdf/2303.08774"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.26354",
+            "ids": {
+              "arxiv": "2509.26354",
+              "doi": "10.48550/arxiv.2509.26354",
+              "s2": "adf7a79bb91c25440c0e309a2db80cd32fc70bb6"
+            },
+            "title": "Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 84,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.26354",
+              "pdf": "https://arxiv.org/pdf/2509.26354",
+              "doi": "https://doi.org/10.48550/arxiv.2509.26354"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2210.03629",
+            "ids": {
+              "arxiv": "2210.03629",
+              "s2": "99832586d55f540f603637e458a292406a0ed75d"
+            },
+            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+            "year": 2022,
+            "venue": "International Conference on Learning Representations",
+            "citations": 14969,
+            "influential_citations": 1378,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2210.03629",
+              "pdf": "https://arxiv.org/pdf/2210.03629"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.09388",
+            "ids": {
+              "arxiv": "2505.09388",
+              "s2": "d2d84d56f730f81d276a02b48d5d44db5bde0b4a"
+            },
+            "title": "Qwen3 Technical Report",
+            "year": 2025,
+            "citations": 11055,
+            "influential_citations": 1617,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.09388",
+              "pdf": "https://arxiv.org/pdf/2505.09388"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1809.09600",
+            "ids": {
+              "arxiv": "1809.09600",
+              "doi": "10.18653/v1/d18-1259",
+              "s2": "22655979df781d222eaf812b0d325fa9adf11594"
+            },
+            "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+            "year": 2018,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 6339,
+            "influential_citations": 1297,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1809.09600",
+              "pdf": "https://arxiv.org/pdf/1809.09600",
+              "doi": "https://doi.org/10.18653/v1/d18-1259"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.15043",
+            "ids": {
+              "arxiv": "2307.15043",
+              "s2": "47030369e97cc44d4b2e3cf1be85da0fd134904a"
+            },
+            "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 4280,
+            "influential_citations": 1010,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.15043",
+              "pdf": "https://arxiv.org/pdf/2307.15043"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.17651",
+            "ids": {
+              "arxiv": "2303.17651",
+              "doi": "10.48550/arxiv.2303.17651",
+              "s2": "3aaf6a2cbad5850ad81ab5c163599cb3d523436f"
+            },
+            "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 5980,
+            "influential_citations": 358,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.17651",
+              "pdf": "https://arxiv.org/pdf/2303.17651",
+              "doi": "https://doi.org/10.48550/arxiv.2303.17651"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/5.771065",
+            "ids": {
+              "doi": "10.1109/5.771065",
+              "s2": "338fb47af668cd9f8eb1dd1e7ea1006fb31d9262"
+            },
+            "title": "Information hiding-a survey",
+            "year": 1999,
+            "venue": "Proceedings of the IEEE",
+            "citations": 3034,
+            "influential_citations": 91,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/338fb47af668cd9f8eb1dd1e7ea1006fb31d9262",
+              "doi": "https://doi.org/10.1109/5.771065"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1808.06226",
+            "ids": {
+              "arxiv": "1808.06226",
+              "doi": "10.18653/v1/d18-2012",
+              "s2": "b5246fa284f86b544a7c31f050b3bd0defd053fd"
+            },
+            "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
+            "year": 2018,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 4549,
+            "influential_citations": 285,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1808.06226",
+              "pdf": "https://arxiv.org/pdf/1808.06226",
+              "doi": "https://doi.org/10.18653/v1/d18-2012"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.02054",
+            "ids": {
+              "arxiv": "1910.02054",
+              "doi": "10.1109/sc41405.2020.00024",
+              "s2": "00c957711b12468cb38424caccdf5291bb354033"
+            },
+            "title": "ZeRO: Memory optimizations Toward Training Trillion Parameter Models",
+            "year": 2019,
+            "venue": "International Conference for High Performance Computing, Networking, Storage and Analysis",
+            "citations": 2347,
+            "influential_citations": 186,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.02054",
+              "pdf": "https://arxiv.org/pdf/1910.02054",
+              "doi": "https://doi.org/10.1109/sc41405.2020.00024"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.08560",
+            "ids": {
+              "arxiv": "2310.08560",
+              "doi": "10.48550/arxiv.2310.08560",
+              "s2": "908dad62c0e43d80e3e3cb3c0402f7c71c70499c"
+            },
+            "title": "MemGPT: Towards LLMs as Operating Systems",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 2061,
+            "influential_citations": 159,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.08560",
+              "pdf": "https://arxiv.org/pdf/2310.08560",
+              "doi": "https://doi.org/10.48550/arxiv.2310.08560"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.03693",
+            "ids": {
+              "arxiv": "2310.03693",
+              "doi": "10.48550/arxiv.2310.03693",
+              "s2": "0e0e706e13f160e74cac9556f28ab9a358c148d2"
+            },
+            "title": "Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1574,
+            "influential_citations": 219,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.03693",
+              "pdf": "https://arxiv.org/pdf/2310.03693",
+              "doi": "https://doi.org/10.48550/arxiv.2310.03693"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.17753",
+            "ids": {
+              "arxiv": "2402.17753",
+              "doi": "10.48550/arxiv.2402.17753",
+              "s2": "0bf3a1867f7245b8a702093901c66b08b518eafc"
+            },
+            "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+            "year": 2024,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 1256,
+            "influential_citations": 247,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.17753",
+              "pdf": "https://arxiv.org/pdf/2402.17753",
+              "doi": "https://doi.org/10.48550/arxiv.2402.17753"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.19413",
+            "ids": {
+              "arxiv": "2504.19413",
+              "doi": "10.48550/arxiv.2504.19413",
+              "s2": "1d9c21a0fdb1cc16a32c5d490ebaf98436a23382"
+            },
+            "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+            "year": 2025,
+            "venue": "European Conference on Artificial Intelligence",
+            "citations": 1013,
+            "influential_citations": 195,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.19413",
+              "pdf": "https://arxiv.org/pdf/2504.19413",
+              "doi": "https://doi.org/10.48550/arxiv.2504.19413"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.10250",
+            "ids": {
+              "arxiv": "2305.10250",
+              "doi": "10.48550/arxiv.2305.10250",
+              "s2": "c3a59e1e405e7c28319e5a1c5b5241f9b340cf63"
+            },
+            "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+            "year": 2023,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 974,
+            "influential_citations": 67,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.10250",
+              "pdf": "https://arxiv.org/pdf/2305.10250",
+              "doi": "https://doi.org/10.48550/arxiv.2305.10250"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2407.12784",
+            "ids": {
+              "arxiv": "2407.12784",
+              "doi": "10.48550/arxiv.2407.12784",
+              "s2": "b6948a9e8b3eec5a56a80c69727154fcd7ececce"
+            },
+            "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 680,
+            "influential_citations": 75,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2407.12784",
+              "pdf": "https://arxiv.org/pdf/2407.12784",
+              "doi": "https://doi.org/10.48550/arxiv.2407.12784"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2303.11366",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2308.10144",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2303.08774",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2509.26354",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2307.15043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2303.17651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "doi:10.1109/5.771065",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:1808.06226",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:1910.02054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2310.08560",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2310.03693",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2402.17753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2504.19413",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2305.10250",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06851",
+          "target": "arxiv:2407.12784",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11366",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11366",
+          "target": "arxiv:2303.08774",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11366",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11366",
+          "target": "arxiv:2303.17651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.10144",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.10144",
+          "target": "arxiv:2303.08774",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.10144",
+          "target": "arxiv:2303.11366",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.10144",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2210.03629",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2310.08560",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2310.03693",
+          "target": "arxiv:2303.08774",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2310.03693",
+          "target": "arxiv:2307.15043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.19413",
+          "target": "arxiv:2310.08560",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.19413",
+          "target": "arxiv:2402.17753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.19413",
+          "target": "arxiv:2303.11366",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.19413",
+          "target": "arxiv:2305.10250",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2407.12784",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2407.12784",
+          "target": "arxiv:2307.15043",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.10354",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.10354",
+            "ids": {
+              "arxiv": "2612.10354"
+            },
+            "title": "Nanolize Code with Agents",
+            "year": 2026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.10354",
+              "pdf": "https://arxiv.org/pdf/2612.10354"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.10354: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.10354/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

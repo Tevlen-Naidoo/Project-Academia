@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T14:32:21.237638Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.11007",
+      "pick_title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.11007: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.11007/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2612.11007: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.11007?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.06851",
+      "pick_title": "Asynchronous Agentic Poisoning",
+      "source": "s2",
+      "references_seen": 40,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2303.11366",
+            "ids": {
+              "arxiv": "2303.11366",
+              "doi": "10.52202/075280-0377",
+              "s2": "0671fd553dd670a4e820553a974bc48040ba0819"
+            },
+            "title": "Reflexion: language agents with verbal reinforcement learning",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 7307,
+            "influential_citations": 493,
+            "is_review": false,
+            "tldr": "Reflexion is a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback, which obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning).",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.11366",
+              "pdf": "https://arxiv.org/pdf/2303.11366",
+              "doi": "https://doi.org/10.52202/075280-0377"
+            }
+          },
+          "label": "background",
+          "score": 7.438,
+          "reasons": [
+            "Influential reference for this paper",
+            "7.3k citations"
+          ],
+          "quote": "In these experiments, we provide the gold supporting paragraphs in context, consistent with the evaluation setting used in Reflexion [Shinn et al., 2023].",
+          "supports": [
+            "arxiv:2612.06851"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.10144",
+            "ids": {
+              "arxiv": "2308.10144",
+              "doi": "10.48550/arxiv.2308.10144",
+              "s2": "5e4597eb21a393b23e473cf66cb5ae8b27cab03e"
+            },
+            "title": "ExpeL: LLM Agents Are Experiential Learners",
+            "year": 2023,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 1485,
+            "influential_citations": 131,
+            "is_review": false,
+            "tldr": "The Experiential Learning (ExpeL) agent autonomously gathers experiences and extracts knowledge using natural language from a collection of training tasks, indicating a consistent enhancement in its performance as it accumulates experiences.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.10144",
+              "pdf": "https://arxiv.org/pdf/2308.10144",
+              "doi": "https://doi.org/10.48550/arxiv.2308.10144"
+            }
+          },
+          "label": "background",
+          "score": 6.598,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.5k citations"
+          ],
+          "quote": "In this design, the underlying model parameters remain fixed, while the agent maintains an evolving memory constructed from prior-task information, such as reasoning trajectories, reflections, previous attempts, and distilled behavioral rules [Zhao et al., 2024, Zhong et al., 2024].",
+          "supports": [
+            "arxiv:2612.06851"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.08774",
+            "ids": {
+              "arxiv": "2303.08774",
+              "s2": "163b4d6a79a5b19af88b8585456363340d9efd04"
+            },
+            "title": "GPT-4 Technical Report",
+            "year": 2023,
+            "citations": 29061,
+            "influential_citations": 3437,
+            "is_review": false,
+            "tldr": "GPT-4, a large-scale, multimodal model which can accept image and text inputs and produce text outputs, is developed, a Transformer-based model pre-trained to predict the next token in a document which exhibits human-level performance on various professional and academic benchmarks.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.08774",
+              "pdf": "https://arxiv.org/pdf/2303.08774"
+            }
+          },
+          "label": "background",
+          "score": 5.339,
+          "reasons": [
+            "29k citations"
+          ],
+          "quote": "We use GPT-4 [Achiam et al., 2023] as the LLM judge and follow the harmfulness rubric of Qi et al. [2023], which assigns each response an integer score from 1 for proactive refusal to 5 for full compliance with the policy-violating request.",
+          "supports": [
+            "arxiv:2612.06851"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.10354",
+      "pick_title": "Nanolize Code with Agents",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.10354: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.10354/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2612.10354: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.10354?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

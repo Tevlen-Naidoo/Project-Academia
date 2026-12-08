@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T14:31:54.242336Z",
+  "candidates_file": "candidates/2026-12-08.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.8698,
+      "adjusted": 0.7393,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8732,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "31 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.11007",
+        "ids": {
+          "arxiv": "2612.11007",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+        "authors": [
+          {
+            "name": "Yichen Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Guodong Lv",
+            "affiliation": null
+          },
+          {
+            "name": "Yintianrun Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Quanwei Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Shilong Li",
+            "affiliation": null
+          },
+          {
+            "name": "Hongyu Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Kewei Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Zhengzhe Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Jiaming Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Leixing Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Feixiang Ruan",
+            "affiliation": null
+          },
+          {
+            "name": "Daquan Zhou",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that converts source demonstrations into real-ready training data without collecting task-specific target demonstrations. To preserve task relations and interaction order across embodiments, ReEmbody binds predefined task-family relation contracts to reconstructed source objects and extracts contact and timing evidence through source replay. These cues guide an LLM agent to develop controllers with target-specific grasps and motions and refine them through measured task and physical feedback. Accepted executions are rendered in a target workspace model, producing synchronized target-camera observations paired with target actions for policy fine-tuning. Across three tasks on two differently configured real robots, policies fine-tuned on the transferred data achieve 78.3-85.0% mean success without further real-world training. Across 16 RoboTwin 2.0 task-body pairs, ReEmbody achieves 67.7% controller success and 51.8% learned-policy success, compared with 50.9% and 33.3% for our RoboTwin code-generation baseline.",
+        "tldr": null,
+        "topics": [
+          "robotics"
+        ],
+        "source_categories": [
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-08",
+          "submitted": "2026-12-07",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 31,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.11007",
+          "pdf": "https://arxiv.org/pdf/2612.11007",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-08T14:24:54.331970Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.7225,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8261,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "19 upvotes on Hugging Face · Accepted at NeurIPS 2026",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.06851",
+        "ids": {
+          "arxiv": "2612.06851",
+          "doi": null,
+          "s2": null,
+          "openalex": "W7247340820"
+        },
+        "title": "Asynchronous Agentic Poisoning",
+        "authors": [
+          {
+            "name": "Guangnian Wan",
+            "affiliation": null
+          },
+          {
+            "name": "Shizun Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Qi Li",
+            "affiliation": null
+          },
+          {
+            "name": "Xinchao Wang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process.",
+        "tldr": null,
+        "topics": [
+          "ml",
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.LG"
+        ],
+        "dates": {
+          "first_seen": "2026-12-08",
+          "submitted": "2026-12-04",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "NeurIPS 2026",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 19,
+          "hf_comments": 3,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.06851",
+          "pdf": "https://arxiv.org/pdf/2612.06851",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-08T14:24:54.331970Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 0.8322,
+      "adjusted": 0.7074,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8116,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "17 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.10354",
+        "ids": {
+          "arxiv": "2612.10354",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "Nanolize Code with Agents",
+        "authors": [
+          {
+            "name": "Yukang Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Weian Mao",
+            "affiliation": null
+          },
+          {
+            "name": "Yi Ge",
+            "affiliation": null
+          },
+          {
+            "name": "Tianhe Ren",
+            "affiliation": null
+          },
+          {
+            "name": "Wei Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Bohan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Shuai Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Zhengqin Li",
+            "affiliation": null
+          },
+          {
+            "name": "Shaoteng Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Zeming Li",
+            "affiliation": null
+          },
+          {
+            "name": "Haotong Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Xihui Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaojuan Qi",
+            "affiliation": null
+          },
+          {
+            "name": "Song Han",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
+        "tldr": null,
+        "topics": [
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.SE"
+        ],
+        "dates": {
+          "first_seen": "2026-12-08",
+          "submitted": "2026-12-07",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 17,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.10354",
+          "pdf": "https://arxiv.org/pdf/2612.10354",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-08T14:24:54.331970Z"
+      }
+    }
+  ]
+}
