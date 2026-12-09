@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T16:48:18.645059Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2507.03090",
+      "pick_title": "Evolving dark sector and the dark dimension scenario",
+      "source": "s2",
+      "references_seen": 2,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.5260/chara.21.2.8",
+            "ids": {
+              "doi": "10.5260/chara.21.2.8",
+              "s2": "8a2cfaf2ea4e08bb0cdad68f49136c4a3a28c2ab"
+            },
+            "title": "arXiv",
+            "year": 2019,
+            "venue": "Charleston Advisor",
+            "citations": 17296,
+            "influential_citations": 1000,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8a2cfaf2ea4e08bb0cdad68f49136c4a3a28c2ab",
+              "doi": "https://doi.org/10.5260/chara.21.2.8"
+            }
+          },
+          "label": "background",
+          "score": 5.391,
+          "reasons": [
+            "17k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "On the other hand, positive values of potential V are expected to be unstable in a particular way (the de Sitter Conjecture [12] and the Trans-Planckian Censorship Conjecture (TCC) [13]).",
+          "supports": [
+            "arxiv:2507.03090"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:2317f2684ba0d68d2488be5f83d1f398bb457751",
+            "ids": {
+              "s2": "2317f2684ba0d68d2488be5f83d1f398bb457751"
+            },
+            "title": "Cobaya: Bayesian analysis in cosmology",
+            "year": 2019,
+            "citations": 226,
+            "influential_citations": 24,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2317f2684ba0d68d2488be5f83d1f398bb457751"
+            }
+          },
+          "label": "background",
+          "score": 2.584,
+          "reasons": [
+            "226 citations"
+          ],
+          "quote": "Specifically, we run Metropolis– Hastings Markov Chain Monte Carlo (MCMC) simulations using the Boltzmann solver CLASS [52] and the sampler Cobaya [53, 54].",
+          "supports": [
+            "arxiv:2507.03090"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": [
+        "TLDR lookup: batch at 0: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=paperId%2CexternalIds%2Cvenue%2CpublicationVenue%2CpublicationTypes%2Cjournal%2CpublicationDate%2CcitationCount%2CinfluentialCitationCount%2Ctldr"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.13388",
+      "pick_title": "The Encoding Complexity of Two Dimensional Range Minimum Data Structures",
+      "source": "s2",
+      "references_seen": 11,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1137/0213024",
+            "ids": {
+              "doi": "10.1137/0213024",
+              "s2": "8867d059dda279b1aed4a0301e4e46f9daf65174"
+            },
+            "title": "Fast Algorithms for Finding Nearest Common Ancestors",
+            "year": 1984,
+            "venue": "SIAM journal on computing (Print)",
+            "citations": 1257,
+            "influential_citations": 93,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8867d059dda279b1aed4a0301e4e46f9daf65174",
+              "doi": "https://doi.org/10.1137/0213024"
+            }
+          },
+          "label": "read_first",
+          "score": 5.466,
+          "reasons": [
+            "Cited for its method",
+            "1.3k citations"
+          ],
+          "quote": "This property has been utilized to design data structures that support 1D-RMQs in constant time [8, 9].",
+          "supports": [
+            "arxiv:2612.13388"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/800057.808675",
+            "ids": {
+              "doi": "10.1145/800057.808675",
+              "s2": "0aa8834dd137341371dd78b35c1ba12f2429f526"
+            },
+            "title": "Scaling and related techniques for geometry problems",
+            "year": 1984,
+            "venue": "Symposium on the Theory of Computing",
+            "citations": 541,
+            "influential_citations": 53,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0aa8834dd137341371dd78b35c1ba12f2429f526",
+              "doi": "https://doi.org/10.1145/800057.808675"
+            }
+          },
+          "label": "background",
+          "score": 5.053,
+          "reasons": [
+            "Cited for its method",
+            "541 citations"
+          ],
+          "quote": "Study of the 1D-RMQ and 2D-RMQ problems dates back to three decades ago, when data structures of linear size were proposed for both of the problems [8, 3].",
+          "supports": [
+            "arxiv:2612.13388"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1137/090779759",
+            "ids": {
+              "doi": "10.1137/090779759",
+              "s2": "d093047cb47f7f48ff633ac0ad61e3ca3564a9be"
+            },
+            "title": "Space-Efficient Preprocessing Schemes for Range Minimum Queries on Static Arrays",
+            "year": 2011,
+            "venue": "SIAM journal on computing (Print)",
+            "citations": 268,
+            "influential_citations": 38,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d093047cb47f7f48ff633ac0ad61e3ca3564a9be",
+              "doi": "https://doi.org/10.1137/090779759"
+            }
+          },
+          "label": "background",
+          "score": 4.739,
+          "reasons": [
+            "Cited for its method",
+            "268 citations"
+          ],
+          "quote": "Sadakane [10] and then Fischer and Heun [7] improved the space to 4n+ o(n) and 2n+ o(n) bits respectively by representing the Cartesian tree using succinct encoding of the topology of the tree and utilizing the encoding to support LCA queries (in fact, Fischer and Heun [7] proposed a representation…",
+          "supports": [
+            "arxiv:2612.13388"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.jda.2006.03.011",
+            "ids": {
+              "doi": "10.1016/j.jda.2006.03.011",
+              "s2": "b8b7e7efb4b953c37df02ebac1655795a25e08d1"
+            },
+            "title": "Succinct data structures for flexible text retrieval systems",
+            "year": 2007,
+            "venue": "J. Discrete Algorithms",
+            "citations": 178,
+            "influential_citations": 32,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b8b7e7efb4b953c37df02ebac1655795a25e08d1",
+              "doi": "https://doi.org/10.1016/j.jda.2006.03.011"
+            }
+          },
+          "label": "background",
+          "score": 4.562,
+          "reasons": [
+            "Cited for its method",
+            "178 citations"
+          ],
+          "quote": "Sadakane [10] and then Fischer and Heun [7] improved the space to 4n+ o(n) and 2n+ o(n) bits respectively by representing the Cartesian tree using succinct encoding of the topology of the tree and utilizing the encoding to support LCA queries (in fact, Fischer and Heun [7] proposed a representation…",
+          "supports": [
+            "arxiv:2612.13388"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.09025",
+      "pick_title": "Advancements in Microwave Bone Imaging: Tomographic Reconstruction of an Anthropomorphic Calcaneus Phantom Using a Specialized Imaging Prototype for Bone Health Applications",
+      "source": "s2",
+      "references_seen": 53,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1088/0031-9155/51/23/006",
+            "ids": {
+              "doi": "10.1088/0031-9155/51/23/006",
+              "s2": "bc70afe483173b0b76718119e7936e39c8e9c969"
+            },
+            "title": "Dielectric measurement: error analysis and assessment of uncertainty",
+            "year": 2006,
+            "venue": "Physics in Medicine and Biology",
+            "citations": 218,
+            "influential_citations": 35,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bc70afe483173b0b76718119e7936e39c8e9c969",
+              "doi": "https://doi.org/10.1088/0031-9155/51/23/006"
+            }
+          },
+          "label": "background",
+          "score": 5.651,
+          "reasons": [
+            "Influential reference for this paper",
+            "218 citations"
+          ],
+          "quote": "A comparison against the properties of the corresponding human tissues is provided as well, from [18], [42].",
+          "supports": [
+            "arxiv:2612.09025"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tbme.2015.2465867",
+            "ids": {
+              "doi": "10.1109/tbme.2015.2465867",
+              "s2": "2444117440ace8e255cc5acbef9c634ca916fb79"
+            },
+            "title": "An Early Clinical Study of Time-Domain Microwave Radar for Breast Health Monitoring",
+            "year": 2016,
+            "venue": "IEEE Transactions on Biomedical Engineering",
+            "citations": 193,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2444117440ace8e255cc5acbef9c634ca916fb79",
+              "doi": "https://doi.org/10.1109/tbme.2015.2465867"
+            }
+          },
+          "label": "background",
+          "score": 5.282,
+          "reasons": [
+            "Influential reference for this paper",
+            "193 citations"
+          ],
+          "quote": "As an example, they have been used in a system involving a 16-element antenna array on patients in the field of breast imaging applications [9], [43], [44].",
+          "supports": [
+            "arxiv:2612.09025"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tbme.2012.2209202",
+            "ids": {
+              "doi": "10.1109/tbme.2012.2209202",
+              "s2": "40781d1239361b5be66e62fdfc2253489bd6f20a"
+            },
+            "title": "Clinical Microwave Tomographic Imaging of the Calcaneus: A First-in-Human Case Study of Two Subjects",
+            "year": 2012,
+            "venue": "IEEE Transactions on Biomedical Engineering",
+            "citations": 124,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/40781d1239361b5be66e62fdfc2253489bd6f20a",
+              "doi": "https://doi.org/10.1109/tbme.2012.2209202"
+            }
+          },
+          "label": "background",
+          "score": 5.234,
+          "reasons": [
+            "Influential reference for this paper",
+            "124 citations"
+          ],
+          "quote": "Moreover, the existing works in the literature focused on the characterization of the properties of the bone tissues, are limited to a small frequency range of up to nearly 1 GHz [2], [21].",
+          "supports": [
+            "arxiv:2612.09025"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

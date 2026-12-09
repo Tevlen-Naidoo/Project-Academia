@@ -1,0 +1,1726 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T16:48:18.645059Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2507.03090",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2507.03090",
+            "ids": {
+              "arxiv": "2507.03090",
+              "doi": "10.1103/1rsq-cv2m",
+              "s2": "b7627eb392d13bd5db5f8e2587e6b34d9115cd8e",
+              "openalex": "W7172302503"
+            },
+            "title": "Evolving dark sector and the dark dimension scenario",
+            "year": 2026,
+            "venue": "Physical Review D",
+            "citations": 51,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.03090",
+              "pdf": "https://arxiv.org/pdf/2507.03090",
+              "doi": "https://doi.org/10.1103/1rsq-cv2m"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5260/chara.21.2.8",
+            "ids": {
+              "doi": "10.5260/chara.21.2.8",
+              "s2": "8a2cfaf2ea4e08bb0cdad68f49136c4a3a28c2ab"
+            },
+            "title": "arXiv",
+            "year": 2019,
+            "venue": "Charleston Advisor",
+            "citations": 17296,
+            "influential_citations": 1000,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8a2cfaf2ea4e08bb0cdad68f49136c4a3a28c2ab",
+              "doi": "https://doi.org/10.5260/chara.21.2.8"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:2317f2684ba0d68d2488be5f83d1f398bb457751",
+            "ids": {
+              "s2": "2317f2684ba0d68d2488be5f83d1f398bb457751"
+            },
+            "title": "Cobaya: Bayesian analysis in cosmology",
+            "year": 2019,
+            "citations": 226,
+            "influential_citations": 24,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2317f2684ba0d68d2488be5f83d1f398bb457751"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.16415",
+            "ids": {
+              "arxiv": "2503.16415",
+              "doi": "10.1103/w4qb-plk8",
+              "s2": "cf40a06976ac10544f37551a30cace2667001042"
+            },
+            "title": "Apparent w<-1 and a Lower S_{8} from Dark Axion and Dark Baryons Interactions.",
+            "year": 2025,
+            "venue": "Physical Review Letters",
+            "citations": 100,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.16415",
+              "pdf": "https://arxiv.org/pdf/2503.16415",
+              "doi": "https://doi.org/10.1103/w4qb-plk8"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2508.01759",
+            "ids": {
+              "arxiv": "2508.01759",
+              "doi": "10.1103/r6cx-8ghz",
+              "s2": "0050d7f343989e80ab3cdfff538fde7241aa6682"
+            },
+            "title": "Resolving the Planck-DESI tension by nonminimally coupled quintessence",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 48,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.01759",
+              "pdf": "https://arxiv.org/pdf/2508.01759",
+              "doi": "https://doi.org/10.1103/r6cx-8ghz"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.13989",
+            "ids": {
+              "arxiv": "2507.13989",
+              "doi": "10.1088/1475-7516/2025/11/078",
+              "s2": "c0b3965cd627a399088e1a12c37917fef53f63aa"
+            },
+            "title": "Testing signatures of phantom crossing through full-shape galaxy clustering analysis",
+            "year": 2025,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 43,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.13989",
+              "pdf": "https://arxiv.org/pdf/2507.13989",
+              "doi": "https://doi.org/10.1088/1475-7516/2025/11/078"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.13925",
+            "ids": {
+              "arxiv": "2507.13925",
+              "doi": "10.1088/1475-7516/2025/11/064",
+              "s2": "99c3234fc3ca07f11f7e70933c8fcea90bae9bfe"
+            },
+            "title": "Exotic dark matter and the DESI anomaly",
+            "year": 2025,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 39,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.13925",
+              "pdf": "https://arxiv.org/pdf/2507.13925",
+              "doi": "https://doi.org/10.1088/1475-7516/2025/11/064"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2508.19101",
+            "ids": {
+              "arxiv": "2508.19101",
+              "doi": "10.1088/1475-7516/2026/03/044",
+              "s2": "489b68de748a331ca9379e6b6d4f4c63c1b87ff8"
+            },
+            "title": "Quintessential dark energy crossing the phantom divide",
+            "year": 2025,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 38,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.19101",
+              "pdf": "https://arxiv.org/pdf/2508.19101",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/03/044"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.18274",
+            "ids": {
+              "arxiv": "2507.18274",
+              "doi": "10.1088/1475-7516/2026/01/062",
+              "s2": "cfbcbd73ba721d0d42c008a2ea295ab62c35b0fe"
+            },
+            "title": "Phantom crossing or dark interaction?",
+            "year": 2025,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 37,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.18274",
+              "pdf": "https://arxiv.org/pdf/2507.18274",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/01/062"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.17969",
+            "ids": {
+              "arxiv": "2507.17969",
+              "doi": "10.1103/1gj5-3x4m",
+              "s2": "8f868f94228ba37cfa50670f14c828e4bb603725"
+            },
+            "title": "Designing concordant distances in the age of precision cosmology: The impact of density fluctuations",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 17,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.17969",
+              "pdf": "https://arxiv.org/pdf/2507.17969",
+              "doi": "https://doi.org/10.1103/1gj5-3x4m"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.08449",
+            "ids": {
+              "arxiv": "2604.08449",
+              "doi": "10.1088/1475-7516/2026/09/115",
+              "s2": "837f8bcbeb9083696c6c9ad9abfe8108fa31a8c5"
+            },
+            "title": "Coupled Dark Energy and Dark Matter for DESI: An Effective Guide to the Phantom Divide",
+            "year": 2026,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 16,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.08449",
+              "pdf": "https://arxiv.org/pdf/2604.08449",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/09/115"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.18131",
+            "ids": {
+              "arxiv": "2603.18131",
+              "doi": "10.1088/1475-7516/2026/08/072",
+              "s2": "4a9b84482fa39facf5a3d6713a90869897d4fa1f"
+            },
+            "title": "High-redshift physics from the acoustic scale",
+            "year": 2026,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 15,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.18131",
+              "pdf": "https://arxiv.org/pdf/2603.18131",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/08/072"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.00098",
+            "ids": {
+              "arxiv": "2510.00098",
+              "doi": "10.1088/1475-7516/2026/06/055",
+              "s2": "c9807e36cf42441b2250373e1b09a7c8f64a5dbc"
+            },
+            "title": "Dark forces suppress structure growth",
+            "year": 2025,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 15,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.00098",
+              "pdf": "https://arxiv.org/pdf/2510.00098",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/06/055"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2507.03090",
+          "target": "doi:10.5260/chara.21.2.8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.03090",
+          "target": "s2:2317f2684ba0d68d2488be5f83d1f398bb457751",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.16415",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.01759",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.13989",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.13925",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19101",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.18274",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.17969",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.08449",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.18131",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.00098",
+          "target": "arxiv:2507.03090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.01759",
+          "target": "arxiv:2503.16415",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.01759",
+          "target": "doi:10.5260/chara.21.2.8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.01759",
+          "target": "s2:2317f2684ba0d68d2488be5f83d1f398bb457751",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.01759",
+          "target": "arxiv:2507.13925",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.13925",
+          "target": "arxiv:2503.16415",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19101",
+          "target": "arxiv:2507.13989",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19101",
+          "target": "arxiv:2508.01759",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19101",
+          "target": "arxiv:2507.18274",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19101",
+          "target": "arxiv:2503.16415",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.19101",
+          "target": "arxiv:2507.13925",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.18274",
+          "target": "arxiv:2507.13989",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.18274",
+          "target": "arxiv:2503.16415",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.18274",
+          "target": "arxiv:2507.13925",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.17969",
+          "target": "arxiv:2503.16415",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.17969",
+          "target": "doi:10.5260/chara.21.2.8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.17969",
+          "target": "arxiv:2507.13925",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.08449",
+          "target": "arxiv:2508.19101",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.08449",
+          "target": "arxiv:2503.16415",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.08449",
+          "target": "arxiv:2510.00098",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.08449",
+          "target": "arxiv:2507.13989",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.08449",
+          "target": "arxiv:2508.01759",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.08449",
+          "target": "arxiv:2603.18131",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.18131",
+          "target": "arxiv:2503.16415",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.18131",
+          "target": "arxiv:2510.00098",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.00098",
+          "target": "arxiv:2508.19101",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.00098",
+          "target": "arxiv:2503.16415",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 51,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.13388",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.13388",
+            "ids": {
+              "arxiv": "2612.13388",
+              "doi": "10.1007/978-3-642-40450-4_20",
+              "s2": "1da1cb1efcce34d65c1fdfab54400169e9488e14",
+              "openalex": "W157209844"
+            },
+            "title": "The Encoding Complexity of Two Dimensional Range Minimum Data Structures",
+            "year": 2013,
+            "venue": "Embedded Systems and Applications",
+            "citations": 12,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "This work considers the space complexity of the encoding variant of the problem where queries have access to the constructed data structure but can not access the input matrix A, i.e. all information must be encoded in the data structure.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.13388",
+              "pdf": "https://arxiv.org/pdf/2612.13388"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1137/0213024",
+            "ids": {
+              "doi": "10.1137/0213024",
+              "s2": "8867d059dda279b1aed4a0301e4e46f9daf65174"
+            },
+            "title": "Fast Algorithms for Finding Nearest Common Ancestors",
+            "year": 1984,
+            "venue": "SIAM journal on computing (Print)",
+            "citations": 1257,
+            "influential_citations": 93,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8867d059dda279b1aed4a0301e4e46f9daf65174",
+              "doi": "https://doi.org/10.1137/0213024"
+            }
+          },
+          "role": "read_first"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/800057.808675",
+            "ids": {
+              "doi": "10.1145/800057.808675",
+              "s2": "0aa8834dd137341371dd78b35c1ba12f2429f526"
+            },
+            "title": "Scaling and related techniques for geometry problems",
+            "year": 1984,
+            "venue": "Symposium on the Theory of Computing",
+            "citations": 541,
+            "influential_citations": 53,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0aa8834dd137341371dd78b35c1ba12f2429f526",
+              "doi": "https://doi.org/10.1145/800057.808675"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1137/090779759",
+            "ids": {
+              "doi": "10.1137/090779759",
+              "s2": "d093047cb47f7f48ff633ac0ad61e3ca3564a9be"
+            },
+            "title": "Space-Efficient Preprocessing Schemes for Range Minimum Queries on Static Arrays",
+            "year": 2011,
+            "venue": "SIAM journal on computing (Print)",
+            "citations": 268,
+            "influential_citations": 38,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d093047cb47f7f48ff633ac0ad61e3ca3564a9be",
+              "doi": "https://doi.org/10.1137/090779759"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.jda.2006.03.011",
+            "ids": {
+              "doi": "10.1016/j.jda.2006.03.011",
+              "s2": "b8b7e7efb4b953c37df02ebac1655795a25e08d1"
+            },
+            "title": "Succinct data structures for flexible text retrieval systems",
+            "year": 2007,
+            "venue": "J. Discrete Algorithms",
+            "citations": 178,
+            "influential_citations": 32,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b8b7e7efb4b953c37df02ebac1655795a25e08d1",
+              "doi": "https://doi.org/10.1016/j.jda.2006.03.011"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s00453-012-9683-x",
+            "ids": {
+              "doi": "10.1007/s00453-012-9683-x",
+              "s2": "82299f45c6ef42931ee1a5e7182b05e1168076c0"
+            },
+            "title": "On Cartesian Trees and Range Minimum Queries",
+            "year": 2009,
+            "venue": "Algorithmica",
+            "citations": 112,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/82299f45c6ef42931ee1a5e7182b05e1168076c0",
+              "doi": "https://doi.org/10.1007/s00453-012-9683-x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1137/1.9781611973075.14",
+            "ids": {
+              "doi": "10.1137/1.9781611973075.14",
+              "s2": "a3ac552a5d21d12a806d3274510e2b5cc10e1dea"
+            },
+            "title": "Data structures for range minimum queries in multidimensional arrays",
+            "year": 2010,
+            "venue": "ACM-SIAM Symposium on Discrete Algorithms",
+            "citations": 69,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a3ac552a5d21d12a806d3274510e2b5cc10e1dea",
+              "doi": "https://doi.org/10.1137/1.9781611973075.14"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/73833.73848",
+            "ids": {
+              "doi": "10.1145/73833.73848",
+              "s2": "588e4bf4bf19513f0d37fb441455bb757acd3999"
+            },
+            "title": "Computing partial sums in multidimensional arrays",
+            "year": 1989,
+            "venue": "SCG '89",
+            "citations": 53,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/588e4bf4bf19513f0d37fb441455bb757acd3999",
+              "doi": "https://doi.org/10.1145/73833.73848"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/3-540-10003-2_79",
+            "ids": {
+              "doi": "10.1007/3-540-10003-2_79",
+              "s2": "4fb66e4bb8a2341896bb2b2627a8d1ca7bf543e3"
+            },
+            "title": "On Observing Nondeterminism and Concurrency",
+            "year": 1980,
+            "venue": "International Colloquium on Automata, Languages and Programming",
+            "citations": 4592,
+            "influential_citations": 42,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4fb66e4bb8a2341896bb2b2627a8d1ca7bf543e3",
+              "doi": "https://doi.org/10.1007/3-540-10003-2_79"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-540-73437-6_29",
+            "ids": {
+              "doi": "10.1007/978-3-540-73437-6_29",
+              "s2": "bf4e09fde01dabb52784f72696dc361c25485ebc"
+            },
+            "title": "Two-Dimensional Range Minimum Queries",
+            "year": 2007,
+            "venue": "Annual Symposium on Combinatorial Pattern Matching",
+            "citations": 33,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bf4e09fde01dabb52784f72696dc361c25485ebc",
+              "doi": "https://doi.org/10.1007/978-3-540-73437-6_29"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-642-32241-9_34",
+            "ids": {
+              "doi": "10.1007/978-3-642-32241-9_34",
+              "s2": "4b51dece89ab41eaf713d99206f3df4ee0633319"
+            },
+            "title": "Succinct Representations of Binary Trees for Range Minimum Queries",
+            "year": 2012,
+            "venue": "International Computing and Combinatorics Conference",
+            "citations": 34,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4b51dece89ab41eaf713d99206f3df4ee0633319",
+              "doi": "https://doi.org/10.1007/978-3-642-32241-9_34"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s00453-011-9499-0",
+            "ids": {
+              "doi": "10.1007/s00453-011-9499-0",
+              "s2": "d99c3fe4b486bcb27c0d489b5f9eb147f6860966"
+            },
+            "title": "On Space Efficient Two Dimensional Range Minimum Data Structures",
+            "year": 2010,
+            "venue": "Algorithmica",
+            "citations": 64,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d99c3fe4b486bcb27c0d489b5f9eb147f6860966",
+              "doi": "https://doi.org/10.1007/s00453-011-9499-0"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:93a5a49602760d8ae8c7294c2589e811c296705d",
+            "ids": {
+              "s2": "93a5a49602760d8ae8c7294c2589e811c296705d"
+            },
+            "title": "Optimal Encodings for Range Top-k, Selection, and Min-Max",
+            "year": 2014,
+            "citations": 15,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/93a5a49602760d8ae8c7294c2589e811c296705d"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-319-19315-1_16",
+            "ids": {
+              "doi": "10.1007/978-3-319-19315-1_16",
+              "s2": "b0283b168a7f376f3a551d193e5c5b870021e18c"
+            },
+            "title": "Space Efficient Data Structures for Nearest Larger Neighbor",
+            "year": 2014,
+            "venue": "International Workshop on Combinatorial Algorithms",
+            "citations": 12,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b0283b168a7f376f3a551d193e5c5b870021e18c",
+              "doi": "https://doi.org/10.1007/978-3-319-19315-1_16"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1808.03658",
+            "ids": {
+              "arxiv": "1808.03658",
+              "doi": "10.48550/arxiv.1808.03658",
+              "s2": "ee98ccac51a3a8a8309f42379253965ea1c29e4b"
+            },
+            "title": "The effective entropy of next/previous larger/smaller value queries",
+            "year": 2018,
+            "venue": "Information Processing Letters",
+            "citations": 5,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1808.03658",
+              "pdf": "https://arxiv.org/pdf/1808.03658",
+              "doi": "https://doi.org/10.48550/arxiv.1808.03658"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-319-15612-5_6",
+            "ids": {
+              "doi": "10.1007/978-3-319-15612-5_6",
+              "s2": "9053b68801db7f2d685b0b52ce3f3e21cb35e7eb"
+            },
+            "title": "Compact Encodings and Indexes for the Nearest Larger Neighbor Problem",
+            "year": 2015,
+            "venue": "Workshop on Algorithms and Computation",
+            "citations": 5,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9053b68801db7f2d685b0b52ce3f3e21cb35e7eb",
+              "doi": "https://doi.org/10.1007/978-3-319-15612-5_6"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.13350",
+            "ids": {
+              "arxiv": "2604.13350",
+              "doi": "10.1016/j.tcs.2026.115824",
+              "s2": "47399c08bb642b0346c3b31aada0568e59ae61b5"
+            },
+            "title": "Encodings for range minimum queries over bounded alphabets",
+            "year": 2026,
+            "venue": "Theoretical Computer Science",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.13350",
+              "pdf": "https://arxiv.org/pdf/2604.13350",
+              "doi": "https://doi.org/10.1016/j.tcs.2026.115824"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1809.07067",
+            "ids": {
+              "arxiv": "1809.07067",
+              "doi": "10.1007/s00453-021-00856-1",
+              "s2": "cab758e63ca2675bcad2e3f6de469972f0a36edc"
+            },
+            "title": "Encoding Two-Dimensional Range Top-k Queries",
+            "year": 2018,
+            "venue": "Algorithmica",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1809.07067",
+              "pdf": "https://arxiv.org/pdf/1809.07067",
+              "doi": "https://doi.org/10.1007/s00453-021-00856-1"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1411.6581",
+            "ids": {
+              "arxiv": "1411.6581",
+              "doi": "10.48550/arxiv.1411.6581",
+              "s2": "7a3f53bee4e098d85f55378665bf9c616e13369d"
+            },
+            "title": "Optimal Encodings for Range Min-Max and Top-k",
+            "year": 2014,
+            "venue": "arXiv.org",
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1411.6581",
+              "pdf": "https://arxiv.org/pdf/1411.6581",
+              "doi": "https://doi.org/10.48550/arxiv.1411.6581"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-662-47672-7_48",
+            "ids": {
+              "doi": "10.1007/978-3-662-47672-7_48",
+              "s2": "142c553aafe6bc6559fb5107cc637a24d7cf3d5a"
+            },
+            "title": "Optimal Encodings for Range Top- k k , Selection, and Min-Max",
+            "year": 2015,
+            "venue": "International Colloquium on Automata, Languages and Programming",
+            "citations": 2,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/142c553aafe6bc6559fb5107cc637a24d7cf3d5a",
+              "doi": "https://doi.org/10.1007/978-3-662-47672-7_48"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.04509",
+            "ids": {
+              "arxiv": "2607.04509",
+              "doi": "10.4230/lipics.esa.2026.51",
+              "s2": "91981eeb0cd80c40e1541b092af3c91c41b46691"
+            },
+            "title": "Near-Optimal and Efficient Encoding for Two-Dimensional Range Minimum Queries",
+            "year": 2026,
+            "venue": "Embedded Systems and Applications",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.04509",
+              "pdf": "https://arxiv.org/pdf/2607.04509",
+              "doi": "https://doi.org/10.4230/lipics.esa.2026.51"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.48550/arxiv.1809.07067",
+            "ids": {
+              "doi": "10.48550/arxiv.1809.07067",
+              "s2": "b218c019dae982cf2e87375c3ef350b1a83cd0ab"
+            },
+            "title": "Encoding two-dimensional range top-k queries revisited",
+            "year": 2018,
+            "venue": "International Symposium on Algorithms and Computation",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b218c019dae982cf2e87375c3ef350b1a83cd0ab",
+              "doi": "https://doi.org/10.48550/arxiv.1809.07067"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1137/0213024",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1145/800057.808675",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1137/090779759",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1016/j.jda.2006.03.011",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1007/s00453-012-9683-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1137/1.9781611973075.14",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1145/73833.73848",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1007/3-540-10003-2_79",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1007/978-3-540-73437-6_29",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1007/978-3-642-32241-9_34",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13388",
+          "target": "doi:10.1007/s00453-011-9499-0",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:93a5a49602760d8ae8c7294c2589e811c296705d",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/978-3-319-19315-1_16",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1808.03658",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/978-3-319-15612-5_6",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13350",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1809.07067",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1411.6581",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/978-3-662-47672-7_48",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04509",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48550/arxiv.1809.07067",
+          "target": "arxiv:2612.13388",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 12,
+      "errors": [
+        "S2 cross-links: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=references.paperId"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.09025",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.09025",
+            "ids": {
+              "arxiv": "2612.09025",
+              "doi": "10.1109/ACCESS.2024.3509733",
+              "s2": "77366512a5a4a9d98d487956f3a34562d7587f41",
+              "openalex": "W4404914675"
+            },
+            "title": "Advancements in Microwave Bone Imaging: Tomographic Reconstruction of an Anthropomorphic Calcaneus Phantom Using a Specialized Imaging Prototype for Bone Health Applications",
+            "year": 2026,
+            "venue": "IEEE Access",
+            "citations": 5,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "Qualitative and quantitative findings indicate that the employed method is suitable for reconstructing and distinguishing the properties of the mimicked human bone tissues, and proves the potential clinical utility of MWI in bone health assessment.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.09025",
+              "pdf": "https://arxiv.org/pdf/2612.09025",
+              "doi": "https://doi.org/10.1109/ACCESS.2024.3509733"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1088/0031-9155/51/23/006",
+            "ids": {
+              "doi": "10.1088/0031-9155/51/23/006",
+              "s2": "bc70afe483173b0b76718119e7936e39c8e9c969"
+            },
+            "title": "Dielectric measurement: error analysis and assessment of uncertainty",
+            "year": 2006,
+            "venue": "Physics in Medicine and Biology",
+            "citations": 218,
+            "influential_citations": 35,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bc70afe483173b0b76718119e7936e39c8e9c969",
+              "doi": "https://doi.org/10.1088/0031-9155/51/23/006"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tbme.2015.2465867",
+            "ids": {
+              "doi": "10.1109/tbme.2015.2465867",
+              "s2": "2444117440ace8e255cc5acbef9c634ca916fb79"
+            },
+            "title": "An Early Clinical Study of Time-Domain Microwave Radar for Breast Health Monitoring",
+            "year": 2016,
+            "venue": "IEEE Transactions on Biomedical Engineering",
+            "citations": 193,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2444117440ace8e255cc5acbef9c634ca916fb79",
+              "doi": "https://doi.org/10.1109/tbme.2015.2465867"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tbme.2012.2209202",
+            "ids": {
+              "doi": "10.1109/tbme.2012.2209202",
+              "s2": "40781d1239361b5be66e62fdfc2253489bd6f20a"
+            },
+            "title": "Clinical Microwave Tomographic Imaging of the Calcaneus: A First-in-Human Case Study of Two Subjects",
+            "year": 2012,
+            "venue": "IEEE Transactions on Biomedical Engineering",
+            "citations": 124,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/40781d1239361b5be66e62fdfc2253489bd6f20a",
+              "doi": "https://doi.org/10.1109/tbme.2012.2209202"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tip.2003.819861",
+            "ids": {
+              "doi": "10.1109/tip.2003.819861",
+              "s2": "eae2e0fa72e898c289365c0af16daf57a7a6cf40"
+            },
+            "title": "Image quality assessment: from error visibility to structural similarity",
+            "year": 2004,
+            "venue": "IEEE Transactions on Image Processing",
+            "citations": 63231,
+            "influential_citations": 9219,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/eae2e0fa72e898c289365c0af16daf57a7a6cf40",
+              "doi": "https://doi.org/10.1109/tip.2003.819861"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1359/jbmr.2003.18.5.906",
+            "ids": {
+              "doi": "10.1359/jbmr.2003.18.5.906",
+              "s2": "87b4d026e24c5c4e5a11f90f9a5350ffe89d058d"
+            },
+            "title": "Can Novel Clinical Densitometric Techniques Replace or Improve DXA in Predicting Bone Strength in Osteoporosis at the Hip and Other Skeletal Sites?",
+            "year": 2003,
+            "venue": "Journal of Bone and Mineral Research",
+            "citations": 179,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/87b4d026e24c5c4e5a11f90f9a5350ffe89d058d",
+              "doi": "https://doi.org/10.1359/jbmr.2003.18.5.906"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s11517-021-02344-8",
+            "ids": {
+              "doi": "10.1007/s11517-021-02344-8",
+              "s2": "0b6c169a001080c6bfd10a59c80049e405c9236c"
+            },
+            "title": "A feasibility study on microwave imaging of bone for osteoporosis monitoring",
+            "year": 2021,
+            "venue": "Medical and Biological Engineering and Computing",
+            "citations": 30,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0b6c169a001080c6bfd10a59c80049e405c9236c",
+              "doi": "https://doi.org/10.1007/s11517-021-02344-8"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.medengphy.2020.01.014",
+            "ids": {
+              "doi": "10.1016/j.medengphy.2020.01.014",
+              "s2": "0daddd8b705643cfad2113bb2a5e3ba8188c6382"
+            },
+            "title": "Dielectric characterization of diseased human trabecular bones at microwave frequency.",
+            "year": 2020,
+            "venue": "Medical Engineering and Physics",
+            "citations": 40,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0daddd8b705643cfad2113bb2a5e3ba8188c6382",
+              "doi": "https://doi.org/10.1016/j.medengphy.2020.01.014"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/access.2022.3167715",
+            "ids": {
+              "doi": "10.1109/access.2022.3167715",
+              "s2": "84321a3b69c4c39908aec1e9660effbd7a982080"
+            },
+            "title": "Experimental Validation of Microwave Imaging Prototype and DBIM-IMATCS Algorithm for Bone Health Monitoring",
+            "year": 2022,
+            "venue": "IEEE Access",
+            "citations": 20,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/84321a3b69c4c39908aec1e9660effbd7a982080",
+              "doi": "https://doi.org/10.1109/access.2022.3167715"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/s20216320",
+            "ids": {
+              "doi": "10.3390/s20216320",
+              "s2": "469fbccbf9836cc7674e7e83caabb35f33aea959"
+            },
+            "title": "Microwave Bone Imaging: A Preliminary Investigation on Numerical Bone Phantoms for Bone Health Monitoring",
+            "year": 2020,
+            "venue": "Italian National Conference on Sensors",
+            "citations": 28,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/469fbccbf9836cc7674e7e83caabb35f33aea959",
+              "doi": "https://doi.org/10.3390/s20216320"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/jerm.2020.3029938",
+            "ids": {
+              "doi": "10.1109/jerm.2020.3029938",
+              "s2": "15dbe07d60e04c45a8648084982d14d94ff85183"
+            },
+            "title": "Anthropomorphic Calcaneus Phantom for Microwave Bone Imaging Applications",
+            "year": 2021,
+            "venue": "IEEE Journal of Electromagnetics RF and Microwaves in Medicine and Biology",
+            "citations": 17,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/15dbe07d60e04c45a8648084982d14d94ff85183",
+              "doi": "https://doi.org/10.1109/jerm.2020.3029938"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.23919/eucap48036.2020.9135355",
+            "ids": {
+              "doi": "10.23919/eucap48036.2020.9135355",
+              "s2": "ee2ce515e86861921192b78becb29dffbd75d639"
+            },
+            "title": "Microwave calcaneus phantom for bone imaging applications",
+            "year": 2020,
+            "venue": "European Conference on Antennas and Propagation",
+            "citations": 12,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ee2ce515e86861921192b78becb29dffbd75d639",
+              "doi": "https://doi.org/10.23919/eucap48036.2020.9135355"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/spectroscj1020007",
+            "ids": {
+              "doi": "10.3390/spectroscj1020007",
+              "s2": "ac89badd3c2db2e6c1e9bd2c52141b22c7869ff9"
+            },
+            "title": "Dielectric Stability of Triton X-100-Based Tissue-Mimicking Materials for Microwave Imaging",
+            "year": 2023,
+            "venue": "Spectroscopy Journal",
+            "citations": 5,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ac89badd3c2db2e6c1e9bd2c52141b22c7869ff9",
+              "doi": "https://doi.org/10.3390/spectroscj1020007"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1088/0031-9155/52/20/002",
+            "ids": {
+              "doi": "10.1088/0031-9155/52/20/002",
+              "s2": "5a45b3e69eb176a651e32c3faf15711a9f2dd1de"
+            },
+            "title": "A large-scale study of the ultrawideband microwave dielectric properties of normal, benign and malignant breast tissues obtained from cancer surgeries",
+            "year": 2007,
+            "venue": "Physics in Medicine and Biology",
+            "citations": 1323,
+            "influential_citations": 81,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5a45b3e69eb176a651e32c3faf15711a9f2dd1de",
+              "doi": "https://doi.org/10.1088/0031-9155/52/20/002"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/embc53108.2024.10782581",
+            "ids": {
+              "doi": "10.1109/embc53108.2024.10782581",
+              "s2": "c6ccfffc3aa9ecb0e6bc022a16525c78d6104a1e"
+            },
+            "title": "Exploring Microwave Bone Imaging: Preliminary Reconstructions of Realistic Calcaneus Phantoms in Experimental Settings for Bone Health Monitoring",
+            "year": 2024,
+            "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c6ccfffc3aa9ecb0e6bc022a16525c78d6104a1e",
+              "doi": "https://doi.org/10.1109/embc53108.2024.10782581"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/42.56334",
+            "ids": {
+              "doi": "10.1109/42.56334",
+              "s2": "b2316dc489c4406fbbbb24cba2ffa430c76db981"
+            },
+            "title": "Reconstruction of two-dimensional permittivity distribution using the distorted Born iterative method.",
+            "year": 1990,
+            "venue": "IEEE Transactions on Medical Imaging",
+            "citations": 1176,
+            "influential_citations": 69,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b2316dc489c4406fbbbb24cba2ffa430c76db981",
+              "doi": "https://doi.org/10.1109/42.56334"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.2528/pierb12022006",
+            "ids": {
+              "doi": "10.2528/pierb12022006",
+              "s2": "b773bd2294795c3bfd036ce73fabe2b640d74ae5"
+            },
+            "title": "A FEASIBILITY STUDY ON MICROWAVE IMAGING FOR BRAIN STROKE MONITORING",
+            "year": 2012,
+            "citations": 269,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b773bd2294795c3bfd036ce73fabe2b640d74ae5",
+              "doi": "https://doi.org/10.2528/pierb12022006"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tmi.2012.2197218",
+            "ids": {
+              "doi": "10.1109/tmi.2012.2197218",
+              "s2": "a8e7ac61dfb861338287c347209b7f890ee8ad23"
+            },
+            "title": "Fast 3-D Tomographic Microwave Imaging for Breast Cancer Detection",
+            "year": 2012,
+            "venue": "IEEE Transactions on Medical Imaging",
+            "citations": 330,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a8e7ac61dfb861338287c347209b7f890ee8ad23",
+              "doi": "https://doi.org/10.1109/tmi.2012.2197218"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1118/1.3443569",
+            "ids": {
+              "doi": "10.1118/1.3443569",
+              "s2": "29a94f3a45ed0544da109af6a737eae15eddc745"
+            },
+            "title": "Three-dimensional microwave imaging of realistic numerical breast phantoms via a multiple-frequency inverse scattering technique.",
+            "year": 2010,
+            "venue": "Medical Physics (Lancaster)",
+            "citations": 257,
+            "influential_citations": 11,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/29a94f3a45ed0544da109af6a737eae15eddc745",
+              "doi": "https://doi.org/10.1118/1.3443569"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1088/0031-9155/51/23/006",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1109/tbme.2015.2465867",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1109/tbme.2012.2209202",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1109/tip.2003.819861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1359/jbmr.2003.18.5.906",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1007/s11517-021-02344-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1016/j.medengphy.2020.01.014",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1109/access.2022.3167715",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.3390/s20216320",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1109/jerm.2020.3029938",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.23919/eucap48036.2020.9135355",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.3390/spectroscj1020007",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1088/0031-9155/52/20/002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1109/embc53108.2024.10782581",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1109/42.56334",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.2528/pierb12022006",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1109/tmi.2012.2197218",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09025",
+          "target": "doi:10.1118/1.3443569",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.medengphy.2020.01.014",
+          "target": "doi:10.1088/0031-9155/51/23/006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.medengphy.2020.01.014",
+          "target": "doi:10.1359/jbmr.2003.18.5.906",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.medengphy.2020.01.014",
+          "target": "doi:10.1109/tbme.2012.2209202",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.medengphy.2020.01.014",
+          "target": "doi:10.1109/tbme.2015.2465867",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.1007/s11517-021-02344-8",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.23919/eucap48036.2020.9135355",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.1088/0031-9155/51/23/006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.1359/jbmr.2003.18.5.906",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.1109/jerm.2020.3029938",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.1016/j.medengphy.2020.01.014",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.1109/42.56334",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.3390/s20216320",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.1118/1.3443569",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.1109/tbme.2012.2209202",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2022.3167715",
+          "target": "doi:10.1109/tbme.2015.2465867",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.23919/eucap48036.2020.9135355",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.2528/pierb12022006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.1359/jbmr.2003.18.5.906",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.1088/0031-9155/52/20/002",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.1016/j.medengphy.2020.01.014",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.1109/42.56334",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.1118/1.3443569",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.1109/tbme.2012.2209202",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.1109/tip.2003.819861",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/s20216320",
+          "target": "doi:10.1109/tbme.2015.2465867",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/jerm.2020.3029938",
+          "target": "doi:10.23919/eucap48036.2020.9135355",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/jerm.2020.3029938",
+          "target": "doi:10.2528/pierb12022006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/jerm.2020.3029938",
+          "target": "doi:10.1088/0031-9155/51/23/006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/jerm.2020.3029938",
+          "target": "doi:10.1016/j.medengphy.2020.01.014",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/jerm.2020.3029938",
+          "target": "doi:10.1109/tbme.2012.2209202",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.23919/eucap48036.2020.9135355",
+          "target": "doi:10.2528/pierb12022006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.23919/eucap48036.2020.9135355",
+          "target": "doi:10.1088/0031-9155/51/23/006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.23919/eucap48036.2020.9135355",
+          "target": "doi:10.1109/tbme.2012.2209202",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.23919/eucap48036.2020.9135355",
+          "target": "doi:10.1109/tbme.2015.2465867",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/spectroscj1020007",
+          "target": "doi:10.23919/eucap48036.2020.9135355",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/spectroscj1020007",
+          "target": "doi:10.1109/jerm.2020.3029938",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/spectroscj1020007",
+          "target": "doi:10.1109/tbme.2012.2209202",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/tmi.2012.2197218",
+          "target": "doi:10.1088/0031-9155/52/20/002",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for 77366512a5a4a9d98d487956f3a34562d7587f41: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/77366512a5a4a9d98d487956f3a34562d7587f41/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000"
+      ]
+    }
+  ]
+}

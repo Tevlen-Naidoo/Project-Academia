@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T16:48:11.933043Z",
+  "candidates_file": "candidates/2026-12-09.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "astronomy",
+      "funnel": "waves",
+      "score": 0.979,
+      "adjusted": 0.8321,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9865,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.7917,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "51 citations, about 44 a month · Published in Physical Review D",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2507.03090",
+        "ids": {
+          "arxiv": "2507.03090",
+          "doi": "10.1103/1rsq-cv2m",
+          "s2": "b7627eb392d13bd5db5f8e2587e6b34d9115cd8e",
+          "openalex": "W7172302503"
+        },
+        "title": "Evolving dark sector and the dark dimension scenario",
+        "authors": [
+          {
+            "name": "Alek Bedroya",
+            "affiliation": null
+          },
+          {
+            "name": "Georges Obied",
+            "affiliation": null
+          },
+          {
+            "name": "Cumrun Vafa",
+            "affiliation": null
+          },
+          {
+            "name": "David H. Wu",
+            "affiliation": null
+          }
+        ],
+        "abstract": "String theory naturally leads to the expectation that dark energy is not stable, and may be evolving as captured by the Swampland de Sitter conjectures. Moreover, motivated by the distance conjecture, a unification of dark sector has been proposed, where the smallness of dark energy leads to one extra dimension of micron size with dark matter being the Kaluza-Klein graviton excitations in this extra dimension. We consider the natural possibility that the radius of the dark dimension varies as the energy decreases, leading to the variation of the dark matter mass. This correlates the variation of the dark energy with the variation of the dark matter mass as they depend on the variations of a scalar field ϕ controlling the radius of the extra dimension. A simple realization of this idea for small range of ϕ is adequately captured by choosing a potential which is locally of the form V = V 0 exp (− c ϕ) and dark matter mass m DM = m 0 exp (− c ′ ϕ) as was proposed in [1]. We find excellent agreement with recent experimental data from DESI DR2 combined with SN measurements (from DES, Union3 or Pantheon+) and reproduces the same significance as Chevallier–Polarski–Linder parametrization with the added benefit of providing a natural explanation for the apparent phantom behavior (w < − 1) reported by DESI and DES based on a physical model. DESI and SN datasets independently favor nonzero values of c ′ and c, respectively, both lying within the expected O (1) range suggested by the Swampland criteria. Moreover, our best fit value c ′ ≃ 0.05 ± 0.01 is remarkably consistent with the experimental upper bound of c ′ ≲ 0.2 demanded by the lack of detection of fifth force in the dark sector.",
+        "tldr": null,
+        "topics": [
+          "astronomy"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-09",
+          "submitted": null,
+          "published": "2026-11-04"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Physical Review D",
+          "venue_type": null,
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 51,
+          "influential": 4,
+          "last_12_months": 65,
+          "per_month": 44.355,
+          "by_year": {
+            "2026": 65,
+            "2025": 8
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2507.03090",
+          "pdf": "https://arxiv.org/pdf/2507.03090",
+          "doi": "https://doi.org/10.1103/1rsq-cv2m",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-09T16:41:40.567820Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "fresh",
+      "score": 0.7924,
+      "adjusted": 0.7924,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.3611,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.6667,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in Embedded Systems and Applications · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.13388",
+        "ids": {
+          "arxiv": "2612.13388",
+          "doi": "10.1007/978-3-642-40450-4_20",
+          "s2": "1da1cb1efcce34d65c1fdfab54400169e9488e14",
+          "openalex": "W157209844"
+        },
+        "title": "The Encoding Complexity of Two Dimensional Range Minimum Data Structures",
+        "authors": [
+          {
+            "name": "Gerth Stølting Brodal",
+            "affiliation": null
+          },
+          {
+            "name": "Andrej Brodnik",
+            "affiliation": null
+          },
+          {
+            "name": "Pooya Davoodi",
+            "affiliation": null
+          }
+        ],
+        "abstract": "In the two-dimensional range minimum query problem an input matrix $M$ of dimension $m \\times n$, $m\\leq n$, has to be preprocessed into a data structure such that given a query rectangle within the matrix, the index of a minimum value within the query range can be reported. We consider the space complexity of the encoding variant of the problem, where queries have access to the constructed data structure but cannot access the input matrix $M$, i.e., all information must be encoded in the data structure. Previously it was known how to solve the problem with space $O(mn\\cdot\\min\\{m,\\lg n\\})$ bits (and with constant query time), but the best lower bound was $Ω(mn\\lg m)$ bits, i.e., leaving a gap between the upper and lower bounds for non-quadratic matrices. We show that this space lower bound is optimal for all values of $m$ and $n$, $m\\leq n$, by presenting an encoding data structure using $O(mn\\lg m)$ bits. Queries in the worst-case have to read the whole encoding to determine the answer to a query.",
+        "tldr": "This work considers the space complexity of the encoding variant of the problem where queries have access to the constructed data structure but can not access the input matrix A, i.e. all information must be encoded in the data structure.",
+        "topics": [
+          "theory"
+        ],
+        "source_categories": [
+          "cs.DS"
+        ],
+        "dates": {
+          "first_seen": "2026-12-09",
+          "submitted": "2026-12-08",
+          "published": "2013-09-02"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Embedded Systems and Applications",
+          "venue_type": "conference",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 12,
+          "influential": 1,
+          "last_12_months": 2,
+          "per_month": 0.075,
+          "by_year": {
+            "2026": 2,
+            "2021": 1,
+            "2019": 1,
+            "2018": 2,
+            "2016": 3,
+            "2015": 1,
+            "2014": 3
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.13388",
+          "pdf": "https://arxiv.org/pdf/2612.13388",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-09T16:41:40.567820Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "image-processing",
+      "funnel": "fresh",
+      "score": 0.7323,
+      "adjusted": 0.7323,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.8333,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.8333,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in IEEE Access · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.09025",
+        "ids": {
+          "arxiv": "2612.09025",
+          "doi": "10.1109/ACCESS.2024.3509733",
+          "s2": "77366512a5a4a9d98d487956f3a34562d7587f41",
+          "openalex": "W4404914675"
+        },
+        "title": "Advancements in Microwave Bone Imaging: Tomographic Reconstruction of an Anthropomorphic Calcaneus Phantom Using a Specialized Imaging Prototype for Bone Health Applications",
+        "authors": [
+          {
+            "name": "Alessia Cannatà",
+            "affiliation": null
+          },
+          {
+            "name": "Adnan Elahi",
+            "affiliation": null
+          },
+          {
+            "name": "Martin O'Halloran",
+            "affiliation": null
+          },
+          {
+            "name": "Marco Pasian",
+            "affiliation": null
+          },
+          {
+            "name": "Simona Di Meo",
+            "affiliation": null
+          },
+          {
+            "name": "Giulia Matrone",
+            "affiliation": null
+          },
+          {
+            "name": "Bilal Amin",
+            "affiliation": null
+          }
+        ],
+        "abstract": "The evaluation and characterization of microwave imaging (MWI) prototype along with the optimization of imaging algorithm is a precursor step before the clinical study to measure in vivo dielectric properties. This study presents the microwave tomographic (MWT) image reconstruction of anthropomorphic calcaneus phantoms by using a specialized microwave bone imaging prototype. To this end, the 2D tomographic images of 3D experimental multi-layered (including skin, fat, cortical and trabecular bone) calcaneus-shaped phantoms were reconstructed. Liquid tissue-mimicking mixtures (TMM) for skin, fat, normal bone, osteoporotic bone, and osteoarthritic bone were prepared. The TMMs were dielectrically characterized over the frequency range of 1 - 4 GHz. The TMMs were poured into a calcaneus-shaped phantom that was placed in the imaging prototype. The imaging prototype was equipped with nine microstrip antennas, connected to a 2-port VNA through a 24-port switching matrix. The tomographic reconstructions were achieved around 3 GHz by using a Distorted Born Iterative Method (DBIM) with an Iterative Method with Adaptive Thresholding for Compressed Sensing (IMATCS). Qualitative and quantitative findings indicate that the employed method is suitable for reconstructing and distinguishing the properties of the mimicked human bone tissues. Indeed, the osteoporotic and osteoarthritic bone phantoms can be differentiated with an average percentage difference of 25%. The target region (i.e., trabecular tissue) is correctly located and its diseased condition can be determined from its retrieved properties for all the phantoms, showing a Structural Similarity Index of at least 82%. This work proves the potential clinical utility of MWI in bone health assessment.",
+        "tldr": "Qualitative and quantitative findings indicate that the employed method is suitable for reconstructing and distinguishing the properties of the mimicked human bone tissues, and proves the potential clinical utility of MWI in bone health assessment.",
+        "topics": [
+          "image-processing"
+        ],
+        "source_categories": [
+          "physics.med-ph",
+          "eess.IV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-09",
+          "submitted": "2026-12-05",
+          "published": "2026-12-05"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "IEEE Access",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 5,
+          "influential": 1,
+          "last_12_months": 4,
+          "per_month": 5.0,
+          "by_year": {
+            "2026": 4,
+            "2025": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.09025",
+          "pdf": "https://arxiv.org/pdf/2612.09025",
+          "doi": "https://doi.org/10.1109/ACCESS.2024.3509733",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-09T16:41:40.567820Z"
+      }
+    }
+  ]
+}
