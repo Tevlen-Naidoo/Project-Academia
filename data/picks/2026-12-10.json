@@ -1,0 +1,699 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:14:14.574707Z",
+  "candidates_file": "candidates/2026-12-10.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.85,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8921,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "33 upvotes on Hugging Face · Accepted at AAAI 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.13699",
+        "ids": {
+          "arxiv": "2612.13699",
+          "doi": null,
+          "s2": "b420dc59b56d5cdfb8b79930dc26a45930b53645",
+          "openalex": "W7249955461"
+        },
+        "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+        "authors": [
+          {
+            "name": "Xiaoyu Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Yongdong Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Yuhao Chen",
+            "affiliation": null
+          },
+          {
+            "name": "YiFan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Minghua Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Xiawu Zheng",
+            "affiliation": null
+          },
+          {
+            "name": "Yibo Hu",
+            "affiliation": null
+          },
+          {
+            "name": "Meiguang Jin",
+            "affiliation": null
+          },
+          {
+            "name": "Chaoyou Fu",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies. We evaluate ten representative MLLMs under four protocols: Direct, Tool, Tool Search, and Code. The tool-based protocols expose 61 single- and multi-image visual tools. Beyond final-answer accuracy, our flexible process-level evaluation measures trajectory intent, step correctness, and tool-use efficiency while accommodating equivalent operations and valid execution orders. Results reveal a substantial capability gap: the strongest model reaches only 62.86% accuracy, while specialized TWI models remain below 29%. Tool access is not uniformly beneficial, improving GPT-5.4 Thinking by 11.16 percentage points but reducing Thyme by 4.92 points. Moreover, most models severely underuse multi-image tools relative to expert trajectories, and higher-quality trajectories consistently align with better final-answer accuracy. Together, these findings show that effective TWMI depends not on tool access alone, but on an agent's ability to select and coordinate appropriate visual operations across images. Code is available at https://github.com/lxysl/TWMI-Bench.",
+        "tldr": "Results show that effective TWMI depends not on tool access alone, but on an agent's ability to select and coordinate appropriate visual operations across images, as well as flexible process-level evaluation measures trajectory intent, step correctness, and tool-use efficiency while accommodating equivalent operations and valid execution orders.",
+        "topics": [
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-10",
+          "submitted": "2026-12-08",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "AAAI 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 33,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.13699",
+          "pdf": "https://arxiv.org/pdf/2612.13699",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-10T18:08:44.357848Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "graph-theory",
+      "funnel": "waves",
+      "score": 0.9989,
+      "adjusted": 0.7991,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9531,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9531,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "22 citations, about 5 a month · Published in PRX Quantum",
+      "repick": true,
+      "paper": {
+        "id": "arxiv:2511.13560",
+        "ids": {
+          "arxiv": "2511.13560",
+          "doi": "10.1103/vxpb-vjwl",
+          "s2": "32fa832fe4a08940ffafbffe47990c6aedd9ae1f",
+          "openalex": "W7172257030"
+        },
+        "title": "Sequences of Bivariate Bicycle Codes from Covering Graphs",
+        "authors": [
+          {
+            "name": "Anonymous",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We show that given an instance of a bivariate bicycle (BB) code, it is possible to generate an infinite sequence of new BB codes using increasingly large covering graphs of the original code’s Tanner graph. When a BB code has a Tanner graph that is a h -fold covering of the base BB code’s Tanner graph, we refer to it as a h -. We show that for a BB code to be a h -cover code, its lattice parameters and defining polynomials must satisfy simple algebraic conditions relative to those of the base code. By extending the graph covering map to a chain map, we show there are induced projection and lifting maps on (co)homology that enable the projection and lifting of logical operators and, in certain cases, automorphisms between the base and the cover code. The search space of cover codes is considerably reduced compared to the full space of possible polynomials and we find that many interesting examples of BB codes, such as the [ [ 144 , 12 , 12 ] ] gross code, can be viewed as cover codes. We also apply our method to search for BB codes with weight 8 checks and find many new codes, including a [ [ 64 , 14 , 8 ] ] and [ [ 144 , 14 , 14 ] ] code. For an h -cover code of an [ [ n , k , d ] ] BB code with parameters [ [ n h = h n , k h , d h ] ] , we prove that k h ≥ k for any h , and d h ≤ h d when h is odd. Furthermore if h is odd and k h = k , we prove the distance lower bound d ≤ d h . We conjecture it is always true that an h -cover BB code of a base [ [ n , k , d ] ] BB code obeys the distance bounds d ≤ d h ≤ h d . While the focus of this work is on bivariate bicycle codes, we expect these methods to generalise readily to many group algebra codes and to certain code constructions involving hypergraph, lifted, and balanced products.",
+        "tldr": null,
+        "topics": [
+          "graph-theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-10",
+          "submitted": null,
+          "published": "2026-08-03"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "PRX Quantum",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 22,
+          "influential": 5,
+          "last_12_months": 24,
+          "per_month": 5.191,
+          "by_year": {
+            "2026": 24
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2511.13560",
+          "pdf": "https://arxiv.org/pdf/2511.13560",
+          "doi": "https://doi.org/10.1103/vxpb-vjwl",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-10T18:08:44.357848Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "waves",
+      "score": 0.9856,
+      "adjusted": 0.6702,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9658,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.8699,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "527 citations, about 229 a month · Published in Nature Medicine",
+      "repick": true,
+      "paper": {
+        "id": "arxiv:2507.05201",
+        "ids": {
+          "arxiv": "2507.05201",
+          "doi": "10.1038/s41591-026-04626-w",
+          "s2": "d23432504ce8755dd9933b93fbffd66bd462c9c9",
+          "openalex": "W4414687708"
+        },
+        "title": "An open vision-language model for diverse medical applications",
+        "authors": [
+          {
+            "name": "Andrew Sellergren",
+            "affiliation": null
+          },
+          {
+            "name": "Sahar Kazemzadeh",
+            "affiliation": null
+          },
+          {
+            "name": "Fereshteh Mahvar",
+            "affiliation": null
+          },
+          {
+            "name": "Atilla P. Kiraly",
+            "affiliation": null
+          },
+          {
+            "name": "Madeleine Traverse",
+            "affiliation": null
+          },
+          {
+            "name": "Timo Kohlberger",
+            "affiliation": null
+          },
+          {
+            "name": "Chufan Gao",
+            "affiliation": null
+          },
+          {
+            "name": "Ronnachai Jaroensri",
+            "affiliation": null
+          },
+          {
+            "name": "Shawn Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Fayaz Jamil",
+            "affiliation": null
+          },
+          {
+            "name": "Cian Hughes",
+            "affiliation": null
+          },
+          {
+            "name": "Charles T. Lau",
+            "affiliation": null
+          },
+          {
+            "name": "Justin Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Liron Yatziv",
+            "affiliation": null
+          },
+          {
+            "name": "Tiffany J. Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Bram Sterling",
+            "affiliation": null
+          },
+          {
+            "name": "Sathaiah Baby",
+            "affiliation": null
+          },
+          {
+            "name": "Susanna Maria Baby",
+            "affiliation": null
+          },
+          {
+            "name": "Jeremy Lai",
+            "affiliation": null
+          },
+          {
+            "name": "Samuel Schmidgall",
+            "affiliation": null
+          },
+          {
+            "name": "Lu Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Kejia Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Per G. Björnsson",
+            "affiliation": null
+          },
+          {
+            "name": "Shashir Reddy",
+            "affiliation": null
+          },
+          {
+            "name": "Ryan Brush",
+            "affiliation": null
+          },
+          {
+            "name": "Kenneth Philbrick",
+            "affiliation": null
+          },
+          {
+            "name": "Bashir Sadjad",
+            "affiliation": null
+          },
+          {
+            "name": "Mercy Asiedu",
+            "affiliation": null
+          },
+          {
+            "name": "Ines Mezerreg",
+            "affiliation": null
+          },
+          {
+            "name": "Howard Hu",
+            "affiliation": null
+          },
+          {
+            "name": "Howard Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Richa Tiwari",
+            "affiliation": null
+          },
+          {
+            "name": "Sunny Jansen",
+            "affiliation": null
+          },
+          {
+            "name": "Preeti Singh",
+            "affiliation": null
+          },
+          {
+            "name": "Yubin Kim",
+            "affiliation": null
+          },
+          {
+            "name": "Daniel McDuff",
+            "affiliation": null
+          },
+          {
+            "name": "Catherine Kozlowski",
+            "affiliation": null
+          },
+          {
+            "name": "Rachelle Sico",
+            "affiliation": null
+          },
+          {
+            "name": "Aishwarya Kamath",
+            "affiliation": null
+          },
+          {
+            "name": "Johan Ferret",
+            "affiliation": null
+          },
+          {
+            "name": "Shreya Pathak",
+            "affiliation": null
+          },
+          {
+            "name": "Nino Vieillard",
+            "affiliation": null
+          },
+          {
+            "name": "Ramona Merhej",
+            "affiliation": null
+          },
+          {
+            "name": "Sarah Perrin",
+            "affiliation": null
+          },
+          {
+            "name": "Tatiana Matejovicova",
+            "affiliation": null
+          },
+          {
+            "name": "Alexandre Ramé",
+            "affiliation": null
+          },
+          {
+            "name": "Morgane Rivière",
+            "affiliation": null
+          },
+          {
+            "name": "Louis Rouillard",
+            "affiliation": null
+          },
+          {
+            "name": "Thomas Mesnard",
+            "affiliation": null
+          },
+          {
+            "name": "Geoffrey Cideron",
+            "affiliation": null
+          },
+          {
+            "name": "Jean-bastien Grill",
+            "affiliation": null
+          },
+          {
+            "name": "Sabela Ramos",
+            "affiliation": null
+          },
+          {
+            "name": "Edouard Yvinec",
+            "affiliation": null
+          },
+          {
+            "name": "Michelle Casbon",
+            "affiliation": null
+          },
+          {
+            "name": "Elena Buchatskaya",
+            "affiliation": null
+          },
+          {
+            "name": "Jean-Baptiste Alayrac",
+            "affiliation": null
+          },
+          {
+            "name": "Dmitry Lepikhin",
+            "affiliation": null
+          },
+          {
+            "name": "Vlad Feinberg",
+            "affiliation": null
+          },
+          {
+            "name": "Sebastian Borgeaud",
+            "affiliation": null
+          },
+          {
+            "name": "Alek Andreev",
+            "affiliation": null
+          },
+          {
+            "name": "Cassidy Hardin",
+            "affiliation": null
+          },
+          {
+            "name": "Robert Dadashi",
+            "affiliation": null
+          },
+          {
+            "name": "Léonard Hussenot",
+            "affiliation": null
+          },
+          {
+            "name": "Armand Joulin",
+            "affiliation": null
+          },
+          {
+            "name": "Olivier Bachem",
+            "affiliation": null
+          },
+          {
+            "name": "Clément Farabet",
+            "affiliation": null
+          },
+          {
+            "name": "Joelle K. Barral",
+            "affiliation": null
+          },
+          {
+            "name": "Tris Warkentin",
+            "affiliation": null
+          },
+          {
+            "name": "Jonathon Shlens",
+            "affiliation": null
+          },
+          {
+            "name": "David J. Fleet",
+            "affiliation": null
+          },
+          {
+            "name": "Shekoofeh Azizi",
+            "affiliation": null
+          },
+          {
+            "name": "Victor Cotruta",
+            "affiliation": null
+          },
+          {
+            "name": "Omar Sanseviero",
+            "affiliation": null
+          },
+          {
+            "name": "Gus Martins",
+            "affiliation": null
+          },
+          {
+            "name": "Phoebe Kirk",
+            "affiliation": null
+          },
+          {
+            "name": "Anand Rao",
+            "affiliation": null
+          },
+          {
+            "name": "Yossi Matias",
+            "affiliation": null
+          },
+          {
+            "name": "Katherine Chou",
+            "affiliation": null
+          },
+          {
+            "name": "Avinatan Hassidim",
+            "affiliation": null
+          },
+          {
+            "name": "Dale R. Webster",
+            "affiliation": null
+          },
+          {
+            "name": "Shravya Shetty",
+            "affiliation": null
+          },
+          {
+            "name": "Kapil Goel",
+            "affiliation": null
+          },
+          {
+            "name": "Yun Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Can Kirmizibayrak",
+            "affiliation": null
+          },
+          {
+            "name": "David F. Steiner",
+            "affiliation": null
+          },
+          {
+            "name": "Rory Pilgrim",
+            "affiliation": null
+          },
+          {
+            "name": "Daniel I Golden",
+            "affiliation": null
+          },
+          {
+            "name": "Lin Yang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Artificial intelligence has high potential for impact in healthcare applications, but its training and deployment are challenging due to diverse data, a complex spectrum of possible tasks and important privacy needs. High-performing foundation models that enable data-efficient fine-tuning for diverse downstream tasks can meaningfully accelerate development in this domain. We introduce MedGemma, a collection of medical vision-language foundation models based on Gemma 3. MedGemma demonstrates advanced medical understanding and reasoning across images and text and multiple medical imaging domains, exceeding the performance of similarly sized generative models while maintaining the general capabilities of the Gemma base models. For out-of-distribution tasks, MedGemma achieves improvements of 2.6-10% in medical image question answering, 15.5-18.1% in chest X-ray finding classification and 10.8% in agentic evaluations compared with the base models. Our results show that fine-tuning MedGemma can be more effective than fine-tuning the base Gemma 3 model for medical tasks, particularly in the setting of limited training data. We additionally introduce MedSigLIP, a medically tuned vision encoder derived from SigLIP. MedSigLIP powers the visual understanding capabilities of MedGemma and, as an encoder, achieves performance comparable to or better than that of many specialized medical image encoders. Taken together, the MedGemma collection provides a strong foundation of medical image and text capabilities, with the potential to accelerate medical research and the development of downstream applications.",
+        "tldr": "The results show that fine-tuning MedGemma can be more effective than fine-tuning the base Gemma 3 model for medical tasks, particularly in the setting of limited training data.",
+        "topics": [
+          "ml",
+          "ai",
+          "vision",
+          "image-processing",
+          "nlp"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-10",
+          "submitted": null,
+          "published": "2026-10-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Nature Medicine",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 527,
+          "influential": 86,
+          "last_12_months": 1076,
+          "per_month": 229.17,
+          "by_year": {
+            "2026": 1069,
+            "2025": 127
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2507.05201",
+          "pdf": "https://arxiv.org/pdf/2507.05201",
+          "doi": "https://doi.org/10.1038/s41591-026-04626-w",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-10T18:08:44.357848Z"
+      }
+    }
+  ]
+}

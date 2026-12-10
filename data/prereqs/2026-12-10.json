@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:14:20.946730Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.13699",
+      "pick_title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "source": "s2",
+      "references_seen": 31,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2311.16502",
+            "ids": {
+              "arxiv": "2311.16502",
+              "doi": "10.1109/cvpr52733.2024.00913",
+              "s2": "b50d19c5c298f6562c3b3c6c3822a351bdc89260"
+            },
+            "title": "MMMU: A Massive Multi-Discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 3023,
+            "influential_citations": 372,
+            "is_review": false,
+            "tldr": "The introduction of MMMU, a new benchmark designed to evaluate multimodal models on massive multi-discipline tasks demanding college-level subject knowledge and deliberate reasoning, will stimulate the community to build next-generation multimodal foundation models towards expert artificial general intelligence.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2311.16502",
+              "pdf": "https://arxiv.org/pdf/2311.16502",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.00913"
+            }
+          },
+          "label": "background",
+          "score": 4.07,
+          "reasons": [
+            "3.0k citations"
+          ],
+          "supports": [
+            "arxiv:2612.13699"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2312.14135",
+            "ids": {
+              "arxiv": "2312.14135",
+              "doi": "10.1109/cvpr52733.2024.01243",
+              "s2": "c672ec79f55cef8f7a32cd8dddfa981b893f1567"
+            },
+            "title": "V*: Guided Visual Search as a Core Mechanism in Multimodal LLMs",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 859,
+            "influential_citations": 138,
+            "is_review": false,
+            "tldr": "This work introduces V*, an LLM- guided visual search mechanism that employs the world knowledge in LLMs for efficient visual querying and enhances collaborative reasoning, contextual understanding, and precise visual grounding when combined with an MLLM.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2312.14135",
+              "pdf": "https://arxiv.org/pdf/2312.14135",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.01243"
+            }
+          },
+          "label": "background",
+          "score": 3.419,
+          "reasons": [
+            "859 citations"
+          ],
+          "supports": [
+            "arxiv:2612.13699"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2212.11548",
+            "ids": {
+              "arxiv": "2212.11548",
+              "doi": "10.48550/arxiv.2212.11548",
+              "s2": "baf3d202261f1eb9122a157fc6480d93e2c3d03c"
+            },
+            "title": "Ultra-High-Definition Low-Light Image Enhancement: A Benchmark and Transformer-Based Method",
+            "year": 2022,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 820,
+            "influential_citations": 78,
+            "is_review": false,
+            "tldr": "A large-scale database consisting of images at 4K and 8K resolution is introduced and it is shown that employing existing LLIE methods trained on the authors' benchmark as a pre-processing step significantly improves the performance of downstream tasks, e.g., face detection in low-light conditions.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2212.11548",
+              "pdf": "https://arxiv.org/pdf/2212.11548",
+              "doi": "https://doi.org/10.48550/arxiv.2212.11548"
+            }
+          },
+          "label": "background",
+          "score": 3.28,
+          "reasons": [
+            "820 citations"
+          ],
+          "supports": [
+            "arxiv:2612.13699"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2511.13560",
+      "pick_title": "Sequences of Bivariate Bicycle Codes from Covering Graphs",
+      "source": "s2",
+      "references_seen": 55,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2308.07915",
+            "ids": {
+              "arxiv": "2308.07915",
+              "doi": "10.1038/s41586-024-07107-7",
+              "s2": "38340391d1d42dda851db732fafc0232e66a86f4"
+            },
+            "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+            "year": 2023,
+            "venue": "Nature",
+            "citations": 1019,
+            "influential_citations": 189,
+            "is_review": false,
+            "tldr": "An end-to-end quantum error correction protocol that implements fault-tolerant memory on the basis of a family of low-density parity-check codes shows the possibility of low-overhead fault-tolerant quantum memory within the reach of near-term quantum processors.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.07915",
+              "pdf": "https://arxiv.org/pdf/2308.07915",
+              "doi": "https://doi.org/10.1038/s41586-024-07107-7"
+            }
+          },
+          "label": "background",
+          "score": 6.546,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.0k citations"
+          ],
+          "quote": "In this section we recall the basics of the bivariate bicycle code construction; for the full details see [34].",
+          "supports": [
+            "arxiv:2511.13560"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1111.4022",
+            "ids": {
+              "arxiv": "1111.4022",
+              "doi": "10.1088/1367-2630/14/12/123011",
+              "s2": "c375e28f31864920ca0b867664e3819a577c87f7"
+            },
+            "title": "Surface code quantum computing by lattice surgery",
+            "year": 2011,
+            "citations": 942,
+            "influential_citations": 72,
+            "is_review": false,
+            "tldr": "This paper introduces a new technique enabling the coupling of two planar codes without transversal operations, maintaining the 2DNN of the encoded computer, and shows how lattice surgery allows us to distribute encoded GHZ states in a more direct manner, and how a demonstration of an encoded CNOT between two distance-3 logical states is possible with 53 physical qubits.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1111.4022",
+              "pdf": "https://arxiv.org/pdf/1111.4022",
+              "doi": "https://doi.org/10.1088/1367-2630/14/12/123011"
+            }
+          },
+          "label": "background",
+          "score": 6.311,
+          "reasons": [
+            "Influential reference for this paper",
+            "942 citations"
+          ],
+          "quote": "As an example, we show in Table 3 that several of the k = 10 codes can be generated as a sequence of covers of the base [[62 , 10 , 6]] code.",
+          "supports": [
+            "arxiv:2511.13560"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2101.09310",
+            "ids": {
+              "arxiv": "2101.09310",
+              "doi": "10.1038/s41467-023-36493-1",
+              "s2": "9d82c7e11a220e9848003d5cc0c198ff96e0a448"
+            },
+            "title": "Fusion-based quantum computation",
+            "year": 2021,
+            "venue": "Nature Communications",
+            "citations": 555,
+            "influential_citations": 48,
+            "is_review": false,
+            "tldr": "A quantum computation scheme where the same measurements used to generate entanglement can also be used to achieve fault-tolerance leading to an increased tolerance to errors leading to a model for fault tolerant quantum computing constructed from physical primitives readily accessible in photonic systems.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2101.09310",
+              "pdf": "https://arxiv.org/pdf/2101.09310",
+              "doi": "https://doi.org/10.1038/s41467-023-36493-1"
+            }
+          },
+          "label": "background",
+          "score": 6.041,
+          "reasons": [
+            "Influential reference for this paper",
+            "555 citations"
+          ],
+          "quote": "For example, the Tanner graph of the gross code [[144 , 12 , 12]] is a double cover of the Tanner graph of [[72 , 12 , 6]] code.",
+          "supports": [
+            "arxiv:2511.13560"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2507.05201",
+      "pick_title": "An open vision-language model for diverse medical applications",
+      "source": "s2",
+      "references_seen": 63,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.48550/arxiv.2501.12948",
+            "ids": {
+              "doi": "10.48550/arxiv.2501.12948",
+              "s2": "bf76cb3bd7a54c60138f9523ffb462a486c4807b"
+            },
+            "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 6986,
+            "influential_citations": 1095,
+            "is_review": false,
+            "tldr": "This work introduces first-generation reasoning models, DeepSeek-R1-Zero and DeepSeek-R1, which incorporates multi-stage training and cold-start data before RL and achieves performance comparable to OpenAI-o1-1217 on reasoning tasks.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bf76cb3bd7a54c60138f9523ffb462a486c4807b",
+              "doi": "https://doi.org/10.48550/arxiv.2501.12948"
+            }
+          },
+          "label": "background",
+          "score": 7.595,
+          "reasons": [
+            "Influential reference for this paper",
+            "7.0k citations"
+          ],
+          "quote": "Notably, MedGemma’s performance of 86.2 on MedQA represented the best performance for an open model at the time of its release, other than the 671-billion-parameter DeepSeek-R1 model (91.0) 16 , and was substantially higher than the next closest well-documented open model, OpenBioLLM 70B (78.2) 17 .",
+          "supports": [
+            "arxiv:2507.05201"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1093/jamia/ocv080",
+            "ids": {
+              "doi": "10.1093/jamia/ocv080",
+              "s2": "04b9e4192eca063b95ca65db901e1cccfb0ecd6f"
+            },
+            "title": "Preparing a collection of radiology examinations for distribution and retrieval",
+            "year": 2015,
+            "venue": "J. Am. Medical Informatics Assoc.",
+            "citations": 1507,
+            "influential_citations": 173,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/04b9e4192eca063b95ca65db901e1cccfb0ecd6f",
+              "doi": "https://doi.org/10.1093/jamia/ocv080"
+            }
+          },
+          "label": "background",
+          "score": 6.663,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.5k citations"
+          ],
+          "quote": "…MedGemma 4B demonstrates the highest Generative Radiology Report Evaluation and Error Notation (GREEN) score 29 on the ReXGradient dataset 30 (GREEN score 0.566) and the IU-Xray set 31 (GREEN score 0.724), with middle-of-the-leaderboard performance on the MIMIC-III and CheXpert Plus datasets.",
+          "supports": [
+            "arxiv:2507.05201"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2302.13971",
+            "ids": {
+              "arxiv": "2302.13971",
+              "s2": "57e849d0de13ed5f91d086936296721d4ff75a75"
+            },
+            "title": "LLaMA: Open and Efficient Foundation Language Models",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 23090,
+            "influential_citations": 2333,
+            "is_review": false,
+            "tldr": "LLaMA, a collection of foundation language models ranging from 7B to 65B parameters, is introduced and it is shown that it is possible to train state-of-the-art models using publicly available datasets exclusively, without resorting to proprietary and inaccessible datasets.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2302.13971",
+              "pdf": "https://arxiv.org/pdf/2302.13971"
+            }
+          },
+          "label": "background",
+          "score": 5.175,
+          "reasons": [
+            "23k citations"
+          ],
+          "supports": [
+            "arxiv:2507.05201"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
