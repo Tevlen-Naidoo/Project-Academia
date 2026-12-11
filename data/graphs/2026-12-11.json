@@ -1,0 +1,2086 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T19:38:10.179015Z",
+  "graphs": [
+    {
+      "pick_id": "doi:10.1038/s41598-025-09723-3",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.1038/s41598-025-09723-3",
+            "ids": {
+              "doi": "10.1038/s41598-025-09723-3",
+              "s2": "228f41b09912865c4bcf266ee42378279311e7fe",
+              "openalex": "W4411847796"
+            },
+            "title": "Exploring the promotion of musical intangible cultural heritage under TikTok short videos",
+            "year": 2025,
+            "venue": "Scientific Reports",
+            "citations": 43,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://doi.org/10.1038/s41598-025-09723-3",
+              "doi": "https://doi.org/10.1038/s41598-025-09723-3"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3494837",
+            "ids": {
+              "doi": "10.1145/3494837",
+              "s2": "34081bc04d13782881e4a6c4f68c2e599a4ca7eb"
+            },
+            "title": "Digitizing Intangible Cultural Heritage Embodied: State of the Art",
+            "year": 2022,
+            "venue": "ACM Journal on Computing and Cultural Heritage",
+            "citations": 333,
+            "influential_citations": 11,
+            "is_review": true,
+            "tldr": "This article outlines state-of-the-art models, projects, and technical practices that have advanced the digitization lifecycle for ICH resources and aims at identifying the advancements and gaps in the existing conventions, and to envision opportunities for transmitting embodied knowledge in intangible heritage.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/34081bc04d13782881e4a6c4f68c2e599a4ca7eb",
+              "doi": "https://doi.org/10.1145/3494837"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/info12040167",
+            "ids": {
+              "doi": "10.3390/info12040167",
+              "s2": "6dbb48555b5b433b235801f4da27166bd97c25b4"
+            },
+            "title": "Virtual Restoration and Virtual Reconstruction in Cultural Heritage: Terminology, Methodologies, Visual Representation Techniques and Cognitive Models",
+            "year": 2021,
+            "venue": "Inf.",
+            "citations": 201,
+            "influential_citations": 7,
+            "is_review": false,
+            "tldr": "This article aims to clarify and define concepts, functions, fields of application, and methodologies in virtual restoration and reconstruction domains, and the concepts of uniqueness and authenticity need to be again pondered in light of the digital era.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6dbb48555b5b433b235801f4da27166bd97c25b4",
+              "doi": "https://doi.org/10.3390/info12040167"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/10350330.2020.1870405",
+            "ids": {
+              "doi": "10.1080/10350330.2020.1870405",
+              "s2": "2e167f313713f66ece797adae61c9c0d7b8a3c9e"
+            },
+            "title": "History, modernity, and city branding in China: a multimodal critical discourse analysis of Xi’an’s promotional videos on social media",
+            "year": 2021,
+            "venue": "Social Semiotics",
+            "citations": 114,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2e167f313713f66ece797adae61c9c0d7b8a3c9e",
+              "doi": "https://doi.org/10.1080/10350330.2020.1870405"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1186/s40494-021-00633-x",
+            "ids": {
+              "doi": "10.1186/s40494-021-00633-x",
+              "s2": "b5d904bac6a1420ce037e4e0d9f94093bef7168e"
+            },
+            "title": "3D technologies for intangible cultural heritage preservation—literature review for selected databases",
+            "year": 2022,
+            "venue": "Heritage Science",
+            "citations": 309,
+            "influential_citations": 5,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b5d904bac6a1420ce037e4e0d9f94093bef7168e",
+              "doi": "https://doi.org/10.1186/s40494-021-00633-x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/2158244019840119",
+            "ids": {
+              "doi": "10.1177/2158244019840119",
+              "s2": "fcf8e1ddff5b53fdb323236c46e28f1f913522f7"
+            },
+            "title": "A Bibliometric Analysis of Research on Intangible Cultural Heritage Using CiteSpace",
+            "year": 2019,
+            "venue": "SAGE Open",
+            "citations": 200,
+            "influential_citations": 11,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/fcf8e1ddff5b53fdb323236c46e28f1f913522f7",
+              "doi": "https://doi.org/10.1177/2158244019840119"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/land11010139",
+            "ids": {
+              "doi": "10.3390/land11010139",
+              "s2": "4b15f3ee1968caf351da159eb48bf131cdd47e8c"
+            },
+            "title": "Intangible Cultural Heritage in Tourism: Research Review and Investigation of Future Agenda",
+            "year": 2022,
+            "venue": "Land",
+            "citations": 196,
+            "influential_citations": 5,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4b15f3ee1968caf351da159eb48bf131cdd47e8c",
+              "doi": "https://doi.org/10.3390/land11010139"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su13179865",
+            "ids": {
+              "doi": "10.3390/su13179865",
+              "s2": "e80c483106476bd5fa2159eab771743ea8e03b3f"
+            },
+            "title": "Intangible Cultural Heritage in China: A Visual Analysis of Research Hotspots, Frontiers, and Trends Using CiteSpace",
+            "year": 2021,
+            "venue": "Sustainability",
+            "citations": 72,
+            "influential_citations": 3,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e80c483106476bd5fa2159eab771743ea8e03b3f",
+              "doi": "https://doi.org/10.3390/su13179865"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.4995/var.2020.13121",
+            "ids": {
+              "doi": "10.4995/var.2020.13121",
+              "s2": "6ee1cec19449db8580d16a014255be532d4ea8e1"
+            },
+            "title": "From web 1.0 to web 4.0: the digital heritage platforms for UNESCO’s heritage properties in Indonesia",
+            "year": 2020,
+            "venue": "Virtual Archaeology Review",
+            "citations": 33,
+            "influential_citations": 3,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6ee1cec19449db8580d16a014255be532d4ea8e1",
+              "doi": "https://doi.org/10.4995/var.2020.13121"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su13031193",
+            "ids": {
+              "doi": "10.3390/su13031193",
+              "s2": "6a40e62e169f10fd43fe19c35246d38d44a67f69"
+            },
+            "title": "Digital Storytelling in Cultural Heritage: Audience Engagement in the Interactive Documentary New Life",
+            "year": 2021,
+            "citations": 116,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6a40e62e169f10fd43fe19c35246d38d44a67f69",
+              "doi": "https://doi.org/10.3390/su13031193"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su11216117",
+            "ids": {
+              "doi": "10.3390/su11216117",
+              "s2": "8569b4343a700a50944d1cd821390cb20b360069"
+            },
+            "title": "Utility of Digital Technologies for the Sustainability of Intangible Cultural Heritage (ICH) in Korea",
+            "year": 2019,
+            "venue": "Sustainability",
+            "citations": 86,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8569b4343a700a50944d1cd821390cb20b360069",
+              "doi": "https://doi.org/10.3390/su11216117"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.18352/lq.10315",
+            "ids": {
+              "doi": "10.18352/lq.10315",
+              "s2": "643a9866236c974d8ad53e8e8399db9581f60e43"
+            },
+            "title": "Digital Cultural Heritage and Linked Data: Semantically-informed conceptualisations and practices with a focus on intangible cultural heritage",
+            "year": 2020,
+            "venue": "The Liber Quarterly",
+            "citations": 33,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/643a9866236c974d8ad53e8e8399db9581f60e43",
+              "doi": "https://doi.org/10.18352/lq.10315"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/heritage5020056",
+            "ids": {
+              "doi": "10.3390/heritage5020056",
+              "s2": "44192838ead0fe4177080cd766f733f53f3ae7ad"
+            },
+            "title": "Conveying Intangible Cultural Heritage in Museums with Interactive Storytelling and Projection Mapping: The Case of the Mastic Villages",
+            "year": 2022,
+            "venue": "The Heritage",
+            "citations": 85,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/44192838ead0fe4177080cd766f733f53f3ae7ad",
+              "doi": "https://doi.org/10.3390/heritage5020056"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.52255/smarttourism.2021.1.1.6",
+            "ids": {
+              "doi": "10.52255/smarttourism.2021.1.1.6",
+              "s2": "11f1b08677f5153809b4eaf1166e5a0b88e60d03"
+            },
+            "title": "Digital Application of Intangible Cultural Heritage from the Perspective of Cultural Ecology",
+            "year": 2021,
+            "venue": "Journal of Smart Tourism",
+            "citations": 23,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/11f1b08677f5153809b4eaf1166e5a0b88e60d03",
+              "doi": "https://doi.org/10.52255/smarttourism.2021.1.1.6"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.visinf.2021.12.006",
+            "ids": {
+              "doi": "10.1016/j.visinf.2021.12.006",
+              "s2": "431147e129a6c0bc94b8b9b057c7f05d0c26b863"
+            },
+            "title": "Computing for Chinese Cultural Heritage",
+            "year": 2021,
+            "venue": "Visual Informatics",
+            "citations": 75,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/431147e129a6c0bc94b8b9b057c7f05d0c26b863",
+              "doi": "https://doi.org/10.1016/j.visinf.2021.12.006"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/info11010022",
+            "ids": {
+              "doi": "10.3390/info11010022",
+              "s2": "187d909025c0ccdff101c000d391212490c8bc34"
+            },
+            "title": "Game-Based Learning in Museums - Cultural Heritage Applications",
+            "year": 2019,
+            "venue": "Inf.",
+            "citations": 71,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/187d909025c0ccdff101c000d391212490c8bc34",
+              "doi": "https://doi.org/10.3390/info11010022"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su11061769",
+            "ids": {
+              "doi": "10.3390/su11061769",
+              "s2": "63e8ad1a799a3889540beee493afad379e1b6fa1"
+            },
+            "title": "Brand Revitalization of Heritage Enterprises for Cultural Sustainability in the Digital Era: A Case Study in China",
+            "year": 2019,
+            "venue": "Sustainability",
+            "citations": 41,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/63e8ad1a799a3889540beee493afad379e1b6fa1",
+              "doi": "https://doi.org/10.3390/su11061769"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su15043134",
+            "ids": {
+              "doi": "10.3390/su15043134",
+              "s2": "86dbad08e86576355c62000e986cbcc7d0885a4b"
+            },
+            "title": "A Virtual Experience System of Bamboo Weaving for Sustainable Research on Intangible Cultural Heritage Based on VR Technology",
+            "year": 2023,
+            "venue": "Sustainability",
+            "citations": 60,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/86dbad08e86576355c62000e986cbcc7d0885a4b",
+              "doi": "https://doi.org/10.3390/su15043134"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1186/s40494-022-00672-y",
+            "ids": {
+              "doi": "10.1186/s40494-022-00672-y",
+              "s2": "ec38edd7aac0b7ec12e9576460105975f81bdfbf"
+            },
+            "title": "Spatial pattern and influencing factors of intangible cultural heritage of music in Xiangxi, central China",
+            "year": 2022,
+            "venue": "Heritage Science",
+            "citations": 55,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ec38edd7aac0b7ec12e9576460105975f81bdfbf",
+              "doi": "https://doi.org/10.1186/s40494-022-00672-y"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3389/fpsyg.2026.1831646",
+            "ids": {
+              "doi": "10.3389/fpsyg.2026.1831646",
+              "s2": "0510def5acc738e8c1703dda0e47d4ffd9e2bd2f"
+            },
+            "title": "The associative pathways linking intangible cultural heritage short videos to youth rural cultural identity: An experiment based on eye-tracking and structural equation modeling",
+            "year": 2026,
+            "venue": "Frontiers in Psychology",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0510def5acc738e8c1703dda0e47d4ffd9e2bd2f",
+              "doi": "https://doi.org/10.3389/fpsyg.2026.1831646"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.10336",
+            "ids": {
+              "arxiv": "2509.10336",
+              "doi": "10.48550/arxiv.2509.10336",
+              "s2": "9916a4fbe2ff18d84e24912816ec7d8685e522ef"
+            },
+            "title": "TikTok Rewards Divisive Political Messaging During the 2025 German Federal Election",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.10336",
+              "pdf": "https://arxiv.org/pdf/2509.10336",
+              "doi": "https://doi.org/10.48550/arxiv.2509.10336"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3389/fpubh.2026.1751884",
+            "ids": {
+              "doi": "10.3389/fpubh.2026.1751884",
+              "s2": "50cb5a1ed0e7462438920bb772ff446698b32f81"
+            },
+            "title": "The quality and reliability of short videos about myocardial infarction on TikTok: a cross-sectional study",
+            "year": 2026,
+            "venue": "Frontiers in Public Health",
+            "citations": 2,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/50cb5a1ed0e7462438920bb772ff446698b32f81",
+              "doi": "https://doi.org/10.3389/fpubh.2026.1751884"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3767052.3767089",
+            "ids": {
+              "doi": "10.1145/3767052.3767089",
+              "s2": "839759d37885285f009a405384b8288f2b1cef43"
+            },
+            "title": "A Study on the Factors Affecting the Dissemination Effectiveness of TikTok Short Videos on Intangible Cultural Heritage Based on the SIPS Model",
+            "year": 2025,
+            "venue": "Proceedings of the 2025 International Conference on Big Data, Artificial Intelligence and Digital Economy",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/839759d37885285f009a405384b8288f2b1cef43",
+              "doi": "https://doi.org/10.1145/3767052.3767089"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.53623/jdmc.v6i1.1247",
+            "ids": {
+              "doi": "10.53623/jdmc.v6i1.1247",
+              "s2": "21e80db06f230d409fc7a4addda69dbe2b437a5c"
+            },
+            "title": "Does Dangdut Music as Pop Culture Influence User Engagement through Content Marketing? Evidence from Indonesian TikTok Users",
+            "year": 2026,
+            "venue": "Journal of Digital Marketing and Communication",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/21e80db06f230d409fc7a4addda69dbe2b437a5c",
+              "doi": "https://doi.org/10.53623/jdmc.v6i1.1247"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1108/ijefm-01-2026-0002",
+            "ids": {
+              "doi": "10.1108/ijefm-01-2026-0002",
+              "s2": "9d7c18296631ae7b43d7c61b1a65d136ac488a82"
+            },
+            "title": "Visual topics in “Perú, Mucho Gusto” TikTok: a comparative LLM-guided video analysis of official and user-generated content",
+            "year": 2026,
+            "venue": "International Journal of Event and Festival Management",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9d7c18296631ae7b43d7c61b1a65d136ac488a82",
+              "doi": "https://doi.org/10.1108/ijefm-01-2026-0002"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.21037/jtd-2025-1-2540",
+            "ids": {
+              "doi": "10.21037/jtd-2025-1-2540",
+              "s2": "0fdeca69b121fb88199ccd97d11645bf5322a228"
+            },
+            "title": "Quality, reliability and engagement of aortic dissection-related health information on TikTok: a cross-sectional study from China",
+            "year": 2026,
+            "venue": "Journal of Thoracic Disease",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0fdeca69b121fb88199ccd97d11645bf5322a228",
+              "doi": "https://doi.org/10.21037/jtd-2025-1-2540"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3389/fpubh.2026.1802126",
+            "ids": {
+              "doi": "10.3389/fpubh.2026.1802126",
+              "s2": "335d572a6468be83af4d76cb621e618e581e4800"
+            },
+            "title": "Quantile regression analysis of the heterogeneous association between digital cultural engagement and health literacy: evidence from rural China",
+            "year": 2026,
+            "venue": "Frontiers in Public Health",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/335d572a6468be83af4d76cb621e618e581e4800",
+              "doi": "https://doi.org/10.3389/fpubh.2026.1802126"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3389/fspor.2026.1688807",
+            "ids": {
+              "doi": "10.3389/fspor.2026.1688807",
+              "s2": "96bec328becc796cff423c29b0a6da0ac1e3f477"
+            },
+            "title": "Decoding the perceived value of Wushu short videos and its influencing factors: an interpretable machine learning analysis based on TikTok videos",
+            "year": 2026,
+            "venue": "Frontiers in Sports and Active Living",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/96bec328becc796cff423c29b0a6da0ac1e3f477",
+              "doi": "https://doi.org/10.3389/fspor.2026.1688807"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/journalmedia7010022",
+            "ids": {
+              "doi": "10.3390/journalmedia7010022",
+              "s2": "d22ddb5a3107a4a77f3cb6919368a186faad52a8"
+            },
+            "title": "Event-Driven and Structural Dynamics of Media Framing in Platform Politics: A Time-Series Analysis of South Korean News Coverage of TikTok (2020–2024)",
+            "year": 2026,
+            "venue": "Journalism and Media",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d22ddb5a3107a4a77f3cb6919368a186faad52a8",
+              "doi": "https://doi.org/10.3390/journalmedia7010022"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.1145/3494837",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.3390/info12040167",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.1080/10350330.2020.1870405",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.1186/s40494-021-00633-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.1177/2158244019840119",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.3390/land11010139",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.3390/su13179865",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.4995/var.2020.13121",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.3390/su13031193",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.3390/su11216117",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.18352/lq.10315",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.3390/heritage5020056",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.52255/smarttourism.2021.1.1.6",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.1016/j.visinf.2021.12.006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.3390/info11010022",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.3390/su11061769",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.3390/su15043134",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s41598-025-09723-3",
+          "target": "doi:10.1186/s40494-022-00672-y",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fpsyg.2026.1831646",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.10336",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fpubh.2026.1751884",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1145/3767052.3767089",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.53623/jdmc.v6i1.1247",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1108/ijefm-01-2026-0002",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.21037/jtd-2025-1-2540",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fpubh.2026.1802126",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fspor.2026.1688807",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/journalmedia7010022",
+          "target": "doi:10.1038/s41598-025-09723-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1145/3494837",
+          "target": "doi:10.18352/lq.10315",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1145/3494837",
+          "target": "doi:10.3390/su13031193",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/heritage5020056",
+          "target": "doi:10.3390/su13031193",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/su15043134",
+          "target": "doi:10.1186/s40494-021-00633-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/su15043134",
+          "target": "doi:10.3390/su13031193",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 43,
+      "errors": []
+    },
+    {
+      "pick_id": "doi:10.5334/tismir.254",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.5334/tismir.254",
+            "ids": {
+              "doi": "10.5334/tismir.254",
+              "s2": "fa97fc7d0925957c5d3b05b6474ac6aabdda0b1e",
+              "openalex": "W4411649085"
+            },
+            "title": "The AI Music Arms Race: On the Detection of AI-Generated Music",
+            "year": 2025,
+            "venue": "Transactions of the International Society for Music Information Retrieval",
+            "citations": 23,
+            "influential_citations": 3,
+            "is_review": false,
+            "tldr": "It is argued that careful consideration needs to be given to the experimental design underlying work in this area, as well as the very definition of ‘AI music,’ as well as an open‑source one.",
+            "links": {
+              "abstract_page": "https://doi.org/10.5334/tismir.254",
+              "doi": "https://doi.org/10.5334/tismir.254"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1802.03426",
+            "ids": {
+              "arxiv": "1802.03426",
+              "doi": "10.48550/arxiv.1802.03426",
+              "s2": "3a288c63576fc385910cb5bc44eaea75b442e62e"
+            },
+            "title": "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction",
+            "year": 2018,
+            "venue": "arXiv.org",
+            "citations": 14494,
+            "influential_citations": 1902,
+            "is_review": false,
+            "tldr": "The UMAP algorithm is competitive with t-SNE for visualization quality, and arguably preserves more of the global structure with superior run time performance.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1802.03426",
+              "pdf": "https://arxiv.org/pdf/1802.03426",
+              "doi": "https://doi.org/10.48550/arxiv.1802.03426"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2004.07780",
+            "ids": {
+              "arxiv": "2004.07780",
+              "doi": "10.1038/s42256-020-00257-z",
+              "s2": "1b04936c2599e59b120f743fbb30df2eed3fd782"
+            },
+            "title": "Shortcut learning in deep neural networks",
+            "year": 2020,
+            "venue": "Nature Machine Intelligence",
+            "citations": 4392,
+            "influential_citations": 186,
+            "is_review": false,
+            "tldr": "It is proposed that deep learning failures are a consequence of shortcut learning, a common characteristic across biological and artificial systems in which strategies that appear to have solved a problem fail unexpectedly under different circumstances.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2004.07780",
+              "pdf": "https://arxiv.org/pdf/2004.07780",
+              "doi": "https://doi.org/10.1038/s42256-020-00257-z"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:9e3d12a20e3e6e76fec282c3a12f9cff6f8f2810",
+            "ids": {
+              "s2": "9e3d12a20e3e6e76fec282c3a12f9cff6f8f2810"
+            },
+            "title": "Noname manuscript No. (will be inserted by the editor) A Survey of Hierarchical Classification Across Different Application Domains",
+            "citations": 1271,
+            "influential_citations": 124,
+            "is_review": true,
+            "tldr": "This survey defines what is the task of hierarchical classification and discusses why some related tasks should not be considered hierarchical classification, and presents a new perspective about some existing hierarchical classification approaches and proposes a new unifying framework to classify the existing approaches.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9e3d12a20e3e6e76fec282c3a12f9cff6f8f2810"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1201.0490",
+            "ids": {
+              "arxiv": "1201.0490",
+              "doi": "10.5555/1953048.2078195",
+              "s2": "ad4fd2c149f220a62441576af92a8a669fe81246"
+            },
+            "title": "Scikit-learn: Machine Learning in Python",
+            "year": 2011,
+            "venue": "Journal of machine learning research",
+            "citations": 101174,
+            "influential_citations": 9439,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1201.0490",
+              "pdf": "https://arxiv.org/pdf/1201.0490",
+              "doi": "https://doi.org/10.5555/1953048.2078195"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.7916/d8nz8j07",
+            "ids": {
+              "doi": "10.7916/d8nz8j07",
+              "s2": "5aaf311172b9778d78f6904fbe40124c63463b57"
+            },
+            "title": "The Million Song Dataset",
+            "year": 2011,
+            "venue": "International Society for Music Information Retrieval Conference",
+            "citations": 1577,
+            "influential_citations": 207,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5aaf311172b9778d78f6904fbe40124c63463b57",
+              "doi": "https://doi.org/10.7916/d8nz8j07"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2211.06687",
+            "ids": {
+              "arxiv": "2211.06687",
+              "doi": "10.1109/icassp49357.2023.10095969",
+              "s2": "e9bc29cfcfbea4d137652d10715a9c9389349a90"
+            },
+            "title": "Large-Scale Contrastive Language-Audio Pretraining with Feature Fusion and Keyword-to-Caption Augmentation",
+            "year": 2022,
+            "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+            "citations": 1456,
+            "influential_citations": 228,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2211.06687",
+              "pdf": "https://arxiv.org/pdf/2211.06687",
+              "doi": "https://doi.org/10.1109/icassp49357.2023.10095969"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1909.11573",
+            "ids": {
+              "arxiv": "1909.11573",
+              "doi": "10.1016/j.cviu.2022.103525",
+              "s2": "86a0919e924389260a47b492f35f9761fcd3433d"
+            },
+            "title": "Deep learning for deepfakes creation and detection: A survey",
+            "year": 2019,
+            "venue": "Computer Vision and Image Understanding",
+            "citations": 700,
+            "influential_citations": 34,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1909.11573",
+              "pdf": "https://arxiv.org/pdf/1909.11573",
+              "doi": "https://doi.org/10.1016/j.cviu.2022.103525"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.02819",
+            "ids": {
+              "arxiv": "2304.02819",
+              "doi": "10.1016/j.patter.2023.100779",
+              "s2": "e2352eb8e69d7cc0d98f9b13eae33f9c02310ad4"
+            },
+            "title": "GPT detectors are biased against non-native English writers",
+            "year": 2023,
+            "venue": "Patterns",
+            "citations": 973,
+            "influential_citations": 74,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.02819",
+              "pdf": "https://arxiv.org/pdf/2304.02819",
+              "doi": "https://doi.org/10.1016/j.patter.2023.100779"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2301.11325",
+            "ids": {
+              "arxiv": "2301.11325",
+              "s2": "428854d9e75f94f0e61f37c6887c77800437d516"
+            },
+            "title": "MusicLM: Generating Music From Text",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 830,
+            "influential_citations": 91,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2301.11325",
+              "pdf": "https://arxiv.org/pdf/2301.11325"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.15666",
+            "ids": {
+              "arxiv": "2306.15666",
+              "doi": "10.1007/s40979-023-00146-z",
+              "s2": "bd3558bc203b5006d5bcdc214bfcc65430c576d1"
+            },
+            "title": "Testing of detection tools for AI-generated text",
+            "year": 2023,
+            "venue": "International Journal for Educational Integrity",
+            "citations": 783,
+            "influential_citations": 37,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.15666",
+              "pdf": "https://arxiv.org/pdf/2306.15666",
+              "doi": "https://doi.org/10.1007/s40979-023-00146-z"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1609.04243",
+            "ids": {
+              "arxiv": "1609.04243",
+              "doi": "10.1109/icassp.2017.7952585",
+              "s2": "5f20da406e874ee0aca065ab4bf6024e8f1d0d4c"
+            },
+            "title": "Convolutional recurrent neural networks for music classification",
+            "year": 2016,
+            "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+            "citations": 569,
+            "influential_citations": 48,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1609.04243",
+              "pdf": "https://arxiv.org/pdf/1609.04243",
+              "doi": "https://doi.org/10.1109/icassp.2017.7952585"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:2259fe25b38783db2769e3e2f0000689e52d70ac",
+            "ids": {
+              "s2": "2259fe25b38783db2769e3e2f0000689e52d70ac"
+            },
+            "title": "Essentia: An Audio Analysis Library for Music Information Retrieval",
+            "year": 2013,
+            "venue": "International Society for Music Information Retrieval Conference",
+            "citations": 468,
+            "influential_citations": 44,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2259fe25b38783db2769e3e2f0000689e52d70ac"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1515/9783110198560",
+            "ids": {
+              "doi": "10.1515/9783110198560",
+              "s2": "b8bf7eef968b1071026525b8256738758ec6085e"
+            },
+            "title": "Creativity and Artificial Intelligence",
+            "year": 2007,
+            "citations": 500,
+            "influential_citations": 39,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b8bf7eef968b1071026525b8256738758ec6085e",
+              "doi": "https://doi.org/10.1515/9783110198560"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1909.06654",
+            "ids": {
+              "arxiv": "1909.06654",
+              "doi": "10.48550/arxiv.1909.06654",
+              "s2": "610a2002a1a72cf20d7e669980e214bae4708e0a"
+            },
+            "title": "musicnn: Pre-trained convolutional neural networks for music audio tagging",
+            "year": 2019,
+            "venue": "arXiv.org",
+            "citations": 171,
+            "influential_citations": 54,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1909.06654",
+              "pdf": "https://arxiv.org/pdf/1909.06654",
+              "doi": "https://doi.org/10.48550/arxiv.1909.06654"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.13085",
+            "ids": {
+              "arxiv": "2304.13085",
+              "doi": "10.1109/cvprw59228.2023.00097",
+              "s2": "1ae422b24971001da96e24a9cc003b5795866015"
+            },
+            "title": "AI-Synthesized Voice Detection Using Neural Vocoder Artifacts",
+            "year": 2023,
+            "venue": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+            "citations": 139,
+            "influential_citations": 19,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.13085",
+              "pdf": "https://arxiv.org/pdf/2304.13085",
+              "doi": "https://doi.org/10.1109/cvprw59228.2023.00097"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2005.13770",
+            "ids": {
+              "arxiv": "2005.13770",
+              "doi": "10.1145/3394171.3413716",
+              "s2": "f2948024d13200721bd510195ec3e960b8522cab"
+            },
+            "title": "DeepSonar: Towards Effective and Robust Detection of AI-Synthesized Fake Voices",
+            "year": 2020,
+            "venue": "ACM Multimedia",
+            "citations": 146,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2005.13770",
+              "pdf": "https://arxiv.org/pdf/2005.13770",
+              "doi": "https://doi.org/10.1145/3394171.3413716"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1515/opis-2022-0158",
+            "ids": {
+              "doi": "10.1515/opis-2022-0158",
+              "s2": "516905eb942e95b113b98d96cf3ce74f66756264"
+            },
+            "title": "The Effectiveness of Software Designed to Detect AI-Generated Writing: A Comparison of 16 AI Text Detectors",
+            "year": 2023,
+            "venue": "Open Information Science",
+            "citations": 124,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/516905eb942e95b113b98d96cf3ce74f66756264",
+              "doi": "https://doi.org/10.1515/opis-2022-0158"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1162/comj.2005.29.1.55",
+            "ids": {
+              "doi": "10.1162/comj.2005.29.1.55",
+              "s2": "f3c51159a5dc8afc717d9df5ceae098677e97d6a"
+            },
+            "title": "Zipf's Law, Music Classification, and Aesthetics",
+            "year": 2005,
+            "venue": "Computer Music Journal",
+            "citations": 151,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f3c51159a5dc8afc717d9df5ceae098677e97d6a",
+              "doi": "https://doi.org/10.1162/comj.2005.29.1.55"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2602.06823",
+            "ids": {
+              "arxiv": "2602.06823",
+              "doi": "10.48550/arxiv.2602.06823",
+              "s2": "5ec8a32bb2cff662b1eafde87a14775ee696a204"
+            },
+            "title": "AI-Generated Music Detection in Broadcast Monitoring",
+            "year": 2026,
+            "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+            "citations": 5,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2602.06823",
+              "pdf": "https://arxiv.org/pdf/2602.06823",
+              "doi": "https://doi.org/10.48550/arxiv.2602.06823"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.07359",
+            "ids": {
+              "arxiv": "2608.07359",
+              "doi": "10.48550/arxiv.2608.07359",
+              "s2": "5f76679663cfce9a38ab4058f6bbabd83aaa780e"
+            },
+            "title": "Assessing AI-generated music detection in real-world broadcast monitoring",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.07359",
+              "pdf": "https://arxiv.org/pdf/2608.07359",
+              "doi": "https://doi.org/10.48550/arxiv.2608.07359"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.07285",
+            "ids": {
+              "arxiv": "2608.07285",
+              "doi": "10.48550/arxiv.2608.07285",
+              "s2": "8d82c6152972813e1473aaf974eecd672fafa68c"
+            },
+            "title": "How Much AI Is in This Track? Quantifying the Proportion of AI-Generated Stems in Hybrid Music Mixtures",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 2,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.07285",
+              "pdf": "https://arxiv.org/pdf/2608.07285",
+              "doi": "https://doi.org/10.48550/arxiv.2608.07285"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.26874",
+            "ids": {
+              "arxiv": "2607.26874",
+              "doi": "10.48550/arxiv.2607.26874",
+              "s2": "ff6d5119016046b10358725780fc7ca31e63f861"
+            },
+            "title": "Detection of AI-generated stems within hybrid human-AI music",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.26874",
+              "pdf": "https://arxiv.org/pdf/2607.26874",
+              "doi": "https://doi.org/10.48550/arxiv.2607.26874"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.08663",
+            "ids": {
+              "arxiv": "2606.08663",
+              "doi": "10.48550/arxiv.2606.08663",
+              "s2": "5d01b2564cc8d797e01996e874a1994ff9adb0fb"
+            },
+            "title": "Probing Token Spaces under Generator Shift in AI-Generated Music Detection",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.08663",
+              "pdf": "https://arxiv.org/pdf/2606.08663",
+              "doi": "https://doi.org/10.48550/arxiv.2606.08663"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.18052",
+            "ids": {
+              "arxiv": "2606.18052",
+              "doi": "10.48550/arxiv.2606.18052",
+              "s2": "83e67294d496fea4ce1920386b249fd43ce1c7a7"
+            },
+            "title": "An Empirical Analysis of AI Slop in Music Streaming",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.18052",
+              "pdf": "https://arxiv.org/pdf/2606.18052",
+              "doi": "https://doi.org/10.48550/arxiv.2606.18052"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.01686",
+            "ids": {
+              "arxiv": "2606.01686",
+              "doi": "10.48550/arxiv.2606.01686",
+              "s2": "a8488fa7f78d4ea935f3642163d8f82eb9dfbcc8"
+            },
+            "title": "HAIM: Human-AI Music Datasets for AI Music Production Tracking Benchmark",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.01686",
+              "pdf": "https://arxiv.org/pdf/2606.01686",
+              "doi": "https://doi.org/10.48550/arxiv.2606.01686"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.23667",
+            "ids": {
+              "arxiv": "2603.23667",
+              "doi": "10.48550/arxiv.2603.23667",
+              "s2": "d863e1720136283aa6875889051ce9f37a833c41"
+            },
+            "title": "Echoes: A semantically-aligned music deepfake detection dataset",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.23667",
+              "pdf": "https://arxiv.org/pdf/2603.23667",
+              "doi": "https://doi.org/10.48550/arxiv.2603.23667"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.13647",
+            "ids": {
+              "arxiv": "2601.13647",
+              "doi": "10.48550/arxiv.2601.13647",
+              "s2": "9caf1a076dfdf1120a8307d29d42508c54bdd10f"
+            },
+            "title": "Fusion Segment Transformer: Bi-Directional Attention Guided Fusion Network for AI-Generated Music Detection",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 1,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.13647",
+              "pdf": "https://arxiv.org/pdf/2601.13647",
+              "doi": "https://doi.org/10.48550/arxiv.2601.13647"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5334/tismir.339",
+            "ids": {
+              "doi": "10.5334/tismir.339",
+              "s2": "62bf8875812ffd644e61d39451df8ef2cdcea513"
+            },
+            "title": "Art Official Intelligence: Music and Intellectual Property Philosophy in the New Age of Artificial Intelligence-Assisted Creativity",
+            "year": 2026,
+            "venue": "Transactions of the International Society for Music Information Retrieval",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/62bf8875812ffd644e61d39451df8ef2cdcea513",
+              "doi": "https://doi.org/10.5334/tismir.339"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:1802.03426",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:2004.07780",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "s2:9e3d12a20e3e6e76fec282c3a12f9cff6f8f2810",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:1201.0490",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "doi:10.7916/d8nz8j07",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:2211.06687",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:1909.11573",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:2304.02819",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:2301.11325",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:2306.15666",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:1609.04243",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "s2:2259fe25b38783db2769e3e2f0000689e52d70ac",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "doi:10.1515/9783110198560",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:1909.06654",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:2304.13085",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "arxiv:2005.13770",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "doi:10.1515/opis-2022-0158",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.254",
+          "target": "doi:10.1162/comj.2005.29.1.55",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.06823",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.07359",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.07285",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26874",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.08663",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.18052",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.01686",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.23667",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.13647",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5334/tismir.339",
+          "target": "doi:10.5334/tismir.254",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1609.04243",
+          "target": "doi:10.7916/d8nz8j07",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.06654",
+          "target": "doi:10.7916/d8nz8j07",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2304.13085",
+          "target": "arxiv:2005.13770",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1515/opis-2022-0158",
+          "target": "arxiv:2304.02819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.06823",
+          "target": "arxiv:2301.11325",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.07359",
+          "target": "arxiv:2602.06823",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.07285",
+          "target": "arxiv:2602.06823",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26874",
+          "target": "arxiv:2602.06823",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.18052",
+          "target": "doi:10.7916/d8nz8j07",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.01686",
+          "target": "arxiv:2601.13647",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.23667",
+          "target": "arxiv:2301.11325",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 23,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.15336",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.15336",
+            "ids": {
+              "arxiv": "2612.15336",
+              "s2": "f6d993a553dc940150ecb11c0c61f28bb56b185f",
+              "openalex": "W7250275858"
+            },
+            "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+            "year": 2026,
+            "venue": "AAAI 2027",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This study reframes calibration from a fixed procedural step into a practical optimization dimension for VLM pruning, revealing cross-modal heterogeneity as a key to unlocking the performance potential of model compression.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.15336",
+              "pdf": "https://arxiv.org/pdf/2612.15336"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.10683",
+            "ids": {
+              "arxiv": "1910.10683",
+              "doi": "10.48550/arxiv.1910.10683",
+              "s2": "6c4b76232bb72897685d19b3d264c6ee3005bc2b"
+            },
+            "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+            "year": 2019,
+            "venue": "Journal of machine learning research",
+            "citations": 28918,
+            "influential_citations": 2720,
+            "is_review": false,
+            "tldr": "This systematic study compares pre-training objectives, architectures, unlabeled datasets, transfer approaches, and other factors on dozens of language understanding tasks and achieves state-of-the-art results on many benchmarks covering summarization, question answering, text classification, and more.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.10683",
+              "pdf": "https://arxiv.org/pdf/1910.10683",
+              "doi": "https://doi.org/10.48550/arxiv.1910.10683"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.18653/v1/p18-1238",
+            "ids": {
+              "doi": "10.18653/v1/p18-1238",
+              "s2": "b4df354db88a70183a64dbc9e56cf14e7669a6c0"
+            },
+            "title": "Conceptual Captions: A Cleaned, Hypernymed, Image Alt-text Dataset For Automatic Image Captioning",
+            "year": 2018,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 3237,
+            "influential_citations": 456,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b4df354db88a70183a64dbc9e56cf14e7669a6c0",
+              "doi": "https://doi.org/10.18653/v1/p18-1238"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1812.01754",
+            "ids": {
+              "arxiv": "1812.01754",
+              "doi": "10.1109/iccv.2019.00149",
+              "s2": "3217278e346fefbd34f0727321059c7ea5792612"
+            },
+            "title": "Moment Matching for Multi-Source Domain Adaptation",
+            "year": 2018,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 2567,
+            "influential_citations": 535,
+            "is_review": false,
+            "tldr": "A new deep learning approach, Moment Matching for Multi-Source Domain Adaptation (M3SDA), which aims to transfer knowledge learned from multiple labeled source domains to an unlabeled target domain by dynamically aligning moments of their feature distributions.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1812.01754",
+              "pdf": "https://arxiv.org/pdf/1812.01754",
+              "doi": "https://doi.org/10.1109/iccv.2019.00149"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2311.16502",
+            "ids": {
+              "arxiv": "2311.16502",
+              "doi": "10.1109/cvpr52733.2024.00913",
+              "s2": "b50d19c5c298f6562c3b3c6c3822a351bdc89260"
+            },
+            "title": "MMMU: A Massive Multi-Discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 3033,
+            "influential_citations": 374,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2311.16502",
+              "pdf": "https://arxiv.org/pdf/2311.16502",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.00913"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.06281",
+            "ids": {
+              "arxiv": "2307.06281",
+              "doi": "10.48550/arxiv.2307.06281",
+              "s2": "b37b1dc72b1882858f5120f2cd6883134089a6ed"
+            },
+            "title": "MMBench: Is Your Multi-modal Model an All-around Player?",
+            "year": 2023,
+            "venue": "European Conference on Computer Vision",
+            "citations": 2923,
+            "influential_citations": 307,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.06281",
+              "pdf": "https://arxiv.org/pdf/2307.06281",
+              "doi": "https://doi.org/10.48550/arxiv.2307.06281"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1906.00067",
+            "ids": {
+              "arxiv": "1906.00067",
+              "doi": "10.1109/cvpr.2019.00331",
+              "s2": "28ad018c39d1578bea84e7cedf94459e3dbe1e70"
+            },
+            "title": "OK-VQA: A Visual Question Answering Benchmark Requiring External Knowledge",
+            "year": 2019,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 1765,
+            "influential_citations": 232,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1906.00067",
+              "pdf": "https://arxiv.org/pdf/1906.00067",
+              "doi": "https://doi.org/10.1109/cvpr.2019.00331"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2301.00774",
+            "ids": {
+              "arxiv": "2301.00774",
+              "doi": "10.48550/arxiv.2301.00774",
+              "s2": "909ad57ce8caa6b390a65ae09db352d27d8f3996"
+            },
+            "title": "SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot",
+            "year": 2023,
+            "venue": "International Conference on Machine Learning",
+            "citations": 1757,
+            "influential_citations": 295,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2301.00774",
+              "pdf": "https://arxiv.org/pdf/2301.00774",
+              "doi": "https://doi.org/10.48550/arxiv.2301.00774"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.15389",
+            "ids": {
+              "arxiv": "2303.15389",
+              "doi": "10.48550/arxiv.2303.15389",
+              "s2": "a08b7123a7158f1a7fbbc18e8b5aaebd47980ecf"
+            },
+            "title": "EVA-CLIP: Improved Training Techniques for CLIP at Scale",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 1101,
+            "influential_citations": 100,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.15389",
+              "pdf": "https://arxiv.org/pdf/2303.15389",
+              "doi": "https://doi.org/10.48550/arxiv.2303.15389"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2211.07636",
+            "ids": {
+              "arxiv": "2211.07636",
+              "doi": "10.1109/cvpr52729.2023.01855",
+              "s2": "78281482c1fdad8e167bab39cc9955c73d58ae8f"
+            },
+            "title": "EVA: Exploring the Limits of Masked Visual Representation Learning at Scale",
+            "year": 2022,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 1099,
+            "influential_citations": 78,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2211.07636",
+              "pdf": "https://arxiv.org/pdf/2211.07636",
+              "doi": "https://doi.org/10.1109/cvpr52729.2023.01855"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3115/v1/p14-1",
+            "ids": {
+              "doi": "10.3115/v1/p14-1",
+              "s2": "1f22f4ffcc6d7dce094e62a77d1a8866bf4ef4ee"
+            },
+            "title": "Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+            "year": 2014,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 571,
+            "influential_citations": 46,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1f22f4ffcc6d7dce094e62a77d1a8866bf4ef4ee",
+              "doi": "https://doi.org/10.3115/v1/p14-1"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.05175",
+            "ids": {
+              "arxiv": "2310.05175",
+              "doi": "10.48550/arxiv.2310.05175",
+              "s2": "faab24bc6cd4a4dea6e82420d145f08445c05fc7"
+            },
+            "title": "Outlier Weighed Layerwise Sparsity (OWL): A Missing Secret Sauce for Pruning LLMs to High Sparsity",
+            "year": 2023,
+            "venue": "International Conference on Machine Learning",
+            "citations": 253,
+            "influential_citations": 41,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.05175",
+              "pdf": "https://arxiv.org/pdf/2310.05175",
+              "doi": "https://doi.org/10.48550/arxiv.2310.05175"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.17170",
+            "ids": {
+              "arxiv": "2410.17170",
+              "doi": "10.48550/arxiv.2410.17170",
+              "s2": "84d04da0f2aca59dda369223c0b68ff82283dc1f"
+            },
+            "title": "Self-calibration for Language Model Quantization and Pruning",
+            "year": 2024,
+            "venue": "North American Chapter of the Association for Computational Linguistics",
+            "citations": 25,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.17170",
+              "pdf": "https://arxiv.org/pdf/2410.17170",
+              "doi": "https://doi.org/10.48550/arxiv.2410.17170"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.12894",
+            "ids": {
+              "arxiv": "2601.12894",
+              "doi": "10.48550/arxiv.2601.12894",
+              "s2": "cce1d20e749ca5b0902908068f9682e309122f0d"
+            },
+            "title": "Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 8,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.12894",
+              "pdf": "https://arxiv.org/pdf/2601.12894",
+              "doi": "https://doi.org/10.48550/arxiv.2601.12894"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.13316",
+            "ids": {
+              "arxiv": "2605.13316",
+              "doi": "10.48550/arxiv.2605.13316",
+              "s2": "1b813e32d2f36d15f1c250f412ef2d12da0d1b9d"
+            },
+            "title": "Test-time Sparsity for Extreme Fast Action Diffusion",
+            "year": 2026,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.13316",
+              "pdf": "https://arxiv.org/pdf/2605.13316",
+              "doi": "https://doi.org/10.48550/arxiv.2605.13316"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2405.17137",
+            "ids": {
+              "arxiv": "2405.17137",
+              "doi": "10.1609/aaai.v40i26.39375",
+              "s2": "ecd98a36cb7deb2a6688b0a9f9f00deb5af60c98"
+            },
+            "title": "Jump-teaching: Combating Sample Selection Bias via Temporal Disagreement",
+            "year": 2024,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2405.17137",
+              "pdf": "https://arxiv.org/pdf/2405.17137",
+              "doi": "https://doi.org/10.1609/aaai.v40i26.39375"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "doi:10.18653/v1/p18-1238",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:1812.01754",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2311.16502",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2307.06281",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:1906.00067",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2301.00774",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2303.15389",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2211.07636",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "doi:10.3115/v1/p14-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2310.05175",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2410.17170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2601.12894",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2605.13316",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.15336",
+          "target": "arxiv:2405.17137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.16502",
+          "target": "arxiv:2307.06281",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.16502",
+          "target": "arxiv:1906.00067",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.06281",
+          "target": "arxiv:1906.00067",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2301.00774",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.15389",
+          "target": "arxiv:2211.07636",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2211.07636",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2211.07636",
+          "target": "doi:10.18653/v1/p18-1238",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2310.05175",
+          "target": "arxiv:2301.00774",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2310.05175",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.17170",
+          "target": "arxiv:2301.00774",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.17170",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.12894",
+          "target": "arxiv:2605.13316",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.13316",
+          "target": "arxiv:2601.12894",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    }
+  ]
+}

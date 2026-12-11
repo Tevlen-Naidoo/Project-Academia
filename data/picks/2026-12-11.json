@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T19:37:59.346943Z",
+  "candidates_file": "candidates/2026-12-11.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "history",
+      "funnel": "waves",
+      "score": 0.8837,
+      "adjusted": 0.8837,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.6,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "43 citations, about 2 a month · Published in Scientific Reports",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.1038/s41598-025-09723-3",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.1038/s41598-025-09723-3",
+          "s2": "228f41b09912865c4bcf266ee42378279311e7fe",
+          "openalex": "W4411847796"
+        },
+        "title": "Exploring the promotion of musical intangible cultural heritage under TikTok short videos",
+        "authors": [
+          {
+            "name": "Huimin Cao",
+            "affiliation": null
+          }
+        ],
+        "abstract": "This work aims to delve into digital promotion strategies of the musical intangible cultural heritage on the TikTok short video platform and their impact. A comprehensive theoretical framework for questionnaire analysis is constructed by drawing on theories such as Digital Communication Theory, Uses and Gratifications Theory, Lasswell's Five Factors Communication Theory, and Stimulus Organism Response theory. Subsequently, a questionnaire survey is conducted on participants' perceptions of digital platforms, evaluations of promotional methods, and the role of digital communication in learning and engagement. This aims to gain insights into their awareness of musical intangible cultural heritage and their perspectives on digital communication. Finally, the data from the questionnaire are organized and analyzed. The findings suggest that users generally have a positive overall evaluation of digital promotion channels. They particularly praise user engagement and utilization of TikTok special effects and sound. In addition, respondents demonstrate a widespread awareness of musical intangible cultural heritage content on digital platforms, with the majority indicating \"very familiar\" and \"relatively familiar\". Regarding promotional effectiveness, digital communication significantly contributes to increased attention, awareness, dissemination effects, expanding audience demographics, and enhancing engagement. This work provides empirical support for the promotion of musical intangible cultural heritage on digital platforms, and emphasizes the crucial role of digital communication in the inheritance and promotion of intangible cultural heritage.",
+        "tldr": null,
+        "topics": [
+          "history",
+          "art"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-11",
+          "submitted": null,
+          "published": "2025-07-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Scientific Reports",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 43,
+          "influential": 2,
+          "last_12_months": 63,
+          "per_month": 2.479,
+          "by_year": {
+            "2026": 63,
+            "2025": 7
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.1038/s41598-025-09723-3",
+          "pdf": null,
+          "doi": "https://doi.org/10.1038/s41598-025-09723-3",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-11T19:31:26.000568Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "waves",
+      "score": 0.8605,
+      "adjusted": 0.7314,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.7766,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.7826,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "23 citations, about 1 a month · Published in Transactions of the International Society for Music Information Retrieval",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.5334/tismir.254",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.5334/tismir.254",
+          "s2": "fa97fc7d0925957c5d3b05b6474ac6aabdda0b1e",
+          "openalex": "W4411649085"
+        },
+        "title": "The AI Music Arms Race: On the Detection of AI-Generated Music",
+        "authors": [
+          {
+            "name": "Laura Cros Vila",
+            "affiliation": null
+          },
+          {
+            "name": "Bob L. T. Sturm",
+            "affiliation": null
+          },
+          {
+            "name": "Luca Casini",
+            "affiliation": null
+          },
+          {
+            "name": "David Dalmazzo",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Several companies now offer platforms for users to create music at unprecedented scales by textual prompting. As the quality of this music rises, concern grows about how to differentiate AI‑generated music from human‑made music, with implications for content identification, copyright enforcement, and music recommendation systems. This article explores the detection of AI‑generated music by assembling and studying a large dataset of music audio recordings (30,000 full tracks totaling 1,770 h, 33 m, and 31 s in duration), of which 10,000 are from the Million Song Dataset (Bertin‑Mahieux et al., 2011) and 20,000 are generated and released by users of two popular AI music platforms: Suno and Udio. We build and evaluate several AI music detectors operating on Contrastive Language–Audio Pretraining embeddings of the music audio, then compare them to a commercial baseline system as well as an open‑source one. We applied various audio transformations to see their impacts on detector performance and found that the commercial baseline system is easily fooled by simply resampling audio to 22.05 kHz. We argue that careful consideration needs to be given to the experimental design underlying work in this area, as well as the very definition of ‘AI music.’ We release all our code at https://github.com/lcrosvila/ai-music-detection.",
+        "tldr": "It is argued that careful consideration needs to be given to the experimental design underlying work in this area, as well as the very definition of ‘AI music,’ as well as an open‑source one.",
+        "topics": [
+          "vision",
+          "art"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-11",
+          "submitted": null,
+          "published": "2025-06-25"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Transactions of the International Society for Music Information Retrieval",
+          "venue_type": null,
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 23,
+          "influential": 3,
+          "last_12_months": 30,
+          "per_month": 1.311,
+          "by_year": {
+            "2026": 30,
+            "2025": 3
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.5334/tismir.254",
+          "pdf": null,
+          "doi": "https://doi.org/10.5334/tismir.254",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-11T19:31:26.000568Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 0.9668,
+      "adjusted": 0.6985,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7793,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "14 upvotes on Hugging Face · Accepted at AAAI 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.15336",
+        "ids": {
+          "arxiv": "2612.15336",
+          "doi": null,
+          "s2": "f6d993a553dc940150ecb11c0c61f28bb56b185f",
+          "openalex": "W7250275858"
+        },
+        "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+        "authors": [
+          {
+            "name": "Hanyun Cui",
+            "affiliation": null
+          },
+          {
+            "name": "Fansen Meng",
+            "affiliation": null
+          },
+          {
+            "name": "Yuan Meng",
+            "affiliation": null
+          },
+          {
+            "name": "Yufeng Yao",
+            "affiliation": null
+          },
+          {
+            "name": "Kangye Ji",
+            "affiliation": null
+          },
+          {
+            "name": "Zhi Wang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked design space and explore two fundamental questions: what calibration data should be used, and how should it be used across heterogeneous VLM modules? Specifically, across five VLM backbones spanning frozen and multimodally adapted language models, representative pruning families, and four evaluation benchmarks, we establish three key findings. First, task matching is an unreliable calibration-source heuristic. Input-representation proximity to the evaluation data does not predict post-pruning activation fidelity. Second, joint and factorized calibration are not interchangeable. A shared multimodal stream favors visual-token fidelity at the expense of textual representations, and the preferred stream is governed by whether the language model underwent multimodal adaptation during training. Third, factorization exposes asymmetric source requirements across modules that source diversity alone cannot explain. The vision encoder remains broadly robust across natural-image sources and visual domain shifts, whereas the language model degrades with generic web text and benefits from text that preserves visually grounded linguistic structure. Overall, our study reframes calibration from a fixed procedural step into a practical optimization dimension for VLM pruning, revealing cross-modal heterogeneity as a key to unlocking the performance potential of model compression.",
+        "tldr": "This study reframes calibration from a fixed procedural step into a practical optimization dimension for VLM pruning, revealing cross-modal heterogeneity as a key to unlocking the performance potential of model compression.",
+        "topics": [
+          "ml",
+          "vision",
+          "nlp",
+          "ai",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CV",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "dates": {
+          "first_seen": "2026-12-11",
+          "submitted": "2026-12-09",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "AAAI 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 14,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.15336",
+          "pdf": "https://arxiv.org/pdf/2612.15336",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-11T19:31:26.000568Z"
+      }
+    }
+  ]
+}

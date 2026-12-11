@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T19:38:10.179015Z",
+  "picks": [
+    {
+      "pick_id": "doi:10.1038/s41598-025-09723-3",
+      "pick_title": "Exploring the promotion of musical intangible cultural heritage under TikTok short videos",
+      "source": "s2",
+      "references_seen": 60,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1145/3494837",
+            "ids": {
+              "doi": "10.1145/3494837",
+              "s2": "34081bc04d13782881e4a6c4f68c2e599a4ca7eb"
+            },
+            "title": "Digitizing Intangible Cultural Heritage Embodied: State of the Art",
+            "year": 2022,
+            "venue": "ACM Journal on Computing and Cultural Heritage",
+            "citations": 333,
+            "influential_citations": 11,
+            "is_review": true,
+            "tldr": "This article outlines state-of-the-art models, projects, and technical practices that have advanced the digitization lifecycle for ICH resources and aims at identifying the advancements and gaps in the existing conventions, and to envision opportunities for transmitting embodied knowledge in intangible heritage.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/34081bc04d13782881e4a6c4f68c2e599a4ca7eb",
+              "doi": "https://doi.org/10.1145/3494837"
+            }
+          },
+          "label": "background",
+          "score": 3.059,
+          "reasons": [
+            "333 citations",
+            "Survey: a good entry point"
+          ],
+          "supports": [
+            "doi:10.1038/s41598-025-09723-3"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/info12040167",
+            "ids": {
+              "doi": "10.3390/info12040167",
+              "s2": "6dbb48555b5b433b235801f4da27166bd97c25b4"
+            },
+            "title": "Virtual Restoration and Virtual Reconstruction in Cultural Heritage: Terminology, Methodologies, Visual Representation Techniques and Cognitive Models",
+            "year": 2021,
+            "venue": "Inf.",
+            "citations": 201,
+            "influential_citations": 7,
+            "is_review": false,
+            "tldr": "This article aims to clarify and define concepts, functions, fields of application, and methodologies in virtual restoration and reconstruction domains, and the concepts of uniqueness and authenticity need to be again pondered in light of the digital era.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6dbb48555b5b433b235801f4da27166bd97c25b4",
+              "doi": "https://doi.org/10.3390/info12040167"
+            }
+          },
+          "label": "background",
+          "score": 2.296,
+          "reasons": [
+            "201 citations"
+          ],
+          "supports": [
+            "doi:10.1038/s41598-025-09723-3"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/10350330.2020.1870405",
+            "ids": {
+              "doi": "10.1080/10350330.2020.1870405",
+              "s2": "2e167f313713f66ece797adae61c9c0d7b8a3c9e"
+            },
+            "title": "History, modernity, and city branding in China: a multimodal critical discourse analysis of Xi’an’s promotional videos on social media",
+            "year": 2021,
+            "venue": "Social Semiotics",
+            "citations": 114,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2e167f313713f66ece797adae61c9c0d7b8a3c9e",
+              "doi": "https://doi.org/10.1080/10350330.2020.1870405"
+            }
+          },
+          "label": "background",
+          "score": 2.038,
+          "reasons": [
+            "114 citations"
+          ],
+          "supports": [
+            "doi:10.1038/s41598-025-09723-3"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "doi:10.5334/tismir.254",
+      "pick_title": "The AI Music Arms Race: On the Detection of AI-Generated Music",
+      "source": "s2",
+      "references_seen": 27,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:1802.03426",
+            "ids": {
+              "arxiv": "1802.03426",
+              "doi": "10.48550/arxiv.1802.03426",
+              "s2": "3a288c63576fc385910cb5bc44eaea75b442e62e"
+            },
+            "title": "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction",
+            "year": 2018,
+            "venue": "arXiv.org",
+            "citations": 14494,
+            "influential_citations": 1902,
+            "is_review": false,
+            "tldr": "The UMAP algorithm is competitive with t-SNE for visualization quality, and arguably preserves more of the global structure with superior run time performance.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1802.03426",
+              "pdf": "https://arxiv.org/pdf/1802.03426",
+              "doi": "https://doi.org/10.48550/arxiv.1802.03426"
+            }
+          },
+          "label": "background",
+          "score": 4.969,
+          "reasons": [
+            "14k citations"
+          ],
+          "supports": [
+            "doi:10.5334/tismir.254"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2004.07780",
+            "ids": {
+              "arxiv": "2004.07780",
+              "doi": "10.1038/s42256-020-00257-z",
+              "s2": "1b04936c2599e59b120f743fbb30df2eed3fd782"
+            },
+            "title": "Shortcut learning in deep neural networks",
+            "year": 2020,
+            "venue": "Nature Machine Intelligence",
+            "citations": 4392,
+            "influential_citations": 186,
+            "is_review": false,
+            "tldr": "It is proposed that deep learning failures are a consequence of shortcut learning, a common characteristic across biological and artificial systems in which strategies that appear to have solved a problem fail unexpectedly under different circumstances.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2004.07780",
+              "pdf": "https://arxiv.org/pdf/2004.07780",
+              "doi": "https://doi.org/10.1038/s42256-020-00257-z"
+            }
+          },
+          "label": "background",
+          "score": 4.05,
+          "reasons": [
+            "4.4k citations"
+          ],
+          "supports": [
+            "doi:10.5334/tismir.254"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:9e3d12a20e3e6e76fec282c3a12f9cff6f8f2810",
+            "ids": {
+              "s2": "9e3d12a20e3e6e76fec282c3a12f9cff6f8f2810"
+            },
+            "title": "Noname manuscript No. (will be inserted by the editor) A Survey of Hierarchical Classification Across Different Application Domains",
+            "citations": 1271,
+            "influential_citations": 124,
+            "is_review": true,
+            "tldr": "This survey defines what is the task of hierarchical classification and discusses why some related tasks should not be considered hierarchical classification, and presents a new perspective about some existing hierarchical classification approaches and proposes a new unifying framework to classify the existing approaches.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9e3d12a20e3e6e76fec282c3a12f9cff6f8f2810"
+            }
+          },
+          "label": "background",
+          "score": 4.032,
+          "reasons": [
+            "1.3k citations",
+            "Survey: a good entry point"
+          ],
+          "supports": [
+            "doi:10.5334/tismir.254"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.15336",
+      "pick_title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+      "source": "s2",
+      "references_seen": 15,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:1910.10683",
+            "ids": {
+              "arxiv": "1910.10683",
+              "doi": "10.48550/arxiv.1910.10683",
+              "s2": "6c4b76232bb72897685d19b3d264c6ee3005bc2b"
+            },
+            "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+            "year": 2019,
+            "venue": "Journal of machine learning research",
+            "citations": 28918,
+            "influential_citations": 2720,
+            "is_review": false,
+            "tldr": "This systematic study compares pre-training objectives, architectures, unlabeled datasets, transfer approaches, and other factors on dozens of language understanding tasks and achieves state-of-the-art results on many benchmarks covering summarization, question answering, text classification, and more.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.10683",
+              "pdf": "https://arxiv.org/pdf/1910.10683",
+              "doi": "https://doi.org/10.48550/arxiv.1910.10683"
+            }
+          },
+          "label": "background",
+          "score": 8.286,
+          "reasons": [
+            "Influential reference for this paper",
+            "29k citations"
+          ],
+          "quote": "For BLIP-2, we additionally use CC3M (Sharma et al. 2018) as a fourth multimodal calibration source and include C4 (Raffel et al. 2020) as a text-only source in the module-specific analysis.",
+          "supports": [
+            "arxiv:2612.15336"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.18653/v1/p18-1238",
+            "ids": {
+              "doi": "10.18653/v1/p18-1238",
+              "s2": "b4df354db88a70183a64dbc9e56cf14e7669a6c0"
+            },
+            "title": "Conceptual Captions: A Cleaned, Hypernymed, Image Alt-text Dataset For Automatic Image Captioning",
+            "year": 2018,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 3237,
+            "influential_citations": 456,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b4df354db88a70183a64dbc9e56cf14e7669a6c0",
+              "doi": "https://doi.org/10.18653/v1/p18-1238"
+            }
+          },
+          "label": "background",
+          "score": 7.138,
+          "reasons": [
+            "Influential reference for this paper",
+            "3.2k citations"
+          ],
+          "quote": "For BLIP-2, we additionally use CC3M (Sharma et al. 2018) as a fourth multimodal calibration source and include C4 (Raffel et al. 2020) as a text-only source in the module-specific analysis.",
+          "supports": [
+            "arxiv:2612.15336"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1812.01754",
+            "ids": {
+              "arxiv": "1812.01754",
+              "doi": "10.1109/iccv.2019.00149",
+              "s2": "3217278e346fefbd34f0727321059c7ea5792612"
+            },
+            "title": "Moment Matching for Multi-Source Domain Adaptation",
+            "year": 2018,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 2567,
+            "influential_citations": 535,
+            "is_review": false,
+            "tldr": "A new deep learning approach, Moment Matching for Multi-Source Domain Adaptation (M3SDA), which aims to transfer knowledge learned from multiple labeled source domains to an unlabeled target domain by dynamically aligning moments of their feature distributions.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1812.01754",
+              "pdf": "https://arxiv.org/pdf/1812.01754",
+              "doi": "https://doi.org/10.1109/iccv.2019.00149"
+            }
+          },
+          "label": "background",
+          "score": 7.092,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.6k citations"
+          ],
+          "quote": "Calibrating the Qwen3-VL-8B vision encoder under Wanda (50% sparsity, 128 samples) on DomainNet Real, Sketch, and Clipart with matched classes and sample counts yields three-benchmark accuracies of 61.17%, 60.37%, and 59.97%, a span of only 1.20 points despite shifting from photographs to line draw…",
+          "supports": [
+            "arxiv:2612.15336"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
