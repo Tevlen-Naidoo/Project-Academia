@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T18:22:50.902583Z",
+  "candidates_file": "candidates/2026-12-12.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "waves",
+      "score": 0.7515,
+      "adjusted": 0.7515,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9643,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9595,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "111 citations, about 12 a month · 41 influential citations",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2603.01229",
+        "ids": {
+          "arxiv": "2603.01229",
+          "doi": null,
+          "s2": "5392d9e631c952661129be0cf79066954241bc0d",
+          "openalex": "W7133335478"
+        },
+        "title": "RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design",
+        "authors": [
+          {
+            "name": "Tianxing Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Yuran Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Mingleyang Li",
+            "affiliation": null
+          },
+          {
+            "name": "Yan Qin",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Shi",
+            "affiliation": null
+          },
+          {
+            "name": "Zixuan Li",
+            "affiliation": null
+          },
+          {
+            "name": "Yifan Hu",
+            "affiliation": null
+          },
+          {
+            "name": "Yingsheng Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Kaixuan Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Yue Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Hongcheng Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Junjie Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Tianhang Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Renjing Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Ruihai Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Yao Mu",
+            "affiliation": null
+          },
+          {
+            "name": "Yaodong Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Dong",
+            "affiliation": null
+          },
+          {
+            "name": "Ping Luo",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Robotic manipulation policies have made rapid progress in recent years, yet most existing approaches give limited consideration to memory capabilities. Consequently, they struggle to solve tasks that require reasoning over historical observations and maintaining task-relevant information over time, which are common requirements in real-world manipulation scenarios. Although several memory-aware policies have been proposed, systematic evaluation of memory-dependent manipulation remains underexplored, and the relationship between architectural design choices and memory performance is still not well understood. To address this gap, we introduce RMBench, a simulation benchmark comprising 9 manipulation tasks that span multiple levels of memory complexity, enabling systematic evaluation of policy memory capabilities. We further propose Mem-0, a modular manipulation policy with explicit memory components designed to support controlled ablation studies. Through extensive simulation and real-world experiments, we identify memory-related limitations in existing policies and provide empirical insights into how architectural design choices influence memory performance. The website is available at https://rmbench.github.io/.",
+        "tldr": "RMBench is introduced, a simulation benchmark comprising 9 manipulation tasks that span multiple levels of memory complexity, enabling systematic evaluation of policy memory capabilities and Mem-0, a modular manipulation policy with explicit memory components designed to support controlled ablation studies.",
+        "topics": [
+          "ai",
+          "robotics"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-12",
+          "submitted": "2026-03-01",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 111,
+          "influential": 41,
+          "last_12_months": 126,
+          "per_month": 11.814,
+          "by_year": {
+            "2026": 126
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2603.01229",
+          "pdf": "https://arxiv.org/pdf/2603.01229",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-12T18:10:33.944459Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.7509,
+      "adjusted": 0.7509,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.7778,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in Proceedings of the 40th Annual Small Satellite Conference, Salt Lake City, UT, 2026, paper SSC26-FT-34 · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.16983",
+        "ids": {
+          "arxiv": "2612.16983",
+          "doi": "10.26077/0cet-hr57",
+          "s2": "d973c39f7f545bbace816c15ffad83b05896e30c",
+          "openalex": "W7250358415"
+        },
+        "title": "A Feasibility-Aware Attitude Trajectory Planner for Small Satellites",
+        "authors": [
+          {
+            "name": "Patrick McKeen",
+            "affiliation": null
+          },
+          {
+            "name": "Niclas Scheuer",
+            "affiliation": null
+          },
+          {
+            "name": "Kerri Cahoy",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Spacecraft attitude control traditionally requires extensive per-mission engineering---hand-tuned gains, mission-specific mode logic, and conservative operating envelopes---that breaks down when on-orbit conditions deviate from ground assumptions. We present a feasibility-aware attitude trajectory planner that replaces this hand-engineered stack with continuous planning from a digital twin. Built on the ALTRO trajectory optimization algorithm, the planner accepts high-level pointing goals and reasons over future time-varying control authority, respecting the full nonlinear dynamics and actuator constraints directly---without collocation or slack variables. Because trajectories are produced by forward integration, every returned trajectory is dynamically consistent with the modeled spacecraft. When a goal cannot be met within the modeled constraints, the planner returns a bounded, best-effort trajectory rather than exceeding actuator authority or diverging. It also emits time-varying LQR gains for closed-loop tracking, providing robustness to unmodeled disturbances, estimation error, and sensor noise without anticipating them at the planning stage. Monte Carlo simulations (100 runs, 1000 s, randomized orientation, goal, rate, and orbit, under disturbances excluded from the planner's model) show 84% of reduced-attitude slews converging ($<5^\\circ$, mean 3.8 degrees) for a magnetorquer-only spacecraft versus 27% (mean 21.5 degrees) for PD control, and 94% for full-attitude slews (mean 1.2 degrees) versus 90% (mean 9.1 degrees) with a single reaction wheel added. The same framework spans magnetorquer-only, hybrid, and full reaction-wheel configurations with minimal reconfiguration, handling momentum management and desaturation implicitly within slews and pointing. Implemented in C++ for embedded-class processors, it replans continuously on overlapping horizons.",
+        "tldr": null,
+        "topics": [
+          "robotics"
+        ],
+        "source_categories": [
+          "eess.SY",
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-12",
+          "submitted": "2026-12-10",
+          "published": null
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Proceedings of the 40th Annual Small Satellite Conference, Salt Lake City, UT, 2026, paper SSC26-FT-34",
+          "venue_type": null,
+          "evidence": "arxiv_journal_ref"
+        },
+        "citations": {
+          "total": 1,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 1.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.16983",
+          "pdf": "https://arxiv.org/pdf/2612.16983",
+          "doi": "https://doi.org/10.26077/0cet-hr57",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-12T18:10:33.944459Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "nlp",
+      "funnel": "fresh",
+      "score": 0.6812,
+      "adjusted": 0.6812,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8237,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "21 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.16310",
+        "ids": {
+          "arxiv": "2612.16310",
+          "doi": null,
+          "s2": "b1330490e4f738bbb0c811144bb0aa0dc78b31b2",
+          "openalex": "W7250277111"
+        },
+        "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+        "authors": [
+          {
+            "name": "Xinyang Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Zigeng Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Qi Li",
+            "affiliation": null
+          },
+          {
+            "name": "Xinchao Wang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising adapt the same predictor to MASK inputs, continuous states, and clean-token context. SC-dLLM starts each block from discrete masks, refines unresolved predictions through stochastic continuous states, and commits confident predictions to discrete tokens. This semi-continuous process lets unresolved positions retain and revise partial denoising states while completed tokens provide context for further generation. The 7B conversion uses approximately 1.1B additional training tokens, about $1/41$ of ELF's OpenWebText training budget. Across seven benchmarks spanning code generation, mathematics, instruction following, and knowledge-intensive QA, our 1.5B and 7B models achieve overall scores of 46.8 and 63.89, outperforming their AR initializers, AR fine-tuning controls, Fast-dLLM v2, and Fast-dLLM v2-FT. On HumanEval Plus and MBPP Plus, the 7B model outperforms Fast-dLLM v2 by 1.83 and 8.47 points while achieving 1.27$\\times$ and 1.14$\\times$ throughput, respectively. Code: https://github.com/xyangzhou/SC-dLLM & Model: https://huggingface.co/xyangzhou/SC-dLLM",
+        "tldr": "Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation, is presented, the first low-data conversion of pretrained autoregressive LLMs to blockwise continuous-state generation.",
+        "topics": [
+          "nlp",
+          "ml",
+          "ai",
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-12",
+          "submitted": "2026-12-10",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 21,
+          "hf_comments": 3,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.16310",
+          "pdf": "https://arxiv.org/pdf/2612.16310",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-12T18:10:33.944459Z"
+      }
+    }
+  ]
+}

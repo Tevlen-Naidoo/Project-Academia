@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T18:23:30.772730Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2603.01229",
+      "pick_title": "RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design",
+      "source": "s2",
+      "references_seen": 40,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2501.18564",
+            "ids": {
+              "arxiv": "2501.18564",
+              "doi": "10.48550/arxiv.2501.18564",
+              "s2": "e23287fb545329df6391e486bd9eda816c0c492e"
+            },
+            "title": "SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation",
+            "year": 2025,
+            "venue": "International Conference on Machine Learning",
+            "citations": 155,
+            "influential_citations": 16,
+            "is_review": false,
+            "tldr": "SAM2Act, a multi-view robotic transformer-based policy that leverages multi-resolution upsampling with visual representations from large-scale foundation model, and SAM2Act+, a memory-based architecture inspired by SAM2, which incorporates a memory bank, an encoder, and an attention mechanism to enhance spatial memory are proposed.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2501.18564",
+              "pdf": "https://arxiv.org/pdf/2501.18564",
+              "doi": "https://doi.org/10.48550/arxiv.2501.18564"
+            }
+          },
+          "label": "background",
+          "score": 5.37,
+          "reasons": [
+            "Influential reference for this paper",
+            "155 citations"
+          ],
+          "quote": "Approaches such as MemoryVLA (Shi et al., 2025), MemER (Srid-har et al., 2025), CronusVLA (Li et al., 2025), and SAM2Act (Fang et al., 2025) incorporate explicit memory mechanisms to address long-horizon and memory-dependent decision making.",
+          "supports": [
+            "arxiv:2603.01229"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.20328",
+            "ids": {
+              "arxiv": "2510.20328",
+              "doi": "10.48550/arxiv.2510.20328",
+              "s2": "ef682caa44110c17ac939ec31c3f9f7ea61314f6"
+            },
+            "title": "MemER: Scaling Up Memory for Robot Control via Experience Retrieval",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 114,
+            "influential_citations": 19,
+            "is_review": false,
+            "tldr": "This work proposes a hierarchical policy framework, where the high-level policy is trained to select and track previous relevant keyframes from its experience and the high-level policy uses selected keyframes and the most recent frames when generating text instructions for a low-level policy to execute.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.20328",
+              "pdf": "https://arxiv.org/pdf/2510.20328",
+              "doi": "https://doi.org/10.48550/arxiv.2510.20328"
+            }
+          },
+          "label": "background",
+          "score": 5.299,
+          "reasons": [
+            "Influential reference for this paper",
+            "114 citations"
+          ],
+          "quote": "Compared with MemER (Sridhar et al., 2025), which performs high-level subtask reasoning at every timestep, Mem-0 operates at a planning frequency of approximately 5–10 Hz, whereas MemER runs at 1–2 Hz.",
+          "supports": [
+            "arxiv:2603.01229"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2309.06180",
+            "ids": {
+              "arxiv": "2309.06180",
+              "doi": "10.1145/3600006.3613165",
+              "s2": "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05"
+            },
+            "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+            "year": 2023,
+            "venue": "Symposium on Operating Systems Principles",
+            "citations": 11210,
+            "influential_citations": 1574,
+            "is_review": false,
+            "tldr": "This work proposes PagedAttention, an attention algorithm inspired by the classical virtual memory and paging techniques in operating systems, and builds vLLM, an LLM serving system that achieves near-zero waste in KV cache memory and flexible sharing of KV Cache within and across requests to further reduce memory usage.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2309.06180",
+              "pdf": "https://arxiv.org/pdf/2309.06180",
+              "doi": "https://doi.org/10.1145/3600006.3613165"
+            }
+          },
+          "label": "background",
+          "score": 4.838,
+          "reasons": [
+            "11k citations"
+          ],
+          "quote": "After fine-tuning, we deploy the model with vLLM (Kwon et al., 2023) for efficient loading and inference.",
+          "supports": [
+            "arxiv:2603.01229"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.16983",
+      "pick_title": "A Feasibility-Aware Attitude Trajectory Planner for Small Satellites",
+      "source": "s2",
+      "references_seen": 8,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1109/iros40897.2019.8967788",
+            "ids": {
+              "doi": "10.1109/iros40897.2019.8967788",
+              "s2": "051af7349e15122447103499a6d6f70fc96950d3"
+            },
+            "title": "ALTRO: A Fast Solver for Constrained Trajectory Optimization",
+            "year": 2019,
+            "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+            "citations": 273,
+            "influential_citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/051af7349e15122447103499a6d6f70fc96950d3",
+              "doi": "https://doi.org/10.1109/iros40897.2019.8967788"
+            }
+          },
+          "label": "background",
+          "score": 5.631,
+          "reasons": [
+            "Influential reference for this paper",
+            "273 citations"
+          ],
+          "quote": "The optimization is solved using SALTRO (satellite ALTRO), our modified version of the Augmented Lagrangian Trajectory Optimizer (ALTRO) [1], with quaternion-aware state reduction following Manchester et al. [2].",
+          "supports": [
+            "arxiv:2612.16983"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/taes.2006.248214",
+            "ids": {
+              "doi": "10.1109/taes.2006.248214",
+              "s2": "f45aa6afedbf0610a6ec949936710581c63bc81e"
+            },
+            "title": "Global magnetic attitude control of spacecraft in the presence of gravity gradient",
+            "year": 2003,
+            "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+            "citations": 130,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f45aa6afedbf0610a6ec949936710581c63bc81e",
+              "doi": "https://doi.org/10.1109/taes.2006.248214"
+            }
+          },
+          "label": "background",
+          "score": 1.844,
+          "reasons": [
+            "130 citations"
+          ],
+          "quote": "We compare the feasibility-aware planner against the classical feedback law appropriate to each configuration—Lovera’s magnetic PD [3] for the magnetorquer-only platform and an LP-allocated PD for the reaction-wheel platform.",
+          "supports": [
+            "arxiv:2612.16983"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.2514/1.g000812",
+            "ids": {
+              "doi": "10.2514/1.g000812",
+              "s2": "4a7eb5ed3eedcbd400ec5571b3c2e2bcfef60c3c"
+            },
+            "title": "Three-Axis Attitude Control Using Redundant Reaction Wheels with Continuous Momentum Dumping",
+            "year": 2015,
+            "citations": 29,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4a7eb5ed3eedcbd400ec5571b3c2e2bcfef60c3c",
+              "doi": "https://doi.org/10.2514/1.g000812"
+            }
+          },
+          "label": "background",
+          "score": 1.332,
+          "reasons": [
+            "29 citations"
+          ],
+          "quote": "Current methods of ADCS rely on separate modes, such as slewing, pointing, and momentum desaturation [3–6], with pre-specified transitions, mission-and hardware-specific gain tuning, and, in the worst case, ground-planned maneuvers that are then uplinked to the satellite.",
+          "supports": [
+            "arxiv:2612.16983"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.16310",
+      "pick_title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "source": "s2",
+      "references_seen": 51,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2411.15124",
+            "ids": {
+              "arxiv": "2411.15124",
+              "doi": "10.48550/arxiv.2411.15124",
+              "s2": "6a7c29829227bfd65ae0ffec294a874bb9ea0871"
+            },
+            "title": "TÜLU 3: Pushing Frontiers in Open Language Model Post-Training",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 1197,
+            "influential_citations": 137,
+            "is_review": false,
+            "tldr": "This work introduces Tulu 3, a family of fully-open state-of-the-art post-trained models, alongside its data, code, and training recipes, serving as a comprehensive guide for modern post-training techniques.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2411.15124",
+              "pdf": "https://arxiv.org/pdf/2411.15124",
+              "doi": "https://doi.org/10.48550/arxiv.2411.15124"
+            }
+          },
+          "label": "background",
+          "score": 6.533,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.2k citations"
+          ],
+          "quote": "Nemotron SFT (mathematics, code) [48] 46.51 MegaScience [33] 17.54 OpenMathInstruct-2 [11] 13.22 OpenCodeInstruct [18] 12.29 KodCode-V1-SFT-4o [21] 5.43 Tulu-3 Personas Instruction Following [4] 3.38 SmolTalk Constraints [ Endpoint and interior corruption.",
+          "supports": [
+            "arxiv:2612.16310"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.01560",
+            "ids": {
+              "arxiv": "2410.01560",
+              "doi": "10.48550/arxiv.2410.01560",
+              "s2": "94c82c25d8943fea9461d804257ee16c9d672548"
+            },
+            "title": "OpenMathInstruct-2: Accelerating AI for Math with Massive Open-Source Instruction Data",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 242,
+            "influential_citations": 37,
+            "is_review": false,
+            "tldr": "The OpenMathInstruct-2 dataset is created, which consists of 14M question-solution pairs, making it nearly eight times larger than the previous largest open-source math reasoning dataset, and is released under a commercially permissive license.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.01560",
+              "pdf": "https://arxiv.org/pdf/2410.01560",
+              "doi": "https://doi.org/10.48550/arxiv.2410.01560"
+            }
+          },
+          "label": "background",
+          "score": 5.698,
+          "reasons": [
+            "Influential reference for this paper",
+            "242 citations"
+          ],
+          "quote": "Nemotron SFT (mathematics, code) [48] 46.51 MegaScience [33] 17.54 OpenMathInstruct-2 [11] 13.22 OpenCodeInstruct [18] 12.29 KodCode-V1-SFT-4o [21] 5.43 Tulu-3 Personas Instruction Following [4] 3.38 SmolTalk Constraints [ Endpoint and interior corruption.",
+          "supports": [
+            "arxiv:2612.16310"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.26328",
+            "ids": {
+              "arxiv": "2509.26328",
+              "doi": "10.48550/arxiv.2509.26328",
+              "s2": "4c81515d1aa61c56da6217766936a9fc368ac514"
+            },
+            "title": "Fast-dLLM v2: Efficient Block-Diffusion LLM",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 179,
+            "influential_citations": 29,
+            "is_review": false,
+            "tldr": "This work proposes Fast-dLLM v2, a carefully designed block diffusion language model (dLLM) that efficiently adapts pretrained AR models into dLLMs for parallel text generation, requiring only approximately 1B tokens of fine-tuning, and achieves up to 2.5x speedup over standard AR decoding without compromising generation quality.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.26328",
+              "pdf": "https://arxiv.org/pdf/2509.26328",
+              "doi": "https://doi.org/10.48550/arxiv.2509.26328"
+            }
+          },
+          "label": "background",
+          "score": 5.543,
+          "reasons": [
+            "Influential reference for this paper",
+            "179 citations"
+          ],
+          "quote": "Fast-dLLM v2 converts AR models to discrete block diffusion with approximately 1B tokens [8].",
+          "supports": [
+            "arxiv:2612.16310"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
