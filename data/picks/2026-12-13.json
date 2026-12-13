@@ -1,0 +1,528 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T17:43:37.415008Z",
+  "candidates_file": "candidates/2026-12-13.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "image-processing",
+      "funnel": "fresh",
+      "score": 0.773,
+      "adjusted": 0.773,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9946,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "134 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.17181",
+        "ids": {
+          "arxiv": "2612.17181",
+          "doi": null,
+          "s2": "2183489586430e5b1b58e13e55d66347f358d7c9",
+          "openalex": "W7250370623"
+        },
+        "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+        "authors": [
+          {
+            "name": "Junwei He",
+            "affiliation": null
+          },
+          {
+            "name": "Hongbo Ma",
+            "affiliation": null
+          },
+          {
+            "name": "Qinfeng Xiao",
+            "affiliation": null
+          },
+          {
+            "name": "Jiakui Hu",
+            "affiliation": null
+          },
+          {
+            "name": "Heyuan Li",
+            "affiliation": null
+          },
+          {
+            "name": "Xiangchen Yin",
+            "affiliation": null
+          },
+          {
+            "name": "Meng Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Runyi Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Liaoyuan Fan",
+            "affiliation": null
+          },
+          {
+            "name": "Yapeng Mi",
+            "affiliation": null
+          },
+          {
+            "name": "Song Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Yanjun Zhao",
+            "affiliation": null
+          },
+          {
+            "name": "Yuanhao Su",
+            "affiliation": null
+          },
+          {
+            "name": "Xiao Cui",
+            "affiliation": null
+          },
+          {
+            "name": "Jie Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Zhe Cao",
+            "affiliation": null
+          },
+          {
+            "name": "Dubing Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Sibo Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Shuangkang Fang",
+            "affiliation": null
+          },
+          {
+            "name": "Guanting Dong",
+            "affiliation": null
+          },
+          {
+            "name": "Guanyu Jiang",
+            "affiliation": null
+          },
+          {
+            "name": "Rui Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Yiwu Zhong",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaoguang Han",
+            "affiliation": null
+          },
+          {
+            "name": "Chenfanfu Jiang",
+            "affiliation": null
+          },
+          {
+            "name": "Houqiang Li",
+            "affiliation": null
+          },
+          {
+            "name": "Ping Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Marc Pollefeys",
+            "affiliation": null
+          },
+          {
+            "name": "Luc Van Gool",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+        "tldr": "3D coding is placed under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions, and links to native 3D generation, video world models, and embodied AI.",
+        "topics": [
+          "image-processing",
+          "vision"
+        ],
+        "source_categories": [
+          "cs.GR"
+        ],
+        "dates": {
+          "first_seen": "2026-12-13",
+          "submitted": "2026-12-10",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 134,
+          "hf_comments": 3,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.17181",
+          "pdf": "https://arxiv.org/pdf/2612.17181",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-13T17:39:24.473152Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.7687,
+      "adjusted": 0.6534,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9874,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "95 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.17172",
+        "ids": {
+          "arxiv": "2612.17172",
+          "doi": null,
+          "s2": "fc428dd3d2409327d4130ca363259f9dd14733cc",
+          "openalex": "W7250347357"
+        },
+        "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+        "authors": [
+          {
+            "name": "Ruiyang Si",
+            "affiliation": null
+          },
+          {
+            "name": "Guodong Lv",
+            "affiliation": null
+          },
+          {
+            "name": "Jiayu Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Haoqing Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaoyi Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Kewei Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Feixiang Ruan",
+            "affiliation": null
+          },
+          {
+            "name": "Yintianrun Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Yufan Deng",
+            "affiliation": null
+          },
+          {
+            "name": "Yichen Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Xu Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Ye Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Yihao Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Shukai Gong",
+            "affiliation": null
+          },
+          {
+            "name": "Duomin Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Haiwen Feng",
+            "affiliation": null
+          },
+          {
+            "name": "Xiuyu Li",
+            "affiliation": null
+          },
+          {
+            "name": "Zhen Dong",
+            "affiliation": null
+          },
+          {
+            "name": "Daquan Zhou",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+        "tldr": "The introduction of PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning, suggests that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+        "topics": [
+          "robotics",
+          "ml",
+          "ai"
+        ],
+        "source_categories": [
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-13",
+          "submitted": "2026-12-10",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 95,
+          "hf_comments": 3,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.17172",
+          "pdf": "https://arxiv.org/pdf/2612.17172",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-13T17:39:24.473152Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "fresh",
+      "score": 0.6377,
+      "adjusted": 0.6377,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.6818,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Accepted at IFAC-PapersOnLine · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.16431",
+        "ids": {
+          "arxiv": "2612.16431",
+          "doi": null,
+          "s2": "a69f86078f4f580acdf40804eeae9baa50ad9ce1",
+          "openalex": "W7250277395"
+        },
+        "title": "Policy Gradient Methods for Continuous-Time Linear Quadratic Games",
+        "authors": [
+          {
+            "name": "Felix Thömmes",
+            "affiliation": null
+          },
+          {
+            "name": "Lucas Günther",
+            "affiliation": null
+          },
+          {
+            "name": "Karl Handwerker",
+            "affiliation": null
+          },
+          {
+            "name": "Paul Krüger",
+            "affiliation": null
+          },
+          {
+            "name": "Balint Varga",
+            "affiliation": null
+          },
+          {
+            "name": "Sören Hohmann",
+            "affiliation": null
+          }
+        ],
+        "abstract": "This paper presents the vanilla, natural, and quasi-Newton policy gradients for continuous-time linear quadratic games, providing the first formulation of gradient-based adaptation in this setting. We show that all variants share exactly the set of feedback Nash equilibria as their stationary points and complement the theory with a numerical comparison of convergence rates and computational costs. We further construct counterexamples exhibiting saddle-induced divergence and attracting limit cycles known from discrete-time games, demonstrating that such non-convergent phenomena are not artifacts of temporal discretization but inherent to multi-agent gradient-based learning itself.",
+        "tldr": "This paper presents the vanilla, natural, and quasi-Newton policy gradients for continuous-time linear quadratic games, providing the first formulation of gradient-based adaptation in this setting and complement the theory with a numerical comparison of convergence rates and computational costs.",
+        "topics": [
+          "theory",
+          "ml",
+          "ai"
+        ],
+        "source_categories": [
+          "math.OC",
+          "cs.GT",
+          "eess.SY"
+        ],
+        "dates": {
+          "first_seen": "2026-12-13",
+          "submitted": "2026-12-10",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "IFAC-PapersOnLine",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 3,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 3.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.16431",
+          "pdf": "https://arxiv.org/pdf/2612.16431",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-13T17:39:24.473152Z"
+      }
+    }
+  ]
+}

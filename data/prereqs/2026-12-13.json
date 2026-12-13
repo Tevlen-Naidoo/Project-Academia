@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T17:44:16.603382Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.17181",
+      "pick_title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "source": "openalex",
+      "references_seen": 559,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2402.03300",
+            "ids": {
+              "arxiv": "2402.03300",
+              "doi": "10.48550/arxiv.2402.03300",
+              "openalex": "W4391631327"
+            },
+            "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+            "year": 2024,
+            "venue": "arXiv",
+            "citations": 14062,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.03300",
+              "pdf": "https://arxiv.org/pdf/2402.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2402.03300"
+            }
+          },
+          "label": "background",
+          "score": 4.818,
+          "reasons": [
+            "14k citations",
+            "Also a reference of 1 other pick"
+          ],
+          "supports": [
+            "arxiv:2612.17181"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.05973",
+            "ids": {
+              "arxiv": "2307.05973",
+              "doi": "10.48550/arxiv.2307.05973",
+              "openalex": "W4384264726"
+            },
+            "title": "VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models",
+            "year": 2023,
+            "venue": "Conference on Robot Learning",
+            "citations": 1538,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.05973",
+              "pdf": "https://arxiv.org/pdf/2307.05973",
+              "doi": "https://doi.org/10.48550/arxiv.2307.05973"
+            }
+          },
+          "label": "background",
+          "score": 4.05,
+          "reasons": [
+            "1.5k citations",
+            "Also a reference of 1 other pick"
+          ],
+          "supports": [
+            "arxiv:2612.17181"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1707.06347",
+            "ids": {
+              "arxiv": "1707.06347",
+              "doi": "10.48550/arxiv.1707.06347",
+              "openalex": "W2736601468"
+            },
+            "title": "Proximal Policy Optimization Algorithms",
+            "year": 2017,
+            "venue": "arXiv",
+            "citations": 43251,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1707.06347",
+              "pdf": "https://arxiv.org/pdf/1707.06347",
+              "doi": "https://doi.org/10.48550/arxiv.1707.06347"
+            }
+          },
+          "label": "background",
+          "score": 3.709,
+          "reasons": [
+            "43k citations"
+          ],
+          "supports": [
+            "arxiv:2612.17181"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": [
+        "S2 references for 2183489586430e5b1b58e13e55d66347f358d7c9: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/2183489586430e5b1b58e13e55d66347f358d7c9/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.17172",
+      "pick_title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "source": "s2",
+      "references_seen": 63,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2410.24164",
+            "ids": {
+              "arxiv": "2410.24164",
+              "doi": "10.48550/arxiv.2410.24164",
+              "s2": "7e7e59d2e247d99954081080ddd5aae93d10b9e0"
+            },
+            "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 4368,
+            "influential_citations": 712,
+            "is_review": false,
+            "tldr": "A novel flow matching architecture built on top of a pre-trained vision-language model (VLM) to inherit Internet-scale semantic knowledge is proposed and evaluated in terms of its ability to perform tasks in zero shot after pre-training, follow language instructions from people and from a high-level VLM policy, and its ability to acquire new skills via fine-tuning.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.24164",
+              "pdf": "https://arxiv.org/pdf/2410.24164",
+              "doi": "https://doi.org/10.48550/arxiv.2410.24164"
+            }
+          },
+          "label": "background",
+          "score": 7.339,
+          "reasons": [
+            "Influential reference for this paper",
+            "4.4k citations"
+          ],
+          "quote": "5 [34] VLA 0.0 Hy-VLA-UMI [66] VLA 0.0 π 0 [4] VLA 0.1 π 0 .",
+          "supports": [
+            "arxiv:2612.17172"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.03310",
+            "ids": {
+              "arxiv": "2306.03310",
+              "doi": "10.48550/arxiv.2306.03310",
+              "s2": "98cfd7b1b29453c4e82536f5afdc6ddc58bbb1b3"
+            },
+            "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2828,
+            "influential_citations": 713,
+            "is_review": false,
+            "tldr": "An extendible procedural generation pipeline that can in principle generate infinitely many tasks and highlight five key research topics in LLDM, including how to efficiently transfer declarative knowledge, procedural knowledge, or the mixture of both.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.03310",
+              "pdf": "https://arxiv.org/pdf/2306.03310",
+              "doi": "https://doi.org/10.48550/arxiv.2306.03310"
+            }
+          },
+          "label": "background",
+          "score": 7.188,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.8k citations"
+          ],
+          "quote": "They do well in domain, for example on LIBERO [30], but degrade under counterfactual layouts or instructions [14, 71] and need embodiment-specific demonstrations to move across robots, cameras and physics engines [6, 7, 61].",
+          "supports": [
+            "arxiv:2612.17172"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2211.17192",
+            "ids": {
+              "arxiv": "2211.17192",
+              "doi": "10.48550/arxiv.2211.17192",
+              "s2": "d8e9f8c8a37cb4cd26b92ad0d942d641cd512644"
+            },
+            "title": "Fast Inference from Transformers via Speculative Decoding",
+            "year": 2022,
+            "venue": "International Conference on Machine Learning",
+            "citations": 2640,
+            "influential_citations": 395,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2211.17192",
+              "pdf": "https://arxiv.org/pdf/2211.17192",
+              "doi": "https://doi.org/10.48550/arxiv.2211.17192"
+            }
+          },
+          "label": "background",
+          "score": 7.036,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.6k citations"
+          ],
+          "quote": "…[70] WAM 0.0 HumanWAM-Goal, robot data only [35] WAM 11.6 HumanWAM-Goal, human and robot data [35] Second, code is easy to draft: multi-token-prediction drafts decode code faster than text (3.0 × against 2.7 × ) [17], and speculative decoding leaves the target model’s outputs unchanged [28].",
+          "supports": [
+            "arxiv:2612.17172"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.16431",
+      "pick_title": "Policy Gradient Methods for Continuous-Time Linear Quadratic Games",
+      "source": "s2",
+      "references_seen": 23,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1016/s0076-5392(08)x6169-7",
+            "ids": {
+              "doi": "10.1016/s0076-5392(08)x6169-7",
+              "s2": "2834215c9fe0945677816da9ff9dccd6866035ca"
+            },
+            "title": "Dynamic Noncooperative Game Theory",
+            "year": 1982,
+            "citations": 5060,
+            "influential_citations": 443,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2834215c9fe0945677816da9ff9dccd6866035ca",
+              "doi": "https://doi.org/10.1016/s0076-5392(08)x6169-7"
+            }
+          },
+          "label": "background",
+          "score": 4.787,
+          "reasons": [
+            "5.1k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "Existing research has focused on equilibrium characterization and computation (Ba¸sar and Olsder (1998); Engwerda (2005, 2007); Possieri and Sassano (2015)), without formulating or analyzing the learning dynamics themselves. a r X i v : 2612 .",
+          "supports": [
+            "arxiv:2612.16431"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1162/089976698300017746",
+            "ids": {
+              "doi": "10.1162/089976698300017746",
+              "s2": "5a767a341364de1f75bea85e0b12ba7d3586a461"
+            },
+            "title": "Natural Gradient Works Efficiently in Learning",
+            "year": 1998,
+            "venue": "Neural Computation",
+            "citations": 3883,
+            "influential_citations": 352,
+            "is_review": false,
+            "tldr": "The dynamical behavior of natural gradient online learning is analyzed and is proved to be Fisher efficient, implying that it has asymptotically the same performance as the optimal batch estimation of parameters.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5a767a341364de1f75bea85e0b12ba7d3586a461",
+              "doi": "https://doi.org/10.1162/089976698300017746"
+            }
+          },
+          "label": "background",
+          "score": 4.145,
+          "reasons": [
+            "3.9k citations"
+          ],
+          "quote": "The natural gradient , introduced by Amari (1998), corrects for this distortion by weighting the gradient with the inverse of the Riemannian metric tensor thereby recovering the true steepest ascent direction on the manifold, independent of the choice of parameterization.",
+          "supports": [
+            "arxiv:2612.16431"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s41586-019-1724-z",
+            "ids": {
+              "doi": "10.1038/s41586-019-1724-z",
+              "s2": "361c00b22e29d0816ca896513d2c165e26399821"
+            },
+            "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+            "year": 2019,
+            "venue": "Nature",
+            "citations": 4715,
+            "influential_citations": 202,
+            "is_review": false,
+            "tldr": "The agent, AlphaStar, is evaluated, which uses a multi-agent reinforcement learning algorithm and has reached Grandmaster level, ranking among the top 0.2% of human players for the real-time strategy game StarCraft II.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/361c00b22e29d0816ca896513d2c165e26399821",
+              "doi": "https://doi.org/10.1038/s41586-019-1724-z"
+            }
+          },
+          "label": "background",
+          "score": 4.093,
+          "reasons": [
+            "4.7k citations"
+          ],
+          "quote": "…their feedback policies without knowledge of the other players’ cost functions, making them appealing for distributed and uncertain environments where they have achieved impressive empirical success (Vinyals et al. (2019); Lanctot et al. (2017); Shalev-Shwartz et al. (2016); Bansal et al. (2018)).",
+          "supports": [
+            "arxiv:2612.16431"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

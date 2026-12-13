@@ -1,0 +1,1936 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T17:44:16.603382Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.17181",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.17181",
+            "ids": {
+              "arxiv": "2612.17181",
+              "s2": "2183489586430e5b1b58e13e55d66347f358d7c9",
+              "openalex": "W7250370623"
+            },
+            "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "3D coding is placed under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions, and links to native 3D generation, video world models, and embodied AI.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.17181",
+              "pdf": "https://arxiv.org/pdf/2612.17181"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.03300",
+            "ids": {
+              "arxiv": "2402.03300",
+              "doi": "10.48550/arxiv.2402.03300",
+              "openalex": "W4391631327"
+            },
+            "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+            "year": 2024,
+            "venue": "arXiv",
+            "citations": 14062,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.03300",
+              "pdf": "https://arxiv.org/pdf/2402.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2402.03300"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.05973",
+            "ids": {
+              "arxiv": "2307.05973",
+              "doi": "10.48550/arxiv.2307.05973",
+              "openalex": "W4384264726"
+            },
+            "title": "VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models",
+            "year": 2023,
+            "venue": "Conference on Robot Learning",
+            "citations": 1538,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.05973",
+              "pdf": "https://arxiv.org/pdf/2307.05973",
+              "doi": "https://doi.org/10.48550/arxiv.2307.05973"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1707.06347",
+            "ids": {
+              "arxiv": "1707.06347",
+              "doi": "10.48550/arxiv.1707.06347",
+              "openalex": "W2736601468"
+            },
+            "title": "Proximal Policy Optimization Algorithms",
+            "year": 2017,
+            "venue": "arXiv",
+            "citations": 43251,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1707.06347",
+              "pdf": "https://arxiv.org/pdf/1707.06347",
+              "doi": "https://doi.org/10.48550/arxiv.1707.06347"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s11704-024-40231-1",
+            "ids": {
+              "doi": "10.1007/s11704-024-40231-1",
+              "openalex": "W4393065402"
+            },
+            "title": "A survey on large language model based autonomous agents",
+            "year": 2024,
+            "venue": "Frontiers of Computer Science",
+            "citations": 5976,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://openalex.org/W4393065402",
+              "doi": "https://doi.org/10.1007/s11704-024-40231-1"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s41586-025-09422-z",
+            "ids": {
+              "doi": "10.1038/s41586-025-09422-z",
+              "openalex": "W4414281281"
+            },
+            "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+            "year": 2025,
+            "venue": "Nature",
+            "citations": 20305,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4414281281",
+              "doi": "https://doi.org/10.1038/s41586-025-09422-z"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2210.03629",
+            "ids": {
+              "arxiv": "2210.03629",
+              "doi": "10.48550/arxiv.2210.03629",
+              "openalex": "W4304195432"
+            },
+            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 15595,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2210.03629",
+              "pdf": "https://arxiv.org/pdf/2210.03629",
+              "doi": "https://doi.org/10.48550/arxiv.2210.03629"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3592433",
+            "ids": {
+              "doi": "10.1145/3592433",
+              "openalex": "W4385318467"
+            },
+            "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+            "year": 2023,
+            "venue": "ACM Transactions on Graphics",
+            "citations": 13396,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4385318467",
+              "doi": "https://doi.org/10.1145/3592433"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.52202/075280-2338",
+            "ids": {
+              "doi": "10.52202/075280-2338",
+              "openalex": "W7133208539"
+            },
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "year": 2023,
+            "venue": "neural information processing systems",
+            "citations": 13214,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W7133208539",
+              "doi": "https://doi.org/10.52202/075280-2338"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/bf00992696",
+            "ids": {
+              "doi": "10.1007/bf00992696",
+              "openalex": "W2119717200"
+            },
+            "title": "Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning",
+            "year": 1992,
+            "venue": "Machine Learning",
+            "citations": 12931,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2119717200",
+              "doi": "https://doi.org/10.1007/bf00992696"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.52202/075280-0377",
+            "ids": {
+              "doi": "10.52202/075280-0377",
+              "openalex": "W7133222210"
+            },
+            "title": "Reflexion: language agents with verbal reinforcement learning",
+            "year": 2023,
+            "venue": "neural information processing systems",
+            "citations": 10747,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W7133222210",
+              "doi": "https://doi.org/10.52202/075280-0377"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iros.2012.6386109",
+            "ids": {
+              "doi": "10.1109/iros.2012.6386109",
+              "openalex": "W2158782408"
+            },
+            "title": "MuJoCo: A physics engine for model-based control",
+            "year": 2012,
+            "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+            "citations": 9483,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2158782408",
+              "doi": "https://doi.org/10.1109/iros.2012.6386109"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-030-58452-8_24",
+            "ids": {
+              "doi": "10.1007/978-3-030-58452-8_24",
+              "openalex": "W3109585842"
+            },
+            "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+            "year": 2020,
+            "venue": "Lecture notes in computer science",
+            "citations": 9176,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3109585842",
+              "doi": "https://doi.org/10.1007/978-3-030-58452-8_24"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1512.03012",
+            "ids": {
+              "arxiv": "1512.03012",
+              "doi": "10.48550/arxiv.1512.03012",
+              "openalex": "W4394671432"
+            },
+            "title": "ShapeNet: An Information-Rich 3D Model Repository",
+            "year": 2015,
+            "venue": "arXiv",
+            "citations": 7593,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1512.03012",
+              "pdf": "https://arxiv.org/pdf/1512.03012",
+              "doi": "https://doi.org/10.48550/arxiv.1512.03012"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.08155",
+            "ids": {
+              "arxiv": "2308.08155",
+              "doi": "10.48550/arxiv.2308.08155",
+              "openalex": "W4385965642"
+            },
+            "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+            "year": 2023,
+            "venue": "arXiv",
+            "citations": 4716,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.08155",
+              "pdf": "https://arxiv.org/pdf/2308.08155",
+              "doi": "https://doi.org/10.48550/arxiv.2308.08155"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.00352",
+            "ids": {
+              "arxiv": "2308.00352",
+              "doi": "10.48550/arxiv.2308.00352",
+              "openalex": "W4385963839"
+            },
+            "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 4607,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.00352",
+              "pdf": "https://arxiv.org/pdf/2308.00352",
+              "doi": "https://doi.org/10.48550/arxiv.2308.00352"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.16291",
+            "ids": {
+              "arxiv": "2305.16291",
+              "doi": "10.48550/arxiv.2305.16291",
+              "openalex": "W4378505261"
+            },
+            "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+            "year": 2024,
+            "venue": "Transactions on machine learning research",
+            "citations": 4588,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.16291",
+              "pdf": "https://arxiv.org/pdf/2305.16291",
+              "doi": "https://doi.org/10.48550/arxiv.2305.16291"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.20314",
+            "ids": {
+              "arxiv": "2503.20314",
+              "doi": "10.48550/arxiv.2503.20314",
+              "openalex": "W4409092337"
+            },
+            "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+            "year": 2025,
+            "venue": "arXiv",
+            "citations": 4452,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.20314",
+              "pdf": "https://arxiv.org/pdf/2503.20314",
+              "doi": "https://doi.org/10.48550/arxiv.2503.20314"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.52202/085713-3775",
+            "ids": {
+              "doi": "10.52202/085713-3775",
+              "openalex": "W7196953391"
+            },
+            "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+            "year": 2025,
+            "venue": "neural information processing systems",
+            "citations": 4394,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W7196953391",
+              "doi": "https://doi.org/10.52202/085713-3775"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.17181",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "arxiv:2307.05973",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "arxiv:1707.06347",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "doi:10.1007/s11704-024-40231-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "doi:10.1038/s41586-025-09422-z",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "arxiv:2210.03629",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "doi:10.1145/3592433",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "doi:10.52202/075280-2338",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "doi:10.1007/bf00992696",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "doi:10.52202/075280-0377",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "doi:10.1109/iros.2012.6386109",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "doi:10.1007/978-3-030-58452-8_24",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "arxiv:1512.03012",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "arxiv:2308.08155",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "arxiv:2308.00352",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "arxiv:2305.16291",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "arxiv:2503.20314",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17181",
+          "target": "doi:10.52202/085713-3775",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.17172",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.17172",
+            "ids": {
+              "arxiv": "2612.17172",
+              "s2": "fc428dd3d2409327d4130ca363259f9dd14733cc",
+              "openalex": "W7250347357"
+            },
+            "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "The introduction of PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning, suggests that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.17172",
+              "pdf": "https://arxiv.org/pdf/2612.17172"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.24164",
+            "ids": {
+              "arxiv": "2410.24164",
+              "doi": "10.48550/arxiv.2410.24164",
+              "s2": "7e7e59d2e247d99954081080ddd5aae93d10b9e0"
+            },
+            "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 4368,
+            "influential_citations": 712,
+            "is_review": false,
+            "tldr": "A novel flow matching architecture built on top of a pre-trained vision-language model (VLM) to inherit Internet-scale semantic knowledge is proposed and evaluated in terms of its ability to perform tasks in zero shot after pre-training, follow language instructions from people and from a high-level VLM policy, and its ability to acquire new skills via fine-tuning.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.24164",
+              "pdf": "https://arxiv.org/pdf/2410.24164",
+              "doi": "https://doi.org/10.48550/arxiv.2410.24164"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.03310",
+            "ids": {
+              "arxiv": "2306.03310",
+              "doi": "10.48550/arxiv.2306.03310",
+              "s2": "98cfd7b1b29453c4e82536f5afdc6ddc58bbb1b3"
+            },
+            "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2828,
+            "influential_citations": 713,
+            "is_review": false,
+            "tldr": "An extendible procedural generation pipeline that can in principle generate infinitely many tasks and highlight five key research topics in LLDM, including how to efficiently transfer declarative knowledge, procedural knowledge, or the mixture of both.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.03310",
+              "pdf": "https://arxiv.org/pdf/2306.03310",
+              "doi": "https://doi.org/10.48550/arxiv.2306.03310"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2211.17192",
+            "ids": {
+              "arxiv": "2211.17192",
+              "doi": "10.48550/arxiv.2211.17192",
+              "s2": "d8e9f8c8a37cb4cd26b92ad0d942d641cd512644"
+            },
+            "title": "Fast Inference from Transformers via Speculative Decoding",
+            "year": 2022,
+            "venue": "International Conference on Machine Learning",
+            "citations": 2640,
+            "influential_citations": 395,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2211.17192",
+              "pdf": "https://arxiv.org/pdf/2211.17192",
+              "doi": "https://doi.org/10.48550/arxiv.2211.17192"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.16054",
+            "ids": {
+              "arxiv": "2504.16054",
+              "doi": "10.48550/arxiv.2504.16054",
+              "s2": "1e2a82ef5e0325a26ca0344c4f8c256c52fae7ec"
+            },
+            "title": "π0.5: a Vision-Language-Action Model with Open-World Generalization",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 3525,
+            "influential_citations": 702,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.16054",
+              "pdf": "https://arxiv.org/pdf/2504.16054",
+              "doi": "https://doi.org/10.48550/arxiv.2504.16054"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2506.18088",
+            "ids": {
+              "arxiv": "2506.18088",
+              "doi": "10.48550/arxiv.2506.18088",
+              "s2": "1002f84d1b487e49d3bc2d353dfb77e1495d3c58"
+            },
+            "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 1039,
+            "influential_citations": 542,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.18088",
+              "pdf": "https://arxiv.org/pdf/2506.18088",
+              "doi": "https://doi.org/10.48550/arxiv.2506.18088"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1512.03385",
+            "ids": {
+              "arxiv": "1512.03385",
+              "doi": "10.1109/cvpr.2016.90",
+              "s2": "2c03df8b48bf3fa39054345bafabfeff15bfd11d"
+            },
+            "title": "Deep Residual Learning for Image Recognition",
+            "year": 2015,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 252017,
+            "influential_citations": 33667,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1512.03385",
+              "pdf": "https://arxiv.org/pdf/1512.03385",
+              "doi": "https://doi.org/10.1109/cvpr.2016.90"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2404.19737",
+            "ids": {
+              "arxiv": "2404.19737",
+              "doi": "10.48550/arxiv.2404.19737",
+              "s2": "b9c289f141c54ab465a885fb7be7936d98e8c853"
+            },
+            "title": "Better & Faster Large Language Models via Multi-token Prediction",
+            "year": 2024,
+            "venue": "International Conference on Machine Learning",
+            "citations": 527,
+            "influential_citations": 53,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2404.19737",
+              "pdf": "https://arxiv.org/pdf/2404.19737",
+              "doi": "https://doi.org/10.48550/arxiv.2404.19737"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.04434",
+            "ids": {
+              "arxiv": "2607.04434",
+              "doi": "10.48550/arxiv.2607.04434",
+              "s2": "697fee3831e3bebd5052c607383bd42a0b50e9dd"
+            },
+            "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 244,
+            "influential_citations": 72,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.04434",
+              "pdf": "https://arxiv.org/pdf/2607.04434",
+              "doi": "https://doi.org/10.48550/arxiv.2607.04434"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.22435",
+            "ids": {
+              "arxiv": "2603.22435",
+              "doi": "10.48550/arxiv.2603.22435",
+              "s2": "2b39e389e7970761177a1ded6e3aace66d49a11f"
+            },
+            "title": "CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 282,
+            "influential_citations": 48,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.22435",
+              "pdf": "https://arxiv.org/pdf/2603.22435",
+              "doi": "https://doi.org/10.48550/arxiv.2603.22435"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.00272",
+            "ids": {
+              "arxiv": "2607.00272",
+              "doi": "10.48550/arxiv.2607.00272",
+              "s2": "0608739f6db8ba222d9075cd3507ad1eb6710f59"
+            },
+            "title": "ASPIRE: Agentic /Skills Discovery for Robotics",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 200,
+            "influential_citations": 39,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.00272",
+              "pdf": "https://arxiv.org/pdf/2607.00272",
+              "doi": "https://doi.org/10.48550/arxiv.2607.00272"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.08448",
+            "ids": {
+              "arxiv": "2607.08448",
+              "doi": "10.48550/arxiv.2607.08448",
+              "s2": "e3be940c60c3d0d1e8528c8bbe35c30a6d548d9e"
+            },
+            "title": "Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 188,
+            "influential_citations": 42,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.08448",
+              "pdf": "https://arxiv.org/pdf/2607.08448",
+              "doi": "https://doi.org/10.48550/arxiv.2607.08448"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.24170",
+            "ids": {
+              "arxiv": "2609.24170",
+              "doi": "10.48550/arxiv.2609.24170",
+              "s2": "2691fcca03cc89f0203bc682d4516c682d56cfa0"
+            },
+            "title": "An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 119,
+            "influential_citations": 23,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.24170",
+              "pdf": "https://arxiv.org/pdf/2609.24170",
+              "doi": "https://doi.org/10.48550/arxiv.2609.24170"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.09860",
+            "ids": {
+              "arxiv": "2604.09860",
+              "doi": "10.48550/arxiv.2604.09860",
+              "s2": "4a0e21475dfe488e745aac8776bd1b9e2c1c99af"
+            },
+            "title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
+            "year": 2026,
+            "venue": "Robotics",
+            "citations": 103,
+            "influential_citations": 23,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.09860",
+              "pdf": "https://arxiv.org/pdf/2604.09860",
+              "doi": "https://doi.org/10.48550/arxiv.2604.09860"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.01939",
+            "ids": {
+              "arxiv": "2610.01939",
+              "doi": "10.48550/arxiv.2610.01939",
+              "s2": "86cf3e5b3dddeeec91a477662183eb6ee5087d07"
+            },
+            "title": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 63,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.01939",
+              "pdf": "https://arxiv.org/pdf/2610.01939",
+              "doi": "https://doi.org/10.48550/arxiv.2610.01939"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.10522",
+            "ids": {
+              "arxiv": "2609.10522",
+              "doi": "10.48550/arxiv.2609.10522",
+              "s2": "d6ced39d75b35c8efbb536b297e9ce2196a1b124"
+            },
+            "title": "Show-Harness: Just a VLM Agent Can Play Robots",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 81,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.10522",
+              "pdf": "https://arxiv.org/pdf/2609.10522",
+              "doi": "https://doi.org/10.48550/arxiv.2609.10522"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.03300",
+            "ids": {
+              "arxiv": "2402.03300",
+              "doi": "10.48550/arxiv.2402.03300",
+              "s2": "35b142ea69598e6241f0011312128031df55895c"
+            },
+            "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 11966,
+            "influential_citations": 3434,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.03300",
+              "pdf": "https://arxiv.org/pdf/2402.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2402.03300"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.14409",
+            "ids": {
+              "arxiv": "2606.14409",
+              "doi": "10.48550/arxiv.2606.14409",
+              "s2": "dd12c499ad005b719d12249294f8989540946aa0"
+            },
+            "title": "Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 53,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.14409",
+              "pdf": "https://arxiv.org/pdf/2606.14409",
+              "doi": "https://doi.org/10.48550/arxiv.2606.14409"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.26103",
+            "ids": {
+              "arxiv": "2608.26103",
+              "doi": "10.48550/arxiv.2608.26103",
+              "s2": "786ea564640264f7afb808b96f68fd1d39c420c3"
+            },
+            "title": "Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 54,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.26103",
+              "pdf": "https://arxiv.org/pdf/2608.26103",
+              "doi": "https://doi.org/10.48550/arxiv.2608.26103"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2211.17192",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2504.16054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2404.19737",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2603.22435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2607.00272",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2607.08448",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2609.24170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2604.09860",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2610.01939",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2609.10522",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2606.14409",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.17172",
+          "target": "arxiv:2608.26103",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.16054",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.16054",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2404.19737",
+          "target": "arxiv:2211.17192",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2604.09860",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.00272",
+          "target": "arxiv:2504.16054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.00272",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.00272",
+          "target": "arxiv:2603.22435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.00272",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.08448",
+          "target": "arxiv:2504.16054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.08448",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.08448",
+          "target": "arxiv:2607.00272",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.08448",
+          "target": "arxiv:2603.22435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.08448",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.09860",
+          "target": "arxiv:2504.16054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.09860",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.09860",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2504.16054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2609.10522",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2609.24170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2607.00272",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2603.22435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2607.08448",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10522",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10522",
+          "target": "arxiv:2607.08448",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10522",
+          "target": "arxiv:2504.16054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10522",
+          "target": "arxiv:2604.09860",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10522",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10522",
+          "target": "arxiv:2603.22435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "arxiv:2211.17192",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.14409",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.14409",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.26103",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.26103",
+          "target": "arxiv:2504.16054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.26103",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.16431",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.16431",
+            "ids": {
+              "arxiv": "2612.16431",
+              "s2": "a69f86078f4f580acdf40804eeae9baa50ad9ce1",
+              "openalex": "W7250277395"
+            },
+            "title": "Policy Gradient Methods for Continuous-Time Linear Quadratic Games",
+            "year": 2026,
+            "venue": "IFAC-PapersOnLine",
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This paper presents the vanilla, natural, and quasi-Newton policy gradients for continuous-time linear quadratic games, providing the first formulation of gradient-based adaptation in this setting and complement the theory with a numerical comparison of convergence rates and computational costs.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.16431",
+              "pdf": "https://arxiv.org/pdf/2612.16431"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/s0076-5392(08)x6169-7",
+            "ids": {
+              "doi": "10.1016/s0076-5392(08)x6169-7",
+              "s2": "2834215c9fe0945677816da9ff9dccd6866035ca"
+            },
+            "title": "Dynamic Noncooperative Game Theory",
+            "year": 1982,
+            "citations": 5060,
+            "influential_citations": 443,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2834215c9fe0945677816da9ff9dccd6866035ca",
+              "doi": "https://doi.org/10.1016/s0076-5392(08)x6169-7"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1162/089976698300017746",
+            "ids": {
+              "doi": "10.1162/089976698300017746",
+              "s2": "5a767a341364de1f75bea85e0b12ba7d3586a461"
+            },
+            "title": "Natural Gradient Works Efficiently in Learning",
+            "year": 1998,
+            "venue": "Neural Computation",
+            "citations": 3883,
+            "influential_citations": 352,
+            "is_review": false,
+            "tldr": "The dynamical behavior of natural gradient online learning is analyzed and is proved to be Fisher efficient, implying that it has asymptotically the same performance as the optimal batch estimation of parameters.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5a767a341364de1f75bea85e0b12ba7d3586a461",
+              "doi": "https://doi.org/10.1162/089976698300017746"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s41586-019-1724-z",
+            "ids": {
+              "doi": "10.1038/s41586-019-1724-z",
+              "s2": "361c00b22e29d0816ca896513d2c165e26399821"
+            },
+            "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+            "year": 2019,
+            "venue": "Nature",
+            "citations": 4715,
+            "influential_citations": 202,
+            "is_review": false,
+            "tldr": "The agent, AlphaStar, is evaluated, which uses a multi-agent reinforcement learning algorithm and has reached Grandmaster level, ranking among the top 0.2% of human players for the real-time strategy game StarCraft II.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/361c00b22e29d0816ca896513d2c165e26399821",
+              "doi": "https://doi.org/10.1038/s41586-019-1724-z"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tsmc.1979.4310229",
+            "ids": {
+              "doi": "10.1109/tsmc.1979.4310229",
+              "s2": "864e4a227bbd097a4155b17d956b9fd1f5f8981b"
+            },
+            "title": "Applied Optimal Control: Optimization, Estimation, and Control",
+            "year": 1979,
+            "venue": "IEEE Transactions on Systems, Man and Cybernetics",
+            "citations": 3366,
+            "influential_citations": 263,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/864e4a227bbd097a4155b17d956b9fd1f5f8981b",
+              "doi": "https://doi.org/10.1109/tsmc.1979.4310229"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1801.05039",
+            "ids": {
+              "arxiv": "1801.05039",
+              "s2": "9c0b482314dc8c10875b217b86cc5df5a4fe4bdf"
+            },
+            "title": "Global Convergence of Policy Gradient Methods for the Linear Quadratic Regulator",
+            "year": 2018,
+            "venue": "International Conference on Machine Learning",
+            "citations": 793,
+            "influential_citations": 181,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1801.05039",
+              "pdf": "https://arxiv.org/pdf/1801.05039"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1711.00832",
+            "ids": {
+              "arxiv": "1711.00832",
+              "doi": "10.48550/arxiv.1711.00832",
+              "s2": "b0d8165eecf2aa04a85e701d0c6bb4edd4b3811b"
+            },
+            "title": "A Unified Game-Theoretic Approach to Multiagent Reinforcement Learning",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 819,
+            "influential_citations": 92,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1711.00832",
+              "pdf": "https://arxiv.org/pdf/1711.00832",
+              "doi": "https://doi.org/10.48550/arxiv.1711.00832"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:b34421fc2c3b6cc03f99ad6f1c74081d6a5a2f94",
+            "ids": {
+              "s2": "b34421fc2c3b6cc03f99ad6f1c74081d6a5a2f94"
+            },
+            "title": "LQ Dynamic Optimization and Differential Games",
+            "year": 2005,
+            "citations": 681,
+            "influential_citations": 101,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b34421fc2c3b6cc03f99ad6f1c74081d6a5a2f94"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1610.03295",
+            "ids": {
+              "arxiv": "1610.03295",
+              "doi": "10.48550/arxiv.1610.03295",
+              "s2": "75a760c6bd5ae15e0fc489a074bc42bc1fc4e697"
+            },
+            "title": "Safe, Multi-Agent, Reinforcement Learning for Autonomous Driving",
+            "year": 2016,
+            "venue": "arXiv.org",
+            "citations": 975,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1610.03295",
+              "pdf": "https://arxiv.org/pdf/1610.03295",
+              "doi": "https://doi.org/10.48550/arxiv.1610.03295"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1710.03748",
+            "ids": {
+              "arxiv": "1710.03748",
+              "doi": "10.48550/arxiv.1710.03748",
+              "s2": "c335ff618991f0a4cdde09271284172a7e5f6b7f"
+            },
+            "title": "Emergent Complexity via Multi-Agent Competition",
+            "year": 2017,
+            "venue": "International Conference on Learning Representations",
+            "citations": 453,
+            "influential_citations": 42,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1710.03748",
+              "pdf": "https://arxiv.org/pdf/1710.03748",
+              "doi": "https://doi.org/10.48550/arxiv.1710.03748"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s10287-006-0030-z",
+            "ids": {
+              "doi": "10.1007/s10287-006-0030-z",
+              "s2": "d46945b33062d55061bab73030b1a3e4168f1a35"
+            },
+            "title": "Algorithms for computing Nash equilibria in deterministic LQ games",
+            "year": 2007,
+            "venue": "Computational Management Science",
+            "citations": 54,
+            "influential_citations": 6,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d46945b33062d55061bab73030b1a3e4168f1a35",
+              "doi": "https://doi.org/10.1007/s10287-006-0030-z"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1906.00729",
+            "ids": {
+              "arxiv": "1906.00729",
+              "doi": "10.48550/arxiv.1906.00729",
+              "s2": "d43be8bd70a4cd50601807dce6b2397d0d990bb8"
+            },
+            "title": "Policy Optimization Provably Converges to Nash Equilibria in Zero-Sum Linear Quadratic Games",
+            "year": 2019,
+            "venue": "Neural Information Processing Systems",
+            "citations": 144,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1906.00729",
+              "pdf": "https://arxiv.org/pdf/1906.00729",
+              "doi": "https://doi.org/10.48550/arxiv.1906.00729"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2006.09178",
+            "ids": {
+              "arxiv": "2006.09178",
+              "doi": "10.48550/arxiv.2006.09178",
+              "s2": "c5bf0fc1a9024eab200003ad35b81497c74fba87"
+            },
+            "title": "Policy Gradient-based Algorithms for Continuous-time Linear Quadratic Control",
+            "year": 2020,
+            "venue": "arXiv.org",
+            "citations": 39,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2006.09178",
+              "pdf": "https://arxiv.org/pdf/2006.09178",
+              "doi": "https://doi.org/10.48550/arxiv.2006.09178"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1907.03712",
+            "ids": {
+              "arxiv": "1907.03712",
+              "doi": "10.65109/lumr7713",
+              "s2": "4aa72e4232ae809ea1a9fe142275da25ba930655"
+            },
+            "title": "Policy-Gradient Algorithms Have No Guarantees of Convergence in Linear Quadratic Games",
+            "year": 2019,
+            "venue": "Adaptive Agents and Multi-Agent Systems",
+            "citations": 52,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1907.03712",
+              "pdf": "https://arxiv.org/pdf/1907.03712",
+              "doi": "https://doi.org/10.65109/lumr7713"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2107.13090",
+            "ids": {
+              "arxiv": "2107.13090",
+              "doi": "10.48550/arxiv.2107.13090",
+              "s2": "8f7aacfe3f09e556af2e2b538289a2693bca8b6c"
+            },
+            "title": "Policy Gradient Methods Find the Nash Equilibrium in N-player General-sum Linear-quadratic Games",
+            "year": 2021,
+            "venue": "Journal of machine learning research",
+            "citations": 45,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2107.13090",
+              "pdf": "https://arxiv.org/pdf/2107.13090",
+              "doi": "https://doi.org/10.48550/arxiv.2107.13090"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1904.02737",
+            "ids": {
+              "arxiv": "1904.02737",
+              "doi": "10.48550/arxiv.1904.02737",
+              "s2": "26025ab5cb06c40e2969a0d2868b26350e30bf16"
+            },
+            "title": "On Topological and Metrical Properties of Stabilizing Feedback Gains: the MIMO Case",
+            "year": 2019,
+            "venue": "arXiv.org",
+            "citations": 34,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1904.02737",
+              "pdf": "https://arxiv.org/pdf/1904.02737",
+              "doi": "https://doi.org/10.48550/arxiv.1904.02737"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2403.11146",
+            "ids": {
+              "arxiv": "2403.11146",
+              "doi": "10.12700/aph.21.10.2024.10.27",
+              "s2": "34133820d2e3ce9f7fed54a88e0e3a0e0c2031d0"
+            },
+            "title": "Toward Adaptive Cooperation: Model-Based Shared Control Using LQ-Differential Games",
+            "year": 2024,
+            "venue": "Acta Polytechnica Hungarica",
+            "citations": 24,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2403.11146",
+              "pdf": "https://arxiv.org/pdf/2403.11146",
+              "doi": "https://doi.org/10.12700/aph.21.10.2024.10.27"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cdc.2015.7403032",
+            "ids": {
+              "doi": "10.1109/cdc.2015.7403032",
+              "s2": "0eddb7962f193083278367644ee29a6ef9cfdb2a"
+            },
+            "title": "An algebraic geometry approach for the computation of all linear feedback Nash equilibria in LQ differential games",
+            "year": 2015,
+            "venue": "IEEE Conference on Decision and Control",
+            "citations": 29,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0eddb7962f193083278367644ee29a6ef9cfdb2a",
+              "doi": "https://doi.org/10.1109/cdc.2015.7403032"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tac.1972.1100147",
+            "ids": {
+              "doi": "10.1109/tac.1972.1100147",
+              "s2": "e166bf70b362fccc5bc37cba4f768ee91ec261f6"
+            },
+            "title": "On optimal output feedback",
+            "year": 1972,
+            "citations": 28,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e166bf70b362fccc5bc37cba4f768ee91ec261f6",
+              "doi": "https://doi.org/10.1109/tac.1972.1100147"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.17939",
+            "ids": {
+              "arxiv": "2608.17939",
+              "doi": "10.48550/arxiv.2608.17939",
+              "s2": "9204100339122d22bda2e4223f14c6b20bb4dccb"
+            },
+            "title": "Infinite-Horizon Inverse Linear-Quadratic Differential Games with State- and Control-Dependent Noise",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.17939",
+              "pdf": "https://arxiv.org/pdf/2608.17939",
+              "doi": "https://doi.org/10.48550/arxiv.2608.17939"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.37634",
+            "ids": {
+              "arxiv": "2611.37634",
+              "s2": "b4121b67e7a7a6ef31c591bd32ee8e02277176dc"
+            },
+            "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.37634",
+              "pdf": "https://arxiv.org/pdf/2611.37634"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.25149",
+            "ids": {
+              "arxiv": "2611.25149",
+              "s2": "eccbadc474770d24c707960e4cf305a04fcdd933"
+            },
+            "title": "An {\\alpha}-potential linear approximation for LQ differential games",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.25149",
+              "pdf": "https://arxiv.org/pdf/2611.25149"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.16431",
+          "target": "doi:10.1016/s0076-5392(08)x6169-7",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "doi:10.1162/089976698300017746",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "doi:10.1038/s41586-019-1724-z",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "doi:10.1109/tsmc.1979.4310229",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:1801.05039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:1711.00832",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "s2:b34421fc2c3b6cc03f99ad6f1c74081d6a5a2f94",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:1610.03295",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:1710.03748",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "doi:10.1007/s10287-006-0030-z",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:1906.00729",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:2006.09178",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:1907.03712",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:2107.13090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:1904.02737",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "arxiv:2403.11146",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "doi:10.1109/cdc.2015.7403032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.16431",
+          "target": "doi:10.1109/tac.1972.1100147",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.17939",
+          "target": "arxiv:2612.16431",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37634",
+          "target": "arxiv:2612.16431",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.25149",
+          "target": "arxiv:2612.16431",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1711.00832",
+          "target": "arxiv:1710.03748",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s10287-006-0030-z",
+          "target": "s2:b34421fc2c3b6cc03f99ad6f1c74081d6a5a2f94",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s10287-006-0030-z",
+          "target": "doi:10.1016/s0076-5392(08)x6169-7",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1906.00729",
+          "target": "arxiv:1801.05039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2006.09178",
+          "target": "arxiv:1801.05039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2006.09178",
+          "target": "doi:10.1109/tac.1972.1100147",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2006.09178",
+          "target": "arxiv:1904.02737",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.03712",
+          "target": "arxiv:1801.05039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.03712",
+          "target": "doi:10.1109/cdc.2015.7403032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.03712",
+          "target": "doi:10.1016/s0076-5392(08)x6169-7",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.03712",
+          "target": "arxiv:1711.00832",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.03712",
+          "target": "arxiv:1710.03748",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.03712",
+          "target": "doi:10.1038/s41586-019-1724-z",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.03712",
+          "target": "arxiv:1906.00729",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2107.13090",
+          "target": "arxiv:1801.05039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2107.13090",
+          "target": "arxiv:1610.03295",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2107.13090",
+          "target": "arxiv:1907.03712",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2107.13090",
+          "target": "arxiv:1906.00729",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.11146",
+          "target": "s2:b34421fc2c3b6cc03f99ad6f1c74081d6a5a2f94",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.11146",
+          "target": "doi:10.1109/tsmc.1979.4310229",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.17939",
+          "target": "doi:10.1016/s0076-5392(08)x6169-7",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37634",
+          "target": "arxiv:2608.17939",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.25149",
+          "target": "s2:b34421fc2c3b6cc03f99ad6f1c74081d6a5a2f94",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.25149",
+          "target": "doi:10.1007/s10287-006-0030-z",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.25149",
+          "target": "arxiv:2403.11146",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 3,
+      "errors": []
+    }
+  ]
+}
