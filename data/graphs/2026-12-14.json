@@ -1,0 +1,3561 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T19:16:42.047749Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2506.13866",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2506.13866",
+            "ids": {
+              "arxiv": "2506.13866",
+              "doi": "10.1103/bsrw-z7qx",
+              "s2": "fcd446f21e7a36062bb05f2d9fc81926a48e06fc",
+              "openalex": "W4415109414"
+            },
+            "title": "Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis",
+            "year": 2026,
+            "venue": "Physical Review D",
+            "citations": 19,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.13866",
+              "pdf": "https://arxiv.org/pdf/2506.13866",
+              "doi": "https://doi.org/10.1103/bsrw-z7qx"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1407.6710",
+            "ids": {
+              "arxiv": "1407.6710",
+              "doi": "10.1093/mnras/stu2157",
+              "s2": "40fec92d05ab26159c9f05bbde6c437c878cda17"
+            },
+            "title": "Low-rank approximations for large stationary covariance matrices, as used in the Bayesian and generalized-least-squares analysis of pulsar-timing data",
+            "year": 2014,
+            "citations": 45,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "Two general, practical, and accurate methods to approximate stationary covariance matrices as low-rank matrix products featuring carefully chosen spectral components can be used to greatly accelerate data-analysis methods in many contexts.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1407.6710",
+              "pdf": "https://arxiv.org/pdf/1407.6710",
+              "doi": "https://doi.org/10.1093/mnras/stu2157"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.16213",
+            "ids": {
+              "arxiv": "2306.16213",
+              "doi": "10.3847/2041-8213/acdac6",
+              "s2": "681a4dbd5cfc1548d52f81477e2765f714a688b4"
+            },
+            "title": "The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background",
+            "year": 2023,
+            "venue": "Astrophysical Journal Letters",
+            "citations": 1523,
+            "influential_citations": 80,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.16213",
+              "pdf": "https://arxiv.org/pdf/2306.16213",
+              "doi": "https://doi.org/10.3847/2041-8213/acdac6"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1608.06889",
+            "ids": {
+              "arxiv": "1608.06889",
+              "doi": "10.1007/s41114-017-0004-1",
+              "s2": "39332bfb457a5a5735c4a5b5531c993e7cc95f48"
+            },
+            "title": "Detection methods for stochastic gravitational-wave backgrounds: a unified treatment",
+            "year": 2016,
+            "venue": "Living Reviews in Relativity",
+            "citations": 511,
+            "influential_citations": 31,
+            "is_review": true,
+            "tldr": "The article considers both Bayesian and frequentist searches using ground-based and space-based laser interferometers, spacecraft Doppler tracking, and pulsar timing arrays; and it allows for anisotropy, non-Gaussianity, and non-standard polarization states.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1608.06889",
+              "pdf": "https://arxiv.org/pdf/1608.06889",
+              "doi": "https://doi.org/10.1007/s41114-017-0004-1"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1086/183954",
+            "ids": {
+              "doi": "10.1086/183954",
+              "s2": "5f1fe23d5269bcb59e566dc4bcc1f246ad1e4e0f"
+            },
+            "title": "Upper limits on the isotropic gravitational radiation background from pulsar timing analysis",
+            "year": 1983,
+            "citations": 866,
+            "influential_citations": 53,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5f1fe23d5269bcb59e566dc4bcc1f246ad1e4e0f",
+              "doi": "https://doi.org/10.1086/183954"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.16216",
+            "ids": {
+              "arxiv": "2306.16216",
+              "doi": "10.1088/1674-4527/acdfa5",
+              "s2": "0068240e5e9d23886a7455dab1cb35a51ed97c8a"
+            },
+            "title": "Searching for the Nano-Hertz Stochastic Gravitational Wave Background with the Chinese Pulsar Timing Array Data Release I",
+            "year": 2023,
+            "venue": "Research in Astronomy and Astrophysics",
+            "citations": 1152,
+            "influential_citations": 23,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.16216",
+              "pdf": "https://arxiv.org/pdf/2306.16216",
+              "doi": "https://doi.org/10.1088/1674-4527/acdfa5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.16214",
+            "ids": {
+              "arxiv": "2306.16214",
+              "doi": "10.1051/0004-6361/202346844",
+              "s2": "0efac5ee88d0f0a50f2e5dbb8e7688a3b5643070"
+            },
+            "title": "The second data release from the European Pulsar Timing Array. III. Search for gravitational wave signals",
+            "year": 2023,
+            "venue": "Astronomy &amp; Astrophysics",
+            "citations": 1066,
+            "influential_citations": 26,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.16214",
+              "pdf": "https://arxiv.org/pdf/2306.16214",
+              "doi": "https://doi.org/10.1051/0004-6361/202346844"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.16215",
+            "ids": {
+              "arxiv": "2306.16215",
+              "doi": "10.3847/2041-8213/acdd02",
+              "s2": "c14b9a05e3997016dc1ec0763be44f1d3c0c92a0"
+            },
+            "title": "Search for an Isotropic Gravitational-wave Background with the Parkes Pulsar Timing Array",
+            "year": 2023,
+            "venue": "Astrophysical Journal Letters",
+            "citations": 1140,
+            "influential_citations": 17,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.16215",
+              "pdf": "https://arxiv.org/pdf/2306.16215",
+              "doi": "https://doi.org/10.3847/2041-8213/acdd02"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.16217",
+            "ids": {
+              "arxiv": "2306.16217",
+              "doi": "10.3847/2041-8213/acda9a",
+              "s2": "c53d58796422a3622cf9ae3c178ccc997f4e4644"
+            },
+            "title": "The NANOGrav 15 yr Data Set: Observations and Timing of 68 Millisecond Pulsars",
+            "year": 2023,
+            "venue": "Astrophysical Journal Letters",
+            "citations": 359,
+            "influential_citations": 17,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.16217",
+              "pdf": "https://arxiv.org/pdf/2306.16217",
+              "doi": "https://doi.org/10.3847/2041-8213/acda9a"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1086/169195",
+            "ids": {
+              "doi": "10.1086/169195",
+              "s2": "cd2c2759ea164c05f9e1b47cb99f7fb179347cd3"
+            },
+            "title": "Constructing a Pulsar Timing Array",
+            "year": 1990,
+            "citations": 416,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/cd2c2759ea164c05f9e1b47cb99f7fb179347cd3",
+              "doi": "https://doi.org/10.1086/169195"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+            "ids": {
+              "s2": "880f87729937e0c76e0c72ac56fc90149c74fa40"
+            },
+            "title": "ENTERPRISE: Enhanced Numerical Toolbox Enabling a Robust PulsaR Inference SuitE",
+            "year": 2019,
+            "citations": 285,
+            "influential_citations": 18,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/880f87729937e0c76e0c72ac56fc90149c74fa40"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1503.04803",
+            "ids": {
+              "arxiv": "1503.04803",
+              "doi": "10.1093/mnras/stv1098",
+              "s2": "433dd8d97cbf0c45826bd6d643fb09563cb19ba6"
+            },
+            "title": "Expected properties of the first gravitational wave signal detected with pulsar timing arrays",
+            "year": 2015,
+            "citations": 182,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1503.04803",
+              "pdf": "https://arxiv.org/pdf/1503.04803",
+              "doi": "https://doi.org/10.1093/mnras/stv1098"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:0809.0701",
+            "ids": {
+              "arxiv": "0809.0701",
+              "doi": "10.1103/physrevd.79.084030",
+              "s2": "f9c5fb3750f1aa69f8110ad96819e9ece0e0368c"
+            },
+            "title": "Optimal strategies for gravitational wave stochastic background searches in pulsar timing data",
+            "year": 2008,
+            "citations": 163,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/0809.0701",
+              "pdf": "https://arxiv.org/pdf/0809.0701",
+              "doi": "https://doi.org/10.1103/physrevd.79.084030"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1407.1838",
+            "ids": {
+              "arxiv": "1407.1838",
+              "doi": "10.1103/physrevd.90.104012",
+              "s2": "fdfcaad759b9aff6edfb6a682bf1ebdd6a8b475e"
+            },
+            "title": "New advances in the Gaussian-process approach to pulsar-timing data analysis",
+            "year": 2014,
+            "citations": 61,
+            "influential_citations": 4,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1407.1838",
+              "pdf": "https://arxiv.org/pdf/1407.1838",
+              "doi": "https://doi.org/10.1103/physrevd.90.104012"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1202.5932",
+            "ids": {
+              "arxiv": "1202.5932",
+              "doi": "10.1093/mnras/sts097",
+              "s2": "1236e3aa5efdf2d761fc7549c406309e9d040501"
+            },
+            "title": "Understanding and analysing time-correlated stochastic signals in pulsar timing",
+            "year": 2012,
+            "citations": 113,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1202.5932",
+              "pdf": "https://arxiv.org/pdf/1202.5932",
+              "doi": "https://doi.org/10.1093/mnras/sts097"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:0809.0791",
+            "ids": {
+              "arxiv": "0809.0791",
+              "doi": "10.1111/j.1365-2966.2009.14590.x",
+              "s2": "90af9d32a9db940e5024e8b292e511881c4876b7"
+            },
+            "title": "On measuring the gravitational-wave background using Pulsar Timing Arrays",
+            "year": 2008,
+            "citations": 128,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/0809.0791",
+              "pdf": "https://arxiv.org/pdf/0809.0791",
+              "doi": "https://doi.org/10.1111/j.1365-2966.2009.14590.x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1907.04341",
+            "ids": {
+              "arxiv": "1907.04341",
+              "doi": "10.1103/physrevd.100.104028",
+              "s2": "16f2aad56c00da7585840d90a7b875429c8f988f"
+            },
+            "title": "Realistic sensitivity curves for pulsar timing arrays",
+            "year": 2019,
+            "venue": "Physical Review D",
+            "citations": 61,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1907.04341",
+              "pdf": "https://arxiv.org/pdf/1907.04341",
+              "doi": "https://doi.org/10.1103/physrevd.100.104028"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2412.01153",
+            "ids": {
+              "arxiv": "2412.01153",
+              "doi": "10.1093/mnras/stae2571",
+              "s2": "b5d9996fbc158857542f74897c85ec33e634a07b"
+            },
+            "title": "The MeerKAT Pulsar Timing Array: the first search for gravitational waves with the MeerKAT radio telescope",
+            "year": 2024,
+            "venue": "Monthly notices of the Royal Astronomical Society",
+            "citations": 106,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2412.01153",
+              "pdf": "https://arxiv.org/pdf/2412.01153",
+              "doi": "https://doi.org/10.1093/mnras/stae2571"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1210.3578",
+            "ids": {
+              "arxiv": "1210.3578",
+              "doi": "10.1103/physrevd.87.104021",
+              "s2": "0da1f483e7ff0819e8d35395eca26387650cbbeb"
+            },
+            "title": "Hyper-efficient model-independent Bayesian method for the analysis of pulsar timing data",
+            "year": 2012,
+            "citations": 68,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1210.3578",
+              "pdf": "https://arxiv.org/pdf/1210.3578",
+              "doi": "https://doi.org/10.1103/physrevd.87.104021"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2508.08365",
+            "ids": {
+              "arxiv": "2508.08365",
+              "doi": "10.1103/9jdd-6ct8",
+              "s2": "2cebd5967322ba979ed56d0281d59917a1d05c57"
+            },
+            "title": "Modeling non-Gaussianities in pulsar timing array data analysis using Gaussian mixture models",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 11,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.08365",
+              "pdf": "https://arxiv.org/pdf/2508.08365",
+              "doi": "https://doi.org/10.1103/9jdd-6ct8"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.07090",
+            "ids": {
+              "arxiv": "2509.07090",
+              "doi": "10.1103/d55k-75p9",
+              "s2": "0931de21b3475d1098d3d3e9c54e22410eea3762"
+            },
+            "title": "Mapping the gravitational-wave background across the spectrum with a next-generation anisotropic per-frequency optimal statistic",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 8,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.07090",
+              "pdf": "https://arxiv.org/pdf/2509.07090",
+              "doi": "https://doi.org/10.1103/d55k-75p9"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.12311",
+            "ids": {
+              "arxiv": "2603.12311",
+              "doi": "10.1103/h82p-yyf5",
+              "s2": "1488353a27d68c5be3f1415619f354815353c248"
+            },
+            "title": "Looking for non-Gaussianity in pulsar timing arrays through the four point correlator",
+            "year": 2026,
+            "venue": "Physical Review D",
+            "citations": 7,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.12311",
+              "pdf": "https://arxiv.org/pdf/2603.12311",
+              "doi": "https://doi.org/10.1103/h82p-yyf5"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.09659",
+            "ids": {
+              "arxiv": "2511.09659",
+              "doi": "10.1103/96zk-qtck",
+              "s2": "69f20d18a01c0655918b932221b830f89a198f88"
+            },
+            "title": "Finite populations and finite time: The non-Gaussianity of a gravitational wave background",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 7,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.09659",
+              "pdf": "https://arxiv.org/pdf/2511.09659",
+              "doi": "https://doi.org/10.1103/96zk-qtck"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.01317",
+            "ids": {
+              "arxiv": "2510.01317",
+              "s2": "e4a20cfaf7d7a4bc43aed55f28414182bb390730"
+            },
+            "title": "Expectations for the first supermassive black-hole binary resolved by PTAs I: Model efficacy",
+            "year": 2025,
+            "citations": 6,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.01317",
+              "pdf": "https://arxiv.org/pdf/2510.01317"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.08966",
+            "ids": {
+              "arxiv": "2511.08966",
+              "doi": "10.1007/s10509-025-04513-9",
+              "s2": "d2e52b3071d0e03ba1db2b2f88ea029a9c6bd4ac"
+            },
+            "title": "The dawn of gravitational wave astronomy at light-year wavelengths: insights from pulsar timing arrays",
+            "year": 2025,
+            "venue": "Astrophysics and Space Science",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.08966",
+              "pdf": "https://arxiv.org/pdf/2511.08966",
+              "doi": "https://doi.org/10.1007/s10509-025-04513-9"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.15756",
+            "ids": {
+              "arxiv": "2507.15756",
+              "doi": "10.1103/gv4z-sdp2",
+              "s2": "817b7ebce457381e5c8eb3132e65d4411a624e52"
+            },
+            "title": "Simulating a Gaussian stochastic gravitational wave background signal in pulsar timing arrays",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.15756",
+              "pdf": "https://arxiv.org/pdf/2507.15756",
+              "doi": "https://doi.org/10.1103/gv4z-sdp2"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.07686",
+            "ids": {
+              "arxiv": "2609.07686",
+              "s2": "104afe6869a966e49cf588f020c2202ce2202cfe"
+            },
+            "title": "Approximating the statistics of a gravitational wave background",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.07686",
+              "pdf": "https://arxiv.org/pdf/2609.07686"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2412.11894",
+            "ids": {
+              "arxiv": "2412.11894",
+              "doi": "10.1103/s3gy-km61",
+              "s2": "aa56269a66eceea803db20ad5ae917c6796d10ff"
+            },
+            "title": "Regularizing the pulsar timing array likelihood: A path toward Fourier space",
+            "year": 2024,
+            "venue": "Physical Review D",
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2412.11894",
+              "pdf": "https://arxiv.org/pdf/2412.11894",
+              "doi": "https://doi.org/10.1103/s3gy-km61"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.19002",
+            "ids": {
+              "arxiv": "2610.19002",
+              "s2": "ca84ba5bde659ac5bafd00de16bd0bc340e388b4"
+            },
+            "title": "The WDM time-frequency transform in gravitational-wave data analysis II: Evolutionary spectrum and noise covariance",
+            "year": 2026,
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.19002",
+              "pdf": "https://arxiv.org/pdf/2610.19002"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:1407.6710",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:2306.16213",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:1608.06889",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:2306.16214",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:2306.16215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:2306.16217",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:0809.0701",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:1407.1838",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:1202.5932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:1907.04341",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:2412.01153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.13866",
+          "target": "arxiv:1210.3578",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07090",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.01317",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.11894",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.19002",
+          "target": "arxiv:2506.13866",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.6710",
+          "target": "arxiv:1202.5932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.6710",
+          "target": "arxiv:1407.1838",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.6710",
+          "target": "arxiv:1210.3578",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.6710",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16213",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16213",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16213",
+          "target": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16213",
+          "target": "arxiv:2306.16217",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16213",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16213",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1608.06889",
+          "target": "arxiv:1202.5932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1608.06889",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1608.06889",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1608.06889",
+          "target": "arxiv:1407.1838",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1608.06889",
+          "target": "arxiv:1407.6710",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1608.06889",
+          "target": "arxiv:0809.0701",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1608.06889",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16216",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16216",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16214",
+          "target": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16215",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16215",
+          "target": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16215",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16215",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16215",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16217",
+          "target": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16217",
+          "target": "arxiv:2306.16213",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.16217",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1503.04803",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1503.04803",
+          "target": "arxiv:0809.0701",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0809.0701",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.1838",
+          "target": "arxiv:1202.5932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.1838",
+          "target": "arxiv:1210.3578",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.1838",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.1838",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.1838",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1407.1838",
+          "target": "arxiv:0809.0701",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1202.5932",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0809.0791",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0809.0791",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0809.0791",
+          "target": "arxiv:0809.0701",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.04341",
+          "target": "arxiv:1202.5932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.04341",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.04341",
+          "target": "arxiv:1608.06889",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.04341",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.04341",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.04341",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1907.04341",
+          "target": "arxiv:0809.0701",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.01153",
+          "target": "arxiv:1202.5932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.01153",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.01153",
+          "target": "arxiv:2306.16215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.01153",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.01153",
+          "target": "arxiv:2306.16213",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.01153",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.01153",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.01153",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1210.3578",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1210.3578",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "arxiv:2306.16215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "arxiv:1407.1838",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "arxiv:2306.16214",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "arxiv:2412.11894",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "arxiv:1907.04341",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "arxiv:2412.01153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "arxiv:2306.16213",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.08365",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07090",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07090",
+          "target": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07090",
+          "target": "arxiv:1608.06889",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07090",
+          "target": "arxiv:2412.01153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07090",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07090",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07090",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07090",
+          "target": "arxiv:0809.0701",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "arxiv:2507.15756",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "arxiv:2306.16215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "arxiv:2306.16214",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "arxiv:1210.3578",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "arxiv:1407.6710",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "arxiv:2306.16213",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "arxiv:2508.08365",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.12311",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2507.15756",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2306.16215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2306.16214",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2603.12311",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:1407.6710",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:1210.3578",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2412.01153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2306.16213",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2508.08365",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09659",
+          "target": "arxiv:2306.16217",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.01317",
+          "target": "arxiv:1202.5932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.01317",
+          "target": "arxiv:2412.01153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.01317",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.01317",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.01317",
+          "target": "arxiv:1210.3578",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.01317",
+          "target": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.01317",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.01317",
+          "target": "arxiv:0809.0701",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "arxiv:2306.16215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "arxiv:2412.01153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "arxiv:2306.16213",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "arxiv:1503.04803",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "arxiv:2508.08365",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "arxiv:2306.16214",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08966",
+          "target": "doi:10.1086/169195",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:2306.16215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:1608.06889",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:2412.01153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:2306.16213",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:1210.3578",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:1907.04341",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:1407.1838",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:1407.6710",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:2306.16214",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.15756",
+          "target": "arxiv:0809.0791",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:1202.5932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:2306.16215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:1407.1838",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:2306.16214",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:2603.12311",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:1407.6710",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:1608.06889",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:2412.01153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "doi:10.1086/183954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:2306.16213",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:2511.09659",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:2508.08365",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:2306.16216",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07686",
+          "target": "arxiv:0809.0701",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.11894",
+          "target": "s2:880f87729937e0c76e0c72ac56fc90149c74fa40",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 19,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2508.20819",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2508.20819",
+            "ids": {
+              "arxiv": "2508.20819",
+              "doi": "10.1090/proc/17742",
+              "s2": "9dc80893d96d8271a37bb856fb824cc553233d42",
+              "openalex": "W4414449895"
+            },
+            "title": "Beyond Nash-Williams: Counterexamples to clique decomposition thresholds for all cliques larger than triangles",
+            "year": 2026,
+            "venue": "Proceedings of the American Mathematical Society",
+            "citations": 11,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.20819",
+              "pdf": "https://arxiv.org/pdf/2508.20819",
+              "doi": "https://doi.org/10.1090/proc/17742"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+            "ids": {
+              "s2": "e27b49aebd055c5ef8030e8c4607c7ab0fffe143"
+            },
+            "title": "Decompositions of large graphs and digraphs with high minimum degree",
+            "year": 1991,
+            "citations": 100,
+            "influential_citations": 28,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e27b49aebd055c5ef8030e8c4607c7ab0fffe143"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1603.04724",
+            "ids": {
+              "arxiv": "1603.04724",
+              "doi": "10.1016/j.jctb.2019.02.010",
+              "s2": "52b796c28cc0946de39856e155aba8aa74693838"
+            },
+            "title": "On the decomposition threshold of a given graph",
+            "year": 2016,
+            "venue": "J. Comb. Theory B",
+            "citations": 52,
+            "influential_citations": 13,
+            "is_review": false,
+            "tldr": "The proof involves further developments of the recent `iterative' absorbing approach and implies that $\\delta_{K_r}=\\delta^\\ast_{K-r}$ implies that $F$ is bipartite.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1603.04724",
+              "pdf": "https://arxiv.org/pdf/1603.04724",
+              "doi": "https://doi.org/10.1016/j.jctb.2019.02.010"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1603.01043",
+            "ids": {
+              "arxiv": "1603.01043",
+              "doi": "10.1016/j.jcta.2017.04.005",
+              "s2": "1aff61d95615762761defe458bc6c72856d2afef"
+            },
+            "title": "Clique decompositions of multipartite graphs and completion of Latin squares",
+            "year": 2016,
+            "venue": "Journal of Combinatorial Theory",
+            "citations": 42,
+            "influential_citations": 12,
+            "is_review": false,
+            "tldr": "This paper gives the best known bounds on the minimum degree which ensures an edge-decomposition of an r-partite graph into r-cliques (subject to trivially necessary divisibility conditions).",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1603.01043",
+              "pdf": "https://arxiv.org/pdf/1603.01043",
+              "doi": "https://doi.org/10.1016/j.jcta.2017.04.005"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1603.01039",
+            "ids": {
+              "arxiv": "1603.01039",
+              "doi": "10.1017/s0963548317000165",
+              "s2": "361e3896a0f687ec83adfc319e156470aa58cdb4"
+            },
+            "title": "Fractional Clique Decompositions of Dense Partite Graphs",
+            "year": 2016,
+            "venue": "Combinatorics, probability & computing",
+            "citations": 27,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1603.01039",
+              "pdf": "https://arxiv.org/pdf/1603.01039",
+              "doi": "https://doi.org/10.1017/s0963548317000165"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1090/s0002-9904-1944-08177-9",
+            "ids": {
+              "doi": "10.1090/s0002-9904-1944-08177-9",
+              "s2": "0bc56cdbe2be03ddc5a361c1825dd83e4a2cf6ce"
+            },
+            "title": "Proof of a conjecture of P. Erdös on the derivative of a polynomial",
+            "year": 1944,
+            "citations": 738,
+            "influential_citations": 178,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0bc56cdbe2be03ddc5a361c1825dd83e4a2cf6ce",
+              "doi": "https://doi.org/10.1090/s0002-9904-1944-08177-9"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1401.3665",
+            "ids": {
+              "arxiv": "1401.3665",
+              "s2": "5e25ae93b14186333b6ef1466523269eba0edbab"
+            },
+            "title": "The existence of designs",
+            "year": 2014,
+            "citations": 368,
+            "influential_citations": 71,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1401.3665",
+              "pdf": "https://arxiv.org/pdf/1401.3665"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1017/s0963548305007042",
+            "ids": {
+              "doi": "10.1017/s0963548305007042",
+              "s2": "e78ed0b323ef88c11fc75e1a72e63c5e9bc826b5"
+            },
+            "title": "A Dirac-Type Theorem for 3-Uniform Hypergraphs",
+            "year": 2006,
+            "venue": "Combinatorics, probability & computing",
+            "citations": 309,
+            "influential_citations": 70,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e78ed0b323ef88c11fc75e1a72e63c5e9bc826b5",
+              "doi": "https://doi.org/10.1017/s0963548305007042"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/bf01901931",
+            "ids": {
+              "doi": "10.1007/bf01901931",
+              "s2": "3765984a9acb04b0bc0770948271a1ec80a0c7bc"
+            },
+            "title": "On the maximal number of independent circuits in a graph",
+            "year": 1963,
+            "citations": 278,
+            "influential_citations": 62,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3765984a9acb04b0bc0770948271a1ec80a0c7bc",
+              "doi": "https://doi.org/10.1007/bf01901931"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0097-3165(72)90029-5",
+            "ids": {
+              "doi": "10.1016/0097-3165(72)90029-5",
+              "s2": "c17297cc523f0f8942fb59e0c906e238365f952b"
+            },
+            "title": "An Existence Theory for Pairwise Balanced Designs II. The Structure of PBD-Closed Sets and the Existence Conjectures",
+            "year": 1972,
+            "venue": "Journal of Combinatorial Theory",
+            "citations": 302,
+            "influential_citations": 30,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c17297cc523f0f8942fb59e0c906e238365f952b",
+              "doi": "https://doi.org/10.1016/0097-3165(72)90029-5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0097-3165(75)90067-9",
+            "ids": {
+              "doi": "10.1016/0097-3165(75)90067-9",
+              "s2": "3e9cdc2ab2ce3550d06088d89224a7e69a422a30"
+            },
+            "title": "An Existence Theory for Pairwise Balanced Designs, III: Proof of the Existence Conjectures",
+            "year": 1975,
+            "venue": "Journal of Combinatorial Theory",
+            "citations": 296,
+            "influential_citations": 31,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3e9cdc2ab2ce3550d06088d89224a7e69a422a30",
+              "doi": "https://doi.org/10.1016/0097-3165(75)90067-9"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.jcta.2008.10.002",
+            "ids": {
+              "doi": "10.1016/j.jcta.2008.10.002",
+              "s2": "c73afa55d4b22b741916093143e8b68518542133"
+            },
+            "title": "Perfect matchings in large uniform hypergraphs with large minimum collective degree",
+            "year": 2009,
+            "venue": "Journal of Combinatorial Theory",
+            "citations": 186,
+            "influential_citations": 58,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c73afa55d4b22b741916093143e8b68518542133",
+              "doi": "https://doi.org/10.1016/j.jcta.2008.10.002"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1017/s0025557200173401",
+            "ids": {
+              "doi": "10.1017/s0025557200173401",
+              "s2": "cefb7b6a4daf4263d831015ffdd149e02bc128b4"
+            },
+            "title": "A course in combinatorics",
+            "year": 2003,
+            "venue": "Mathematical Gazette",
+            "citations": 288,
+            "influential_citations": 27,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/cefb7b6a4daf4263d831015ffdd149e02bc128b4",
+              "doi": "https://doi.org/10.1017/s0025557200173401"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0097-3165(72)90028-3",
+            "ids": {
+              "doi": "10.1016/0097-3165(72)90028-3",
+              "s2": "b9c1c6bb1d7828b4f47f2ee3330dab26adb946dc"
+            },
+            "title": "An Existence Theory for Pairwise Balanced Designs I. Composition Theorems and Morphisms",
+            "year": 1972,
+            "venue": "Journal of Combinatorial Theory",
+            "citations": 238,
+            "influential_citations": 27,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b9c1c6bb1d7828b4f47f2ee3330dab26adb946dc",
+              "doi": "https://doi.org/10.1016/0097-3165(72)90028-3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.4153/cjm-1960-016-5",
+            "ids": {
+              "doi": "10.4153/cjm-1960-016-5",
+              "s2": "db374cbfa9219a1cdad9f3a8ea21151f3f3cedec"
+            },
+            "title": "Further Results on the Construction of Mutually Orthogonal Latin Squares and the Falsity of Euler's Conjecture",
+            "year": 1960,
+            "venue": "Canadian Journal of Mathematics - Journal Canadien de Mathematiques",
+            "citations": 401,
+            "influential_citations": 11,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/db374cbfa9219a1cdad9f3a8ea21151f3f3cedec",
+              "doi": "https://doi.org/10.4153/cjm-1960-016-5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1410.5750",
+            "ids": {
+              "arxiv": "1410.5750",
+              "doi": "10.1016/j.aim.2015.09.032",
+              "s2": "517d0ece05c655150572599d246d96aecb5f573d"
+            },
+            "title": "Edge-decompositions of graphs with high minimum degree",
+            "year": 2014,
+            "venue": "Electron. Notes Discret. Math.",
+            "citations": 99,
+            "influential_citations": 31,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1410.5750",
+              "pdf": "https://arxiv.org/pdf/1410.5750",
+              "doi": "https://doi.org/10.1016/j.aim.2015.09.032"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2008.00926",
+            "ids": {
+              "arxiv": "2008.00926",
+              "doi": "10.1017/9781009036214.007",
+              "s2": "c6b29df3079bdbc674ae1b6850956bdea236469b"
+            },
+            "title": "Extremal aspects of graph and hypergraph decomposition problems",
+            "year": 2020,
+            "venue": "BCC",
+            "citations": 32,
+            "influential_citations": 8,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2008.00926",
+              "pdf": "https://arxiv.org/pdf/2008.00926",
+              "doi": "https://doi.org/10.1017/9781009036214.007"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.4153/cjm-1960-017-2",
+            "ids": {
+              "doi": "10.4153/cjm-1960-017-2",
+              "s2": "d7da0413848b327c542dd510b96371bc39653014"
+            },
+            "title": "On the Maximal Number of Pairwise Orthogonal Latin Squares of a Given Order",
+            "year": 1960,
+            "venue": "Canadian Journal of Mathematics - Journal Canadien de Mathematiques",
+            "citations": 100,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d7da0413848b327c542dd510b96371bc39653014",
+              "doi": "https://doi.org/10.4153/cjm-1960-017-2"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1503.08191",
+            "ids": {
+              "arxiv": "1503.08191",
+              "doi": "10.1137/15m1014310",
+              "s2": "df41144cda5a76fc37bd2bbaf731aeb78140692d"
+            },
+            "title": "Fractional Triangle Decompositions in Graphs with Large Minimum Degree",
+            "year": 2015,
+            "venue": "SIAM Journal on Discrete Mathematics",
+            "citations": 49,
+            "influential_citations": 18,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1503.08191",
+              "pdf": "https://arxiv.org/pdf/1503.08191",
+              "doi": "https://doi.org/10.1137/15m1014310"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.21548",
+            "ids": {
+              "arxiv": "2606.21548",
+              "s2": "64c7ab5fa23d4c80ca99fe87bc79995205cadd4c"
+            },
+            "title": "Determining decomposition thresholds for long odd cycles",
+            "year": 2026,
+            "citations": 4,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.21548",
+              "pdf": "https://arxiv.org/pdf/2606.21548"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.19978",
+            "ids": {
+              "arxiv": "2510.19978",
+              "doi": "10.1137/25m1805977",
+              "s2": "ba69f1737fde33770d62aa05d23c8645b9a12885"
+            },
+            "title": "Refined Absorption: A New Proof of the Existence Conjecture and Its Applications to Extremal and Probabilistic Design Theory",
+            "year": 2025,
+            "venue": "Volume 6: Invited Lectures: Sections 12–14",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.19978",
+              "pdf": "https://arxiv.org/pdf/2510.19978",
+              "doi": "https://doi.org/10.1137/25m1805977"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.07225",
+            "ids": {
+              "arxiv": "2510.07225",
+              "doi": "10.1112/blms.70382",
+              "s2": "70a0c80b16bfaeb21ff546bce214185acbf1dc21"
+            },
+            "title": "Fractional clique decompositions of dense hypergraphs",
+            "year": 2025,
+            "venue": "Bulletin of the London Mathematical Society",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.07225",
+              "pdf": "https://arxiv.org/pdf/2510.07225",
+              "doi": "https://doi.org/10.1112/blms.70382"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.37877",
+            "ids": {
+              "arxiv": "2609.37877",
+              "s2": "4de3e7d8396fd9e25e0fe2788d346de471702695"
+            },
+            "title": "Improved bounds on completion of partial Latin squares",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.37877",
+              "pdf": "https://arxiv.org/pdf/2609.37877"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.25206",
+            "ids": {
+              "arxiv": "2604.25206",
+              "s2": "6ca886f5fb2f33984c28e26c9cdedd9f2c216560"
+            },
+            "title": "Fractional clique decompositions of dense balanced multipartite graphs",
+            "year": 2026,
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.25206",
+              "pdf": "https://arxiv.org/pdf/2604.25206"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2512.04071",
+            "ids": {
+              "arxiv": "2512.04071",
+              "s2": "3e62a443eba569b04aac7c927355dffb98692cdd"
+            },
+            "title": "On the Hypergraph Nash-Williams'Conjecture",
+            "year": 2025,
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2512.04071",
+              "pdf": "https://arxiv.org/pdf/2512.04071"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.08432",
+            "ids": {
+              "arxiv": "2611.08432",
+              "s2": "705a74fc7be5cd1abe78515a0fbac03569edbd3b"
+            },
+            "title": "An improved minimum degree threshold for fractional clique decompositions in partite graphs",
+            "year": 2026,
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.08432",
+              "pdf": "https://arxiv.org/pdf/2611.08432"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.00924",
+            "ids": {
+              "arxiv": "2610.00924",
+              "s2": "9d71421bbc0526efc4d29863b0c58da148a21b63"
+            },
+            "title": "The threshold for fractional clique decompositions of random hypergraphs, via matrix scaling",
+            "year": 2026,
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.00924",
+              "pdf": "https://arxiv.org/pdf/2610.00924"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.25250",
+            "ids": {
+              "arxiv": "2604.25250",
+              "s2": "964d5924109d2f3038b98e95287ed56331485f61"
+            },
+            "title": "Triangle packings in randomly perturbed graphs",
+            "year": 2026,
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.25250",
+              "pdf": "https://arxiv.org/pdf/2604.25250"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.07783",
+            "ids": {
+              "arxiv": "2510.07783",
+              "s2": "4335de5781e65d6fec648160323fe52fdb282a72"
+            },
+            "title": "Progress towards generalized Nash-Williams'conjecture on $K_4$-decompositions",
+            "year": 2025,
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.07783",
+              "pdf": "https://arxiv.org/pdf/2510.07783"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2508.20819",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "arxiv:1603.01043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "arxiv:1603.01039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.1090/s0002-9904-1944-08177-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.1017/s0963548305007042",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.1007/bf01901931",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.1016/0097-3165(72)90029-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.1016/0097-3165(75)90067-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.1016/j.jcta.2008.10.002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.1017/s0025557200173401",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.1016/0097-3165(72)90028-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.4153/cjm-1960-016-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "arxiv:2008.00926",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "doi:10.4153/cjm-1960-017-2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20819",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.21548",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.37877",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25206",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.08432",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00924",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25250",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07783",
+          "target": "arxiv:2508.20819",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.04724",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.04724",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.04724",
+          "target": "arxiv:1603.01039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.04724",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.04724",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.04724",
+          "target": "arxiv:1603.01043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01043",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01043",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01043",
+          "target": "doi:10.4153/cjm-1960-017-2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01043",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01043",
+          "target": "arxiv:1603.01039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01043",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01043",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01039",
+          "target": "arxiv:1603.01043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01039",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01039",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.01039",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1401.3665",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1401.3665",
+          "target": "doi:10.1016/0097-3165(72)90029-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1401.3665",
+          "target": "doi:10.1016/j.jcta.2008.10.002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1401.3665",
+          "target": "doi:10.1016/0097-3165(72)90028-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1401.3665",
+          "target": "doi:10.1016/0097-3165(75)90067-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/0097-3165(72)90028-3",
+          "target": "doi:10.4153/cjm-1960-016-5",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/0097-3165(72)90028-3",
+          "target": "doi:10.1016/0097-3165(72)90029-5",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/0097-3165(72)90028-3",
+          "target": "doi:10.4153/cjm-1960-017-2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "doi:10.1016/0097-3165(72)90029-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "doi:10.1090/s0002-9904-1944-08177-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "arxiv:1603.01039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "arxiv:1603.01043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "doi:10.1017/s0963548305007042",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "doi:10.1016/0097-3165(72)90028-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1410.5750",
+          "target": "doi:10.1016/0097-3165(75)90067-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.00926",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.00926",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.00926",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.00926",
+          "target": "arxiv:1603.01043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.00926",
+          "target": "arxiv:1603.01039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.00926",
+          "target": "doi:10.1016/0097-3165(72)90029-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.00926",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.00926",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.00926",
+          "target": "doi:10.1016/0097-3165(75)90067-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1503.08191",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1503.08191",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1503.08191",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.21548",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.21548",
+          "target": "doi:10.1016/0097-3165(75)90067-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.21548",
+          "target": "arxiv:2008.00926",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.21548",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.21548",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.21548",
+          "target": "arxiv:2510.07783",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "doi:10.1016/0097-3165(75)90067-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "doi:10.1016/0097-3165(72)90029-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "doi:10.1090/s0002-9904-1944-08177-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "arxiv:2008.00926",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "doi:10.1016/0097-3165(72)90028-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "doi:10.1007/bf01901931",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.19978",
+          "target": "doi:10.1017/s0963548305007042",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "doi:10.1016/0097-3165(75)90067-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "doi:10.1016/0097-3165(72)90029-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "doi:10.1090/s0002-9904-1944-08177-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "arxiv:2008.00926",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "doi:10.1017/s0963548305007042",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07225",
+          "target": "doi:10.1016/0097-3165(72)90028-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.37877",
+          "target": "arxiv:1603.01043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.37877",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.37877",
+          "target": "arxiv:1603.01039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25206",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25206",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25206",
+          "target": "arxiv:1603.01039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25206",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25206",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25206",
+          "target": "arxiv:1603.01043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "doi:10.1016/0097-3165(75)90067-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "doi:10.1016/0097-3165(72)90029-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "arxiv:2510.07225",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "arxiv:2008.00926",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "doi:10.1007/bf01901931",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "arxiv:2510.19978",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04071",
+          "target": "doi:10.1016/0097-3165(72)90028-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.08432",
+          "target": "arxiv:2609.37877",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.08432",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.08432",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.08432",
+          "target": "arxiv:2604.25206",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.08432",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.08432",
+          "target": "arxiv:1603.01039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.08432",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.08432",
+          "target": "arxiv:1603.01043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00924",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00924",
+          "target": "doi:10.1016/0097-3165(75)90067-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00924",
+          "target": "arxiv:2510.07225",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00924",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00924",
+          "target": "arxiv:1401.3665",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.00924",
+          "target": "arxiv:2510.19978",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25250",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25250",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25250",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07783",
+          "target": "arxiv:2008.00926",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07783",
+          "target": "arxiv:1603.04724",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07783",
+          "target": "arxiv:1503.08191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07783",
+          "target": "arxiv:1410.5750",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.07783",
+          "target": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 11,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2606.02800",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2606.02800",
+            "ids": {
+              "arxiv": "2606.02800",
+              "s2": "3e381da585aab631ec29e97d3f7a084281247df1",
+              "openalex": "W7163380451"
+            },
+            "title": "Cosmos 3: Omnimodal World Models for Physical AI",
+            "year": 2026,
+            "citations": 377,
+            "influential_citations": 78,
+            "is_review": false,
+            "tldr": "This report introduces Cosmos 3, a family of omnimodal world models designed to jointly process and generate language, image, video, audio, and action sequences within a unified mixture-of-transformers architecture and demonstrates omnimodal world models as scalable, general-purpose backbones for embodied agents.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.02800",
+              "pdf": "https://arxiv.org/pdf/2606.02800"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2301.12597",
+            "ids": {
+              "arxiv": "2301.12597",
+              "doi": "10.48550/arxiv.2301.12597",
+              "openalex": "W4318718936"
+            },
+            "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+            "year": 2023,
+            "venue": "International Conference on Machine Learning",
+            "citations": 13507,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2301.12597",
+              "pdf": "https://arxiv.org/pdf/2301.12597",
+              "doi": "https://doi.org/10.48550/arxiv.2301.12597"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3600006.3613165",
+            "ids": {
+              "doi": "10.1145/3600006.3613165",
+              "openalex": "W4387321091"
+            },
+            "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+            "year": 2023,
+            "venue": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+            "citations": 12182,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4387321091",
+              "doi": "https://doi.org/10.1145/3600006.3613165"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.21276",
+            "ids": {
+              "arxiv": "2410.21276",
+              "doi": "10.48550/arxiv.2410.21276",
+              "openalex": "W4404330874"
+            },
+            "title": "GPT-4o System Card",
+            "year": 2024,
+            "venue": "arXiv",
+            "citations": 11893,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.21276",
+              "pdf": "https://arxiv.org/pdf/2410.21276",
+              "doi": "https://doi.org/10.48550/arxiv.2410.21276"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.13923",
+            "ids": {
+              "arxiv": "2502.13923",
+              "doi": "10.48550/arxiv.2502.13923",
+              "openalex": "W4407794264"
+            },
+            "title": "Qwen2.5-VL Technical Report",
+            "year": 2025,
+            "venue": "arXiv",
+            "citations": 11371,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.13923",
+              "pdf": "https://arxiv.org/pdf/2502.13923",
+              "doi": "https://doi.org/10.48550/arxiv.2502.13923"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iccv51070.2023.00355",
+            "ids": {
+              "doi": "10.1109/iccv51070.2023.00355",
+              "openalex": "W4390873054"
+            },
+            "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+            "year": 2023,
+            "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+            "citations": 11356,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4390873054",
+              "doi": "https://doi.org/10.1109/iccv51070.2023.00355"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.52202/068431-1723",
+            "ids": {
+              "doi": "10.52202/068431-1723",
+              "openalex": "W4225323055"
+            },
+            "title": "Flamingo: A Visual Language Model for Few-Shot Learning",
+            "year": 2022,
+            "venue": "neural information processing systems",
+            "citations": 9416,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4225323055",
+              "doi": "https://doi.org/10.52202/068431-1723"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1711.03938",
+            "ids": {
+              "arxiv": "1711.03938",
+              "doi": "10.48550/arxiv.1711.03938",
+              "openalex": "W2767621168"
+            },
+            "title": "CARLA: An Open Urban Driving Simulator",
+            "year": 2017,
+            "venue": "Conference on Robot Learning",
+            "citations": 9101,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1711.03938",
+              "pdf": "https://arxiv.org/pdf/1711.03938",
+              "doi": "https://doi.org/10.48550/arxiv.1711.03938"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2408.00714",
+            "ids": {
+              "arxiv": "2408.00714",
+              "doi": "10.48550/arxiv.2408.00714",
+              "openalex": "W4401307635"
+            },
+            "title": "SAM 2: Segment Anything in Images and Videos",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 7276,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2408.00714",
+              "pdf": "https://arxiv.org/pdf/2408.00714",
+              "doi": "https://doi.org/10.48550/arxiv.2408.00714"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.21631",
+            "ids": {
+              "arxiv": "2511.21631",
+              "doi": "10.48550/arxiv.2511.21631",
+              "openalex": "W4416780398"
+            },
+            "title": "Qwen3-VL Technical Report",
+            "year": 2025,
+            "venue": "arXiv",
+            "citations": 6997,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.21631",
+              "pdf": "https://arxiv.org/pdf/2511.21631",
+              "doi": "https://doi.org/10.48550/arxiv.2511.21631"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.09246",
+            "ids": {
+              "arxiv": "2406.09246",
+              "doi": "10.48550/arxiv.2406.09246",
+              "openalex": "W4399695759"
+            },
+            "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+            "year": 2025,
+            "venue": "Conference on Robot Learning",
+            "citations": 5790,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.09246",
+              "pdf": "https://arxiv.org/pdf/2406.09246",
+              "doi": "https://doi.org/10.48550/arxiv.2406.09246"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.12966",
+            "ids": {
+              "arxiv": "2308.12966",
+              "doi": "10.48550/arxiv.2308.12966",
+              "openalex": "W4386185600"
+            },
+            "title": "Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond",
+            "year": 2023,
+            "venue": "arXiv",
+            "citations": 5589,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.12966",
+              "pdf": "https://arxiv.org/pdf/2308.12966",
+              "doi": "https://doi.org/10.48550/arxiv.2308.12966"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.10592",
+            "ids": {
+              "arxiv": "2304.10592",
+              "doi": "10.48550/arxiv.2304.10592",
+              "openalex": "W4366850747"
+            },
+            "title": "MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 5393,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.10592",
+              "pdf": "https://arxiv.org/pdf/2304.10592",
+              "doi": "https://doi.org/10.48550/arxiv.2304.10592"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.03378",
+            "ids": {
+              "arxiv": "2303.03378",
+              "doi": "10.48550/arxiv.2303.03378",
+              "openalex": "W4323572061"
+            },
+            "title": "PaLM-E: An Embodied Multimodal Language Model",
+            "year": 2023,
+            "venue": "International Conference on Machine Learning",
+            "citations": 4544,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.03378",
+              "pdf": "https://arxiv.org/pdf/2303.03378",
+              "doi": "https://doi.org/10.48550/arxiv.2303.03378"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.15607/rss.2025.xxi.010",
+            "ids": {
+              "doi": "10.15607/rss.2025.xxi.010",
+              "openalex": "W4414079054"
+            },
+            "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+            "year": 2025,
+            "venue": "Robotics: Science and Systems",
+            "citations": 4523,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4414079054",
+              "doi": "https://doi.org/10.15607/rss.2025.xxi.010"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.20314",
+            "ids": {
+              "arxiv": "2503.20314",
+              "doi": "10.48550/arxiv.2503.20314",
+              "openalex": "W4409092337"
+            },
+            "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+            "year": 2025,
+            "venue": "arXiv",
+            "citations": 4462,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.20314",
+              "pdf": "https://arxiv.org/pdf/2503.20314",
+              "doi": "https://doi.org/10.48550/arxiv.2503.20314"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.15818",
+            "ids": {
+              "arxiv": "2307.15818",
+              "doi": "10.48550/arxiv.2307.15818",
+              "openalex": "W4385473486"
+            },
+            "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+            "year": 2023,
+            "venue": "arXiv",
+            "citations": 4363,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.15818",
+              "pdf": "https://arxiv.org/pdf/2307.15818",
+              "doi": "https://doi.org/10.48550/arxiv.2307.15818"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr52733.2024.02283",
+            "ids": {
+              "doi": "10.1109/cvpr52733.2024.02283",
+              "openalex": "W4402713111"
+            },
+            "title": "Intern VL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks",
+            "year": 2024,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 4296,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4402713111",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.02283"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2311.12022",
+            "ids": {
+              "arxiv": "2311.12022",
+              "doi": "10.48550/arxiv.2311.12022",
+              "openalex": "W4388926373"
+            },
+            "title": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+            "year": 2023,
+            "venue": "arXiv",
+            "citations": 4088,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2311.12022",
+              "pdf": "https://arxiv.org/pdf/2311.12022",
+              "doi": "https://doi.org/10.48550/arxiv.2311.12022"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.15330",
+            "ids": {
+              "arxiv": "2607.15330",
+              "doi": "10.48550/arxiv.2607.15330",
+              "s2": "0469f16cd7600b3475e241b6a73269179094a186"
+            },
+            "title": "Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 118,
+            "influential_citations": 26,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.15330",
+              "pdf": "https://arxiv.org/pdf/2607.15330",
+              "doi": "https://doi.org/10.48550/arxiv.2607.15330"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.19531",
+            "ids": {
+              "arxiv": "2606.19531",
+              "doi": "10.48550/arxiv.2606.19531",
+              "s2": "56771c4d26d6d1c1cf9a46073ff776a8d2d564bb"
+            },
+            "title": "ImageWAM: Do World Action Models Really Need Video Generation, or Just Image Editing?",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 97,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.19531",
+              "pdf": "https://arxiv.org/pdf/2606.19531",
+              "doi": "https://doi.org/10.48550/arxiv.2606.19531"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.16732",
+            "ids": {
+              "arxiv": "2510.16732",
+              "doi": "10.48550/arxiv.2510.16732",
+              "s2": "a9ed1fac9d64503af81e2de6f10e4c478eda30af"
+            },
+            "title": "A Comprehensive Survey on World Models for Embodied AI",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 78,
+            "influential_citations": 3,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.16732",
+              "pdf": "https://arxiv.org/pdf/2510.16732",
+              "doi": "https://doi.org/10.48550/arxiv.2510.16732"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.06403",
+            "ids": {
+              "arxiv": "2607.06403",
+              "doi": "10.48550/arxiv.2607.06403",
+              "s2": "b672a1841bc65916211ba7d5aa977ae9be02b5c8"
+            },
+            "title": "From Foundation to Application: Improving VLA Models in Practice",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 75,
+            "influential_citations": 20,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.06403",
+              "pdf": "https://arxiv.org/pdf/2607.06403",
+              "doi": "https://doi.org/10.48550/arxiv.2607.06403"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.10270",
+            "ids": {
+              "arxiv": "2610.10270",
+              "doi": "10.48550/arxiv.2610.10270",
+              "s2": "1a49991c0cea0b2668d605b0d170b5ebd44e3946"
+            },
+            "title": "Video Prediction Policy 2: Predict Better, Act Better",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 65,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.10270",
+              "pdf": "https://arxiv.org/pdf/2610.10270",
+              "doi": "https://doi.org/10.48550/arxiv.2610.10270"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.25473",
+            "ids": {
+              "arxiv": "2606.25473",
+              "doi": "10.48550/arxiv.2606.25473",
+              "s2": "11fc219862fd57c8542a53d4b05f84328cdcd7e5"
+            },
+            "title": "Causal-rCM: A Unified Teacher-Forcing and Self-Forcing Open Recipe for Autoregressive Diffusion Distillation in Streaming Video Generation and Interactive World Models",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 56,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.25473",
+              "pdf": "https://arxiv.org/pdf/2606.25473",
+              "doi": "https://doi.org/10.48550/arxiv.2606.25473"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.00111",
+            "ids": {
+              "arxiv": "2609.00111",
+              "doi": "10.48550/arxiv.2609.00111",
+              "s2": "60829aec2d7273a28d94f372b5b3c18a7e4c9985"
+            },
+            "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 51,
+            "influential_citations": 18,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.00111",
+              "pdf": "https://arxiv.org/pdf/2609.00111",
+              "doi": "https://doi.org/10.48550/arxiv.2609.00111"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.16590",
+            "ids": {
+              "arxiv": "2608.16590",
+              "doi": "10.48550/arxiv.2608.16590",
+              "s2": "2f77058a9d406c3b15837eb88b98fca85ce17a68"
+            },
+            "title": "Zetta ζ: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 51,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.16590",
+              "pdf": "https://arxiv.org/pdf/2608.16590",
+              "doi": "https://doi.org/10.48550/arxiv.2608.16590"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.09057",
+            "ids": {
+              "arxiv": "2511.09057",
+              "s2": "abaa3687ae7ec7e5e47d8de9dcb18e85a5ff5c52"
+            },
+            "title": "PAN: A World Model for General, Actionable, and Long-Horizon World Simulation",
+            "year": 2025,
+            "citations": 40,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.09057",
+              "pdf": "https://arxiv.org/pdf/2511.09057"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.08278",
+            "ids": {
+              "arxiv": "2606.08278",
+              "doi": "10.48550/arxiv.2606.08278",
+              "s2": "b7ebfd5d3e1185408ae956de2e186d2a34942a6f"
+            },
+            "title": "SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 38,
+            "influential_citations": 11,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.08278",
+              "pdf": "https://arxiv.org/pdf/2606.08278",
+              "doi": "https://doi.org/10.48550/arxiv.2606.08278"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2301.12597",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "doi:10.1145/3600006.3613165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2410.21276",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2502.13923",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "doi:10.1109/iccv51070.2023.00355",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "doi:10.52202/068431-1723",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:1711.03938",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2408.00714",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2511.21631",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2308.12966",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2304.10592",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2303.03378",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "doi:10.15607/rss.2025.xxi.010",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2503.20314",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2307.15818",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "doi:10.1109/cvpr52733.2024.02283",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.02800",
+          "target": "arxiv:2311.12022",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.15330",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.19531",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.16732",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.06403",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.25473",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.00111",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.16590",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.09057",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.08278",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2607.15330",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.16590",
+          "target": "arxiv:2607.15330",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 377,
+      "errors": []
+    }
+  ]
+}

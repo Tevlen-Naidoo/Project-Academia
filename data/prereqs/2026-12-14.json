@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T19:16:42.047749Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2506.13866",
+      "pick_title": "Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis",
+      "source": "s2",
+      "references_seen": 33,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:1407.6710",
+            "ids": {
+              "arxiv": "1407.6710",
+              "doi": "10.1093/mnras/stu2157",
+              "s2": "40fec92d05ab26159c9f05bbde6c437c878cda17"
+            },
+            "title": "Low-rank approximations for large stationary covariance matrices, as used in the Bayesian and generalized-least-squares analysis of pulsar-timing data",
+            "year": 2014,
+            "citations": 45,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "Two general, practical, and accurate methods to approximate stationary covariance matrices as low-rank matrix products featuring carefully chosen spectral components can be used to greatly accelerate data-analysis methods in many contexts.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1407.6710",
+              "pdf": "https://arxiv.org/pdf/1407.6710",
+              "doi": "https://doi.org/10.1093/mnras/stu2157"
+            }
+          },
+          "label": "background",
+          "score": 4.481,
+          "reasons": [
+            "Influential reference for this paper",
+            "45 citations"
+          ],
+          "quote": "In the standard formulation the Fourier-space covariance is taken to be diagonal (i.e., no frequency correlations are included), an approximation that is well motivated [10–14] but that may not be accurate enough and could introduce biases in the inference of spectral parameters.",
+          "supports": [
+            "arxiv:2506.13866"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.16213",
+            "ids": {
+              "arxiv": "2306.16213",
+              "doi": "10.3847/2041-8213/acdac6",
+              "s2": "681a4dbd5cfc1548d52f81477e2765f714a688b4"
+            },
+            "title": "The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background",
+            "year": 2023,
+            "venue": "Astrophysical Journal Letters",
+            "citations": 1523,
+            "influential_citations": 80,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.16213",
+              "pdf": "https://arxiv.org/pdf/2306.16213",
+              "doi": "https://doi.org/10.3847/2041-8213/acdac6"
+            }
+          },
+          "label": "background",
+          "score": 3.501,
+          "reasons": [
+            "1.5k citations"
+          ],
+          "quote": "In the NANOGrav 15-yr GWB analysis [27, 35], this model was used with δ = 0 (a flat tail) to determine the break frequency f b where red noise is overtaken by white measurement noise.",
+          "supports": [
+            "arxiv:2506.13866"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1608.06889",
+            "ids": {
+              "arxiv": "1608.06889",
+              "doi": "10.1007/s41114-017-0004-1",
+              "s2": "39332bfb457a5a5735c4a5b5531c993e7cc95f48"
+            },
+            "title": "Detection methods for stochastic gravitational-wave backgrounds: a unified treatment",
+            "year": 2016,
+            "venue": "Living Reviews in Relativity",
+            "citations": 511,
+            "influential_citations": 31,
+            "is_review": true,
+            "tldr": "The article considers both Bayesian and frequentist searches using ground-based and space-based laser interferometers, spacecraft Doppler tracking, and pulsar timing arrays; and it allows for anisotropy, non-Gaussianity, and non-standard polarization states.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1608.06889",
+              "pdf": "https://arxiv.org/pdf/1608.06889",
+              "doi": "https://doi.org/10.1007/s41114-017-0004-1"
+            }
+          },
+          "label": "background",
+          "score": 3.42,
+          "reasons": [
+            "511 citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "Given that the GWB effect is weak and easily confused with low-frequency noise, robust detection relies on the cross-correlation of signals from multiple pulsars [5–7], modeled under the assumption that the underlying stochastic process is Gaussian and statistically stationary [8, 9].",
+          "supports": [
+            "arxiv:2506.13866"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2508.20819",
+      "pick_title": "Beyond Nash-Williams: Counterexamples to clique decomposition thresholds for all cliques larger than triangles",
+      "source": "s2",
+      "references_seen": 30,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "s2:e27b49aebd055c5ef8030e8c4607c7ab0fffe143",
+            "ids": {
+              "s2": "e27b49aebd055c5ef8030e8c4607c7ab0fffe143"
+            },
+            "title": "Decompositions of large graphs and digraphs with high minimum degree",
+            "year": 1991,
+            "citations": 100,
+            "influential_citations": 28,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e27b49aebd055c5ef8030e8c4607c7ab0fffe143"
+            }
+          },
+          "label": "background",
+          "score": 5.335,
+          "reasons": [
+            "Influential reference for this paper",
+            "100 citations"
+          ],
+          "quote": "The first construction due to Gustavsson in 1991 [21] on pages 85-86 of his thesis (and reiterated by Yuster [36]), is K q − 1 ◦ H where H is a d -regular graph on v vertices for some specific d and v with the property that d/v is close to but smaller than 2 / ( q + 1) .",
+          "supports": [
+            "arxiv:2508.20819"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1603.04724",
+            "ids": {
+              "arxiv": "1603.04724",
+              "doi": "10.1016/j.jctb.2019.02.010",
+              "s2": "52b796c28cc0946de39856e155aba8aa74693838"
+            },
+            "title": "On the decomposition threshold of a given graph",
+            "year": 2016,
+            "venue": "J. Comb. Theory B",
+            "citations": 52,
+            "influential_citations": 13,
+            "is_review": false,
+            "tldr": "The proof involves further developments of the recent `iterative' absorbing approach and implies that $\\delta_{K_r}=\\delta^\\ast_{K-r}$ implies that $F$ is bipartite.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1603.04724",
+              "pdf": "https://arxiv.org/pdf/1603.04724",
+              "doi": "https://doi.org/10.1016/j.jctb.2019.02.010"
+            }
+          },
+          "label": "background",
+          "score": 4.952,
+          "reasons": [
+            "Influential reference for this paper",
+            "52 citations"
+          ],
+          "quote": "…instance in the literature of a problem where the “threshold to embed absorbers”, namely 1 − 1 q +1 via the result of Glock, Kühn, Lo, Montgomery, and Osthus [19], is below the “fractional threshold” (there are instances, such as in hypergraph matching, where the reverse is true; e.g., [29, 30]).",
+          "supports": [
+            "arxiv:2508.20819"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1603.01043",
+            "ids": {
+              "arxiv": "1603.01043",
+              "doi": "10.1016/j.jcta.2017.04.005",
+              "s2": "1aff61d95615762761defe458bc6c72856d2afef"
+            },
+            "title": "Clique decompositions of multipartite graphs and completion of Latin squares",
+            "year": 2016,
+            "venue": "Journal of Combinatorial Theory",
+            "citations": 42,
+            "influential_citations": 12,
+            "is_review": false,
+            "tldr": "This paper gives the best known bounds on the minimum degree which ensures an edge-decomposition of an r-partite graph into r-cliques (subject to trivially necessary divisibility conditions).",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1603.01043",
+              "pdf": "https://arxiv.org/pdf/1603.01043",
+              "doi": "https://doi.org/10.1016/j.jcta.2017.04.005"
+            }
+          },
+          "label": "background",
+          "score": 4.864,
+          "reasons": [
+            "Influential reference for this paper",
+            "42 citations"
+          ],
+          "quote": "In 2017 Barber, Kühn, Lo, Osthus, and Taylor [3] proved that if the fractional relaxation of Conjecture 1.5 holds for partite minimum degree cn for some constant c ≥ 3 / 4 , then Conjecture 1.5 holds for any constant c ′ > c .",
+          "supports": [
+            "arxiv:2508.20819"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2606.02800",
+      "pick_title": "Cosmos 3: Omnimodal World Models for Physical AI",
+      "source": "openalex",
+      "references_seen": 264,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2301.12597",
+            "ids": {
+              "arxiv": "2301.12597",
+              "doi": "10.48550/arxiv.2301.12597",
+              "openalex": "W4318718936"
+            },
+            "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+            "year": 2023,
+            "venue": "International Conference on Machine Learning",
+            "citations": 13507,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2301.12597",
+              "pdf": "https://arxiv.org/pdf/2301.12597",
+              "doi": "https://doi.org/10.48550/arxiv.2301.12597"
+            }
+          },
+          "label": "background",
+          "score": 3.304,
+          "reasons": [
+            "14k citations"
+          ],
+          "supports": [
+            "arxiv:2606.02800"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3600006.3613165",
+            "ids": {
+              "doi": "10.1145/3600006.3613165",
+              "openalex": "W4387321091"
+            },
+            "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+            "year": 2023,
+            "venue": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+            "citations": 12182,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4387321091",
+              "doi": "https://doi.org/10.1145/3600006.3613165"
+            }
+          },
+          "label": "background",
+          "score": 3.269,
+          "reasons": [
+            "12k citations"
+          ],
+          "supports": [
+            "arxiv:2606.02800"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.21276",
+            "ids": {
+              "arxiv": "2410.21276",
+              "doi": "10.48550/arxiv.2410.21276",
+              "openalex": "W4404330874"
+            },
+            "title": "GPT-4o System Card",
+            "year": 2024,
+            "venue": "arXiv",
+            "citations": 11893,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.21276",
+              "pdf": "https://arxiv.org/pdf/2410.21276",
+              "doi": "https://doi.org/10.48550/arxiv.2410.21276"
+            }
+          },
+          "label": "background",
+          "score": 3.26,
+          "reasons": [
+            "12k citations"
+          ],
+          "supports": [
+            "arxiv:2606.02800"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

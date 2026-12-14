@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T19:16:33.095476Z",
+  "candidates_file": "candidates/2026-12-14.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "astronomy",
+      "funnel": "waves",
+      "score": 0.9197,
+      "adjusted": 0.9197,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9459,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.7,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "19 citations, about 19 a month · Published in Physical Review D",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2506.13866",
+        "ids": {
+          "arxiv": "2506.13866",
+          "doi": "10.1103/bsrw-z7qx",
+          "s2": "fcd446f21e7a36062bb05f2d9fc81926a48e06fc",
+          "openalex": "W4415109414"
+        },
+        "title": "Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis",
+        "authors": [
+          {
+            "name": "Marco Crisostomi",
+            "affiliation": null
+          },
+          {
+            "name": "Rutger van Haasteren",
+            "affiliation": null
+          },
+          {
+            "name": "P. M. Meyers",
+            "affiliation": null
+          },
+          {
+            "name": "Michele Vallisneri",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Pulsar Timing Array (PTA) searches for nHz gravitational-wave backgrounds (GWBs) typically model time-correlated noise by assuming a diagonal covariance in Fourier space, neglecting inter-frequency correlations introduced by the finite observation window. We show that this diagonal approximation can produce method-dependent shifts in estimates of spectral parameters, especially for pulsars with shallow intrinsic red noise spectra. To address these limitations, we present a method that (i) computes the time-domain autocorrelation on a coarse grid using a fast Fourier transform (FFT), (ii) interpolates it accurately to the unevenly sampled observation times, and (iii) incorporates it into a low-rank likelihood via the Sherman–Morrison–Woodbury identity. Using both analytic covariance comparisons and end-to-end simulations inspired by the NANOGrav 15-year dataset, we demonstrate that our method captures frequency correlations faithfully, avoids Gibbs ringing, and yields estimates closer to the injected values in the realization studied with modest computational cost. As PTA datasets increase in sensitivity and complexity, our approach offers a practical and scalable path to fully accurate covariance modeling for current and future analyses.",
+        "tldr": null,
+        "topics": [
+          "astronomy"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-14",
+          "submitted": null,
+          "published": "2026-11-30"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Physical Review D",
+          "venue_type": null,
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 19,
+          "influential": 3,
+          "last_12_months": 32,
+          "per_month": 19.0,
+          "by_year": {
+            "2026": 32,
+            "2025": 7
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2506.13866",
+          "pdf": "https://arxiv.org/pdf/2506.13866",
+          "doi": "https://doi.org/10.1103/bsrw-z7qx",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-14T19:12:48.140870Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "graph-theory",
+      "funnel": "waves",
+      "score": 0.8699,
+      "adjusted": 0.6959,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.8167,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.7833,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "11 citations, about 2 a month · Published in Proceedings of the American Mathematical Society",
+      "repick": true,
+      "paper": {
+        "id": "arxiv:2508.20819",
+        "ids": {
+          "arxiv": "2508.20819",
+          "doi": "10.1090/proc/17742",
+          "s2": "9dc80893d96d8271a37bb856fb824cc553233d42",
+          "openalex": "W4414449895"
+        },
+        "title": "Beyond Nash-Williams: Counterexamples to clique decomposition thresholds for all cliques larger than triangles",
+        "authors": [
+          {
+            "name": "Michelle Delcourt",
+            "affiliation": null
+          },
+          {
+            "name": "Cicely Henderson",
+            "affiliation": null
+          },
+          {
+            "name": "Thomas Lesgourgues",
+            "affiliation": null
+          },
+          {
+            "name": "Luke Postle",
+            "affiliation": null
+          }
+        ],
+        "abstract": "A central open question in extremal design theory is Nash-Williams’ conjecture from 1970 that every K 3 K_3 -divisible graph on n n vertices (for n n large enough) with minimum degree at least 3 n / 4 3n/4 has a K 3 K_3 -decomposition. A folklore generalization of Nash-Williams’ conjecture extends this to all q ≥ 4 q\\ge 4 by positing that every K q K_q -divisible graph on n n vertices (for n n large enough) with minimum degree at least (1 − 1 q + 1) n \\left (1-\\frac {1}{q+1}\\right )n has a K q K_q -decomposition. We disprove this conjecture for all q ≥ 4 q\\ge 4. Namely, we show that for each q ≥ 4 q\\ge 4, there exists c > 1 c > 1 such that there exist infinitely many",
+        "tldr": null,
+        "topics": [
+          "graph-theory",
+          "theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-14",
+          "submitted": null,
+          "published": "2026-07-10"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Proceedings of the American Mathematical Society",
+          "venue_type": null,
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 11,
+          "influential": 2,
+          "last_12_months": 11,
+          "per_month": 2.133,
+          "by_year": {
+            "2026": 11,
+            "2025": 2
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2508.20819",
+          "pdf": "https://arxiv.org/pdf/2508.20819",
+          "doi": "https://doi.org/10.1090/proc/17742",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-14T19:12:48.140870Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "waves",
+      "score": 0.7727,
+      "adjusted": 0.6568,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9896,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9896,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "377 citations, about 59 a month · 78 influential citations",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2606.02800",
+        "ids": {
+          "arxiv": "2606.02800",
+          "doi": null,
+          "s2": "3e381da585aab631ec29e97d3f7a084281247df1",
+          "openalex": "W7163380451"
+        },
+        "title": "Cosmos 3: Omnimodal World Models for Physical AI",
+        "authors": [
+          {
+            "name": "NVIDIA",
+            "affiliation": null
+          },
+          {
+            "name": ":",
+            "affiliation": null
+          },
+          {
+            "name": "Aditi",
+            "affiliation": null
+          },
+          {
+            "name": "Niket Agarwal",
+            "affiliation": null
+          },
+          {
+            "name": "Arslan Ali",
+            "affiliation": null
+          },
+          {
+            "name": "Jon Allen",
+            "affiliation": null
+          },
+          {
+            "name": "Martin Antolini",
+            "affiliation": null
+          },
+          {
+            "name": "Adeline Aubame",
+            "affiliation": null
+          },
+          {
+            "name": "Alisson G. Azzolini",
+            "affiliation": null
+          },
+          {
+            "name": "Junjie Bai",
+            "affiliation": null
+          },
+          {
+            "name": "Maciej Bała",
+            "affiliation": null
+          },
+          {
+            "name": "Yogesh Balaji",
+            "affiliation": null
+          },
+          {
+            "name": "Josh Bapst",
+            "affiliation": null
+          },
+          {
+            "name": "Aarti Basant",
+            "affiliation": null
+          },
+          {
+            "name": "Mukesh Beladiya",
+            "affiliation": null
+          },
+          {
+            "name": "Mohammad Qazim Bhat",
+            "affiliation": null
+          },
+          {
+            "name": "Zaid Pervaiz Bhat",
+            "affiliation": null
+          },
+          {
+            "name": "Dan Blick",
+            "affiliation": null
+          },
+          {
+            "name": "Vanni Brighella",
+            "affiliation": null
+          },
+          {
+            "name": "Han Cai",
+            "affiliation": null
+          },
+          {
+            "name": "Tiffany Cai",
+            "affiliation": null
+          },
+          {
+            "name": "Eric Cameracci",
+            "affiliation": null
+          },
+          {
+            "name": "Jiaxin Cao",
+            "affiliation": null
+          },
+          {
+            "name": "Yulong Cao",
+            "affiliation": null
+          },
+          {
+            "name": "Mark Carlson",
+            "affiliation": null
+          },
+          {
+            "name": "Carlos Casanova",
+            "affiliation": null
+          },
+          {
+            "name": "Ting-Yun Chang",
+            "affiliation": null
+          },
+          {
+            "name": "Yan Chang",
+            "affiliation": null
+          },
+          {
+            "name": "Yu-Wei Chao",
+            "affiliation": null
+          },
+          {
+            "name": "Prithvijit Chattopadhyay",
+            "affiliation": null
+          },
+          {
+            "name": "Roshan Chaudhari",
+            "affiliation": null
+          },
+          {
+            "name": "Chieh-Yun Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Junyu Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Ke Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Qizhi Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Wenkai Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaotong Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Yu Chen",
+            "affiliation": null
+          },
+          {
+            "name": "An‐Chieh Cheng",
+            "affiliation": null
+          },
+          {
+            "name": "Click Cheng",
+            "affiliation": null
+          },
+          {
+            "name": "Xiu Chia",
+            "affiliation": null
+          },
+          {
+            "name": "Jeana Choi",
+            "affiliation": null
+          },
+          {
+            "name": "Chaeyeon Chung",
+            "affiliation": null
+          },
+          {
+            "name": "Wenyan Cong",
+            "affiliation": null
+          },
+          {
+            "name": "Yin Cui",
+            "affiliation": null
+          },
+          {
+            "name": "Magdalena Dadela",
+            "affiliation": null
+          },
+          {
+            "name": "Nalin Dadhich",
+            "affiliation": null
+          },
+          {
+            "name": "Wenliang Dai",
+            "affiliation": null
+          },
+          {
+            "name": "Joyjit Daw",
+            "affiliation": null
+          },
+          {
+            "name": "Alperen Değirmenci",
+            "affiliation": null
+          },
+          {
+            "name": "Rodrigo Vieira Del Monte",
+            "affiliation": null
+          },
+          {
+            "name": "Robert Denomme",
+            "affiliation": null
+          },
+          {
+            "name": "Sameer Dharur",
+            "affiliation": null
+          },
+          {
+            "name": "Marco Di Lucca",
+            "affiliation": null
+          },
+          {
+            "name": "Ke Ding",
+            "affiliation": null
+          },
+          {
+            "name": "Wenhao Ding",
+            "affiliation": null
+          },
+          {
+            "name": "Yifan Ding",
+            "affiliation": null
+          },
+          {
+            "name": "Yuzhu Dong",
+            "affiliation": null
+          },
+          {
+            "name": "Nicole Drumheller",
+            "affiliation": null
+          },
+          {
+            "name": "Yilun Du",
+            "affiliation": null
+          },
+          {
+            "name": "Aigul Dzhumamuratova",
+            "affiliation": null
+          },
+          {
+            "name": "Aleksandr Efitorov",
+            "affiliation": null
+          },
+          {
+            "name": "Hamid Eghbalzadeh",
+            "affiliation": null
+          },
+          {
+            "name": "Naomi Eigbe",
+            "affiliation": null
+          },
+          {
+            "name": "Imad El Hanafi",
+            "affiliation": null
+          },
+          {
+            "name": "Hassan Eslami",
+            "affiliation": null
+          },
+          {
+            "name": "Benedikt Falk",
+            "affiliation": null
+          },
+          {
+            "name": "Jiaojiao Fan",
+            "affiliation": null
+          },
+          {
+            "name": "Jim Fan",
+            "affiliation": null
+          },
+          {
+            "name": "Amol Fasale",
+            "affiliation": null
+          },
+          {
+            "name": "Sergiy Fefilatyev",
+            "affiliation": null
+          },
+          {
+            "name": "Liang Feng",
+            "affiliation": null
+          },
+          {
+            "name": "Francesco Ferroni",
+            "affiliation": null
+          },
+          {
+            "name": "Sanja Fidler",
+            "affiliation": null
+          },
+          {
+            "name": "Xiao Fu",
+            "affiliation": null
+          },
+          {
+            "name": "Vikram Fugro",
+            "affiliation": null
+          },
+          {
+            "name": "Prashant Gaikwad",
+            "affiliation": null
+          },
+          {
+            "name": "TJ Galda",
+            "affiliation": null
+          },
+          {
+            "name": "Katelyn Gao",
+            "affiliation": null
+          },
+          {
+            "name": "Yihuai Gao",
+            "affiliation": null
+          },
+          {
+            "name": "Wenhang Ge",
+            "affiliation": null
+          },
+          {
+            "name": "Sreyan Ghosh",
+            "affiliation": null
+          },
+          {
+            "name": "Arushi Goel",
+            "affiliation": null
+          },
+          {
+            "name": "Vivek Goel",
+            "affiliation": null
+          },
+          {
+            "name": "Akash Gokul",
+            "affiliation": null
+          },
+          {
+            "name": "Rama Govindaraju",
+            "affiliation": null
+          },
+          {
+            "name": "Jinwei Gu",
+            "affiliation": null
+          },
+          {
+            "name": "Miguel Guerrero",
+            "affiliation": null
+          },
+          {
+            "name": "Elfie Guo",
+            "affiliation": null
+          },
+          {
+            "name": "Aryaman Gupta",
+            "affiliation": null
+          },
+          {
+            "name": "Siddharth Gururani",
+            "affiliation": null
+          },
+          {
+            "name": "Hugo Hadfield",
+            "affiliation": null
+          },
+          {
+            "name": "Song Han",
+            "affiliation": null
+          },
+          {
+            "name": "Ankur Handa",
+            "affiliation": null
+          },
+          {
+            "name": "Zekun Hao",
+            "affiliation": null
+          },
+          {
+            "name": "Mohammad Harrim",
+            "affiliation": null
+          },
+          {
+            "name": "Ali Hassani",
+            "affiliation": null
+          },
+          {
+            "name": "Nathan Hayes-Roth",
+            "affiliation": null
+          },
+          {
+            "name": "Yufan He",
+            "affiliation": null
+          },
+          {
+            "name": "Chris Helvig",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We introduce Cosmos 3, a family of omnimodal world models designed to jointly process and generate language, image, video, audio, and action sequences within a unified mixture-of-transformers architecture. By supporting highly flexible input-output configurations, Cosmos 3 seamlessly unifies critical modalities for Physical AI -- effectively subsuming vision-language models, video generators, world simulators, and world-action models into a single framework. Our evaluation demonstrates that Cosmos 3 establishes a new state-of-the-art across a diverse suite of understanding and generation tasks, demonstrating omnimodal world models as scalable, general-purpose backbones for embodied agents. Our post-trained Cosmos 3 models were ranked as the best open-source Text-to-Image and Image-to-Video models by Artificial Analysis, and the best policy model by RoboArena at the time the technical report was written. To accelerate open research and deployment in Physical AI, we make our code, model checkpoints, curated synthetic datasets, and evaluation benchmark available under the Linux Foundation's OpenMDW-1.1 License at https://github.com/nvidia/cosmos and https://huggingface.co/collections/nvidia/cosmos3. The project website is available at https://research.nvidia.com/labs/cosmos-lab/cosmos3.",
+        "tldr": "This report introduces Cosmos 3, a family of omnimodal world models designed to jointly process and generate language, image, video, audio, and action sequences within a unified mixture-of-transformers architecture and demonstrates omnimodal world models as scalable, general-purpose backbones for embodied agents.",
+        "topics": [
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-14",
+          "submitted": "2026-06-01",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 377,
+          "influential": 78,
+          "last_12_months": 447,
+          "per_month": 58.55,
+          "by_year": {
+            "2026": 447,
+            "2025": 4
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2606.02800",
+          "pdf": "https://arxiv.org/pdf/2606.02800",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-14T19:12:48.140870Z"
+      }
+    }
+  ]
+}
