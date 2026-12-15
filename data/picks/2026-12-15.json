@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T23:07:55.830261Z",
+  "candidates_file": "candidates/2026-12-15.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 1.0,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8628,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "50 points on Hacker News · Accepted at AAAI-",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.19018",
+        "ids": {
+          "arxiv": "2612.19018",
+          "doi": null,
+          "s2": "fa1defec4d4417b4f0b03db16ad7b06238802041",
+          "openalex": "W7252195324"
+        },
+        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+        "authors": [
+          {
+            "name": "João Viterbo Vieira",
+            "affiliation": null
+          },
+          {
+            "name": "José P. Carvalho",
+            "affiliation": null
+          },
+          {
+            "name": "A. Pedro Aguiar",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+        "tldr": "HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph, is introduced, showing that task knowledge acquired through experience can be inspected and reused across models.",
+        "topics": [
+          "ml",
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "dates": {
+          "first_seen": "2026-12-15",
+          "submitted": "2026-12-11",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "AAAI-",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": 50,
+          "hn_comments": 3,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.19018",
+          "pdf": "https://arxiv.org/pdf/2612.19018",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-15T23:04:03.028001Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "fresh",
+      "score": 0.8474,
+      "adjusted": 0.7203,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9706,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in Journal of Cellular Automata · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.21928",
+        "ids": {
+          "arxiv": "2612.21928",
+          "doi": null,
+          "s2": "1a5874a722e30230b3396dc85a1e16108ed592d4",
+          "openalex": null
+        },
+        "title": "Ad-hoc Ma'qeli Script Generation Using Block Cellular Automata",
+        "authors": [
+          {
+            "name": "Seyyed Amir Hadi Minoofam",
+            "affiliation": null
+          },
+          {
+            "name": "Mohammad Mahdi Dehshibi",
+            "affiliation": null
+          },
+          {
+            "name": "Azam Bastanfard",
+            "affiliation": null
+          },
+          {
+            "name": "Parvin Eftekhari",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Although the capability and productivity of Cellular Automata (CA) entice researchers to bring them into focus, a few works have been reported on utilization of CA in the field of script generation. The focus of this research is not only on generating a type of ancient Persian script, so-called Ma'qeli, using block cellular automata with Margolus neighborhood, but also on defining a set of optimum rules in order to reduce the numbers and conditions of generating steps. We also compare three different cellular automata based methods of the script generation and demonstrate that the method presented outperforms other techniques in three aspects, which are the time complexity in word production, simplicity of extracted rules, and possible reusability of the cellular automata rules in generating other script patterns in other languages.",
+        "tldr": null,
+        "topics": [
+          "theory"
+        ],
+        "source_categories": [
+          "cs.FL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-15",
+          "submitted": "2026-12-14",
+          "published": "2026-12-14"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Journal of Cellular Automata",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 20,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 20.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.21928",
+          "pdf": "https://arxiv.org/pdf/2612.21928",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-15T23:04:03.028001Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 0.8372,
+      "adjusted": 0.7116,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9022,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.7717,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in IEEE Journal on Selected Areas in Communications · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.21531",
+        "ids": {
+          "arxiv": "2612.21531",
+          "doi": "10.1109/JSAC.2025.3640150",
+          "s2": "564e3d943ac62cdd179d4b84dd6fba126bac3551",
+          "openalex": "W4417003554"
+        },
+        "title": "UniRM: A Universal Large Model for Multiband 3D Radio Map Construction",
+        "authors": [
+          {
+            "name": "Xinyue Jiang",
+            "affiliation": null
+          },
+          {
+            "name": "Tong Li",
+            "affiliation": null
+          },
+          {
+            "name": "Zhu Xiao",
+            "affiliation": null
+          },
+          {
+            "name": "Ke Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Shuai Ma",
+            "affiliation": null
+          },
+          {
+            "name": "Zhaocheng Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Keqin Li",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Radio maps play a crucial role in optimizing wireless network performance and configuration, providing insights into the spatial distribution of radio frequency signal power. Existing solutions often face challenges in generalizing and adapting across various environments, frequency bands, and vertical dimensions. To overcome these limitations, we propose UniRM, a universal large model designed for constructing multiband 3D radio maps. UniRM leverages large-scale pre-training and prompt learning techniques to accurately generate radio maps across diverse environments, altitudes, and frequency bands. Specifically, UniRM employs a UNet-based encoder-decoder architecture during pretraining to extract universal latent representations that capture shared features across different environmental conditions. A prompt learning module further enhances this by transforming auxiliary inputs, such as environmental descriptions, frequency bands, and altitudes, into discriminative embeddings, thereby enabling effective cross-domain generalization and ensuring robustness in unseen scenarios. Extensive experiments using a large, diverse dataset covering numerous scenarios demonstrate that UniRM outperforms state-of-the-art baselines by over 10% in key metrics, including mean squared error, normalized mean squared error, root mean squared error, and peak signal-to-noise ratio. Notably, zero-shot evaluations highlight UniRM's strong ability to generalize to new environments without retraining.",
+        "tldr": "UniRM is a universal large model designed for constructing multiband 3D radio maps that outperforms state-of-the-art baselines by over 10% in key metrics, including mean squared error, normalized mean squared error, root mean squared error, and peak signal-to-noise ratio.",
+        "topics": [
+          "vision"
+        ],
+        "source_categories": [
+          "eess.SP",
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-15",
+          "submitted": "2026-12-14",
+          "published": "2026-12-14"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "IEEE Journal on Selected Areas in Communications",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 24,
+          "influential": 2,
+          "last_12_months": 27,
+          "per_month": 24.0,
+          "by_year": {
+            "2026": 27
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.21531",
+          "pdf": "https://arxiv.org/pdf/2612.21531",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-15T23:04:03.028001Z"
+      }
+    }
+  ]
+}

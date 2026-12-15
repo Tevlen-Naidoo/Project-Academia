@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T23:08:02.356082Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.19018",
+      "pick_title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "source": "s2",
+      "references_seen": 31,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:1908.10084",
+            "ids": {
+              "arxiv": "1908.10084",
+              "doi": "10.18653/v1/d19-1410",
+              "s2": "93d63ec754f29fa22572615320afe0521f7ec66d"
+            },
+            "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+            "year": 2019,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 23477,
+            "influential_citations": 2775,
+            "is_review": false,
+            "tldr": "Sentence-BERT (SBERT), a modification of the pretrained BERT network that use siamese and triplet network structures to derive semantically meaningful sentence embeddings that can be compared using cosine-similarity is presented.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1908.10084",
+              "pdf": "https://arxiv.org/pdf/1908.10084",
+              "doi": "https://doi.org/10.18653/v1/d19-1410"
+            }
+          },
+          "label": "background",
+          "score": 5.218,
+          "reasons": [
+            "23k citations"
+          ],
+          "supports": [
+            "arxiv:2612.19018"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1561/1500000019",
+            "ids": {
+              "doi": "10.1561/1500000019",
+              "s2": "47ced790a563344efae66588b5fb7fe6cca29ed3"
+            },
+            "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+            "year": 2009,
+            "venue": "Foundations and Trends in Information Retrieval",
+            "citations": 7562,
+            "influential_citations": 1230,
+            "is_review": false,
+            "tldr": "This work presents the PRF from a conceptual point of view, describing the probabilistic modelling assumptions behind the framework and the different ranking algorithms that result from its application: the binary independence model, relevance feedback models, BM25 and BM25F.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/47ced790a563344efae66588b5fb7fe6cca29ed3",
+              "doi": "https://doi.org/10.1561/1500000019"
+            }
+          },
+          "label": "background",
+          "score": 4.648,
+          "reasons": [
+            "7.6k citations"
+          ],
+          "supports": [
+            "arxiv:2612.19018"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2404.16130",
+            "ids": {
+              "arxiv": "2404.16130",
+              "s2": "c1799bf28d1ae93e1631be5b59196ee1e568f538"
+            },
+            "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 2840,
+            "influential_citations": 375,
+            "is_review": false,
+            "tldr": "GraphRAG is proposed, a graph-based approach to question answering over private text corpora that scales with both the generality of user questions and the quantity of source text and leads to substantial improvements over a conventional RAG baseline for both the comprehensiveness and diversity of generated answers.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2404.16130",
+              "pdf": "https://arxiv.org/pdf/2404.16130"
+            }
+          },
+          "label": "background",
+          "score": 4.05,
+          "reasons": [
+            "2.8k citations"
+          ],
+          "supports": [
+            "arxiv:2612.19018"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.21928",
+      "pick_title": "Ad-hoc Ma'qeli Script Generation Using Block Cellular Automata",
+      "source": "s2",
+      "references_seen": 14,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:quant-ph/9707031",
+            "ids": {
+              "arxiv": "quant-ph/9707031",
+              "doi": "10.1016/s0304-3975(98)00191-1",
+              "s2": "d894591954f4a5f5454725082bf6fa5acd0c345d"
+            },
+            "title": "Quantum automata and quantum grammars",
+            "year": 1997,
+            "venue": "Theoretical Computer Science",
+            "citations": 441,
+            "influential_citations": 75,
+            "is_review": false,
+            "tldr": "This work proposes quantum versions of finite-state and push-down automata, and regular and context-free grammars, and finds analogs of several classical theorems, including pumping lemmas, closure properties, rational and algebraic generating functions, and Greibach normal form.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/quant-ph/9707031",
+              "pdf": "https://arxiv.org/pdf/quant-ph/9707031",
+              "doi": "https://doi.org/10.1016/s0304-3975(98)00191-1"
+            }
+          },
+          "label": "background",
+          "score": 3.057,
+          "reasons": [
+            "441 citations"
+          ],
+          "quote": "Typeface and language scripts are yet another type of patterns that stimulate researchers to apply cellular automaton techniques to generate the patterns [5], [6], [7], [8], [9], [10].",
+          "supports": [
+            "arxiv:2612.21928"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:ef85aacf3fc6ed0b057c93abfed153b999edb410",
+            "ids": {
+              "s2": "ef85aacf3fc6ed0b057c93abfed153b999edb410"
+            },
+            "title": "Computer graphics with OpenGL",
+            "year": 1986,
+            "citations": 358,
+            "influential_citations": 24,
+            "is_review": false,
+            "tldr": "This new edition is a complete revision, bringing the text up to date with current advances in computer graphics technology and applications and covers topics such as distributed ray tracing, radiosity, physically based modeling, particle systems, and visualization techniques.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ef85aacf3fc6ed0b057c93abfed153b999edb410"
+            }
+          },
+          "label": "background",
+          "score": 2.743,
+          "reasons": [
+            "358 citations"
+          ],
+          "quote": "[14] D.",
+          "supports": [
+            "arxiv:2612.21928"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:26130b8de953ce1dc7c7c727739c6743e5204adc",
+            "ids": {
+              "s2": "26130b8de953ce1dc7c7c727739c6743e5204adc"
+            },
+            "title": "A Counter Example to a Conjecture Concerning Synchronizing Words in Finite Automata",
+            "year": 2001,
+            "venue": "Bull. EATCS",
+            "citations": 75,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/26130b8de953ce1dc7c7c727739c6743e5204adc"
+            }
+          },
+          "label": "background",
+          "score": 1.982,
+          "reasons": [
+            "75 citations"
+          ],
+          "quote": "Typeface and language scripts are yet another type of patterns that stimulate researchers to apply cellular automaton techniques to generate the patterns [5], [6], [7], [8], [9], [10].",
+          "supports": [
+            "arxiv:2612.21928"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.21531",
+      "pick_title": "UniRM: A Universal Large Model for Multiband 3D Radio Map Construction",
+      "source": "s2",
+      "references_seen": 66,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:1512.03385",
+            "ids": {
+              "arxiv": "1512.03385",
+              "doi": "10.1109/cvpr.2016.90",
+              "s2": "2c03df8b48bf3fa39054345bafabfeff15bfd11d"
+            },
+            "title": "Deep Residual Learning for Image Recognition",
+            "year": 2015,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 252171,
+            "influential_citations": 33677,
+            "is_review": false,
+            "tldr": "This work presents a residual learning framework to ease the training of networks that are substantially deeper than those used previously, and provides comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1512.03385",
+              "pdf": "https://arxiv.org/pdf/1512.03385",
+              "doi": "https://doi.org/10.1109/cvpr.2016.90"
+            }
+          },
+          "label": "background",
+          "score": 6.585,
+          "reasons": [
+            "252k citations"
+          ],
+          "quote": "To strengthen representational capacity and support intense networks, we employ residual convolutional blocks [55].",
+          "supports": [
+            "arxiv:2612.21531"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1706.03762",
+            "ids": {
+              "arxiv": "1706.03762",
+              "doi": "10.48550/arxiv.1706.03762",
+              "s2": "204e3073870fae3d05bcbc2f6a8e263d9b72e776"
+            },
+            "title": "Attention is All you Need",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 209281,
+            "influential_citations": 21916,
+            "is_review": false,
+            "tldr": "A new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely is proposed, which generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1706.03762",
+              "pdf": "https://arxiv.org/pdf/1706.03762",
+              "doi": "https://doi.org/10.48550/arxiv.1706.03762"
+            }
+          },
+          "label": "background",
+          "score": 6.427,
+          "reasons": [
+            "209k citations"
+          ],
+          "quote": "…between all spatial locations in the feature map, enhancing its ability to model global interactions: where Q, K, V are the query, key and value, which can be obtained through the linear transformation of the input features X as follows, where W Q , W K , W V are the projection weights [58].",
+          "supports": [
+            "arxiv:2612.21531"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2010.11929",
+            "ids": {
+              "arxiv": "2010.11929",
+              "doi": "10.48550/arxiv.2010.11929",
+              "s2": "268d347e8a55b5eb82fb5e7d2f800e33c75ab18a"
+            },
+            "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+            "year": 2020,
+            "venue": "International Conference on Learning Representations",
+            "citations": 77286,
+            "influential_citations": 8073,
+            "is_review": false,
+            "tldr": "Vision Transformer (ViT) attains excellent results compared to state-of-the-art convolutional networks while requiring substantially fewer computational resources to train.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2010.11929",
+              "pdf": "https://arxiv.org/pdf/2010.11929",
+              "doi": "https://doi.org/10.48550/arxiv.2010.11929"
+            }
+          },
+          "label": "background",
+          "score": 5.864,
+          "reasons": [
+            "77k citations"
+          ],
+          "quote": "Foundation models such as GPT [39], BERT [40], and Vision Transformers (ViT) [41] leverage large-scale pre-training to serve as universal feature extractors, enabling effective adaptation to various downstream tasks with minimal ﬁne-tuning.",
+          "supports": [
+            "arxiv:2612.21531"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
