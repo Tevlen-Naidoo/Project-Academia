@@ -1,0 +1,2155 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:21:06.496763Z",
+  "graphs": [
+    {
+      "pick_id": "doi:10.1038/s40494-025-02017-x",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.1038/s40494-025-02017-x",
+            "ids": {
+              "doi": "10.1038/s40494-025-02017-x",
+              "s2": "a82113305e527b7bd941a6c34cafa8110c3f1e75",
+              "openalex": "W4413968437"
+            },
+            "title": "Enhancing intangible cultural heritage dissemination through digital experience: an Affective Events Theory approach",
+            "year": 2025,
+            "venue": "npj Heritage Science",
+            "citations": 35,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://doi.org/10.1038/s40494-025-02017-x",
+              "doi": "https://doi.org/10.1038/s40494-025-02017-x"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/002224378101800104",
+            "ids": {
+              "doi": "10.1177/002224378101800104",
+              "s2": "b5cbb975c96b917792e0415a5d17c757c1c636cb"
+            },
+            "title": "Evaluating Structural Equation Models with Unobservable Variables and Measurement Error",
+            "year": 1981,
+            "citations": 52038,
+            "influential_citations": 8218,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b5cbb975c96b917792e0415a5d17c757c1c636cb",
+              "doi": "https://doi.org/10.1177/002224378101800104"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5116/ijme.4dfb.8dfd",
+            "ids": {
+              "doi": "10.5116/ijme.4dfb.8dfd",
+              "s2": "f18d6379d5b0201cf83c5171b0697b47bcaf8a3d"
+            },
+            "title": "Making sense of Cronbach's alpha",
+            "year": 2011,
+            "venue": "International Journal of Medical Education",
+            "citations": 16738,
+            "influential_citations": 3338,
+            "is_review": true,
+            "tldr": "The meaning of Cronbach’s alpha, the most widely used objective measure of reliability, is explained and the underlying assumptions behind alpha are explained in order to promote its more effective use.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f18d6379d5b0201cf83c5171b0697b47bcaf8a3d",
+              "doi": "https://doi.org/10.5116/ijme.4dfb.8dfd"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1037/0033-2909.88.3.588",
+            "ids": {
+              "doi": "10.1037/0033-2909.88.3.588",
+              "s2": "7494a3c88adeae87f48d20927aac72c67bcf9eb1"
+            },
+            "title": "Significance Tests and Goodness of Fit in the Analysis of Covariance Structures",
+            "year": 1980,
+            "citations": 20398,
+            "influential_citations": 2765,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7494a3c88adeae87f48d20927aac72c67bcf9eb1",
+              "doi": "https://doi.org/10.1037/0033-2909.88.3.588"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5465/amj.2011.60263120",
+            "ids": {
+              "doi": "10.5465/amj.2011.60263120",
+              "s2": "d0ebfa45ee8b607177bec0e101b342b1a42fbdda"
+            },
+            "title": "Building Better Causal Theories: A Fuzzy Set Approach to Typologies in Organization Research",
+            "year": 2011,
+            "citations": 6024,
+            "influential_citations": 1098,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d0ebfa45ee8b607177bec0e101b342b1a42fbdda",
+              "doi": "https://doi.org/10.5465/amj.2011.60263120"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1093/ejil/chr006",
+            "ids": {
+              "doi": "10.1093/ejil/chr006",
+              "s2": "deea64587b18d890d64c1ab336c3fa96df9915ac"
+            },
+            "title": "Intangible cultural heritage: The living culture of peoples",
+            "year": 2011,
+            "citations": 543,
+            "influential_citations": 34,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/deea64587b18d890d64c1ab336c3fa96df9915ac",
+              "doi": "https://doi.org/10.1093/ejil/chr006"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su11216117",
+            "ids": {
+              "doi": "10.3390/su11216117",
+              "s2": "8569b4343a700a50944d1cd821390cb20b360069"
+            },
+            "title": "Utility of Digital Technologies for the Sustainability of Intangible Cultural Heritage (ICH) in Korea",
+            "year": 2019,
+            "venue": "Sustainability",
+            "citations": 87,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8569b4343a700a50944d1cd821390cb20b360069",
+              "doi": "https://doi.org/10.3390/su11216117"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.culher.2019.05.021",
+            "ids": {
+              "doi": "10.1016/j.culher.2019.05.021",
+              "s2": "63a0ae988194920227a22291960ac64a808db645"
+            },
+            "title": "An evaluation model to assess the communication effects of intangible cultural heritage",
+            "year": 2019,
+            "venue": "Journal of Cultural Heritage",
+            "citations": 84,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/63a0ae988194920227a22291960ac64a808db645",
+              "doi": "https://doi.org/10.1016/j.culher.2019.05.021"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/access.2020.3032379",
+            "ids": {
+              "doi": "10.1109/access.2020.3032379",
+              "s2": "826b6622c204e28570349e66a70985898dee299b"
+            },
+            "title": "Multisensory Augmented Reality in Cultural Heritage: Impact of Different Stimuli on Presence, Enjoyment, Knowledge and Value of the Experience",
+            "year": 2020,
+            "venue": "IEEE Access",
+            "citations": 45,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/826b6622c204e28570349e66a70985898dee299b",
+              "doi": "https://doi.org/10.1109/access.2020.3032379"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su152014955",
+            "ids": {
+              "doi": "10.3390/su152014955",
+              "s2": "5e6885e1a449f308115b0a9090ad8a8d6474fee7"
+            },
+            "title": "Tacit Knowledge Sharing for Enhancing the Sustainability of Intangible Cultural Heritage (ICH) Crafts: A Perspective from Artisans and Academics under Craft–Design Collaboration",
+            "year": 2023,
+            "venue": "Sustainability",
+            "citations": 40,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5e6885e1a449f308115b0a9090ad8a8d6474fee7",
+              "doi": "https://doi.org/10.3390/su152014955"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:4a8937e6401f7a88d6846d7e466b68657bd7b8d8",
+            "ids": {
+              "s2": "4a8937e6401f7a88d6846d7e466b68657bd7b8d8"
+            },
+            "title": "Redesigning Social Inquiry Fuzzy Sets And Beyond",
+            "year": 2016,
+            "citations": 3162,
+            "influential_citations": 1531,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4a8937e6401f7a88d6846d7e466b68657bd7b8d8"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.7208/chicago/9780226702797.001.0001",
+            "ids": {
+              "doi": "10.7208/chicago/9780226702797.001.0001",
+              "s2": "870318198fd5847e1549e96329d93fa86ccfe943"
+            },
+            "title": "Redesigning social inquiry",
+            "year": 2008,
+            "citations": 4312,
+            "influential_citations": 886,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/870318198fd5847e1549e96329d93fa86ccfe943",
+              "doi": "https://doi.org/10.7208/chicago/9780226702797.001.0001"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3102/0091732x019001003",
+            "ids": {
+              "doi": "10.3102/0091732x019001003",
+              "s2": "7b6bcbf27d345b6a9fd6891c2f6343b5f20e6a76"
+            },
+            "title": "Chapter 1: Multicultural Education: Historical Development, Dimensions, and Practice",
+            "year": 1993,
+            "citations": 1905,
+            "influential_citations": 295,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7b6bcbf27d345b6a9fd6891c2f6343b5f20e6a76",
+              "doi": "https://doi.org/10.3102/0091732x019001003"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su16041532",
+            "ids": {
+              "doi": "10.3390/su16041532",
+              "s2": "7a6bd7bd5894490912786b76dba19e212b7d222f"
+            },
+            "title": "The Potential for Sustainable Local Development through Digital Communication and Digitization of Intangible Cultural Heritage Resources in Făgăraș Land, Romania",
+            "year": 2024,
+            "venue": "Sustainability",
+            "citations": 20,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7a6bd7bd5894490912786b76dba19e212b7d222f",
+              "doi": "https://doi.org/10.3390/su16041532"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1093/pan/mpj019",
+            "ids": {
+              "doi": "10.1093/pan/mpj019",
+              "s2": "86f6642881ca6335d2ee261e4ced68231f3893df"
+            },
+            "title": "Set Relations in Social Research: Evaluating Their Consistency and Coverage",
+            "year": 2006,
+            "venue": "Political Analysis",
+            "citations": 1847,
+            "influential_citations": 381,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/86f6642881ca6335d2ee261e4ced68231f3893df",
+              "doi": "https://doi.org/10.1093/pan/mpj019"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1086/319618",
+            "ids": {
+              "doi": "10.1086/319618",
+              "s2": "77b00dbecc7e3f6397a15a65a7c66b956a01dc83"
+            },
+            "title": "Brand Community",
+            "year": 2001,
+            "citations": 2878,
+            "influential_citations": 123,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/77b00dbecc7e3f6397a15a65a7c66b956a01dc83",
+              "doi": "https://doi.org/10.1086/319618"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3109/10826089109077265",
+            "ids": {
+              "doi": "10.3109/10826089109077265",
+              "s2": "1e4c316e96dfb80647df1394a4b0ab32166bf3b6"
+            },
+            "title": "Orthogonal cultural identification theory: the cultural identification of minority adolescents.",
+            "year": 1990,
+            "venue": "International Journal of the Addictions",
+            "citations": 664,
+            "influential_citations": 43,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1e4c316e96dfb80647df1394a4b0ab32166bf3b6",
+              "doi": "https://doi.org/10.3109/10826089109077265"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.culher.2010.01.006",
+            "ids": {
+              "doi": "10.1016/j.culher.2010.01.006",
+              "s2": "11111a1f952fb77ac01461aceee615681dfd2797"
+            },
+            "title": "A definition of cultural heritage: From the tangible to the intangible",
+            "year": 2010,
+            "citations": 929,
+            "influential_citations": 34,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/11111a1f952fb77ac01461aceee615681dfd2797",
+              "doi": "https://doi.org/10.1016/j.culher.2010.01.006"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/1754073912439765",
+            "ids": {
+              "doi": "10.1177/1754073912439765",
+              "s2": "93067ae5efe6976f5101d9cfd1e07a1c3bad8799"
+            },
+            "title": "The Construction of Emotion in Interactions, Relationships, and Cultures",
+            "year": 2012,
+            "citations": 336,
+            "influential_citations": 15,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/93067ae5efe6976f5101d9cfd1e07a1c3bad8799",
+              "doi": "https://doi.org/10.1177/1754073912439765"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s40494-026-02407-9",
+            "ids": {
+              "doi": "10.1038/s40494-026-02407-9",
+              "s2": "f918201924db85e03fc6830d68290d715bfa2261"
+            },
+            "title": "Continuance intention of cultural museum virtual human based on PLS-SEM analysis of MRT and UGT",
+            "year": 2026,
+            "venue": "npj Heritage Science",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f918201924db85e03fc6830d68290d715bfa2261",
+              "doi": "https://doi.org/10.1038/s40494-026-02407-9"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s40494-026-02812-0",
+            "ids": {
+              "doi": "10.1038/s40494-026-02812-0",
+              "s2": "54b3305525beeaf4b66522dac8831642a36ce765"
+            },
+            "title": "Diagnosing the continuation conditions of digital intangible cultural heritage: a socio-technical systems evaluation framework",
+            "year": 2026,
+            "venue": "npj Heritage Science",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/54b3305525beeaf4b66522dac8831642a36ce765",
+              "doi": "https://doi.org/10.1038/s40494-026-02812-0"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s40494-026-02395-w",
+            "ids": {
+              "doi": "10.1038/s40494-026-02395-w",
+              "s2": "e16178641c0ebc23cb63103e5bbe065c762acfbd"
+            },
+            "title": "Transforming urban experience through virtual tours: a digital storytelling of Gdańsk and its heritage",
+            "year": 2026,
+            "venue": "npj Heritage Science",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e16178641c0ebc23cb63103e5bbe065c762acfbd",
+              "doi": "https://doi.org/10.1038/s40494-026-02395-w"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/23311983.2026.2630566",
+            "ids": {
+              "doi": "10.1080/23311983.2026.2630566",
+              "s2": "295334ffdd0b7195799ebc112119466ea56129f4"
+            },
+            "title": "Big data and AI in the cross-cultural dissemination of Jingdezhen ceramic culture",
+            "year": 2026,
+            "venue": "Cogent Arts &amp; Humanities",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/295334ffdd0b7195799ebc112119466ea56129f4",
+              "doi": "https://doi.org/10.1080/23311983.2026.2630566"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3389/fpsyg.2026.1953191",
+            "ids": {
+              "doi": "10.3389/fpsyg.2026.1953191",
+              "s2": "f6fe0d2559bf070db33f92df513a8faddda0fdfb"
+            },
+            "title": "AI-assisted multimodal analysis of digital media-enabled intergenerational transmission of regional musical intangible cultural heritage: evidence from blind ballad artists' narrative singing in Jindongnan and the Taihang mountains",
+            "year": 2026,
+            "venue": "Frontiers in Psychology",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f6fe0d2559bf070db33f92df513a8faddda0fdfb",
+              "doi": "https://doi.org/10.3389/fpsyg.2026.1953191"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3389/fnut.2026.1862554",
+            "ids": {
+              "doi": "10.3389/fnut.2026.1862554",
+              "s2": "ef67ecb3fb077c494111df8d9c81eeabcdc90b8c"
+            },
+            "title": "Digital sustainable transmission design strategies for regional culinary intangible cultural heritage based on cultural gene theory: a case study of Hubei Province, China",
+            "year": 2026,
+            "venue": "Frontiers in Nutrition",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ef67ecb3fb077c494111df8d9c81eeabcdc90b8c",
+              "doi": "https://doi.org/10.3389/fnut.2026.1862554"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.51525/johti.1942617",
+            "ids": {
+              "doi": "10.51525/johti.1942617",
+              "s2": "1f56006dc89741d5917a83730ec4095f76f887df"
+            },
+            "title": "Digitalization of Intangible Cultural Heritage: Authenticity and Behavioral Intention",
+            "year": 2026,
+            "venue": "Journal of hospitality and tourism issues",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1f56006dc89741d5917a83730ec4095f76f887df",
+              "doi": "https://doi.org/10.51525/johti.1942617"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s40494-026-02641-1",
+            "ids": {
+              "doi": "10.1038/s40494-026-02641-1",
+              "s2": "d439215b7fb4f0365d6059c139c26e8c45913247"
+            },
+            "title": "A scoping review on haptic-mediated immersive museum experiences (HM-IMEs): trends, mechanisms and opportunities",
+            "year": 2026,
+            "venue": "npj Heritage Science",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d439215b7fb4f0365d6059c139c26e8c45913247",
+              "doi": "https://doi.org/10.1038/s40494-026-02641-1"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/buildings15193495",
+            "ids": {
+              "doi": "10.3390/buildings15193495",
+              "s2": "1355b2d1f69b817d951b76fa3bc00bd4262afb06"
+            },
+            "title": "Study on the Evolution Mechanism of Cultural Landscapes Based on the Analysis of Historical Events—A Case Study of Gubeikou, Beijing",
+            "year": 2025,
+            "venue": "Buildings",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1355b2d1f69b817d951b76fa3bc00bd4262afb06",
+              "doi": "https://doi.org/10.3390/buildings15193495"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.2352/j.imagingsci.technol.2027.71.1.010401",
+            "ids": {
+              "doi": "10.2352/j.imagingsci.technol.2027.71.1.010401",
+              "s2": "1e210050c4912627dc0fc3893a4d0c6d9353b92b"
+            },
+            "title": "Modeling User Experience in Digital Interactive Calligraphy: An Evaluation of Writing Cognition, Aesthetic Understanding, and Cultural Identification",
+            "year": 2027,
+            "venue": "Journal of Imaging Science and Technology",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1e210050c4912627dc0fc3893a4d0c6d9353b92b",
+              "doi": "https://doi.org/10.2352/j.imagingsci.technol.2027.71.1.010401"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.1177/002224378101800104",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.5116/ijme.4dfb.8dfd",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.1037/0033-2909.88.3.588",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.5465/amj.2011.60263120",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.1093/ejil/chr006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.3390/su11216117",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.1016/j.culher.2019.05.021",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.1109/access.2020.3032379",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.3390/su152014955",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "s2:4a8937e6401f7a88d6846d7e466b68657bd7b8d8",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.7208/chicago/9780226702797.001.0001",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.3102/0091732x019001003",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.3390/su16041532",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.1093/pan/mpj019",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.1086/319618",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.3109/10826089109077265",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.1016/j.culher.2010.01.006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-025-02017-x",
+          "target": "doi:10.1177/1754073912439765",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-026-02407-9",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-026-02812-0",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-026-02395-w",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1080/23311983.2026.2630566",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fpsyg.2026.1953191",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3389/fnut.2026.1862554",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.51525/johti.1942617",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-026-02641-1",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/buildings15193495",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.2352/j.imagingsci.technol.2027.71.1.010401",
+          "target": "doi:10.1038/s40494-025-02017-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/su152014955",
+          "target": "doi:10.3390/su11216117",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-026-02407-9",
+          "target": "doi:10.5116/ijme.4dfb.8dfd",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-026-02407-9",
+          "target": "doi:10.1177/002224378101800104",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-026-02812-0",
+          "target": "doi:10.1016/j.culher.2010.01.006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-026-02812-0",
+          "target": "doi:10.1093/ejil/chr006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1038/s40494-026-02812-0",
+          "target": "doi:10.1016/j.culher.2019.05.021",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 35,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.20759",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.20759",
+            "ids": {
+              "arxiv": "2612.20759",
+              "doi": "10.1016/j.engappai.2023.106275",
+              "s2": "bf9575f0ac0d4d4a17d92a8520d7ab3374530b4b",
+              "openalex": "W4366155660"
+            },
+            "title": "Plan commitment: Replanning versus plan repair",
+            "year": 2023,
+            "venue": "Engineering applications of artificial intelligence",
+            "citations": 8,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "C-TFLAP is proposed, an implementation of a plan repair heuristic that allows adapting a failed plan to the new context while committing as much as possible to the original plan to increase the agent's chances of repairing.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.20759",
+              "pdf": "https://arxiv.org/pdf/2612.20759",
+              "doi": "https://doi.org/10.1016/j.engappai.2023.106275"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "s2:3b0ffa20a55d529d423730613216c3256bdc3a18",
+            "ids": {
+              "s2": "3b0ffa20a55d529d423730613216c3256bdc3a18"
+            },
+            "title": "Plan Stability: Replanning versus Plan Repair",
+            "year": 2006,
+            "venue": "International Conference on Automated Planning and Scheduling",
+            "citations": 327,
+            "influential_citations": 27,
+            "is_review": false,
+            "tldr": "This work presents arguments to support the claim that plan stability is a valuable property, and proposes an implementation, based on LPG, of a plan repair strategy that adapts a plan to its new context.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3b0ffa20a55d529d423730613216c3256bdc3a18"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:b4be5476856d5d45b98cf5142950e0cbc36fb8cd",
+            "ids": {
+              "s2": "b4be5476856d5d45b98cf5142950e0cbc36fb8cd"
+            },
+            "title": "A Theory of Intra-Agent Replanning",
+            "year": 2013,
+            "citations": 18,
+            "influential_citations": 2,
+            "is_review": false,
+            "tldr": "It is shown that these constraints can model different types of replanning, including the similarity-based approaches used in the past and sensitivity to commitments made to other agents, and that partial satisfaction planning provides a good substrate for modeling this general Replanning problem.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b4be5476856d5d45b98cf5142950e0cbc36fb8cd"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1109.6051",
+            "ids": {
+              "arxiv": "1109.6051",
+              "doi": "10.1613/jair.1705",
+              "s2": "535b3d2d052c4c6d8a7e72e5e7b575aa39bb8b0f"
+            },
+            "title": "The Fast Downward Planning System",
+            "year": 2006,
+            "venue": "Journal of Artificial Intelligence Research",
+            "citations": 2249,
+            "influential_citations": 357,
+            "is_review": false,
+            "tldr": "A full account of Fast Downward's approach to solving multivalued planning tasks is given and a new non-heuristic search algorithm called focused iterative-broadening search, which utilizes the information encoded in causal graphs in a novel way is presented.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1109.6051",
+              "pdf": "https://arxiv.org/pdf/1109.6051",
+              "doi": "https://doi.org/10.1613/jair.1705"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:0767c2e1c4148fbb18103aa3ae15e5949aed5e46",
+            "ids": {
+              "s2": "0767c2e1c4148fbb18103aa3ae15e5949aed5e46"
+            },
+            "title": "Automated Planning: Theory and Practice",
+            "year": 2007,
+            "venue": "Künstliche Intell.",
+            "citations": 2021,
+            "influential_citations": 145,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0767c2e1c4148fbb18103aa3ae15e5949aed5e46"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1111/j.1467-8640.1995.tb00052.x",
+            "ids": {
+              "doi": "10.1111/j.1467-8640.1995.tb00052.x",
+              "s2": "36f69a01f692ace8b2bf1841cccf144daec9e73a"
+            },
+            "title": "COMPLEXITY RESULTS FOR SAS+ PLANNING",
+            "year": 1995,
+            "venue": "International Conference on Climate Informatics",
+            "citations": 686,
+            "influential_citations": 54,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/36f69a01f692ace8b2bf1841cccf144daec9e73a",
+              "doi": "https://doi.org/10.1111/j.1467-8640.1995.tb00052.x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1401.3839",
+            "ids": {
+              "arxiv": "1401.3839",
+              "doi": "10.1613/jair.2972",
+              "s2": "afc2cdd6c97cda49b829f6b8fe5da7957fb2af4e"
+            },
+            "title": "The LAMA Planner: Guiding Cost-Based Anytime Planning with Landmarks",
+            "year": 2010,
+            "venue": "Journal of Artificial Intelligence Research",
+            "citations": 872,
+            "influential_citations": 143,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1401.3839",
+              "pdf": "https://arxiv.org/pdf/1401.3839",
+              "doi": "https://doi.org/10.1613/jair.2972"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0004-3702(72)90051-3",
+            "ids": {
+              "doi": "10.1016/0004-3702(72)90051-3",
+              "s2": "351bdc21bd5e67e8d41549f9d89e4fcd84438f0f"
+            },
+            "title": "Learning and Executing Generalized Robot Plans",
+            "year": 1993,
+            "venue": "Artificial Intelligence",
+            "citations": 1266,
+            "influential_citations": 36,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/351bdc21bd5e67e8d41549f9d89e4fcd84438f0f",
+              "doi": "https://doi.org/10.1016/0004-3702(72)90051-3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1106.5271",
+            "ids": {
+              "arxiv": "1106.5271",
+              "doi": "10.1613/jair.1144",
+              "s2": "0c2984cb646ddc5ce4879fa7b54ff9b7cc37b18f"
+            },
+            "title": "The Metric-FF Planning System: Translating ''Ignoring Delete Lists'' to Numeric State Variables",
+            "year": 2003,
+            "venue": "Journal of Artificial Intelligence Research",
+            "citations": 576,
+            "influential_citations": 94,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1106.5271",
+              "pdf": "https://arxiv.org/pdf/1106.5271",
+              "doi": "https://doi.org/10.1613/jair.1144"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tro.2004.838026",
+            "ids": {
+              "doi": "10.1109/tro.2004.838026",
+              "s2": "e7823d7c5fdf7145e241fc70b13958815231eee8"
+            },
+            "title": "Fast replanning for navigation in unknown terrain",
+            "year": 2005,
+            "venue": "IEEE Transactions on robotics",
+            "citations": 734,
+            "influential_citations": 49,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e7823d7c5fdf7145e241fc70b13958815231eee8",
+              "doi": "https://doi.org/10.1109/tro.2004.838026"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.artint.2014.11.003",
+            "ids": {
+              "doi": "10.1016/j.artint.2014.11.003",
+              "s2": "b64c520c84daffe4435f0bd9304a07d4b8c14dfc"
+            },
+            "title": "Deliberation for autonomous robots: A survey",
+            "year": 2017,
+            "venue": "Artificial Intelligence",
+            "citations": 323,
+            "influential_citations": 15,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b64c520c84daffe4435f0bd9304a07d4b8c14dfc",
+              "doi": "https://doi.org/10.1016/j.artint.2014.11.003"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/0278364910369861",
+            "ids": {
+              "doi": "10.1177/0278364910369861",
+              "s2": "7fa238e1ee47da3dc54ce3a4f1810c2ccb8b8fbc"
+            },
+            "title": "Planning under Uncertainty for Robotic Tasks with Mixed Observability",
+            "year": 2010,
+            "venue": "Int. J. Robotics Res.",
+            "citations": 311,
+            "influential_citations": 34,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7fa238e1ee47da3dc54ce3a4f1810c2ccb8b8fbc",
+              "doi": "https://doi.org/10.1177/0278364910369861"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:adff15e50fc80bcd6bd24d96da7e67f8aa7842cf",
+            "ids": {
+              "s2": "adff15e50fc80bcd6bd24d96da7e67f8aa7842cf"
+            },
+            "title": "Contingent Planning via Heuristic Forward Search witn Implicit Belief States",
+            "year": 2005,
+            "venue": "International Conference on Automated Planning and Scheduling",
+            "citations": 239,
+            "influential_citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/adff15e50fc80bcd6bd24d96da7e67f8aa7842cf"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0004-3702(90)90040-7",
+            "ids": {
+              "doi": "10.1016/0004-3702(90)90040-7",
+              "s2": "588b7cfb171c3901f947dff812e32432e2890aad"
+            },
+            "title": "Explaining and Repairing Plans that Fail",
+            "year": 1987,
+            "venue": "International Joint Conference on Artificial Intelligence",
+            "citations": 251,
+            "influential_citations": 17,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/588b7cfb171c3901f947dff812e32432e2890aad",
+              "doi": "https://doi.org/10.1016/0004-3702(90)90040-7"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0004-3702(94)00082-c",
+            "ids": {
+              "doi": "10.1016/0004-3702(94)00082-c",
+              "s2": "65170a023f709edd7dec9809cc64017613a1315d"
+            },
+            "title": "Plan Reuse Versus Plan Generation: A Theoretical and Empirical Analysis",
+            "year": 1995,
+            "venue": "Artificial Intelligence",
+            "citations": 230,
+            "influential_citations": 17,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/65170a023f709edd7dec9809cc64017613a1315d",
+              "doi": "https://doi.org/10.1016/0004-3702(94)00082-c"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/21.257756",
+            "ids": {
+              "doi": "10.1109/21.257756",
+              "s2": "9840b7a2c9088a8ee4506e0bf49300055352a1ae"
+            },
+            "title": "Scheduling and rescheduling with iterative repair",
+            "year": 1993,
+            "venue": "IEEE Transactions on Systems, Man and Cybernetics",
+            "citations": 345,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9840b7a2c9088a8ee4506e0bf49300055352a1ae",
+              "doi": "https://doi.org/10.1109/21.257756"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1401.3468",
+            "ids": {
+              "arxiv": "1401.3468",
+              "doi": "10.1613/jair.2708",
+              "s2": "a671696bd109b97de56abf3722de3187d4d2e4dd"
+            },
+            "title": "Compiling Uncertainty Away in Conformant Planning Problems with Bounded Width",
+            "year": 2009,
+            "venue": "Journal of Artificial Intelligence Research",
+            "citations": 186,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1401.3468",
+              "pdf": "https://arxiv.org/pdf/1401.3468",
+              "doi": "https://doi.org/10.1613/jair.2708"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.artint.2012.05.005",
+            "ids": {
+              "doi": "10.1016/j.artint.2012.05.005",
+              "s2": "d91ee11ca7123861a037ba0421134a904a6df9b9"
+            },
+            "title": "Generating diverse plans to handle unknown and partially known user preferences",
+            "year": 2012,
+            "venue": "Artificial Intelligence",
+            "citations": 149,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d91ee11ca7123861a037ba0421134a904a6df9b9",
+              "doi": "https://doi.org/10.1016/j.artint.2012.05.005"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1146/annurev-control-082619-100135",
+            "ids": {
+              "doi": "10.1146/annurev-control-082619-100135",
+              "s2": "8bfacbdcf4b1278f391f646b6e7842cab215d9e3"
+            },
+            "title": "Automated Planning for Robotics",
+            "year": 2020,
+            "venue": "Annu. Rev. Control. Robotics Auton. Syst.",
+            "citations": 92,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8bfacbdcf4b1278f391f646b6e7842cab215d9e3",
+              "doi": "https://doi.org/10.1146/annurev-control-082619-100135"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.engappai.2023.106727",
+            "ids": {
+              "doi": "10.1016/j.engappai.2023.106727",
+              "s2": "ff35340b8c9d80a9caec777b983dbf93f855f28e"
+            },
+            "title": "Converting semantic web services into formal planning domain descriptions to enable manufacturing process planning and scheduling in industry 4.0",
+            "year": 2023,
+            "venue": "Engineering applications of artificial intelligence",
+            "citations": 10,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ff35340b8c9d80a9caec777b983dbf93f855f28e",
+              "doi": "https://doi.org/10.1016/j.engappai.2023.106727"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.23283",
+            "ids": {
+              "arxiv": "2604.23283",
+              "doi": "10.48550/arxiv.2604.23283",
+              "s2": "2679824778c5ba0772e7996b2e2d831795d4cdae"
+            },
+            "title": "Revisable by Design: A Theory of Streaming LLM Agent Execution",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 6,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.23283",
+              "pdf": "https://arxiv.org/pdf/2604.23283",
+              "doi": "https://doi.org/10.48550/arxiv.2604.23283"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.24963/ijcai.2024/879",
+            "ids": {
+              "doi": "10.24963/ijcai.2024/879",
+              "s2": "ef4b2bb69245ff4da22de835cf092b4f70932957"
+            },
+            "title": "A Survey on Plan Optimization",
+            "year": 2024,
+            "venue": "International Joint Conference on Artificial Intelligence",
+            "citations": 6,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ef4b2bb69245ff4da22de835cf092b4f70932957",
+              "doi": "https://doi.org/10.24963/ijcai.2024/879"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3233/faia230252",
+            "ids": {
+              "doi": "10.3233/faia230252",
+              "s2": "e0aa7eb75410d89d417b240081a9f4cbc7f902c0"
+            },
+            "title": "Action-Failure Resilient Planning",
+            "year": 2023,
+            "venue": "European Conference on Artificial Intelligence",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e0aa7eb75410d89d417b240081a9f4cbc7f902c0",
+              "doi": "https://doi.org/10.3233/faia230252"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s10458-025-09687-8",
+            "ids": {
+              "doi": "10.1007/s10458-025-09687-8",
+              "s2": "da0aaee3f41f35c4c506554e5af03f88f8471f4c"
+            },
+            "title": "Reflexive anticipatory reasoning by BDI agents",
+            "year": 2025,
+            "venue": "Autonomous Agents and Multi-Agent Systems",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/da0aaee3f41f35c4c506554e5af03f88f8471f4c",
+              "doi": "https://doi.org/10.1007/s10458-025-09687-8"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.19663",
+            "ids": {
+              "arxiv": "2611.19663",
+              "s2": "e7d35e5a2e124078511e96fe189199fe0209399d"
+            },
+            "title": "When AI Agents Should Repair, Replan, or Abandon: A Threshold Theory of Plan Commitment",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.19663",
+              "pdf": "https://arxiv.org/pdf/2611.19663"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.eswa.2026.134509",
+            "ids": {
+              "doi": "10.1016/j.eswa.2026.134509",
+              "s2": "95a4ad842b217ec9e33a677db2c00f4e005be419"
+            },
+            "title": "RVReplan: A runtime verification framework for adaptive replanning",
+            "year": 2026,
+            "venue": "Expert systems with applications",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/95a4ad842b217ec9e33a677db2c00f4e005be419",
+              "doi": "https://doi.org/10.1016/j.eswa.2026.134509"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/ai7080294",
+            "ids": {
+              "doi": "10.3390/ai7080294",
+              "s2": "7d0365f42a33e723a81d371cc2dccb1b620594a9"
+            },
+            "title": "ICG-Restore: Intent-Constrained, Graph-Enhanced LLM Planning with Minimal-Edit Repair for Post-Disaster Emergency Communication Recovery",
+            "year": 2026,
+            "venue": "Applied Informatics",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7d0365f42a33e723a81d371cc2dccb1b620594a9",
+              "doi": "https://doi.org/10.3390/ai7080294"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.20759",
+          "target": "s2:3b0ffa20a55d529d423730613216c3256bdc3a18",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "s2:b4be5476856d5d45b98cf5142950e0cbc36fb8cd",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "arxiv:1109.6051",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "s2:0767c2e1c4148fbb18103aa3ae15e5949aed5e46",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1111/j.1467-8640.1995.tb00052.x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "arxiv:1401.3839",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1016/0004-3702(72)90051-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "arxiv:1106.5271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1109/tro.2004.838026",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1016/j.artint.2014.11.003",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1177/0278364910369861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "s2:adff15e50fc80bcd6bd24d96da7e67f8aa7842cf",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1016/0004-3702(90)90040-7",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1016/0004-3702(94)00082-c",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1109/21.257756",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "arxiv:1401.3468",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1016/j.artint.2012.05.005",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20759",
+          "target": "doi:10.1146/annurev-control-082619-100135",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.engappai.2023.106727",
+          "target": "arxiv:2612.20759",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.23283",
+          "target": "arxiv:2612.20759",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.24963/ijcai.2024/879",
+          "target": "arxiv:2612.20759",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3233/faia230252",
+          "target": "arxiv:2612.20759",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s10458-025-09687-8",
+          "target": "arxiv:2612.20759",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.19663",
+          "target": "arxiv:2612.20759",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.eswa.2026.134509",
+          "target": "arxiv:2612.20759",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/ai7080294",
+          "target": "arxiv:2612.20759",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1109.6051",
+          "target": "doi:10.1111/j.1467-8640.1995.tb00052.x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1401.3839",
+          "target": "doi:10.1111/j.1467-8640.1995.tb00052.x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1401.3839",
+          "target": "arxiv:1109.6051",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1401.3468",
+          "target": "s2:adff15e50fc80bcd6bd24d96da7e67f8aa7842cf",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.engappai.2023.106727",
+          "target": "doi:10.1016/0004-3702(94)00082-c",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.engappai.2023.106727",
+          "target": "arxiv:1109.6051",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.23283",
+          "target": "doi:10.1016/0004-3702(94)00082-c",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.23283",
+          "target": "s2:3b0ffa20a55d529d423730613216c3256bdc3a18",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.23283",
+          "target": "s2:0767c2e1c4148fbb18103aa3ae15e5949aed5e46",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3233/faia230252",
+          "target": "s2:3b0ffa20a55d529d423730613216c3256bdc3a18",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.19663",
+          "target": "doi:10.1016/0004-3702(94)00082-c",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.19663",
+          "target": "s2:3b0ffa20a55d529d423730613216c3256bdc3a18",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.eswa.2026.134509",
+          "target": "s2:3b0ffa20a55d529d423730613216c3256bdc3a18",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.eswa.2026.134509",
+          "target": "doi:10.3233/faia230252",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.eswa.2026.134509",
+          "target": "arxiv:1109.6051",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 8,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.20313",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.20313",
+            "ids": {
+              "arxiv": "2612.20313",
+              "s2": "ed50cc8d6fbf4578dcb9433d853280d02d6b742b"
+            },
+            "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "NexTron, Physion Labs'GPU-agnostic training engine, introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture, which enables larger batches, less recomputation, and longer contexts.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.20313",
+              "pdf": "https://arxiv.org/pdf/2612.20313"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2409.19256",
+            "ids": {
+              "arxiv": "2409.19256",
+              "doi": "10.1145/3689031.3696075",
+              "s2": "f2d0f3d47ae850f49a58f4977393bd0025af4bec"
+            },
+            "title": "HybridFlow: A Flexible and Efficient RLHF Framework",
+            "year": 2024,
+            "venue": "European Conference on Computer Systems",
+            "citations": 2904,
+            "influential_citations": 235,
+            "is_review": false,
+            "tldr": "This work proposes HybridFlow, which combines single-controller and multi-controller paradigms in a hybrid manner to enable flexible representation and efficient execution of the RLHF data flow, and designs a 3D-HybridEngine for efficient actor model resharding between training and generation phases.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2409.19256",
+              "pdf": "https://arxiv.org/pdf/2409.19256",
+              "doi": "https://doi.org/10.1145/3689031.3696075"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.02054",
+            "ids": {
+              "arxiv": "1910.02054",
+              "doi": "10.1109/sc41405.2020.00024",
+              "s2": "00c957711b12468cb38424caccdf5291bb354033"
+            },
+            "title": "ZeRO: Memory optimizations Toward Training Trillion Parameter Models",
+            "year": 2019,
+            "venue": "International Conference for High Performance Computing, Networking, Storage and Analysis",
+            "citations": 2375,
+            "influential_citations": 191,
+            "is_review": false,
+            "tldr": "A novel solution, Zero Redundancy Optimizer (ZeRO), to optimize memory, vastly improving training speed while increasing the model size that can be efficiently trained, allowing to scale the model size proportional to the number of devices with sustained high efficiency.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.02054",
+              "pdf": "https://arxiv.org/pdf/1910.02054",
+              "doi": "https://doi.org/10.1109/sc41405.2020.00024"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.11277",
+            "ids": {
+              "arxiv": "2304.11277",
+              "doi": "10.48550/arxiv.2304.11277",
+              "s2": "a0e7c31d723608e03f30fc92ffc2a604a7a039da"
+            },
+            "title": "PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel",
+            "year": 2023,
+            "venue": "Proceedings of the VLDB Endowment",
+            "citations": 1052,
+            "influential_citations": 97,
+            "is_review": false,
+            "tldr": "PyTorch Fully Sharded Data Parallel is introduced as an industry-grade solution for large model training and is capable of achieving comparable performance to Distributed Data Parallel while providing support for significantly larger models with near-linear scalability in terms of TFLOPS.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.11277",
+              "pdf": "https://arxiv.org/pdf/2304.11277",
+              "doi": "https://doi.org/10.48550/arxiv.2304.11277"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.03300",
+            "ids": {
+              "arxiv": "2402.03300",
+              "doi": "10.48550/arxiv.2402.03300",
+              "s2": "35b142ea69598e6241f0011312128031df55895c"
+            },
+            "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 12079,
+            "influential_citations": 3457,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.03300",
+              "pdf": "https://arxiv.org/pdf/2402.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2402.03300"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2309.06180",
+            "ids": {
+              "arxiv": "2309.06180",
+              "doi": "10.1145/3600006.3613165",
+              "s2": "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05"
+            },
+            "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+            "year": 2023,
+            "venue": "Symposium on Operating Systems Principles",
+            "citations": 11335,
+            "influential_citations": 1610,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2309.06180",
+              "pdf": "https://arxiv.org/pdf/2309.06180",
+              "doi": "https://doi.org/10.1145/3600006.3613165"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.08837",
+            "ids": {
+              "arxiv": "2504.08837",
+              "doi": "10.48550/arxiv.2504.08837",
+              "s2": "6f0f0d9f29586344ae6403fe906c24e4f16eaed8"
+            },
+            "title": "VL-Rethinker: Incentivizing Self-Reflection of Vision-Language Models with Reinforcement Learning",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 423,
+            "influential_citations": 47,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.08837",
+              "pdf": "https://arxiv.org/pdf/2504.08837",
+              "doi": "https://doi.org/10.48550/arxiv.2504.08837"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2408.05517",
+            "ids": {
+              "arxiv": "2408.05517",
+              "doi": "10.48550/arxiv.2408.05517",
+              "s2": "e76567345cb4f1cb0f83f2c20bf849066a7e8346"
+            },
+            "title": "SWIFT:A Scalable lightWeight Infrastructure for Fine-Tuning",
+            "year": 2024,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 569,
+            "influential_citations": 24,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2408.05517",
+              "pdf": "https://arxiv.org/pdf/2408.05517",
+              "doi": "https://doi.org/10.48550/arxiv.2408.05517"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+            "ids": {
+              "s2": "d07284a6811f1b2745d91bdb06b040b57f226882"
+            },
+            "title": "Decoupled Weight Decay Regularization",
+            "year": 2017,
+            "venue": "International Conference on Learning Representations",
+            "citations": 44847,
+            "influential_citations": 7660,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d07284a6811f1b2745d91bdb06b040b57f226882"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2401.18058",
+            "ids": {
+              "arxiv": "2401.18058",
+              "doi": "10.48550/arxiv.2401.18058",
+              "s2": "ec9203f6c25a353325dd23ed38e5036b79d9e79b"
+            },
+            "title": "LongAlign: A Recipe for Long Context Alignment of Large Language Models",
+            "year": 2024,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 135,
+            "influential_citations": 29,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2401.18058",
+              "pdf": "https://arxiv.org/pdf/2401.18058",
+              "doi": "https://doi.org/10.48550/arxiv.2401.18058"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.10683",
+            "ids": {
+              "arxiv": "1910.10683",
+              "doi": "10.48550/arxiv.1910.10683",
+              "s2": "6c4b76232bb72897685d19b3d264c6ee3005bc2b"
+            },
+            "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+            "year": 2019,
+            "venue": "Journal of machine learning research",
+            "citations": 28982,
+            "influential_citations": 2724,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.10683",
+              "pdf": "https://arxiv.org/pdf/1910.10683",
+              "doi": "https://doi.org/10.48550/arxiv.1910.10683"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2407.21783",
+            "ids": {
+              "arxiv": "2407.21783",
+              "s2": "9da8ea6466d7142703d8771d8dcea44e19304abb"
+            },
+            "title": "The Llama 3 Herd of Models",
+            "year": 2024,
+            "citations": 22167,
+            "influential_citations": 4009,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2407.21783",
+              "pdf": "https://arxiv.org/pdf/2407.21783"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.06770",
+            "ids": {
+              "arxiv": "2310.06770",
+              "doi": "10.48550/arxiv.2310.06770",
+              "s2": "94a5f96308729e31c1ffbc0f0618db87795092fe"
+            },
+            "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 5533,
+            "influential_citations": 884,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.06770",
+              "pdf": "https://arxiv.org/pdf/2310.06770",
+              "doi": "https://doi.org/10.48550/arxiv.2310.06770"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.14476",
+            "ids": {
+              "arxiv": "2503.14476",
+              "doi": "10.48550/arxiv.2503.14476",
+              "s2": "dd4cfde3e135f799a9a71b4f57e13a29de89f7e3"
+            },
+            "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 3528,
+            "influential_citations": 702,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.14476",
+              "pdf": "https://arxiv.org/pdf/2503.14476",
+              "doi": "https://doi.org/10.48550/arxiv.2503.14476"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1909.08053",
+            "ids": {
+              "arxiv": "1909.08053",
+              "doi": "10.48550/arxiv.1909.08053",
+              "s2": "8323c591e119eb09b28b29fd6c7bc76bd889df7a"
+            },
+            "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+            "year": 2019,
+            "venue": "arXiv.org",
+            "citations": 3551,
+            "influential_citations": 440,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1909.08053",
+              "pdf": "https://arxiv.org/pdf/1909.08053",
+              "doi": "https://doi.org/10.48550/arxiv.1909.08053"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2006.16668",
+            "ids": {
+              "arxiv": "2006.16668",
+              "doi": "10.48550/arxiv.2006.16668",
+              "s2": "1882f194cb43828852cc052887671e55a80f945a"
+            },
+            "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
+            "year": 2020,
+            "venue": "International Conference on Learning Representations",
+            "citations": 2732,
+            "influential_citations": 234,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2006.16668",
+              "pdf": "https://arxiv.org/pdf/2006.16668",
+              "doi": "https://doi.org/10.48550/arxiv.2006.16668"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2312.07104",
+            "ids": {
+              "arxiv": "2312.07104",
+              "doi": "10.52202/079017-2000",
+              "s2": "eb95c327260725498404eb43ec370d419b8d92c7"
+            },
+            "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2284,
+            "influential_citations": 307,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2312.07104",
+              "pdf": "https://arxiv.org/pdf/2312.07104",
+              "doi": "https://doi.org/10.52202/079017-2000"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1710.03740",
+            "ids": {
+              "arxiv": "1710.03740",
+              "doi": "10.48550/arxiv.1710.03740",
+              "s2": "e7fd6848cb29ca221a7e17d823e06fb566f1f135"
+            },
+            "title": "Mixed Precision Training",
+            "year": 2017,
+            "venue": "International Conference on Learning Representations",
+            "citations": 2835,
+            "influential_citations": 215,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1710.03740",
+              "pdf": "https://arxiv.org/pdf/1710.03740",
+              "doi": "https://doi.org/10.48550/arxiv.1710.03740"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2508.10925",
+            "ids": {
+              "arxiv": "2508.10925",
+              "s2": "2a609a89709d353d0b67be2babaafb5ee9e1188a"
+            },
+            "title": "gpt-oss-120b&gpt-oss-20b Model Card",
+            "year": 2025,
+            "citations": 1941,
+            "influential_citations": 243,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.10925",
+              "pdf": "https://arxiv.org/pdf/2508.10925"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2409.19256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:1910.02054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2304.11277",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2309.06180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2504.08837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2408.05517",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2401.18058",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2407.21783",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2310.06770",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:1909.08053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2006.16668",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2312.07104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:1710.03740",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20313",
+          "target": "arxiv:2508.10925",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2409.19256",
+          "target": "arxiv:1909.08053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2409.19256",
+          "target": "arxiv:1910.02054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2409.19256",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2409.19256",
+          "target": "arxiv:2309.06180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.02054",
+          "target": "arxiv:1909.08053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.02054",
+          "target": "arxiv:1710.03740",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.02054",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2304.11277",
+          "target": "arxiv:1710.03740",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2304.11277",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "arxiv:2309.06180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2309.06180",
+          "target": "arxiv:1909.08053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.08837",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2408.05517",
+          "target": "arxiv:2309.06180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2401.18058",
+          "target": "arxiv:1909.08053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14476",
+          "target": "arxiv:2409.19256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14476",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14476",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.08053",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.08053",
+          "target": "arxiv:1710.03740",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.08053",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2006.16668",
+          "target": "arxiv:1910.10683",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2006.16668",
+          "target": "arxiv:1909.08053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.07104",
+          "target": "arxiv:1909.08053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.07104",
+          "target": "arxiv:2309.06180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.10925",
+          "target": "arxiv:2006.16668",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    }
+  ]
+}

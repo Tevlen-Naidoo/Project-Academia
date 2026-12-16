@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:20:55.618444Z",
+  "candidates_file": "candidates/2026-12-16.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "history",
+      "funnel": "waves",
+      "score": 0.8177,
+      "adjusted": 0.8177,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.8077,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5385,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "35 citations, about 2 a month · Published in npj Heritage Science",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.1038/s40494-025-02017-x",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.1038/s40494-025-02017-x",
+          "s2": "a82113305e527b7bd941a6c34cafa8110c3f1e75",
+          "openalex": "W4413968437"
+        },
+        "title": "Enhancing intangible cultural heritage dissemination through digital experience: an Affective Events Theory approach",
+        "authors": [
+          {
+            "name": "Cuizhi Yi",
+            "affiliation": null
+          },
+          {
+            "name": "Jie Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Linpei Song",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Digital technological advancements are enhancing cross-cultural communication and transforming the dissemination of culture, providing people with new ICH experiences. However, public understanding of ICH is limited and dissemination remains inadequate due to a lack of promotion. To overcome these limitations, this study proposes an AET-based model to examine the impact of digital experiences on ICH dissemination. Surveying 321 participants in Quanzhou City, China, data was analyzed using Smart-PLS and fsQCA. Findings indicate that visual and auditory experiences enhance affective responses and influence dissemination behavior, with affective responses serving as mediators and cultural identity acting as moderators. All variables are core conditions in various causal configurations for high dissemination. These highlighted the applicability of the AET-based model in ICH dissemination, confirming that the better use of digital experiences drives people’s dissemination behavior. It also offers cross-regional generalizability for ICH studies, providing new insights that promote global ICH dissemination.",
+        "tldr": null,
+        "topics": [
+          "history",
+          "art",
+          "culture"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-16",
+          "submitted": null,
+          "published": "2025-09-03"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "npj Heritage Science",
+          "venue_type": null,
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 35,
+          "influential": 2,
+          "last_12_months": 46,
+          "per_month": 2.272,
+          "by_year": {
+            "2026": 46,
+            "2025": 3
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.1038/s40494-025-02017-x",
+          "pdf": null,
+          "doi": "https://doi.org/10.1038/s40494-025-02017-x",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-16T00:18:36.550110Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 0.7676,
+      "adjusted": 0.7676,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.8415,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.8659,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in Engineering applications of artificial intelligence · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.20759",
+        "ids": {
+          "arxiv": "2612.20759",
+          "doi": "10.1016/j.engappai.2023.106275",
+          "s2": "bf9575f0ac0d4d4a17d92a8520d7ab3374530b4b",
+          "openalex": "W4366155660"
+        },
+        "title": "Plan commitment: Replanning versus plan repair",
+        "authors": [
+          {
+            "name": "Mohannad Babli",
+            "affiliation": null
+          },
+          {
+            "name": "Oscar Sapena",
+            "affiliation": null
+          },
+          {
+            "name": "Eva Onaindia",
+            "affiliation": null
+          }
+        ],
+        "abstract": "While executing its plan in a dynamic environment where multiple agents are operating, an autonomous agent may suffer a failure due to discrepancies between the expected and actual context and thus must replace its obsolete plan. In its endeavour to fix the failure and reach its original goals, the agent may unknowingly disrupt other agents executing their plans in the same environment. We present a property for plan repair called plan commitment to ensure a responsible repair policy among agents that aims to minimise the negative impact on others. We present arguments to support the claim that plan commitment is a valuable property when an agent may have made bookings and commitments to others. We then propose C-TFLAP, an implementation of a plan repair heuristic that allows adapting a failed plan to the new context while committing as much as possible to the original plan. We demonstrate empirically that: (1) our plan repair achieves more committed plans than plan-stability repair when an agent has made bookings and commitments to others, and (2) compared to typical replanning and plan-stability repair, it can reduce the revisions among agents when failures are avoidable and can decrease the time-loss otherwise. In addition, to demonstrate extensibility, we integrate context-aware knowledge extension with committed repairing to increase the agent's chances of repairing.",
+        "tldr": "C-TFLAP is proposed, an implementation of a plan repair heuristic that allows adapting a failed plan to the new context while committing as much as possible to the original plan to increase the agent's chances of repairing.",
+        "topics": [
+          "ai"
+        ],
+        "source_categories": [
+          "cs.AI"
+        ],
+        "dates": {
+          "first_seen": "2026-12-16",
+          "submitted": "2026-12-13",
+          "published": "2023-08-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Engineering applications of artificial intelligence",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 8,
+          "influential": 1,
+          "last_12_months": 5,
+          "per_month": 0.198,
+          "by_year": {
+            "2026": 5,
+            "2025": 1,
+            "2024": 2,
+            "2023": 3
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.20759",
+          "pdf": "https://arxiv.org/pdf/2612.20759",
+          "doi": "https://doi.org/10.1016/j.engappai.2023.106275",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-16T00:18:36.550110Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "nlp",
+      "funnel": "fresh",
+      "score": 0.7096,
+      "adjusted": 0.7096,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9375,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "40 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.20313",
+        "ids": {
+          "arxiv": "2612.20313",
+          "doi": null,
+          "s2": "ed50cc8d6fbf4578dcb9433d853280d02d6b742b",
+          "openalex": null
+        },
+        "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+        "authors": [
+          {
+            "name": "Zhengqing Yuan",
+            "affiliation": null
+          },
+          {
+            "name": "Jiahao Li",
+            "affiliation": null
+          },
+          {
+            "name": "Qin Zhang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6$\\times$ the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4$\\times$ that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44$\\times$ the throughput of ROCm + Megatron, and 1.22--1.67$\\times$ its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3$\\times$ the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
+        "tldr": "NexTron, Physion Labs'GPU-agnostic training engine, introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture, which enables larger batches, less recomputation, and longer contexts.",
+        "topics": [
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.CL",
+          "cs.DC"
+        ],
+        "dates": {
+          "first_seen": "2026-12-16",
+          "submitted": "2026-12-12",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 40,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.20313",
+          "pdf": "https://arxiv.org/pdf/2612.20313",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-16T00:18:36.550110Z"
+      }
+    }
+  ]
+}

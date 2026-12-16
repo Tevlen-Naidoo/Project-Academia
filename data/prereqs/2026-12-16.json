@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:21:06.496763Z",
+  "picks": [
+    {
+      "pick_id": "doi:10.1038/s40494-025-02017-x",
+      "pick_title": "Enhancing intangible cultural heritage dissemination through digital experience: an Affective Events Theory approach",
+      "source": "s2",
+      "references_seen": 79,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1177/002224378101800104",
+            "ids": {
+              "doi": "10.1177/002224378101800104",
+              "s2": "b5cbb975c96b917792e0415a5d17c757c1c636cb"
+            },
+            "title": "Evaluating Structural Equation Models with Unobservable Variables and Measurement Error",
+            "year": 1981,
+            "citations": 52038,
+            "influential_citations": 8218,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b5cbb975c96b917792e0415a5d17c757c1c636cb",
+              "doi": "https://doi.org/10.1177/002224378101800104"
+            }
+          },
+          "label": "background",
+          "score": 8.73,
+          "reasons": [
+            "Influential reference for this paper",
+            "52k citations"
+          ],
+          "quote": "Reliability tests examine the extent to which the data are free from random errors, with key indicators including Cronbach ’ s alpha ( α > 0.7) 64 and composite reliability (CR > 0.7) 65 .",
+          "supports": [
+            "doi:10.1038/s40494-025-02017-x"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.5116/ijme.4dfb.8dfd",
+            "ids": {
+              "doi": "10.5116/ijme.4dfb.8dfd",
+              "s2": "f18d6379d5b0201cf83c5171b0697b47bcaf8a3d"
+            },
+            "title": "Making sense of Cronbach's alpha",
+            "year": 2011,
+            "venue": "International Journal of Medical Education",
+            "citations": 16738,
+            "influential_citations": 3338,
+            "is_review": true,
+            "tldr": "The meaning of Cronbach’s alpha, the most widely used objective measure of reliability, is explained and the underlying assumptions behind alpha are explained in order to promote its more effective use.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f18d6379d5b0201cf83c5171b0697b47bcaf8a3d",
+              "doi": "https://doi.org/10.5116/ijme.4dfb.8dfd"
+            }
+          },
+          "label": "background",
+          "score": 8.641,
+          "reasons": [
+            "Influential reference for this paper",
+            "17k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "Reliability tests examine the extent to which the data are free from random errors, with key indicators including Cronbach ’ s alpha ( α > 0.7) 64 and composite reliability (CR > 0.7) 65 .",
+          "supports": [
+            "doi:10.1038/s40494-025-02017-x"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1037/0033-2909.88.3.588",
+            "ids": {
+              "doi": "10.1037/0033-2909.88.3.588",
+              "s2": "7494a3c88adeae87f48d20927aac72c67bcf9eb1"
+            },
+            "title": "Significance Tests and Goodness of Fit in the Analysis of Covariance Structures",
+            "year": 1980,
+            "citations": 20398,
+            "influential_citations": 2765,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7494a3c88adeae87f48d20927aac72c67bcf9eb1",
+              "doi": "https://doi.org/10.1037/0033-2909.88.3.588"
+            }
+          },
+          "label": "background",
+          "score": 8.169,
+          "reasons": [
+            "Influential reference for this paper",
+            "20k citations"
+          ],
+          "quote": "NFI values range from 0 to 1, with values closer to 1 indicating better model ﬁ t and values of 0.9 or above generally representing the best ﬁ t 68 .",
+          "supports": [
+            "doi:10.1038/s40494-025-02017-x"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.20759",
+      "pick_title": "Plan commitment: Replanning versus plan repair",
+      "source": "s2",
+      "references_seen": 45,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "s2:3b0ffa20a55d529d423730613216c3256bdc3a18",
+            "ids": {
+              "s2": "3b0ffa20a55d529d423730613216c3256bdc3a18"
+            },
+            "title": "Plan Stability: Replanning versus Plan Repair",
+            "year": 2006,
+            "venue": "International Conference on Automated Planning and Scheduling",
+            "citations": 327,
+            "influential_citations": 27,
+            "is_review": false,
+            "tldr": "This work presents arguments to support the claim that plan stability is a valuable property, and proposes an implementation, based on LPG, of a plan repair strategy that adapts a plan to its new context.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3b0ffa20a55d529d423730613216c3256bdc3a18"
+            }
+          },
+          "label": "background",
+          "score": 5.736,
+          "reasons": [
+            "Influential reference for this paper",
+            "327 citations"
+          ],
+          "quote": "For this reason, like many other metrics in planning, such as stability [17], diversity [38], dependency satisfaction [47], and causal similarity [30], we have opted for an experimental evaluation, from which we can extract statistics and behaviour trends of our approach in comparison with other…",
+          "supports": [
+            "arxiv:2612.20759"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:b4be5476856d5d45b98cf5142950e0cbc36fb8cd",
+            "ids": {
+              "s2": "b4be5476856d5d45b98cf5142950e0cbc36fb8cd"
+            },
+            "title": "A Theory of Intra-Agent Replanning",
+            "year": 2013,
+            "citations": 18,
+            "influential_citations": 2,
+            "is_review": false,
+            "tldr": "It is shown that these constraints can model different types of replanning, including the similarity-based approaches used in the past and sensitivity to commitments made to other agents, and that partial satisfaction planning provides a good substrate for modeling this general Replanning problem.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b4be5476856d5d45b98cf5142950e0cbc36fb8cd"
+            }
+          },
+          "label": "background",
+          "score": 4.262,
+          "reasons": [
+            "Influential reference for this paper",
+            "18 citations"
+          ],
+          "quote": "This could involve, for example, consulting with other agents or systems to openly book commitments in advance such as intra-agent repair approach [47], or using a specific metric or algorithm to determine the repair to make as a single agent (no booking or coordination needed) such as the metric…",
+          "supports": [
+            "arxiv:2612.20759"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1109.6051",
+            "ids": {
+              "arxiv": "1109.6051",
+              "doi": "10.1613/jair.1705",
+              "s2": "535b3d2d052c4c6d8a7e72e5e7b575aa39bb8b0f"
+            },
+            "title": "The Fast Downward Planning System",
+            "year": 2006,
+            "venue": "Journal of Artificial Intelligence Research",
+            "citations": 2249,
+            "influential_citations": 357,
+            "is_review": false,
+            "tldr": "A full account of Fast Downward's approach to solving multivalued planning tasks is given and a new non-heuristic search algorithm called focused iterative-broadening search, which utilizes the information encoded in causal graphs in a novel way is presented.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1109.6051",
+              "pdf": "https://arxiv.org/pdf/1109.6051",
+              "doi": "https://doi.org/10.1613/jair.1705"
+            }
+          },
+          "label": "background",
+          "score": 3.959,
+          "reasons": [
+            "2.2k citations"
+          ],
+          "quote": "We have chosen this method as it is a common approach in planning used in the state-of-the-art planner LAMA [41] and Fast Downward [25].",
+          "supports": [
+            "arxiv:2612.20759"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.20313",
+      "pick_title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "source": "s2",
+      "references_seen": 35,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2409.19256",
+            "ids": {
+              "arxiv": "2409.19256",
+              "doi": "10.1145/3689031.3696075",
+              "s2": "f2d0f3d47ae850f49a58f4977393bd0025af4bec"
+            },
+            "title": "HybridFlow: A Flexible and Efficient RLHF Framework",
+            "year": 2024,
+            "venue": "European Conference on Computer Systems",
+            "citations": 2904,
+            "influential_citations": 235,
+            "is_review": false,
+            "tldr": "This work proposes HybridFlow, which combines single-controller and multi-controller paradigms in a hybrid manner to enable flexible representation and efficient execution of the RLHF data flow, and designs a 3D-HybridEngine for efficient actor model resharding between training and generation phases.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2409.19256",
+              "pdf": "https://arxiv.org/pdf/2409.19256",
+              "doi": "https://doi.org/10.1145/3689031.3696075"
+            }
+          },
+          "label": "background",
+          "score": 6.957,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.9k citations"
+          ],
+          "quote": "8-27B with GRPO, NexTron achieves 1.30 × , 2.19 × , and 3.26 × the iteration throughput of veRL (Sheng et al., 2025) with PyTorch FSDP2 (Zhao et al., 2023), veRL with Megatron Core, and Miles (RadixArk, 2025), respectively, on the same 16 GPUs.",
+          "supports": [
+            "arxiv:2612.20313"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.02054",
+            "ids": {
+              "arxiv": "1910.02054",
+              "doi": "10.1109/sc41405.2020.00024",
+              "s2": "00c957711b12468cb38424caccdf5291bb354033"
+            },
+            "title": "ZeRO: Memory optimizations Toward Training Trillion Parameter Models",
+            "year": 2019,
+            "venue": "International Conference for High Performance Computing, Networking, Storage and Analysis",
+            "citations": 2375,
+            "influential_citations": 191,
+            "is_review": false,
+            "tldr": "A novel solution, Zero Redundancy Optimizer (ZeRO), to optimize memory, vastly improving training speed while increasing the model size that can be efficiently trained, allowing to scale the model size proportional to the number of devices with sustained high efficiency.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.02054",
+              "pdf": "https://arxiv.org/pdf/1910.02054",
+              "doi": "https://doi.org/10.1109/sc41405.2020.00024"
+            }
+          },
+          "label": "background",
+          "score": 6.842,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.4k citations"
+          ],
+          "quote": "Against Megatron Core and DeepSpeed ZeRO-3, Nex-Tron is 3.35 × and 4.98 × faster on Qwen3.",
+          "supports": [
+            "arxiv:2612.20313"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.11277",
+            "ids": {
+              "arxiv": "2304.11277",
+              "doi": "10.48550/arxiv.2304.11277",
+              "s2": "a0e7c31d723608e03f30fc92ffc2a604a7a039da"
+            },
+            "title": "PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel",
+            "year": 2023,
+            "venue": "Proceedings of the VLDB Endowment",
+            "citations": 1052,
+            "influential_citations": 97,
+            "is_review": false,
+            "tldr": "PyTorch Fully Sharded Data Parallel is introduced as an industry-grade solution for large model training and is capable of achieving comparable performance to Distributed Data Parallel while providing support for significantly larger models with near-linear scalability in terms of TFLOPS.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.11277",
+              "pdf": "https://arxiv.org/pdf/2304.11277",
+              "doi": "https://doi.org/10.48550/arxiv.2304.11277"
+            }
+          },
+          "label": "background",
+          "score": 6.414,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.1k citations"
+          ],
+          "quote": "8-27B with GRPO, NexTron achieves 1.30 × , 2.19 × , and 3.26 × the iteration throughput of veRL (Sheng et al., 2025) with PyTorch FSDP2 (Zhao et al., 2023), veRL with Megatron Core, and Miles (RadixArk, 2025), respectively, on the same 16 GPUs.",
+          "supports": [
+            "arxiv:2612.20313"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
