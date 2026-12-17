@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:51:42.499545Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.23913",
+      "pick_title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "source": "s2",
+      "references_seen": 41,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2303.04137",
+            "ids": {
+              "arxiv": "2303.04137",
+              "doi": "10.1177/02783649241273668",
+              "s2": "bdba3bd30a49ea4c5b20b43dbd8f0eb59e9d80e2"
+            },
+            "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
+            "year": 2023,
+            "venue": "Robotics: Science and Systems Conference",
+            "citations": 5967,
+            "influential_citations": 1031,
+            "is_review": false,
+            "tldr": "This paper introduces Diffusion Policy, a new way of generating robot behavior by representing a robot’s visuomotor policy as a conditional denoising diffusion process that consistently outperforms existing state-of-the-art robot learning methods.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.04137",
+              "pdf": "https://arxiv.org/pdf/2303.04137",
+              "doi": "https://doi.org/10.1177/02783649241273668"
+            }
+          },
+          "label": "background",
+          "score": 7.528,
+          "reasons": [
+            "Influential reference for this paper",
+            "6.0k citations"
+          ],
+          "quote": "5 (Black et al., 2025a), Diffusion Policy (DP) (Chi et al., 2025), DiT4DiT (Ma et al., 2026b), and Fast-WAM (Yuan et al., 2026b) are trained on 50 demonstrations and evaluated on 40 trials per task.",
+          "supports": [
+            "arxiv:2612.23913"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.14734",
+            "ids": {
+              "arxiv": "2503.14734",
+              "doi": "10.48550/arxiv.2503.14734",
+              "s2": "731c50b0d6af4c1cb8d95f506541681ea487973b"
+            },
+            "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 2234,
+            "influential_citations": 327,
+            "is_review": false,
+            "tldr": "This work introduces GR00T N1, an open foundation model for humanoid robots that outperforms the state-of-the-art imitation learning baselines on standard simulation benchmarks across multiple robot embodiments and deploys the model on the Fourier GR-1 humanoid robot for language-conditioned bimanual manipulation tasks.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.14734",
+              "pdf": "https://arxiv.org/pdf/2503.14734",
+              "doi": "https://doi.org/10.48550/arxiv.2503.14734"
+            }
+          },
+          "label": "background",
+          "score": 6.937,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.2k citations"
+          ],
+          "quote": "Vision-language-action (VLA) models build robot policies on vision-language backbones (Zitkovich et al., 2023; Kim et al., 2025b; Black et al., 2025b,a; Bjorck et al., 2025; StarVLA Community, 2026; Li et al., 2026a).",
+          "supports": [
+            "arxiv:2612.23913"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.12952",
+            "ids": {
+              "arxiv": "2308.12952",
+              "doi": "10.48550/arxiv.2308.12952",
+              "s2": "6a375be82efc01ec4ed73334655935a56ba82d38"
+            },
+            "title": "BridgeData V2: A Dataset for Robot Learning at Scale",
+            "year": 2023,
+            "venue": "Conference on Robot Learning",
+            "citations": 1114,
+            "influential_citations": 95,
+            "is_review": false,
+            "tldr": "This work introduces BridgeData V2, a large and diverse dataset of robotic manipulation behaviors designed to facilitate research on scalable robot learning, and demonstrates that the performance of these methods improves with more data and higher capacity models, and that training on a greater variety of skills leads to improved generalization.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.12952",
+              "pdf": "https://arxiv.org/pdf/2308.12952",
+              "doi": "https://doi.org/10.48550/arxiv.2308.12952"
+            }
+          },
+          "label": "background",
+          "score": 6.429,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.1k citations"
+          ],
+          "quote": "It covers the WidowX setup of BridgeData V2 (Walke et al., 2023) under visual matching and the Google Robot setup of RT-1 (Brohan et al., 2023) under visual matching (VM) and variant aggregation (VA), which aggregates the results over scene variations such as backgrounds, lighting, and distractors.",
+          "supports": [
+            "arxiv:2612.23913"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.26079",
+      "pick_title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.26079: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.26079/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2612.26079: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.26079?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.26490",
+      "pick_title": "Optimizing Expected Random-Walk Escape via Link Insertions",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.26490: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.26490/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.1145/3862868.3871297: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.1145/3862868.3871297?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:51:36.022426Z",
+  "candidates_file": "candidates/2026-12-17.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.8031,
+      "adjusted": 0.8031,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8897,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "29 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.23913",
+        "ids": {
+          "arxiv": "2612.23913",
+          "doi": null,
+          "s2": "e08cb68a44f821843af6c2c66526fcf78036680c",
+          "openalex": "W7252496529"
+        },
+        "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+        "authors": [
+          {
+            "name": "Ziyu Shan",
+            "affiliation": null
+          },
+          {
+            "name": "Xiao Ma",
+            "affiliation": null
+          },
+          {
+            "name": "Gaoyuan Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Dikai Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Yatian Pang",
+            "affiliation": null
+          },
+          {
+            "name": "Lu Shi",
+            "affiliation": null
+          },
+          {
+            "name": "Daquan Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Ruihua Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Duomin Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Ming-Yu Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Ziwei Wang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and video generator of Cosmos3-Nano. Trained with the generator's native denoising objective on curated web, egocentric, and robot videos, this gateway matches the original model in video quality and caption following. Second, a lightweight action expert reads task semantics from the query states and spatial details from the visual states without attending to the text, and is midtrained across embodiments with action supervision alone. As a result, Cosmos-Latent-Policy is the most robust to perturbed robot initial states on LIBERO-Plus (88.1%), surpasses all compared WAMs on SimplerEnv, and is on par with the best on LIBERO (99.1%) and RoboTwin 2.0 (90.8%). It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency. On five real-world tasks, it reaches 81.0% average success versus 54.5% for the best baseline.",
+        "tldr": "Cosmos-Latent-Policy is an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs.",
+        "topics": [
+          "robotics",
+          "ml",
+          "ai",
+          "vision",
+          "image-processing",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-17",
+          "submitted": "2026-12-15",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 29,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.23913",
+          "pdf": "https://arxiv.org/pdf/2612.23913",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-17T09:48:08.049668Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 0.8908,
+      "adjusted": 0.7572,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8293,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "13 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.26079",
+        "ids": {
+          "arxiv": "2612.26079",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+        "authors": [
+          {
+            "name": "Tongxu Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Jiaxi Bi",
+            "affiliation": null
+          },
+          {
+            "name": "Zilong Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Yuxuan Cheng",
+            "affiliation": null
+          },
+          {
+            "name": "Chenglong Shi",
+            "affiliation": null
+          },
+          {
+            "name": "Yuxin Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Yi Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Minghao Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Ziang Ye",
+            "affiliation": null
+          },
+          {
+            "name": "Tianjie Ju",
+            "affiliation": null
+          },
+          {
+            "name": "Aiden Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Guo Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Chenming Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Hejia Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Shengnan Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Yibo Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Shuyi Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Qin",
+            "affiliation": null
+          },
+          {
+            "name": "Fan Bu",
+            "affiliation": null
+          },
+          {
+            "name": "Longtai Xie",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaotong Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Fei Xiong",
+            "affiliation": null
+          },
+          {
+            "name": "Benyou Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Zhengyang Tang",
+            "affiliation": null
+          },
+          {
+            "name": "Xierui Song",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing visible properties (L1: Perception) and executing precise movements (L2: Control) -- from Information Acquisition -- uncovering hidden states (L3: Exploration) and inferring reusable rules from feedback (L4: Induction). We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children's toys under pure visual feedback with zero textual state or reward hints. Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required: even GPT-6.2 Astra drops from 100.0% on L1 to 60.5% on L4, while six of ten models score below 15% on L4. Moreover, scaling test-time reasoning improves Information Use far more than Information Acquisition, and solved L4 tasks remain fragile across identical repeats. Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback.",
+        "tldr": null,
+        "topics": [
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-17",
+          "submitted": "2026-12-16",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 13,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.26079",
+          "pdf": "https://arxiv.org/pdf/2612.26079",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-17T09:48:08.049668Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "fresh",
+      "score": 0.8397,
+      "adjusted": 0.7137,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.26490",
+        "ids": {
+          "arxiv": "2612.26490",
+          "doi": "10.1145/3862868.3871297",
+          "s2": null,
+          "openalex": null
+        },
+        "title": "Optimizing Expected Random-Walk Escape via Link Insertions",
+        "authors": [
+          {
+            "name": "Aristides Gionis",
+            "affiliation": null
+          },
+          {
+            "name": "Alessio Mazzetto",
+            "affiliation": null
+          },
+          {
+            "name": "Ilie Sarpe",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We study the problem of strategically adding links to a graph to reduce the separation between two groups of nodes, which we denote by $R$ and $B$. This problem has several applications, including in bridging polarized groups with opposite views and in the design of graph neural networks. While the general class of such problems is NP-hard, we show that under a novel objective capturing the expected one-step probability of reaching the opposite group, the problem can be solved in polynomial-time. We present a simple and efficient optimal greedy strategy. Remarkably, our method applies to both directed and undirected graphs and to a broad class of random-walk models, including simple random walks and personalized PageRank. We also show, both in theory and in practice, that our new objective is an effective proxy for established formulations based on hitting-time metrics. Our experiments demonstrate that our new algorithm matches or exceeds the solution quality of state-of-the-art methods, even though those methods target a different objective. At the same time, our method is up to four orders of magnitude faster than current methods and scales to networks with millions of edges beyond the reach of these methods.",
+        "tldr": null,
+        "topics": [
+          "theory"
+        ],
+        "source_categories": [
+          "cs.SI",
+          "cs.DS"
+        ],
+        "dates": {
+          "first_seen": "2026-12-17",
+          "submitted": "2026-12-16",
+          "published": null
+        },
+        "publication": {
+          "status": "published",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "arxiv_doi"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.26490",
+          "pdf": "https://arxiv.org/pdf/2612.26490",
+          "doi": "https://doi.org/10.1145/3862868.3871297",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-17T09:48:08.049668Z"
+      }
+    }
+  ]
+}
