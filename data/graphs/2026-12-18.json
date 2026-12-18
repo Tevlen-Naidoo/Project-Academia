@@ -1,0 +1,1023 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:39:15.842606Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2601.19424",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2601.19424",
+            "ids": {
+              "arxiv": "2601.19424",
+              "doi": "10.3847/1538-4357/aeb099",
+              "s2": "e74c284b4283f86b406af177347964e519142701",
+              "openalex": "W7125948315"
+            },
+            "title": "Union3.1: Reducing Systematics in Supernova Cosmology with Self-consistent Measurements of Host Galaxy Properties for 2000 Type Ia Supernovae",
+            "year": 2026,
+            "venue": "Astrophysical Journal",
+            "citations": 19,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.19424",
+              "pdf": "https://arxiv.org/pdf/2601.19424",
+              "doi": "https://doi.org/10.3847/1538-4357/aeb099"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2202.04077",
+            "ids": {
+              "arxiv": "2202.04077",
+              "doi": "10.3847/1538-4357/ac8e04",
+              "s2": "433e562d53343236d9dca84c008d1200dbbf861b"
+            },
+            "title": "The Pantheon+ Analysis: Cosmological Constraints",
+            "year": 2022,
+            "venue": "Astrophysical Journal",
+            "citations": 1352,
+            "influential_citations": 142,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2202.04077",
+              "pdf": "https://arxiv.org/pdf/2202.04077",
+              "doi": "https://doi.org/10.3847/1538-4357/ac8e04"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3847/1538-4357/adc0a5",
+            "ids": {
+              "doi": "10.3847/1538-4357/adc0a5",
+              "s2": "660e9c1119c92488543757651e5ce0d6f3d0f99d"
+            },
+            "title": "Union through UNITY: Cosmology with 2000 SNe Using a Unified Bayesian Framework",
+            "year": 2025,
+            "venue": "Astrophysical Journal",
+            "citations": 246,
+            "influential_citations": 21,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/660e9c1119c92488543757651e5ce0d6f3d0f99d",
+              "doi": "https://doi.org/10.3847/1538-4357/adc0a5"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2006.03599",
+            "ids": {
+              "arxiv": "2006.03599",
+              "doi": "10.3847/1538-4357/abbfa7",
+              "s2": "018f31e81f1e64daf726222231d783111f71fee4"
+            },
+            "title": "How Well Can We Measure the Stellar Mass of a Galaxy: The Impact of the Assumed Star Formation History Model in SED Fitting",
+            "year": 2020,
+            "venue": "Astrophysical Journal",
+            "citations": 117,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2006.03599",
+              "pdf": "https://arxiv.org/pdf/2006.03599",
+              "doi": "https://doi.org/10.3847/1538-4357/abbfa7"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:0706.0755",
+            "ids": {
+              "arxiv": "0706.0755",
+              "doi": "10.1086/520512",
+              "s2": "5c021c5d9f19996490ab5b384ab03292fbb76331"
+            },
+            "title": "The Calibration and Data Products of the Galaxy Evolution Explorer",
+            "year": 2007,
+            "citations": 244,
+            "influential_citations": 21,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/0706.0755",
+              "pdf": "https://arxiv.org/pdf/0706.0755",
+              "doi": "https://doi.org/10.1086/520512"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1401.3317",
+            "ids": {
+              "arxiv": "1401.3317",
+              "doi": "10.1088/1538-3873/aab4e0",
+              "s2": "2d98d39caf5b73619d6bd95085d14857ee0a6181"
+            },
+            "title": "The Data Release of the Sloan Digital Sky Survey-II Supernova Survey",
+            "year": 2014,
+            "citations": 196,
+            "influential_citations": 13,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1401.3317",
+              "pdf": "https://arxiv.org/pdf/1401.3317",
+              "doi": "https://doi.org/10.1088/1538-3873/aab4e0"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2006.10256",
+            "ids": {
+              "arxiv": "2006.10256",
+              "doi": "10.1038/s41586-020-2649-2",
+              "s2": "024a2c03be8e468e7c4fdf9bda36cdc0eaae85fb"
+            },
+            "title": "Array programming with NumPy",
+            "year": 2020,
+            "venue": "Nature",
+            "citations": 25182,
+            "influential_citations": 2147,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2006.10256",
+              "pdf": "https://arxiv.org/pdf/2006.10256",
+              "doi": "https://doi.org/10.1038/s41586-020-2649-2"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2112.03864",
+            "ids": {
+              "arxiv": "2112.03864",
+              "doi": "10.3847/1538-4357/ac8bcc",
+              "s2": "2342d3252e37d9fa97bccb761e2c818287008a1e"
+            },
+            "title": "The Pantheon+ Analysis: SuperCal-fragilistic Cross Calibration, Retrained SALT2 Light-curve Model, and Calibration Systematic Uncertainty",
+            "year": 2021,
+            "venue": "Astrophysical Journal",
+            "citations": 138,
+            "influential_citations": 5,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2112.03864",
+              "pdf": "https://arxiv.org/pdf/2112.03864",
+              "doi": "https://doi.org/10.3847/1538-4357/ac8bcc"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:astro-ph/0309134",
+            "ids": {
+              "arxiv": "astro-ph/0309134",
+              "doi": "10.1046/j.1365-8711.2003.06897.x",
+              "s2": "f73d7c070dbb2e2f0ad92fb02e8d3c5b2e55fee5"
+            },
+            "title": "Stellar population synthesis at the resolution of 2003",
+            "year": 2003,
+            "citations": 8153,
+            "influential_citations": 1648,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/astro-ph/0309134",
+              "pdf": "https://arxiv.org/pdf/astro-ph/0309134",
+              "doi": "https://doi.org/10.1046/j.1365-8711.2003.06897.x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2506.05471",
+            "ids": {
+              "arxiv": "2506.05471",
+              "doi": "10.1051/0004-6361/202555963",
+              "s2": "d4c5c6af5d8c0de4c9270f6869d2a03b5165c35c"
+            },
+            "title": "A reassessment of the Pantheon+ and DES 5YR calibration uncertainties: Dovekie",
+            "year": 2025,
+            "venue": "Astronomy &amp; Astrophysics",
+            "citations": 39,
+            "influential_citations": 7,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.05471",
+              "pdf": "https://arxiv.org/pdf/2506.05471",
+              "doi": "https://doi.org/10.1051/0004-6361/202555963"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1086/167900",
+            "ids": {
+              "doi": "10.1086/167900",
+              "s2": "27673b25d74266032894c25dc022ae506af6a984"
+            },
+            "title": "The relationship between infrared, optical, and ultraviolet extinction",
+            "year": 1989,
+            "citations": 9209,
+            "influential_citations": 3308,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/27673b25d74266032894c25dc022ae506af6a984",
+              "doi": "https://doi.org/10.1086/167900"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1603.03823",
+            "ids": {
+              "arxiv": "1603.03823",
+              "doi": "10.3847/0067-0049/224/1/3",
+              "s2": "2ab4ab628aff1ad323dc5dc4b00ede7327e65498"
+            },
+            "title": "LIGHT CURVES OF 213 TYPE Ia SUPERNOVAE FROM THE ESSENCE SURVEY",
+            "year": 2016,
+            "citations": 27,
+            "influential_citations": 2,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1603.03823",
+              "pdf": "https://arxiv.org/pdf/1603.03823",
+              "doi": "https://doi.org/10.3847/0067-0049/224/1/3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:astro-ph/9710327",
+            "ids": {
+              "arxiv": "astro-ph/9710327",
+              "doi": "10.1086/305772",
+              "s2": "dbaa80a39472d601f9e7d94e6de51ed0a95a9c97"
+            },
+            "title": "Maps of Dust Infrared Emission for Use in Estimation of Reddening and Cosmic Microwave Background Radiation Foregrounds",
+            "year": 1997,
+            "citations": 12304,
+            "influential_citations": 1580,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/astro-ph/9710327",
+              "pdf": "https://arxiv.org/pdf/astro-ph/9710327",
+              "doi": "https://doi.org/10.1086/305772"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1086/145971",
+            "ids": {
+              "doi": "10.1086/145971",
+              "s2": "2d0745cdaa4cf2cd70dfcdb955d24aaac35ba2a7"
+            },
+            "title": "The Luminosity function and stellar evolution",
+            "year": 1955,
+            "citations": 6870,
+            "influential_citations": 3118,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2d0745cdaa4cf2cd70dfcdb955d24aaac35ba2a7",
+              "doi": "https://doi.org/10.1086/145971"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:astro-ph/9805201",
+            "ids": {
+              "arxiv": "astro-ph/9805201",
+              "doi": "10.1086/300499",
+              "s2": "3883f340602149ba2ea9b0d35e22ef79981f4740"
+            },
+            "title": "Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant",
+            "year": 1998,
+            "citations": 16027,
+            "influential_citations": 537,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/astro-ph/9805201",
+              "pdf": "https://arxiv.org/pdf/astro-ph/9805201",
+              "doi": "https://doi.org/10.1086/300499"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:astro-ph/0009005",
+            "ids": {
+              "arxiv": "astro-ph/0009005",
+              "doi": "10.1046/j.1365-8711.2001.04022.x",
+              "s2": "7ac77f5288c2cc895109455548ade36f4591e60b"
+            },
+            "title": "On the variation of the initial mass function",
+            "year": 2000,
+            "citations": 5709,
+            "influential_citations": 2334,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/astro-ph/0009005",
+              "pdf": "https://arxiv.org/pdf/astro-ph/0009005",
+              "doi": "https://doi.org/10.1046/j.1365-8711.2001.04022.x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2501.06664",
+            "ids": {
+              "arxiv": "2501.06664",
+              "doi": "10.1093/mnras/staf943",
+              "s2": "f0a23243bbd17542c44696a4a54bef47c1608abb"
+            },
+            "title": "Comparing the DES-SN5YR and Pantheon+ SN cosmology analyses: Investigation based on ‘Evolving Dark Energy or Supernovae systematics’?",
+            "year": 2025,
+            "venue": "Monthly notices of the Royal Astronomical Society",
+            "citations": 52,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2501.06664",
+              "pdf": "https://arxiv.org/pdf/2501.06664",
+              "doi": "https://doi.org/10.1093/mnras/staf943"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1807.06209",
+            "ids": {
+              "arxiv": "1807.06209",
+              "doi": "10.1051/0004-6361/201833910",
+              "s2": "ed419367af1e53e30b5b00d471b640d473a8c944"
+            },
+            "title": "Planck 2018 results",
+            "year": 2018,
+            "venue": "Astronomy & Astrophysics",
+            "citations": 5777,
+            "influential_citations": 124,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1807.06209",
+              "pdf": "https://arxiv.org/pdf/1807.06209",
+              "doi": "https://doi.org/10.1051/0004-6361/201833910"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1801.02634",
+            "ids": {
+              "arxiv": "1801.02634",
+              "doi": "10.3847/1538-3881/aabc4f",
+              "s2": "2b221b7bacfe97ef6d98f1e019280ae43a3e78fc"
+            },
+            "title": "The Astropy Project: Building an Open-science Project and Status of the v2.0 Core Package",
+            "year": 2018,
+            "venue": "Astronomical Journal",
+            "citations": 7070,
+            "influential_citations": 51,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1801.02634",
+              "pdf": "https://arxiv.org/pdf/1801.02634",
+              "doi": "https://doi.org/10.3847/1538-3881/aabc4f"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.00776",
+            "ids": {
+              "arxiv": "2504.00776",
+              "doi": "10.1103/1x6w-4tnd",
+              "s2": "7c0b5a577127fa6228ac58037484b8bcffa7e99c"
+            },
+            "title": "One-parameter dynamical dark energy: Hints for oscillations",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 38,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.00776",
+              "pdf": "https://arxiv.org/pdf/2504.00776",
+              "doi": "https://doi.org/10.1103/1x6w-4tnd"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2602.21169",
+            "ids": {
+              "arxiv": "2602.21169",
+              "doi": "10.1016/j.dark.2026.102273",
+              "s2": "6381f577ffaed3a8815a6e7aea629edbbe64d2f6"
+            },
+            "title": "Revisiting CPL with sign-switching density: to cross or not to cross the NECB",
+            "year": 2026,
+            "venue": "Physics of the Dark Universe",
+            "citations": 21,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2602.21169",
+              "pdf": "https://arxiv.org/pdf/2602.21169",
+              "doi": "https://doi.org/10.1016/j.dark.2026.102273"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.18131",
+            "ids": {
+              "arxiv": "2603.18131",
+              "doi": "10.1088/1475-7516/2026/08/072",
+              "s2": "4a9b84482fa39facf5a3d6713a90869897d4fa1f"
+            },
+            "title": "High-redshift physics from the acoustic scale",
+            "year": 2026,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 15,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.18131",
+              "pdf": "https://arxiv.org/pdf/2603.18131",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/08/072"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.16191",
+            "ids": {
+              "arxiv": "2607.16191",
+              "s2": "83143af6d39579d7ef2c27bf37becb004b0b3c0b"
+            },
+            "title": "Cosmological Evidence for Dark Axion-Dark Baryon Interactions from Apparent Phantom Crossing",
+            "year": 2026,
+            "citations": 14,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.16191",
+              "pdf": "https://arxiv.org/pdf/2607.16191"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.05853",
+            "ids": {
+              "arxiv": "2606.05853",
+              "s2": "c0039299678296eb68fc2cdd2270d45bb957d513"
+            },
+            "title": "Reconstructing dark energy with fewer assumptions",
+            "year": 2026,
+            "citations": 6,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.05853",
+              "pdf": "https://arxiv.org/pdf/2606.05853"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.25278",
+            "ids": {
+              "arxiv": "2608.25278",
+              "s2": "9e1732561d968774efba2f97039f13b7deaf1d01"
+            },
+            "title": "The optimal redshift for dark energy II: application to cosmological data and the evidence for the phantom crossing of the CPL equation of state",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.25278",
+              "pdf": "https://arxiv.org/pdf/2608.25278"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.17422",
+            "ids": {
+              "arxiv": "2611.17422",
+              "s2": "d054341444b9fe188b69866c90391de8b39de9a0"
+            },
+            "title": "The Full-Shape Analysis of the Fading Dark Sector Model",
+            "year": 2026,
+            "citations": 2,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.17422",
+              "pdf": "https://arxiv.org/pdf/2611.17422"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.16496",
+            "ids": {
+              "arxiv": "2610.16496",
+              "s2": "748b70407a0abd33ce96ad7c5d3ead2942b95d91"
+            },
+            "title": "Sensitivity of calibration-free DESI DR2 BAO--supernova constraints to a distance-duality tilt",
+            "year": 2026,
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.16496",
+              "pdf": "https://arxiv.org/pdf/2610.16496"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.30903",
+            "ids": {
+              "arxiv": "2606.30903",
+              "s2": "affeeee05915a64306d4e27c86e62a9cf7de9e46"
+            },
+            "title": "Cosmological Concordance in an Especially Opaque Universe: A Tentative Cosmological Detection of Physical Neutrino Mass in $\\Lambda$CDM",
+            "year": 2026,
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.30903",
+              "pdf": "https://arxiv.org/pdf/2606.30903"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "s2:202a33756e6d63dfac8cab470bc7603ae3f44eb7",
+            "ids": {
+              "s2": "202a33756e6d63dfac8cab470bc7603ae3f44eb7"
+            },
+            "title": "Updated 1.1% Precision Values of the Hubble Constant with Corrected Pantheon+ and Dark Energy Survey (DES)-DOVEKIE Type Ia Supernovae",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/202a33756e6d63dfac8cab470bc7603ae3f44eb7"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:2202.04077",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "doi:10.3847/1538-4357/adc0a5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:2006.03599",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:0706.0755",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:1401.3317",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:2006.10256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:2112.03864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:astro-ph/0309134",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:2506.05471",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "doi:10.1086/167900",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:1603.03823",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:astro-ph/9710327",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "doi:10.1086/145971",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:astro-ph/9805201",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:astro-ph/0009005",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:2501.06664",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:1807.06209",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.19424",
+          "target": "arxiv:1801.02634",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.00776",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.21169",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.18131",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.16191",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05853",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.25278",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.17422",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.16496",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.30903",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:202a33756e6d63dfac8cab470bc7603ae3f44eb7",
+          "target": "arxiv:2601.19424",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2202.04077",
+          "target": "doi:10.1086/167900",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2202.04077",
+          "target": "arxiv:2112.03864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2202.04077",
+          "target": "arxiv:astro-ph/9805201",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2202.04077",
+          "target": "arxiv:astro-ph/9710327",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adc0a5",
+          "target": "arxiv:1807.06209",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adc0a5",
+          "target": "arxiv:1603.03823",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adc0a5",
+          "target": "arxiv:2112.03864",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adc0a5",
+          "target": "arxiv:1401.3317",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adc0a5",
+          "target": "arxiv:2202.04077",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adc0a5",
+          "target": "arxiv:astro-ph/9805201",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3847/1538-4357/adc0a5",
+          "target": "arxiv:astro-ph/9710327",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2006.03599",
+          "target": "doi:10.1086/145971",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1401.3317",
+          "target": "arxiv:astro-ph/9805201",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2006.10256",
+          "target": "arxiv:1801.02634",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2112.03864",
+          "target": "arxiv:2202.04077",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2112.03864",
+          "target": "arxiv:1801.02634",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:astro-ph/0309134",
+          "target": "doi:10.1086/145971",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:astro-ph/0309134",
+          "target": "arxiv:astro-ph/0009005",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:astro-ph/0309134",
+          "target": "arxiv:astro-ph/9710327",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.03823",
+          "target": "arxiv:astro-ph/9805201",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1603.03823",
+          "target": "arxiv:astro-ph/9710327",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:astro-ph/9710327",
+          "target": "doi:10.1086/167900",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:astro-ph/9805201",
+          "target": "doi:10.1086/167900",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:astro-ph/0009005",
+          "target": "doi:10.1086/145971",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.00776",
+          "target": "arxiv:2506.05471",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.00776",
+          "target": "arxiv:astro-ph/9805201",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.21169",
+          "target": "arxiv:2506.05471",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.21169",
+          "target": "doi:10.3847/1538-4357/adc0a5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.21169",
+          "target": "arxiv:2202.04077",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.21169",
+          "target": "arxiv:2504.00776",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.18131",
+          "target": "arxiv:2006.10256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.18131",
+          "target": "arxiv:1807.06209",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.16191",
+          "target": "arxiv:2603.18131",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05853",
+          "target": "arxiv:2602.21169",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05853",
+          "target": "arxiv:2504.00776",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05853",
+          "target": "arxiv:2506.05471",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.05853",
+          "target": "arxiv:astro-ph/9805201",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.25278",
+          "target": "arxiv:2504.00776",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.25278",
+          "target": "arxiv:2506.05471",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.16496",
+          "target": "arxiv:2202.04077",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.16496",
+          "target": "arxiv:astro-ph/9805201",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.30903",
+          "target": "arxiv:2603.18131",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.30903",
+          "target": "arxiv:2202.04077",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 19,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.29238",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.29238",
+            "ids": {
+              "arxiv": "2612.29238"
+            },
+            "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+            "year": 2026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.29238",
+              "pdf": "https://arxiv.org/pdf/2612.29238"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.29238: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29238/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.29072",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.29072",
+            "ids": {
+              "arxiv": "2612.29072"
+            },
+            "title": "PEAR-Go: Learning to Use Robots Efficiently",
+            "year": 2026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.29072",
+              "pdf": "https://arxiv.org/pdf/2612.29072"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.29072: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29072/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

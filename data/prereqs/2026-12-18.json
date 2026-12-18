@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:39:15.842606Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2601.19424",
+      "pick_title": "Union3.1: Reducing Systematics in Supernova Cosmology with Self-consistent Measurements of Host Galaxy Properties for 2000 Type Ia Supernovae",
+      "source": "s2",
+      "references_seen": 94,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2202.04077",
+            "ids": {
+              "arxiv": "2202.04077",
+              "doi": "10.3847/1538-4357/ac8e04",
+              "s2": "433e562d53343236d9dca84c008d1200dbbf861b"
+            },
+            "title": "The Pantheon+ Analysis: Cosmological Constraints",
+            "year": 2022,
+            "venue": "Astrophysical Journal",
+            "citations": 1352,
+            "influential_citations": 142,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2202.04077",
+              "pdf": "https://arxiv.org/pdf/2202.04077",
+              "doi": "https://doi.org/10.3847/1538-4357/ac8e04"
+            }
+          },
+          "label": "background",
+          "score": 6.583,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.4k citations"
+          ],
+          "quote": "Using this corrected set of Pantheon + SN distances, we rederive their constraint on Ω m and find Ω m = 0.342 ± 0.018, a 0.6 σ increase over their original published result of Ω m = 0.332 ± 0.018 ( D. Brout et al. 2022a ) , and in excellent agreement with the Union3.",
+          "supports": [
+            "arxiv:2601.19424"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.3847/1538-4357/adc0a5",
+            "ids": {
+              "doi": "10.3847/1538-4357/adc0a5",
+              "s2": "660e9c1119c92488543757651e5ce0d6f3d0f99d"
+            },
+            "title": "Union through UNITY: Cosmology with 2000 SNe Using a Unified Bayesian Framework",
+            "year": 2025,
+            "venue": "Astrophysical Journal",
+            "citations": 246,
+            "influential_citations": 21,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/660e9c1119c92488543757651e5ce0d6f3d0f99d",
+              "doi": "https://doi.org/10.3847/1538-4357/adc0a5"
+            }
+          },
+          "label": "background",
+          "score": 6.085,
+          "reasons": [
+            "Influential reference for this paper",
+            "246 citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "…is accelerating ( A. G. Riess et al. 1998; S. Perlmutter et al. 1999 ) , and continue to provide unique constraints on dark energy in the present landscape of precision cosmology ( D. Scolnic et al. 2022; DES Collaboration et al. 2024; DESI Collaboration et al. 2025; D. Rubin et al. 2025a ) .",
+          "supports": [
+            "arxiv:2601.19424"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2006.03599",
+            "ids": {
+              "arxiv": "2006.03599",
+              "doi": "10.3847/1538-4357/abbfa7",
+              "s2": "018f31e81f1e64daf726222231d783111f71fee4"
+            },
+            "title": "How Well Can We Measure the Stellar Mass of a Galaxy: The Impact of the Assumed Star Formation History Model in SED Fitting",
+            "year": 2020,
+            "venue": "Astrophysical Journal",
+            "citations": 117,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2006.03599",
+              "pdf": "https://arxiv.org/pdf/2006.03599",
+              "doi": "https://doi.org/10.3847/1538-4357/abbfa7"
+            }
+          },
+          "label": "background",
+          "score": 5.246,
+          "reasons": [
+            "Influential reference for this paper",
+            "117 citations"
+          ],
+          "quote": "…if one assumes a Salpeter IMF to infer the mass for some set of galaxy photometry, the returned mass will be on average 0.2 dex larger than if one were to fit the same photometry with either a Kroupa or Chabrier IMF instead, which would agree with each other to 0.03 dex ( S. Lower et al. 2020 ) .",
+          "supports": [
+            "arxiv:2601.19424"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.29238",
+      "pick_title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.29238: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29238/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2612.29238: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.29238?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.29072",
+      "pick_title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.29072: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29072/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2612.29072: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.29072?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

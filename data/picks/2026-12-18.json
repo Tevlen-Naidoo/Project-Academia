@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:39:07.052852Z",
+  "candidates_file": "candidates/2026-12-18.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "astronomy",
+      "funnel": "waves",
+      "score": 0.9046,
+      "adjusted": 0.9046,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9429,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.6379,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "19 citations, about 19 a month · Published in Astrophysical Journal",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2601.19424",
+        "ids": {
+          "arxiv": "2601.19424",
+          "doi": "10.3847/1538-4357/aeb099",
+          "s2": "e74c284b4283f86b406af177347964e519142701",
+          "openalex": "W7125948315"
+        },
+        "title": "Union3.1: Reducing Systematics in Supernova Cosmology with Self-consistent Measurements of Host Galaxy Properties for 2000 Type Ia Supernovae",
+        "authors": [
+          {
+            "name": "Taylor J. Hoyt",
+            "affiliation": null
+          },
+          {
+            "name": "David Rubin",
+            "affiliation": null
+          },
+          {
+            "name": "Greg Aldering",
+            "affiliation": null
+          },
+          {
+            "name": "Saul Perlmutter",
+            "affiliation": null
+          },
+          {
+            "name": "Andrei Cuceu",
+            "affiliation": null
+          },
+          {
+            "name": "R. Gupta",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Photometrically derived distances of Type Ia supernovae (SNe Ia) rely on a ∼5% empirical correction based on host galaxy properties, e.g., global stellar mass. Unbiased cosmology inference therefore requires the self-consistent determination of host properties across the full range of redshifts probed, which we undertake here for approximately 2000 SNe in the Union3 compilation (now Union3.1). We use homogeneous optical-infrared photometry from the DESI Legacy Imaging Surveys to infer global galaxy properties using the stellar population synthesis and SED-fitting code Prospector. We find that the host masses of z < 0.10 SNe in Union3 were on average overestimated, while the opposite was true for z < 0.15 SNe in Pantheon+. After correction, the two studies’ average distance modulus estimated for low-redshift SNe, previously >0.03 mag discrepant, came into 0.01 mag agreement. Updating the UNITY supernova (SN) analysis, we find the uncertainties on all standardization parameters shrink to 0.6–0.9× their previous sizes. For flat Λ cold dark matter (CDM), we find from SNe alone Ω m = 0.34 4 − 0.025 + 0.026 (a −0.4 σ shift from Union3). We then combine with measurements of baryon acoustic oscillations and the cosmic microwave background exactly as done by DESI DR2 and find for flat w 0 w a CDM, w 0 = −0.719 ± 0.084 and w a = − 0.9 5 − 0.26 + 0.29, corresponding to 3.4 σ evidence against a cosmological constant (down from 3.8 σ per DESI-DR2+Planck+Union3). Updating the DESI-DR2+Planck+SN combined probe analysis with the recent Dovekie recalibration of DES-SN5YR or the updated Pantheon+, we find 3.4 σ (was 4.2 σ before Dovekie) and 3.2 σ (was 2.8 σ before our correction to Pantheon+) evidence, respectively, against a cosmological constant—a significantly improved consistency between SN analyses.",
+        "tldr": null,
+        "topics": [
+          "astronomy"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-18",
+          "submitted": null,
+          "published": "2026-11-18"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Astrophysical Journal",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 19,
+          "influential": 3,
+          "last_12_months": 59,
+          "per_month": 19.0,
+          "by_year": {
+            "2026": 59
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2601.19424",
+          "pdf": "https://arxiv.org/pdf/2601.19424",
+          "doi": "https://doi.org/10.3847/1538-4357/aeb099",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-18T09:34:34.064877Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 0.9237,
+      "adjusted": 0.7851,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9618,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "49 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.29238",
+        "ids": {
+          "arxiv": "2612.29238",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "authors": [
+          {
+            "name": "Juanxi Tian",
+            "affiliation": null
+          },
+          {
+            "name": "Jiadong Hou",
+            "affiliation": null
+          },
+          {
+            "name": "Xin Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Baiang Li",
+            "affiliation": null
+          },
+          {
+            "name": "Boxue Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Hanqing Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Zhenhao Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Haitian Zheng",
+            "affiliation": null
+          },
+          {
+            "name": "Zhifei Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Truong Nguyen",
+            "affiliation": null
+          },
+          {
+            "name": "Jianfei Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Yeying Jin",
+            "affiliation": null
+          },
+          {
+            "name": "Ming-Hsuan Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Felix Heide",
+            "affiliation": null
+          },
+          {
+            "name": "Wei Xiong",
+            "affiliation": null
+          },
+          {
+            "name": "Enze Xie",
+            "affiliation": null
+          },
+          {
+            "name": "Wanhua Li",
+            "affiliation": null
+          }
+        ],
+        "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
+        "tldr": null,
+        "topics": [
+          "vision"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-18",
+          "submitted": "2026-12-17",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 49,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.29238",
+          "pdf": "https://arxiv.org/pdf/2612.29238",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-18T09:34:34.064877Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.8951,
+      "adjusted": 0.7608,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9149,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "34 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.29072",
+        "ids": {
+          "arxiv": "2612.29072",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "PEAR-Go: Learning to Use Robots Efficiently",
+        "authors": [
+          {
+            "name": "Zigeng Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Zhenxiong Tan",
+            "affiliation": null
+          },
+          {
+            "name": "Ruonan Yu",
+            "affiliation": null
+          },
+          {
+            "name": "Xinchao Wang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+        "tldr": null,
+        "topics": [
+          "robotics"
+        ],
+        "source_categories": [
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-18",
+          "submitted": "2026-12-17",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 34,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.29072",
+          "pdf": "https://arxiv.org/pdf/2612.29072",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-18T09:34:34.064877Z"
+      }
+    }
+  ]
+}
