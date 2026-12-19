@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:14:56.871169Z",
+  "candidates_file": "candidates/2026-12-19.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 0.8557,
+      "adjusted": 0.8557,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9191,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.4412,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in Neural Information Processing Systems · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.28269",
+        "ids": {
+          "arxiv": "2612.28269",
+          "doi": null,
+          "s2": "af678555cf75a8d991207223064dc5f2e1d7b6a1",
+          "openalex": null
+        },
+        "title": "Demystifying Black-box Models with Symbolic Metamodels",
+        "authors": [
+          {
+            "name": "Ahmed M. Alaa",
+            "affiliation": null
+          },
+          {
+            "name": "Mihaela van der Schaar",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Understanding the predictions of a machine learning model can be as crucial as the model's accuracy in many application domains. However, the black-box nature of most highly-accurate (complex) models is a major hindrance to their interpretability. To address this issue, we introduce the symbolic metamodeling framework --- a general methodology for interpreting predictions by converting black-box models into white-box functions that are understandable to human subjects. A symbolic metamodel is a model of a model, i.e., a surrogate model of a trained (machine learning) model expressed through a succinct symbolic expression that comprises familiar mathematical functions and can be subjected to symbolic manipulation. We parameterize metamodels using Meijer G-functions --- a class of complex-valued contour integrals that depend on real-valued parameters, and whose solutions reduce to familiar algebraic, analytic and closed-form functions for different parameter settings. This parameterization enables efficient optimization of metamodels via gradient descent, and allows discovering the functional forms learned by a model with minimal a priori assumptions. We show that symbolic metamodeling provides a generalized framework for model interpretation --- many common forms of model explanation can be analytically derived from a symbolic metamodel.",
+        "tldr": "It is shown that symbolic metamodeling provides an all-encompassing framework for model interpretation — all common forms of global and local explanations of a model can be analytically derived from its symbolic meetamodel.",
+        "topics": [
+          "ml"
+        ],
+        "source_categories": [
+          "cs.LG"
+        ],
+        "dates": {
+          "first_seen": "2026-12-19",
+          "submitted": "2026-12-17",
+          "published": "2026-12-17"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Neural Information Processing Systems",
+          "venue_type": "conference",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 114,
+          "influential": 6,
+          "last_12_months": null,
+          "per_month": 114.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.28269",
+          "pdf": "https://arxiv.org/pdf/2612.28269",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-19T09:11:42.463853Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "graph-theory",
+      "funnel": "waves",
+      "score": 0.9306,
+      "adjusted": 0.7445,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9531,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.7344,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "8 citations, about 5 a month · Published in Proceedings of the National Academy of Sciences of the United States of America",
+      "repick": true,
+      "paper": {
+        "id": "arxiv:2603.20104",
+        "ids": {
+          "arxiv": "2603.20104",
+          "doi": "10.1073/pnas.2615757123",
+          "s2": "4ce3769d8e9abc07f2d1f1b1a71f7a4b6fe475ed",
+          "openalex": "W7140145270"
+        },
+        "title": "Computation and sampling for Schubert specializations",
+        "authors": [
+          {
+            "name": "David Anderson",
+            "affiliation": null
+          },
+          {
+            "name": "Greta Panova",
+            "affiliation": null
+          },
+          {
+            "name": "Leonid Petrov",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We study a problem at the interface of enumerative algebraic geometry, algebraic combinatorics, and the statistical mechanics of vertex models with long-range interactions. We develop methods to explore the values [Formula: see text] of Schubert polynomials (called principal specializations), which count reduced bumpless pipe dreams (RBPDs) with boundary permutation [Formula: see text]. We exhibit counterexamples to the conjecture of Merzon and Smirnov that [Formula: see text] is maximized on layered permutations; the smallest such example we find is at n = 17. Despite the counterexamples, we present bounds that support a refined conjecture that the maximum of [Formula: see text] over all [Formula: see text] grows at the same asymptotic rate as the maximum over layered permutations (found by Morales, Pak, and Panova). We implement and benchmark four recurrences for Schubert specializations: the descent formula of Macdonald, the transition formula of Lascoux-Schützenberger, the cotransition formula of Knutson, and the formula of Billey, Jockusch, and Stanley. We also explore typical random permutations drawn with probability proportional to [Formula: see text], equivalently from uniformly random RBPDs. Our simulations reveal a permuton-like limit analogous to the Grothendieck setting studied by Morales, Panova, Petrov, and Yeliussizov. For sampling, we show that the standard monotone Coupling From The Past framework does not apply to RBPDs, leaving exact uniform sampling open. To bypass this, we develop an efficient Markov chain Monte Carlo sampler augmented with macroscopic \"droop\" updates that preserve connectivity and accelerate mixing. Our publicly available fast implementations reach n = 20 for exact computation of [Formula: see text] and n = 100 for Markov chain Monte Carlo sampling using a chain whose stationary distribution is uniform on RBPDs (run on a cluster).",
+        "tldr": "It is shown that reducedness breaks the sublattice property of the ASM lattice, preventing monotone CFTP and causing false coalescence, and an efficient MCMC sampler with macroscopic \"droop\" updates for connectivity and fast mixing is developed.",
+        "topics": [
+          "graph-theory",
+          "theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-19",
+          "submitted": null,
+          "published": "2026-10-29"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 8,
+          "influential": 2,
+          "last_12_months": 8,
+          "per_month": 4.775,
+          "by_year": {
+            "2026": 8,
+            "2025": 2
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2603.20104",
+          "pdf": "https://arxiv.org/pdf/2603.20104",
+          "doi": "https://doi.org/10.1073/pnas.2615757123",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-19T09:11:42.463853Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.7225,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7422,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.881,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "2 upvotes on Hugging Face · Accepted at WACV 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.20218",
+        "ids": {
+          "arxiv": "2612.20218",
+          "doi": null,
+          "s2": "4d2c90db354e028bd21c2170915bf984ccb47a76",
+          "openalex": "W7252441045"
+        },
+        "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+        "authors": [
+          {
+            "name": "Faisal Ahmed",
+            "affiliation": null
+          },
+          {
+            "name": "John Quarles",
+            "affiliation": null
+          },
+          {
+            "name": "Kevin Desai",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet place it in the wrong direction after the camera turns. Recent benchmarks test this ability. They report one pooled accuracy per model, and guard against guessing with balanced answers, human references and text-only controls. By that measure the strongest models look close to solving the task. We show that a pooled score hides a failure those guards do not catch. These benchmarks ask where an object will be after a stated camera turn, and that turn alone rules out some answers. A model can therefore score well from the turn and never use the image. We call this an action-only shortcut. We present EgoShift, a benchmark of 12,786 questions in simulated indoor scenes. A model must match an object across two views, say where it lies after a stated turn, and judge whether it is visible, out of view, or hidden. Our main contribution is a test for the shortcut. The camera geometry determines which answers each turn can produce. We compute the highest score the shortcut can reach, then build every turn to sit exactly there. The test catches what the usual guards miss. An earlier version of our data looked balanced, yet a system that saw only the stated turn scored 72.3%. Across 36 systems, accuracy does not fall as the turn grows larger. At $90^\\circ$ and $180^\\circ$ no frontier configuration scores above 50%, and most give the same answer they give with no image. Trained annotators score far higher. A benchmark whose questions state an action should report accuracy per action. A pooled number reports progress that has not happened. The benchmark, model responses and audit code are public at https://github.com/UTSA-VIRLab/EgoShift.",
+        "tldr": "This work presents EgoShift, a benchmark of 12,786 questions in simulated indoor scenes that asks a model to match an object across two views, say where it lies after a stated turn, and judge whether it is visible, out of view, or hidden, and presents a test for the shortcut.",
+        "topics": [
+          "ai",
+          "vision",
+          "image-processing",
+          "robotics"
+        ],
+        "source_categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "dates": {
+          "first_seen": "2026-12-19",
+          "submitted": "2026-12-12",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "WACV 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 1,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 1.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 2,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.20218",
+          "pdf": "https://arxiv.org/pdf/2612.20218",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-19T09:11:42.463853Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:15:15.358004Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.28269",
+      "pick_title": "Demystifying Black-box Models with Symbolic Metamodels",
+      "source": "s2",
+      "references_seen": 39,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:1704.02685",
+            "ids": {
+              "arxiv": "1704.02685",
+              "doi": "10.48550/arxiv.1704.02685",
+              "s2": "1a2118bed729579528deb51e745d58dd3629baf6"
+            },
+            "title": "Learning Important Features Through Propagating Activation Differences",
+            "year": 2017,
+            "venue": "International Conference on Machine Learning",
+            "citations": 5214,
+            "influential_citations": 488,
+            "is_review": true,
+            "tldr": "DeepLIFT (Deep Learning Important FeaTures), a method for decomposing the output prediction of a neural network on a specific input by backpropagating the contributions of all neurons in the network to every feature of the input, is presented.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1704.02685",
+              "pdf": "https://arxiv.org/pdf/1704.02685",
+              "doi": "https://doi.org/10.48550/arxiv.1704.02685"
+            }
+          },
+          "label": "read_first",
+          "score": 9.818,
+          "reasons": [
+            "Influential reference for this paper",
+            "Cited for its method",
+            "5.2k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "Examples for methods that provide this type of explanation include SHAP [1], INVASE [6], DeepLIFT [8], L2X [15], LIME [10, 16], GAM [37], and Saliency maps [39].",
+          "supports": [
+            "arxiv:2612.28269"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.7287/peerj.preprints.2083v2",
+            "ids": {
+              "doi": "10.7287/peerj.preprints.2083v2",
+              "s2": "3d1b34384499f77bf317b01594c8c60af212582b"
+            },
+            "title": "SymPy: Symbolic computing in Python",
+            "year": 2017,
+            "venue": "PeerJ Preprints",
+            "citations": 2267,
+            "influential_citations": 167,
+            "is_review": false,
+            "tldr": "The architecture of SymPy is presented, a description of its features, and a discussion of select domain specific submodules are discussed, to become the standard symbolic library for the scientific Python ecosystem.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3d1b34384499f77bf317b01594c8c60af212582b",
+              "doi": "https://doi.org/10.7287/peerj.preprints.2083v2"
+            }
+          },
+          "label": "read_first",
+          "score": 8.797,
+          "reasons": [
+            "Influential reference for this paper",
+            "Cited for its method",
+            "2.3k citations"
+          ],
+          "quote": "A detailed illustrative example for the different symbolic expressions that G functions take on a 2D parameter space is provided in Appendix A. Tables of equivalence between G functions and familiar functions can be found in [38], or computed using programs such as Mathematica [17] and Sympy [19].",
+          "supports": [
+            "arxiv:2612.28269"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1802.07814",
+            "ids": {
+              "arxiv": "1802.07814",
+              "doi": "10.48550/arxiv.1802.07814",
+              "s2": "7ccc073c58f9be247eaa56bae37bea652c17ce29"
+            },
+            "title": "Learning to Explain: An Information-Theoretic Perspective on Model Interpretation",
+            "year": 2018,
+            "venue": "International Conference on Machine Learning",
+            "citations": 710,
+            "influential_citations": 111,
+            "is_review": false,
+            "tldr": "An efficient variational approximation to the mutual information is developed, and the effectiveness of the method is shown on a variety of synthetic and real data sets using both quantitative metrics and human evaluation.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1802.07814",
+              "pdf": "https://arxiv.org/pdf/1802.07814",
+              "doi": "https://doi.org/10.48550/arxiv.1802.07814"
+            }
+          },
+          "label": "background",
+          "score": 8.306,
+          "reasons": [
+            "Influential reference for this paper",
+            "Cited for its method",
+            "710 citations"
+          ],
+          "quote": "Examples for methods that provide this type of explanation include SHAP [1], INVASE [6], DeepLIFT [8], L2X [15], LIME [10, 16], GAM [37], and Saliency maps [39].",
+          "supports": [
+            "arxiv:2612.28269"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1214/ss/1177013604",
+            "ids": {
+              "doi": "10.1214/ss/1177013604",
+              "s2": "972eee57d686a4f520e7d6c769423c723887e615"
+            },
+            "title": "Generalized Additive Models",
+            "year": 1986,
+            "citations": 13694,
+            "influential_citations": 1236,
+            "is_review": false,
+            "tldr": "Exible statistical methods that may be used to identify and characterize nonlinear regression eeects are described, called generalized additive models.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/972eee57d686a4f520e7d6c769423c723887e615",
+              "doi": "https://doi.org/10.1214/ss/1177013604"
+            }
+          },
+          "label": "background",
+          "score": 7.855,
+          "reasons": [
+            "Influential reference for this paper",
+            "14k citations"
+          ],
+          "quote": "Examples for methods that provide this type of explanation include SHAP [1], INVASE [6], DeepLIFT [8], L2X [15], LIME [10, 16], GAM [37], and Saliency maps [39].",
+          "supports": [
+            "arxiv:2612.28269"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1705.07874",
+            "ids": {
+              "arxiv": "1705.07874",
+              "doi": "10.48550/arxiv.1705.07874",
+              "s2": "442e10a3c6640ded9408622005e3c2a8906ce4c2"
+            },
+            "title": "A Unified Approach to Interpreting Model Predictions",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 50094,
+            "influential_citations": 4452,
+            "is_review": false,
+            "tldr": "A unified framework for interpreting predictions, SHAP (SHapley Additive exPlanations), which unifies six existing methods and presents new methods that show improved computational performance and/or better consistency with human intuition than previous approaches.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1705.07874",
+              "pdf": "https://arxiv.org/pdf/1705.07874",
+              "doi": "https://doi.org/10.48550/arxiv.1705.07874"
+            }
+          },
+          "label": "background",
+          "score": 7.584,
+          "reasons": [
+            "Cited for its method",
+            "50k citations"
+          ],
+          "quote": "Examples for methods that provide this type of explanation include SHAP [1], INVASE [6], DeepLIFT [8], L2X [15], LIME [10, 16], GAM [37], and Saliency maps [39].",
+          "supports": [
+            "arxiv:2612.28269"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:dc52d1ede1b90bf9d296bc5b34c9310b7eaa99a2",
+            "ids": {
+              "s2": "dc52d1ede1b90bf9d296bc5b34c9310b7eaa99a2"
+            },
+            "title": "The mnist database of handwritten digits",
+            "year": 2005,
+            "citations": 7813,
+            "influential_citations": 1235,
+            "is_review": false,
+            "tldr": "An improved articulated bar flail having shearing edges for efficiently shredding materials and an improved shredder cylinder with a plurality of these flails circumferentially spaced and pivotally attached to the periphery of a rotatable shaft are disclosed.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/dc52d1ede1b90bf9d296bc5b34c9310b7eaa99a2"
+            }
+          },
+          "label": "foundation",
+          "score": 4.66,
+          "reasons": [
+            "Foundation under “Learning Important Features Through Propagating Activation Differences”",
+            "Builds on “The mnist database of handwritten digits”",
+            "7.8k citations"
+          ],
+          "supports": [
+            "arxiv:2612.28269"
+          ],
+          "chain": [
+            "arxiv:1704.02685",
+            "s2:dc52d1ede1b90bf9d296bc5b34c9310b7eaa99a2"
+          ]
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/mcse.2007.55",
+            "ids": {
+              "doi": "10.1109/mcse.2007.55",
+              "s2": "e32d87e725bad44d368921ca9a99792e3cfcdb1a"
+            },
+            "title": "Matplotlib: A 2D Graphics Environment",
+            "year": 2007,
+            "venue": "Comput. Sci. Eng.",
+            "citations": 27597,
+            "influential_citations": 2773,
+            "is_review": false,
+            "tldr": "Matplotlib is a 2D graphics package used for Python for application development, interactive scripting, and publication-quality image generation across user interfaces and operating systems.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e32d87e725bad44d368921ca9a99792e3cfcdb1a",
+              "doi": "https://doi.org/10.1109/mcse.2007.55"
+            }
+          },
+          "label": "foundation",
+          "score": 5.274,
+          "reasons": [
+            "Foundation under “SymPy: Symbolic computing in Python”",
+            "Builds on “Matplotlib: A 2D Graphics Environment”",
+            "28k citations"
+          ],
+          "supports": [
+            "arxiv:2612.28269"
+          ],
+          "chain": [
+            "doi:10.7287/peerj.preprints.2083v2",
+            "doi:10.1109/mcse.2007.55"
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2603.20104",
+      "pick_title": "Computation and sampling for Schubert specializations",
+      "source": "s2",
+      "references_seen": 22,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "s2:e7a224b0983a2b858b89684a26cada1f3567081d",
+            "ids": {
+              "s2": "e7a224b0983a2b858b89684a26cada1f3567081d"
+            },
+            "title": "accuracy and stability of numerical algorithms",
+            "year": 1991,
+            "citations": 3122,
+            "influential_citations": 435,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e7a224b0983a2b858b89684a26cada1f3567081d"
+            }
+          },
+          "label": "background",
+          "score": 4.115,
+          "reasons": [
+            "3.1k citations"
+          ],
+          "supports": [
+            "arxiv:2603.20104"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s41586-023-06924-6",
+            "ids": {
+              "doi": "10.1038/s41586-023-06924-6",
+              "s2": "d32ba88571141ed0ebe7aeefbaa4ccaf8cda7be3"
+            },
+            "title": "Mathematical discoveries from program search with large language models",
+            "year": 2023,
+            "venue": "Nature",
+            "citations": 1880,
+            "influential_citations": 78,
+            "is_review": false,
+            "tldr": "This work introduces FunSearch (short for searching in the function space), an evolutionary procedure based on pairing a pretrained LLM with a systematic evaluator that demonstrates the effectiveness of this approach to surpass the best-known results in important problems, pushing the boundary of existing LLM-based approaches.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d32ba88571141ed0ebe7aeefbaa4ccaf8cda7be3",
+              "doi": "https://doi.org/10.1038/s41586-023-06924-6"
+            }
+          },
+          "label": "background",
+          "score": 3.568,
+          "reasons": [
+            "1.9k citations"
+          ],
+          "supports": [
+            "arxiv:2603.20104"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:math/0312099",
+            "ids": {
+              "arxiv": "math/0312099",
+              "doi": "10.1007/s00440-006-0050-1",
+              "s2": "1fa66d0642095793fb753f90358cbc284629966e"
+            },
+            "title": "Gaussian free fields for mathematicians",
+            "year": 2003,
+            "citations": 529,
+            "influential_citations": 30,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/math/0312099",
+              "pdf": "https://arxiv.org/pdf/math/0312099",
+              "doi": "https://doi.org/10.1007/s00440-006-0050-1"
+            }
+          },
+          "label": "background",
+          "score": 3.425,
+          "reasons": [
+            "529 citations",
+            "Survey: a good entry point"
+          ],
+          "supports": [
+            "arxiv:2603.20104"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.20218",
+      "pick_title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "source": "s2",
+      "references_seen": 42,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2505.23764",
+            "ids": {
+              "arxiv": "2505.23764",
+              "doi": "10.48550/arxiv.2505.23764",
+              "s2": "054b40c7582366866f0a35160469ead3750fcab1"
+            },
+            "title": "MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 314,
+            "influential_citations": 41,
+            "is_review": false,
+            "tldr": "This work introduces MMSI-Bench, a VQA benchmark dedicated to multi-image spatial intelligence, and provides an automated error analysis pipeline that diagnoses four dominant failure modes, including grounding errors, overlap-matching and scene-reconstruction errors, and spatial-logic errors, offering insights for advancing spatial intelligence.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.23764",
+              "pdf": "https://arxiv.org/pdf/2505.23764",
+              "doi": "https://doi.org/10.48550/arxiv.2505.23764"
+            }
+          },
+          "label": "background",
+          "score": 5.81,
+          "reasons": [
+            "Influential reference for this paper",
+            "314 citations"
+          ],
+          "quote": "…PCSR[4] turninginplace;limitedview eightperspectivetasks CVT[31] targetviewwithheld angleandcycleconsistency MMSI/MindCube[32,40] spatialmodelsacrossviews multi-image;blindandhumanrefs ReasonMatch/CVS[24,44] wide-baselinecorrespondence matching,grounding,viewpointID…",
+          "supports": [
+            "arxiv:2612.20218"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.04655",
+            "ids": {
+              "arxiv": "2511.04655",
+              "doi": "10.48550/arxiv.2511.04655",
+              "s2": "2154ab7d1741e093df8ed0361f63f636185d213f"
+            },
+            "title": "Benchmark Designers Should \"Train on the Test Set\" to Expose Exploitable Non-Visual Shortcuts",
+            "year": 2025,
+            "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
+            "citations": 50,
+            "influential_citations": 4,
+            "is_review": false,
+            "tldr": "It is argued that benchmark designers should \"train on the test set\": probe the artifact they release for exploitable patterns, and release VSI-Bench-Debiased, which lowers a fine-tuned model's blind score from 44.7 to 32.7.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.04655",
+              "pdf": "https://arxiv.org/pdf/2511.04655",
+              "doi": "https://doi.org/10.48550/arxiv.2511.04655"
+            }
+          },
+          "label": "background",
+          "score": 4.716,
+          "reasons": [
+            "Influential reference for this paper",
+            "50 citations"
+          ],
+          "quote": "ClosestoverlapwithEgoShift Evaluationemphasis SCOPE[18] updatingandocclusion,8views consistency;blindandhumanrefs PCSR[4] turninginplace;limitedview eightperspectivetasks CVT[31] targetviewwithheld angleandcycleconsistency MMSI/MindCube[32,40] spatialmodelsacrossviews multi-image;blindandhumanrefs …",
+          "supports": [
+            "arxiv:2612.20218"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1612.00837",
+            "ids": {
+              "arxiv": "1612.00837",
+              "doi": "10.1007/s11263-018-1116-0",
+              "s2": "7e232313a59d735ef7c8a9f4cc7bc980a29deb5e"
+            },
+            "title": "Making the V in VQA Matter: Elevating the Role of Image Understanding in Visual Question Answering",
+            "year": 2016,
+            "venue": "International Journal of Computer Vision",
+            "citations": 4931,
+            "influential_citations": 790,
+            "is_review": false,
+            "tldr": "This work balances the popular VQA dataset by collecting complementary images such that every question in the authors' balanced dataset is associated with not just a single image, but rather a pair of similar images that result in two different answers to the question.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1612.00837",
+              "pdf": "https://arxiv.org/pdf/1612.00837",
+              "doi": "https://doi.org/10.1007/s11263-018-1116-0"
+            }
+          },
+          "label": "background",
+          "score": 4.404,
+          "reasons": [
+            "4.9k citations"
+          ],
+          "quote": "This shortcut is a form of the language priors in visual question answering [10, 12].",
+          "supports": [
+            "arxiv:2612.20218"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

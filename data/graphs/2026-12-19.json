@@ -1,0 +1,2570 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:15:15.358004Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.28269",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.28269",
+            "ids": {
+              "arxiv": "2612.28269",
+              "s2": "af678555cf75a8d991207223064dc5f2e1d7b6a1"
+            },
+            "title": "Demystifying Black-box Models with Symbolic Metamodels",
+            "year": 2026,
+            "venue": "Neural Information Processing Systems",
+            "citations": 114,
+            "influential_citations": 6,
+            "is_review": false,
+            "tldr": "It is shown that symbolic metamodeling provides an all-encompassing framework for model interpretation — all common forms of global and local explanations of a model can be analytically derived from its symbolic meetamodel.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.28269",
+              "pdf": "https://arxiv.org/pdf/2612.28269"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1704.02685",
+            "ids": {
+              "arxiv": "1704.02685",
+              "doi": "10.48550/arxiv.1704.02685",
+              "s2": "1a2118bed729579528deb51e745d58dd3629baf6"
+            },
+            "title": "Learning Important Features Through Propagating Activation Differences",
+            "year": 2017,
+            "venue": "International Conference on Machine Learning",
+            "citations": 5214,
+            "influential_citations": 488,
+            "is_review": true,
+            "tldr": "DeepLIFT (Deep Learning Important FeaTures), a method for decomposing the output prediction of a neural network on a specific input by backpropagating the contributions of all neurons in the network to every feature of the input, is presented.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1704.02685",
+              "pdf": "https://arxiv.org/pdf/1704.02685",
+              "doi": "https://doi.org/10.48550/arxiv.1704.02685"
+            }
+          },
+          "role": "read_first"
+        },
+        {
+          "paper": {
+            "id": "doi:10.7287/peerj.preprints.2083v2",
+            "ids": {
+              "doi": "10.7287/peerj.preprints.2083v2",
+              "s2": "3d1b34384499f77bf317b01594c8c60af212582b"
+            },
+            "title": "SymPy: Symbolic computing in Python",
+            "year": 2017,
+            "venue": "PeerJ Preprints",
+            "citations": 2267,
+            "influential_citations": 167,
+            "is_review": false,
+            "tldr": "The architecture of SymPy is presented, a description of its features, and a discussion of select domain specific submodules are discussed, to become the standard symbolic library for the scientific Python ecosystem.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3d1b34384499f77bf317b01594c8c60af212582b",
+              "doi": "https://doi.org/10.7287/peerj.preprints.2083v2"
+            }
+          },
+          "role": "read_first"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1802.07814",
+            "ids": {
+              "arxiv": "1802.07814",
+              "doi": "10.48550/arxiv.1802.07814",
+              "s2": "7ccc073c58f9be247eaa56bae37bea652c17ce29"
+            },
+            "title": "Learning to Explain: An Information-Theoretic Perspective on Model Interpretation",
+            "year": 2018,
+            "venue": "International Conference on Machine Learning",
+            "citations": 710,
+            "influential_citations": 111,
+            "is_review": false,
+            "tldr": "An efficient variational approximation to the mutual information is developed, and the effectiveness of the method is shown on a variety of synthetic and real data sets using both quantitative metrics and human evaluation.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1802.07814",
+              "pdf": "https://arxiv.org/pdf/1802.07814",
+              "doi": "https://doi.org/10.48550/arxiv.1802.07814"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1214/ss/1177013604",
+            "ids": {
+              "doi": "10.1214/ss/1177013604",
+              "s2": "972eee57d686a4f520e7d6c769423c723887e615"
+            },
+            "title": "Generalized Additive Models",
+            "year": 1986,
+            "citations": 13694,
+            "influential_citations": 1236,
+            "is_review": false,
+            "tldr": "Exible statistical methods that may be used to identify and characterize nonlinear regression eeects are described, called generalized additive models.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/972eee57d686a4f520e7d6c769423c723887e615",
+              "doi": "https://doi.org/10.1214/ss/1177013604"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1705.07874",
+            "ids": {
+              "arxiv": "1705.07874",
+              "doi": "10.48550/arxiv.1705.07874",
+              "s2": "442e10a3c6640ded9408622005e3c2a8906ce4c2"
+            },
+            "title": "A Unified Approach to Interpreting Model Predictions",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 50094,
+            "influential_citations": 4452,
+            "is_review": false,
+            "tldr": "A unified framework for interpreting predictions, SHAP (SHapley Additive exPlanations), which unifies six existing methods and presents new methods that show improved computational performance and/or better consistency with human intuition than previous approaches.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1705.07874",
+              "pdf": "https://arxiv.org/pdf/1705.07874",
+              "doi": "https://doi.org/10.48550/arxiv.1705.07874"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:dc52d1ede1b90bf9d296bc5b34c9310b7eaa99a2",
+            "ids": {
+              "s2": "dc52d1ede1b90bf9d296bc5b34c9310b7eaa99a2"
+            },
+            "title": "The mnist database of handwritten digits",
+            "year": 2005,
+            "citations": 7813,
+            "influential_citations": 1235,
+            "is_review": false,
+            "tldr": "An improved articulated bar flail having shearing edges for efficiently shredding materials and an improved shredder cylinder with a plurality of these flails circumferentially spaced and pivotally attached to the periphery of a rotatable shaft are disclosed.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/dc52d1ede1b90bf9d296bc5b34c9310b7eaa99a2"
+            }
+          },
+          "role": "foundation"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/mcse.2007.55",
+            "ids": {
+              "doi": "10.1109/mcse.2007.55",
+              "s2": "e32d87e725bad44d368921ca9a99792e3cfcdb1a"
+            },
+            "title": "Matplotlib: A 2D Graphics Environment",
+            "year": 2007,
+            "venue": "Comput. Sci. Eng.",
+            "citations": 27597,
+            "influential_citations": 2773,
+            "is_review": false,
+            "tldr": "Matplotlib is a 2D graphics package used for Python for application development, interactive scripting, and publication-quality image generation across user interfaces and operating systems.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e32d87e725bad44d368921ca9a99792e3cfcdb1a",
+              "doi": "https://doi.org/10.1109/mcse.2007.55"
+            }
+          },
+          "role": "foundation"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1602.04938",
+            "ids": {
+              "arxiv": "1602.04938",
+              "doi": "10.1145/2939672.2939778",
+              "s2": "c0883f5930a232a9c1ad601c978caede29155979"
+            },
+            "title": "“Why Should I Trust You?”: Explaining the Predictions of Any Classifier",
+            "year": 2016,
+            "venue": "North American Chapter of the Association for Computational Linguistics",
+            "citations": 27264,
+            "influential_citations": 2467,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1602.04938",
+              "pdf": "https://arxiv.org/pdf/1602.04938",
+              "doi": "https://doi.org/10.1145/2939672.2939778"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0375-9474(67)90589-1",
+            "ids": {
+              "doi": "10.1016/0375-9474(67)90589-1",
+              "s2": "b962e6dd7493b8b4e1e20025941b758dc1a59a3f"
+            },
+            "title": "Table Of Integrals Series And Products",
+            "year": 2016,
+            "citations": 13854,
+            "influential_citations": 3471,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b962e6dd7493b8b4e1e20025941b758dc1a59a3f",
+              "doi": "https://doi.org/10.1016/0375-9474(67)90589-1"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:9c01d60a7fcdb5b15abde7f794c3e0aaa42a0162",
+            "ids": {
+              "s2": "9c01d60a7fcdb5b15abde7f794c3e0aaa42a0162"
+            },
+            "title": "Neural Interaction Transparency (NIT): Disentangling Learned Interactions for Improved Interpretability",
+            "year": 2018,
+            "venue": "Neural Information Processing Systems",
+            "citations": 81,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9c01d60a7fcdb5b15abde7f794c3e0aaa42a0162"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5860/choice.35-0327",
+            "ids": {
+              "doi": "10.5860/choice.35-0327",
+              "s2": "5e09f454d4b28fc08b5839e32e915dd30d9abf59"
+            },
+            "title": "Mathematica by Example",
+            "year": 1992,
+            "citations": 53,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5e09f454d4b28fc08b5839e32e915dd30d9abf59",
+              "doi": "https://doi.org/10.5860/choice.35-0327"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1312.6034",
+            "ids": {
+              "arxiv": "1312.6034",
+              "doi": "10.48550/arxiv.1312.6034",
+              "s2": "dc6ac3437f0a6e64e4404b1b9d188394f8a3bf71"
+            },
+            "title": "Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps",
+            "year": 2013,
+            "venue": "International Conference on Learning Representations",
+            "citations": 8969,
+            "influential_citations": 747,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1312.6034",
+              "pdf": "https://arxiv.org/pdf/1312.6034",
+              "doi": "https://doi.org/10.48550/arxiv.1312.6034"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1533/9780857092243.541",
+            "ids": {
+              "doi": "10.1533/9780857092243.541",
+              "s2": "4330ca54cd0b50571e9a61985ad8886866f7fccf"
+            },
+            "title": "A Table of Integrals",
+            "year": 2010,
+            "citations": 8995,
+            "influential_citations": 569,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4330ca54cd0b50571e9a61985ad8886866f7fccf",
+              "doi": "https://doi.org/10.1533/9780857092243.541"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/2487575.2487579",
+            "ids": {
+              "doi": "10.1145/2487575.2487579",
+              "s2": "5b3791047274b9fb7a89bc28f69c70bbd4c4843e"
+            },
+            "title": "Accurate intelligible models with pairwise interactions",
+            "year": 2013,
+            "venue": "Knowledge Discovery and Data Mining",
+            "citations": 846,
+            "influential_citations": 77,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5b3791047274b9fb7a89bc28f69c70bbd4c4843e",
+              "doi": "https://doi.org/10.1145/2487575.2487579"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1090/noti1016",
+            "ids": {
+              "doi": "10.1090/noti1016",
+              "s2": "4d0a9d3e683af9fffe345daedcd828ea3296664e"
+            },
+            "title": "Meijer G-functions: a gentle introduction",
+            "year": 2013,
+            "citations": 112,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4d0a9d3e683af9fffe345daedcd828ea3296664e",
+              "doi": "https://doi.org/10.1090/noti1016"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-94-011-3030-1_56",
+            "ids": {
+              "doi": "10.1007/978-94-011-3030-1_56",
+              "s2": "300328d09233d3ada652d6aace66353c3bdb5762"
+            },
+            "title": "On the Representation of Continuous Functions of Several Variables as Superpositions of Continuous Functions of one Variable and Addition",
+            "year": 1991,
+            "citations": 815,
+            "influential_citations": 37,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/300328d09233d3ada652d6aace66353c3bdb5762",
+              "doi": "https://doi.org/10.1007/978-94-011-3030-1_56"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0893-6080(89)90020-8",
+            "ids": {
+              "doi": "10.1016/0893-6080(89)90020-8",
+              "s2": "f22f6972e66bdd2e769fa64b0df0a13063c0c101"
+            },
+            "title": "Multilayer feedforward networks are universal approximators",
+            "year": 1989,
+            "venue": "Neural Networks",
+            "citations": 25618,
+            "influential_citations": 621,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f22f6972e66bdd2e769fa64b0df0a13063c0c101",
+              "doi": "https://doi.org/10.1016/0893-6080(89)90020-8"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3322/caac.21339",
+            "ids": {
+              "doi": "10.3322/caac.21339",
+              "s2": "29fe33fb7e8d34c15f9a424099f570dc500a8172"
+            },
+            "title": "AMERICAN JOINT COMMITTEE ON CANCER ACCEPTANCE CRITERIA FOR INCLUSION OF RISK MODELS FOR INDIVIDUALIZED PROGNOSIS IN THE PRACTICE OF PRECISION MEDICINE",
+            "year": 2016,
+            "venue": "Ca",
+            "citations": 287,
+            "influential_citations": 7,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/29fe33fb7e8d34c15f9a424099f570dc500a8172",
+              "doi": "https://doi.org/10.3322/caac.21339"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:0e5793fc79f155a619a50aab2be4f577e87e3f99",
+            "ids": {
+              "s2": "0e5793fc79f155a619a50aab2be4f577e87e3f99"
+            },
+            "title": "INVASE: Instance-wise Variable Selection using Neural Networks",
+            "year": 2018,
+            "venue": "International Conference on Learning Representations",
+            "citations": 208,
+            "influential_citations": 34,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0e5793fc79f155a619a50aab2be4f577e87e3f99"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/bf02551274",
+            "ids": {
+              "doi": "10.1007/bf02551274",
+              "s2": "8da1dda34ecc96263102181448c94ec7d645d085"
+            },
+            "title": "Approximation by superpositions of a sigmoidal function",
+            "year": 1989,
+            "venue": "Math. Control. Signals Syst.",
+            "citations": 11334,
+            "influential_citations": 469,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8da1dda34ecc96263102181448c94ec7d645d085",
+              "doi": "https://doi.org/10.1007/bf02551274"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1186/s13058-017-0852-3",
+            "ids": {
+              "doi": "10.1186/s13058-017-0852-3",
+              "s2": "664123ee22116b4c2a0dae65a9f1c1a04b669b0e"
+            },
+            "title": "An updated PREDICT breast cancer prognostication and treatment benefit prediction model with independent validation",
+            "year": 2017,
+            "venue": "Breast Cancer Research",
+            "citations": 235,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/664123ee22116b4c2a0dae65a9f1c1a04b669b0e",
+              "doi": "https://doi.org/10.1186/s13058-017-0852-3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1804.09331",
+            "ids": {
+              "arxiv": "1804.09331",
+              "doi": "10.1145/3205455.3205539",
+              "s2": "7424160b7d6815f03798ef58b4997214c27ad0a4"
+            },
+            "title": "Where are we now?: a large benchmark study of recent symbolic regression methods",
+            "year": 2018,
+            "venue": "Annual Conference on Genetic and Evolutionary Computation",
+            "citations": 194,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1804.09331",
+              "pdf": "https://arxiv.org/pdf/1804.09331",
+              "doi": "https://doi.org/10.1145/3205455.3205539"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2007.15911",
+            "ids": {
+              "arxiv": "2007.15911",
+              "doi": "10.48550/arxiv.2007.15911",
+              "s2": "d270820653efcf1808eb5008aa21cb99b29035ee"
+            },
+            "title": "The role of explainability in creating trustworthy artificial intelligence for health care: a comprehensive survey of the terminology, design choices, and evaluation strategies",
+            "year": 2020,
+            "venue": "Journal of Biomedical Informatics",
+            "citations": 821,
+            "influential_citations": 34,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2007.15911",
+              "pdf": "https://arxiv.org/pdf/2007.15911",
+              "doi": "https://doi.org/10.48550/arxiv.2007.15911"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2211.10873",
+            "ids": {
+              "arxiv": "2211.10873",
+              "doi": "10.1007/s10462-023-10622-0",
+              "s2": "020f363fb9419903c5a4c9618b6c25718a7c6b97"
+            },
+            "title": "Interpretable scientific discovery with symbolic regression: a review",
+            "year": 2022,
+            "venue": "Artificial Intelligence Review",
+            "citations": 476,
+            "influential_citations": 8,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2211.10873",
+              "pdf": "https://arxiv.org/pdf/2211.10873",
+              "doi": "https://doi.org/10.1007/s10462-023-10622-0"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.scs.2022.103677",
+            "ids": {
+              "doi": "10.1016/j.scs.2022.103677",
+              "s2": "c7bf07aa702fad090f9ed21dc863ae165ba47908"
+            },
+            "title": "Explainable heat-related mortality with random forest and SHapley Additive exPlanations (SHAP) models",
+            "year": 2022,
+            "venue": "Sustainable cities and society",
+            "citations": 337,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c7bf07aa702fad090f9ed21dc863ae165ba47908",
+              "doi": "https://doi.org/10.1016/j.scs.2022.103677"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2106.06427",
+            "ids": {
+              "arxiv": "2106.06427",
+              "doi": "10.48550/arxiv.2106.06427",
+              "s2": "d103f20f0a30eb055d0ae44b3b5b8ab44b0c7913"
+            },
+            "title": "Neural Symbolic Regression that Scales",
+            "year": 2021,
+            "venue": "International Conference on Machine Learning",
+            "citations": 336,
+            "influential_citations": 55,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2106.06427",
+              "pdf": "https://arxiv.org/pdf/2106.06427",
+              "doi": "https://doi.org/10.48550/arxiv.2106.06427"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1371/journal.pdig.0000016",
+            "ids": {
+              "doi": "10.1371/journal.pdig.0000016",
+              "s2": "47e39c0bda654a174402da054fc62042534e9357"
+            },
+            "title": "To explain or not to explain?—Artificial intelligence explainability in clinical decision support systems",
+            "year": 2022,
+            "venue": "PLOS Digital Health",
+            "citations": 240,
+            "influential_citations": 10,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/47e39c0bda654a174402da054fc62042534e9357",
+              "doi": "https://doi.org/10.1371/journal.pdig.0000016"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1002/widm.1493",
+            "ids": {
+              "doi": "10.1002/widm.1493",
+              "s2": "7297439e3d43ac95080c9a572b2a925cdc8f9765"
+            },
+            "title": "Interpretable and explainable machine learning: A methods‐centric overview with concrete examples",
+            "year": 2023,
+            "venue": "WIREs Data. Mining. Knowl. Discov.",
+            "citations": 202,
+            "influential_citations": 4,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7297439e3d43ac95080c9a572b2a925cdc8f9765",
+              "doi": "https://doi.org/10.1002/widm.1493"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2105.05330",
+            "ids": {
+              "arxiv": "2105.05330",
+              "doi": "10.3233/aic-210084",
+              "s2": "da40abf66a805f97964c42c7639f459d8bad36ff"
+            },
+            "title": "Neuro-symbolic artificial intelligence",
+            "year": 2021,
+            "venue": "AI Communications",
+            "citations": 159,
+            "influential_citations": 6,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2105.05330",
+              "pdf": "https://arxiv.org/pdf/2105.05330",
+              "doi": "https://doi.org/10.3233/aic-210084"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2012.01805",
+            "ids": {
+              "arxiv": "2012.01805",
+              "doi": "10.48550/arxiv.2012.01805",
+              "s2": "6784f8a51391142969417cb5df5aec3e48256764"
+            },
+            "title": "Interpretability and Explainability: A Machine Learning Zoo Mini-tour",
+            "year": 2020,
+            "venue": "arXiv.org",
+            "citations": 149,
+            "influential_citations": 9,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2012.01805",
+              "pdf": "https://arxiv.org/pdf/2012.01805",
+              "doi": "https://doi.org/10.48550/arxiv.2012.01805"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/mcom.001.2000050",
+            "ids": {
+              "doi": "10.1109/mcom.001.2000050",
+              "s2": "b5e2e223fb5f85e97a7df1e6e4a01540b6953fb7"
+            },
+            "title": "Explainable Artificial Intelligence for 6G: Improving Trust between Human and Machine",
+            "year": 2020,
+            "venue": "IEEE Communications Magazine",
+            "citations": 149,
+            "influential_citations": 8,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b5e2e223fb5f85e97a7df1e6e4a01540b6953fb7",
+              "doi": "https://doi.org/10.1109/mcom.001.2000050"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/access.2020.3032756",
+            "ids": {
+              "doi": "10.1109/access.2020.3032756",
+              "s2": "782f80c6c38daab48e7682e42df66f462f0592ba"
+            },
+            "title": "Review Study of Interpretation Methods for Future Interpretable Machine Learning",
+            "year": 2020,
+            "venue": "IEEE Access",
+            "citations": 138,
+            "influential_citations": 2,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/782f80c6c38daab48e7682e42df66f462f0592ba",
+              "doi": "https://doi.org/10.1109/access.2020.3032756"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.28269",
+          "target": "arxiv:1704.02685",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.7287/peerj.preprints.2083v2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "arxiv:1802.07814",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.1214/ss/1177013604",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "arxiv:1705.07874",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "arxiv:1602.04938",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.1016/0375-9474(67)90589-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "s2:9c01d60a7fcdb5b15abde7f794c3e0aaa42a0162",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.5860/choice.35-0327",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "arxiv:1312.6034",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.1533/9780857092243.541",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.1145/2487575.2487579",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.1090/noti1016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.1007/978-94-011-3030-1_56",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.1016/0893-6080(89)90020-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.3322/caac.21339",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "s2:0e5793fc79f155a619a50aab2be4f577e87e3f99",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.1007/bf02551274",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "doi:10.1186/s13058-017-0852-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.28269",
+          "target": "arxiv:1804.09331",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1704.02685",
+          "target": "s2:dc52d1ede1b90bf9d296bc5b34c9310b7eaa99a2",
+          "kind": "builds_on"
+        },
+        {
+          "source": "doi:10.7287/peerj.preprints.2083v2",
+          "target": "doi:10.1109/mcse.2007.55",
+          "kind": "builds_on"
+        },
+        {
+          "source": "arxiv:2007.15911",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2211.10873",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.scs.2022.103677",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2106.06427",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1371/journal.pdig.0000016",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1002/widm.1493",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2105.05330",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2012.01805",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/mcom.001.2000050",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2020.3032756",
+          "target": "arxiv:2612.28269",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1704.02685",
+          "target": "arxiv:1312.6034",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.07814",
+          "target": "arxiv:1705.07874",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.07814",
+          "target": "arxiv:1704.02685",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.07814",
+          "target": "arxiv:1602.04938",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.07814",
+          "target": "arxiv:1312.6034",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1705.07874",
+          "target": "arxiv:1704.02685",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1705.07874",
+          "target": "arxiv:1602.04938",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/bf02551274",
+          "target": "doi:10.1007/978-94-011-3030-1_56",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/bf02551274",
+          "target": "doi:10.1016/0893-6080(89)90020-8",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1186/s13058-017-0852-3",
+          "target": "doi:10.3322/caac.21339",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.15911",
+          "target": "arxiv:1602.04938",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.15911",
+          "target": "doi:10.1145/2487575.2487579",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.15911",
+          "target": "arxiv:1705.07874",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.15911",
+          "target": "s2:0e5793fc79f155a619a50aab2be4f577e87e3f99",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2211.10873",
+          "target": "arxiv:2106.06427",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2211.10873",
+          "target": "doi:10.1090/noti1016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2106.06427",
+          "target": "doi:10.7287/peerj.preprints.2083v2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1371/journal.pdig.0000016",
+          "target": "arxiv:1602.04938",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1371/journal.pdig.0000016",
+          "target": "arxiv:2007.15911",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1371/journal.pdig.0000016",
+          "target": "arxiv:1705.07874",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1002/widm.1493",
+          "target": "arxiv:1602.04938",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1002/widm.1493",
+          "target": "arxiv:1704.02685",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1002/widm.1493",
+          "target": "arxiv:2106.06427",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1002/widm.1493",
+          "target": "doi:10.1214/ss/1177013604",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1002/widm.1493",
+          "target": "arxiv:1705.07874",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2012.01805",
+          "target": "arxiv:1602.04938",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2012.01805",
+          "target": "arxiv:1704.02685",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2012.01805",
+          "target": "doi:10.1214/ss/1177013604",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2012.01805",
+          "target": "arxiv:1705.07874",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2020.3032756",
+          "target": "arxiv:1602.04938",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2020.3032756",
+          "target": "s2:dc52d1ede1b90bf9d296bc5b34c9310b7eaa99a2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2020.3032756",
+          "target": "arxiv:1704.02685",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2020.3032756",
+          "target": "arxiv:1705.07874",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2020.3032756",
+          "target": "arxiv:1312.6034",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/access.2020.3032756",
+          "target": "s2:0e5793fc79f155a619a50aab2be4f577e87e3f99",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 114,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2603.20104",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2603.20104",
+            "ids": {
+              "arxiv": "2603.20104",
+              "doi": "10.1073/pnas.2615757123",
+              "s2": "4ce3769d8e9abc07f2d1f1b1a71f7a4b6fe475ed",
+              "openalex": "W7140145270"
+            },
+            "title": "Computation and sampling for Schubert specializations",
+            "year": 2026,
+            "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+            "citations": 8,
+            "influential_citations": 2,
+            "is_review": false,
+            "tldr": "It is shown that reducedness breaks the sublattice property of the ASM lattice, preventing monotone CFTP and causing false coalescence, and an efficient MCMC sampler with macroscopic \"droop\" updates for connectivity and fast mixing is developed.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.20104",
+              "pdf": "https://arxiv.org/pdf/2603.20104",
+              "doi": "https://doi.org/10.1073/pnas.2615757123"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "s2:e7a224b0983a2b858b89684a26cada1f3567081d",
+            "ids": {
+              "s2": "e7a224b0983a2b858b89684a26cada1f3567081d"
+            },
+            "title": "accuracy and stability of numerical algorithms",
+            "year": 1991,
+            "citations": 3122,
+            "influential_citations": 435,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e7a224b0983a2b858b89684a26cada1f3567081d"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/s41586-023-06924-6",
+            "ids": {
+              "doi": "10.1038/s41586-023-06924-6",
+              "s2": "d32ba88571141ed0ebe7aeefbaa4ccaf8cda7be3"
+            },
+            "title": "Mathematical discoveries from program search with large language models",
+            "year": 2023,
+            "venue": "Nature",
+            "citations": 1880,
+            "influential_citations": 78,
+            "is_review": false,
+            "tldr": "This work introduces FunSearch (short for searching in the function space), an evolutionary procedure based on pairing a pretrained LLM with a systematic evaluator that demonstrates the effectiveness of this approach to surpass the best-known results in important problems, pushing the boundary of existing LLM-based approaches.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d32ba88571141ed0ebe7aeefbaa4ccaf8cda7be3",
+              "doi": "https://doi.org/10.1038/s41586-023-06924-6"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:math/0312099",
+            "ids": {
+              "arxiv": "math/0312099",
+              "doi": "10.1007/s00440-006-0050-1",
+              "s2": "1fa66d0642095793fb753f90358cbc284629966e"
+            },
+            "title": "Gaussian free fields for mathematicians",
+            "year": 2003,
+            "citations": 529,
+            "influential_citations": 30,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/math/0312099",
+              "pdf": "https://arxiv.org/pdf/math/0312099",
+              "doi": "https://doi.org/10.1007/s00440-006-0050-1"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/10586458.1993.10504567",
+            "ids": {
+              "doi": "10.1080/10586458.1993.10504567",
+              "s2": "2bec46572f73a7c76c55c7df7131ecf14c10a49a"
+            },
+            "title": "RC-Graphs and Schubert Polynomials",
+            "year": 1993,
+            "venue": "Experimental Mathematics",
+            "citations": 274,
+            "influential_citations": 52,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2bec46572f73a7c76c55c7df7131ecf14c10a49a",
+              "doi": "https://doi.org/10.1080/10586458.1993.10504567"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1006/aima.1994.1009",
+            "ids": {
+              "doi": "10.1006/aima.1994.1009",
+              "s2": "f007094ebd8bae3c70af9486f1d630fccce6bb31"
+            },
+            "title": "Schubert Polynomials and the Nilcoxeter Algebra",
+            "year": 1994,
+            "citations": 220,
+            "influential_citations": 25,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f007094ebd8bae3c70af9486f1d630fccce6bb31",
+              "doi": "https://doi.org/10.1006/aima.1994.1009"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1103.5844",
+            "ids": {
+              "arxiv": "1103.5844",
+              "doi": "10.1016/j.jctb.2012.09.003",
+              "s2": "bf4b38d0e7811ca2f89e1ec2f7b25fe475f68503"
+            },
+            "title": "Limits of permutation sequences",
+            "year": 2011,
+            "venue": "J. Comb. Theory B",
+            "citations": 165,
+            "influential_citations": 36,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1103.5844",
+              "pdf": "https://arxiv.org/pdf/1103.5844",
+              "doi": "https://doi.org/10.1016/j.jctb.2012.09.003"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:math-ph/0002027",
+            "ids": {
+              "arxiv": "math-ph/0002027",
+              "doi": "10.1214/aop/1015345599",
+              "s2": "229c6c96ac72f39669672d24870ee08b0c64930a"
+            },
+            "title": "Dominos and the Gaussian Free Field",
+            "year": 2000,
+            "citations": 274,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/math-ph/0002027",
+              "pdf": "https://arxiv.org/pdf/math-ph/0002027",
+              "doi": "https://doi.org/10.1214/aop/1015345599"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1002/mana.19780830111",
+            "ids": {
+              "doi": "10.1002/mana.19780830111",
+              "s2": "2cc9939a8a936eea0863c6236691b024e81b3de8"
+            },
+            "title": "Major Index and Inversion Number of Permutations",
+            "year": 1978,
+            "citations": 182,
+            "influential_citations": 19,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2cc9939a8a936eea0863c6236691b024e81b3de8",
+              "doi": "https://doi.org/10.1002/mana.19780830111"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:math/9801068",
+            "ids": {
+              "arxiv": "math/9801068",
+              "doi": "10.4171/aihpd/233",
+              "s2": "eff3713a4e8bb85fcc01bcd671498681a61a8153"
+            },
+            "title": "Random domino tilings and the arctic circle theorem",
+            "year": 1998,
+            "venue": "Annales de l’Institut Henri Poincaré D, Combinatorics, Physics and their Interactions",
+            "citations": 189,
+            "influential_citations": 16,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/math/9801068",
+              "pdf": "https://arxiv.org/pdf/math/9801068",
+              "doi": "https://doi.org/10.4171/aihpd/233"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:0905.0679",
+            "ids": {
+              "arxiv": "0905.0679",
+              "doi": "10.1007/s00029-010-0034-y",
+              "s2": "6f74eea77a6956581f39feaf50468f74364b5bcb"
+            },
+            "title": "q-Distributions on boxed plane partitions",
+            "year": 2009,
+            "citations": 114,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/0905.0679",
+              "pdf": "https://arxiv.org/pdf/0905.0679",
+              "doi": "https://doi.org/10.1007/s00029-010-0034-y"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2003.07342",
+            "ids": {
+              "arxiv": "2003.07342",
+              "doi": "10.1016/j.jcta.2021.105470",
+              "s2": "47dfc5098143a2a2fec0d2658df8a8995b6899b3"
+            },
+            "title": "Bumpless pipe dreams and alternating sign matrices",
+            "year": 2020,
+            "venue": "Journal of Combinatorial Theory",
+            "citations": 73,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2003.07342",
+              "pdf": "https://arxiv.org/pdf/2003.07342",
+              "doi": "https://doi.org/10.1016/j.jcta.2021.105470"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:0907.1264",
+            "ids": {
+              "arxiv": "0907.1264",
+              "doi": "10.1088/1742-5468/2010/03/l03002",
+              "s2": "a2be8785cf396b64a20043e813c8d8e1c632ec56"
+            },
+            "title": "The arctic curve of the domain wall six-vertex model in its antiferroelectric regime",
+            "year": 2009,
+            "citations": 107,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/0907.1264",
+              "pdf": "https://arxiv.org/pdf/0907.1264",
+              "doi": "https://doi.org/10.1088/1742-5468/2010/03/l03002"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1604.01110",
+            "ids": {
+              "arxiv": "1604.01110",
+              "doi": "10.1016/j.aim.2018.07.009",
+              "s2": "a06f615bf23f71abddf9a92578f7c785c825b832"
+            },
+            "title": "Fluctuations of particle systems determined by Schur generating functions",
+            "year": 2016,
+            "venue": "Advances in Mathematics",
+            "citations": 75,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1604.01110",
+              "pdf": "https://arxiv.org/pdf/1604.01110",
+              "doi": "https://doi.org/10.1016/j.aim.2018.07.009"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1812.03847",
+            "ids": {
+              "arxiv": "1812.03847",
+              "doi": "10.1007/s00222-019-00938-6",
+              "s2": "c3d3f7eefb1f07ab25eaf9c5e01a973eb5413911"
+            },
+            "title": "Arctic boundaries of the ice model on three-bundle domains",
+            "year": 2018,
+            "venue": "Inventiones Mathematicae",
+            "citations": 38,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1812.03847",
+              "pdf": "https://arxiv.org/pdf/1812.03847",
+              "doi": "https://doi.org/10.1007/s00222-019-00938-6"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2206.12153",
+            "ids": {
+              "arxiv": "2206.12153",
+              "doi": "10.1007/s00184-023-00908-2",
+              "s2": "f510fbba374eb7d4b2e78bfc724ad315cd871bfc"
+            },
+            "title": "Ranks, copulas, and permutons",
+            "year": 2022,
+            "venue": "Metrika (Heidelberg)",
+            "citations": 14,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2206.12153",
+              "pdf": "https://arxiv.org/pdf/2206.12153",
+              "doi": "https://doi.org/10.1007/s00184-023-00908-2"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:0803.2697",
+            "ids": {
+              "arxiv": "0803.2697",
+              "doi": "10.1137/080730639",
+              "s2": "83a47fa97526c95ea4b65b04a5cd24b7e5fb764d"
+            },
+            "title": "The Limit Shape of Large Alternating Sign Matrices",
+            "year": 2008,
+            "venue": "SIAM Journal on Discrete Mathematics",
+            "citations": 57,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/0803.2697",
+              "pdf": "https://arxiv.org/pdf/0803.2697",
+              "doi": "https://doi.org/10.1137/080730639"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1702.02936",
+            "ids": {
+              "arxiv": "1702.02936",
+              "doi": "10.5802/alco.23",
+              "s2": "07cdc61b78f678d42b075eb803a8b849c147e556"
+            },
+            "title": "A bijective proof of Macdonald's reduced word formula",
+            "year": 2017,
+            "venue": "Discrete Mathematics & Theoretical Computer Science",
+            "citations": 31,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1702.02936",
+              "pdf": "https://arxiv.org/pdf/1702.02936",
+              "doi": "https://doi.org/10.5802/alco.23"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1812.11934",
+            "ids": {
+              "arxiv": "1812.11934",
+              "doi": "10.1007/s00220-021-04126-7",
+              "s2": "82039c98a8b7e18fb385cf81932493ada1c8d4b3"
+            },
+            "title": "Limit Shapes for the Asymmetric Five Vertex Model",
+            "year": 2018,
+            "venue": "Communications in Mathematical Physics",
+            "citations": 38,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1812.11934",
+              "pdf": "https://arxiv.org/pdf/1812.11934",
+              "doi": "https://doi.org/10.1007/s00220-021-04126-7"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2412.02932",
+            "ids": {
+              "arxiv": "2412.02932",
+              "doi": "10.1007/s00209-026-04049-w",
+              "s2": "dd75be9a41220d2078e85856eecdd792c8e63415"
+            },
+            "title": "Schubert polynomials and patterns in permutations",
+            "year": 2024,
+            "venue": "Mathematische Zeitschrift",
+            "citations": 5,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2412.02932",
+              "pdf": "https://arxiv.org/pdf/2412.02932",
+              "doi": "https://doi.org/10.1007/s00209-026-04049-w"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2508.09107",
+            "ids": {
+              "arxiv": "2508.09107",
+              "s2": "fac95a79bb45bc1c785fee2d51f621021cad315f"
+            },
+            "title": "Newton polytopes of fireworks Grothendieck polynomials",
+            "year": 2025,
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.09107",
+              "pdf": "https://arxiv.org/pdf/2508.09107"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.18852",
+            "ids": {
+              "arxiv": "2507.18852",
+              "s2": "7c252a134101a8353256bcb42c8284bb08a34971"
+            },
+            "title": "A Proof of Rubey's Lattice Conjecture",
+            "year": 2025,
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.18852",
+              "pdf": "https://arxiv.org/pdf/2507.18852"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.05141",
+            "ids": {
+              "arxiv": "2609.05141",
+              "doi": "10.48550/arxiv.2609.05141",
+              "s2": "c8c09625c2f7965810c0663a8f6e1104261b07a4"
+            },
+            "title": "SciDocBench: A Workflow-Centered Benchmark and Data Pipeline for Scientific Document Understanding",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.05141",
+              "pdf": "https://arxiv.org/pdf/2609.05141",
+              "doi": "https://doi.org/10.48550/arxiv.2609.05141"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.13518",
+            "ids": {
+              "arxiv": "2606.13518",
+              "s2": "93000e0053820924118988fa699d51eff68b75ed"
+            },
+            "title": "Weak order: Alternating sign matrices, monotone triangles, and bumpless pipe dreams",
+            "year": 2026,
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.13518",
+              "pdf": "https://arxiv.org/pdf/2606.13518"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2512.04053",
+            "ids": {
+              "arxiv": "2512.04053",
+              "doi": "10.1112/blms.70432",
+              "s2": "09608131cbd7d86f9935360854565c61cf015f57"
+            },
+            "title": "Asymptotically maximal Schubitopes",
+            "year": 2025,
+            "venue": "Bulletin of the London Mathematical Society",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2512.04053",
+              "pdf": "https://arxiv.org/pdf/2512.04053",
+              "doi": "https://doi.org/10.1112/blms.70432"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.40589",
+            "ids": {
+              "arxiv": "2611.40589",
+              "s2": "0bb0592c070cdc9010f60f6da34a41d1f0798255"
+            },
+            "title": "A counterexample to connectivity under local flips of reduced bumpless pipe dreams",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.40589",
+              "pdf": "https://arxiv.org/pdf/2611.40589"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.10276",
+            "ids": {
+              "arxiv": "2605.10276",
+              "s2": "f61f62865f5f139b9d64c343764fd87d81d7fe7a"
+            },
+            "title": "Principal specializations of Grothendieck polynomials",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.10276",
+              "pdf": "https://arxiv.org/pdf/2605.10276"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2603.20104",
+          "target": "s2:e7a224b0983a2b858b89684a26cada1f3567081d",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "doi:10.1038/s41586-023-06924-6",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:math/0312099",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "doi:10.1080/10586458.1993.10504567",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "doi:10.1006/aima.1994.1009",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:1103.5844",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:math-ph/0002027",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "doi:10.1002/mana.19780830111",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:math/9801068",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:0905.0679",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:2003.07342",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:0907.1264",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:1604.01110",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:1812.03847",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:2206.12153",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:0803.2697",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:1702.02936",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20104",
+          "target": "arxiv:1812.11934",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.02932",
+          "target": "arxiv:2603.20104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.09107",
+          "target": "arxiv:2603.20104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.18852",
+          "target": "arxiv:2603.20104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.05141",
+          "target": "arxiv:2603.20104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.13518",
+          "target": "arxiv:2603.20104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04053",
+          "target": "arxiv:2603.20104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40589",
+          "target": "arxiv:2603.20104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.10276",
+          "target": "arxiv:2603.20104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:math/0312099",
+          "target": "arxiv:math-ph/0002027",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.07342",
+          "target": "doi:10.1080/10586458.1993.10504567",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0907.1264",
+          "target": "arxiv:0905.0679",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0907.1264",
+          "target": "arxiv:math/9801068",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0907.1264",
+          "target": "arxiv:0803.2697",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1604.01110",
+          "target": "arxiv:math/0312099",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.03847",
+          "target": "arxiv:0905.0679",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.03847",
+          "target": "arxiv:0907.1264",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.03847",
+          "target": "arxiv:math/9801068",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.03847",
+          "target": "arxiv:0803.2697",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2206.12153",
+          "target": "arxiv:1103.5844",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0803.2697",
+          "target": "arxiv:math/9801068",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1702.02936",
+          "target": "doi:10.1006/aima.1994.1009",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1702.02936",
+          "target": "doi:10.1080/10586458.1993.10504567",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.02932",
+          "target": "doi:10.1006/aima.1994.1009",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2412.02932",
+          "target": "arxiv:2512.04053",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.09107",
+          "target": "arxiv:2003.07342",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.09107",
+          "target": "doi:10.1080/10586458.1993.10504567",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.09107",
+          "target": "arxiv:2412.02932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.18852",
+          "target": "doi:10.1006/aima.1994.1009",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2507.18852",
+          "target": "doi:10.1080/10586458.1993.10504567",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04053",
+          "target": "arxiv:2412.02932",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.04053",
+          "target": "arxiv:2508.09107",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.40589",
+          "target": "arxiv:2606.13518",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.10276",
+          "target": "doi:10.1006/aima.1994.1009",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.10276",
+          "target": "arxiv:2003.07342",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.10276",
+          "target": "doi:10.1080/10586458.1993.10504567",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.10276",
+          "target": "arxiv:2412.02932",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 8,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.20218",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.20218",
+            "ids": {
+              "arxiv": "2612.20218",
+              "s2": "4d2c90db354e028bd21c2170915bf984ccb47a76",
+              "openalex": "W7252441045"
+            },
+            "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+            "year": 2026,
+            "venue": "WACV 2027",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This work presents EgoShift, a benchmark of 12,786 questions in simulated indoor scenes that asks a model to match an object across two views, say where it lies after a stated turn, and judge whether it is visible, out of view, or hidden, and presents a test for the shortcut.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.20218",
+              "pdf": "https://arxiv.org/pdf/2612.20218"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.23764",
+            "ids": {
+              "arxiv": "2505.23764",
+              "doi": "10.48550/arxiv.2505.23764",
+              "s2": "054b40c7582366866f0a35160469ead3750fcab1"
+            },
+            "title": "MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 314,
+            "influential_citations": 41,
+            "is_review": false,
+            "tldr": "This work introduces MMSI-Bench, a VQA benchmark dedicated to multi-image spatial intelligence, and provides an automated error analysis pipeline that diagnoses four dominant failure modes, including grounding errors, overlap-matching and scene-reconstruction errors, and spatial-logic errors, offering insights for advancing spatial intelligence.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.23764",
+              "pdf": "https://arxiv.org/pdf/2505.23764",
+              "doi": "https://doi.org/10.48550/arxiv.2505.23764"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.04655",
+            "ids": {
+              "arxiv": "2511.04655",
+              "doi": "10.48550/arxiv.2511.04655",
+              "s2": "2154ab7d1741e093df8ed0361f63f636185d213f"
+            },
+            "title": "Benchmark Designers Should \"Train on the Test Set\" to Expose Exploitable Non-Visual Shortcuts",
+            "year": 2025,
+            "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
+            "citations": 50,
+            "influential_citations": 4,
+            "is_review": false,
+            "tldr": "It is argued that benchmark designers should \"train on the test set\": probe the artifact they release for exploitable patterns, and release VSI-Bench-Debiased, which lowers a fine-tuned model's blind score from 44.7 to 32.7.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.04655",
+              "pdf": "https://arxiv.org/pdf/2511.04655",
+              "doi": "https://doi.org/10.48550/arxiv.2511.04655"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1612.00837",
+            "ids": {
+              "arxiv": "1612.00837",
+              "doi": "10.1007/s11263-018-1116-0",
+              "s2": "7e232313a59d735ef7c8a9f4cc7bc980a29deb5e"
+            },
+            "title": "Making the V in VQA Matter: Elevating the Role of Image Understanding in Visual Question Answering",
+            "year": 2016,
+            "venue": "International Journal of Computer Vision",
+            "citations": 4931,
+            "influential_citations": 790,
+            "is_review": false,
+            "tldr": "This work balances the popular VQA dataset by collecting complementary images such that every question in the authors' balanced dataset is associated with not just a single image, but rather a pair of similar images that result in two different answers to the question.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1612.00837",
+              "pdf": "https://arxiv.org/pdf/1612.00837",
+              "doi": "https://doi.org/10.1007/s11263-018-1116-0"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2019.00686",
+            "ids": {
+              "doi": "10.1109/cvpr.2019.00686",
+              "s2": "a7ac99d7cf3f568ab1a741392144b646b856ae0c"
+            },
+            "title": "GQA: A New Dataset for Real-World Visual Reasoning and Compositional Question Answering",
+            "year": 2019,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 3941,
+            "influential_citations": 517,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a7ac99d7cf3f568ab1a741392144b646b856ae0c",
+              "doi": "https://doi.org/10.1109/cvpr.2019.00686"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1612.06890",
+            "ids": {
+              "arxiv": "1612.06890",
+              "doi": "10.48550/arxiv.1612.06890",
+              "s2": "03eb382e04cca8cca743f7799070869954f1402a"
+            },
+            "title": "CLEVR: A Diagnostic Dataset for Compositional Language and Elementary Visual Reasoning",
+            "year": 2016,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 3229,
+            "influential_citations": 505,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1612.06890",
+              "pdf": "https://arxiv.org/pdf/1612.06890",
+              "doi": "https://doi.org/10.48550/arxiv.1612.06890"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1803.09010",
+            "ids": {
+              "arxiv": "1803.09010",
+              "doi": "10.1145/3458723",
+              "s2": "0df347f5e3118fac7c351917e3a497899b071d1e"
+            },
+            "title": "Datasheets for datasets",
+            "year": 2018,
+            "venue": "Communications of the ACM",
+            "citations": 4491,
+            "influential_citations": 290,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1803.09010",
+              "pdf": "https://arxiv.org/pdf/1803.09010",
+              "doi": "https://doi.org/10.1145/3458723"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2004.07780",
+            "ids": {
+              "arxiv": "2004.07780",
+              "doi": "10.1038/s42256-020-00257-z",
+              "s2": "1b04936c2599e59b120f743fbb30df2eed3fd782"
+            },
+            "title": "Shortcut learning in deep neural networks",
+            "year": 2020,
+            "venue": "Nature Machine Intelligence",
+            "citations": 4509,
+            "influential_citations": 194,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2004.07780",
+              "pdf": "https://arxiv.org/pdf/2004.07780",
+              "doi": "https://doi.org/10.1038/s42256-020-00257-z"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1902.10811",
+            "ids": {
+              "arxiv": "1902.10811",
+              "doi": "10.48550/arxiv.1902.10811",
+              "s2": "4e0bb8c1c683b43357c5d5216f6b74ff2cb32434"
+            },
+            "title": "Do ImageNet Classifiers Generalize to ImageNet?",
+            "year": 2019,
+            "venue": "International Conference on Machine Learning",
+            "citations": 2616,
+            "influential_citations": 184,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1902.10811",
+              "pdf": "https://arxiv.org/pdf/1902.10811",
+              "doi": "https://doi.org/10.48550/arxiv.1902.10811"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.18653/v1/2026.acl-long.1514",
+            "ids": {
+              "doi": "10.18653/v1/2026.acl-long.1514",
+              "s2": "70810297b8054552a14d4221b8699a292cf6c4b0"
+            },
+            "title": "Diagnosing Spatial Consistency across Perspectives and Viewpoints in Large Vision-Language Models",
+            "year": 2026,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 6,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/70810297b8054552a14d4221b8699a292cf6c4b0",
+              "doi": "https://doi.org/10.18653/v1/2026.acl-long.1514"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1712.05474",
+            "ids": {
+              "arxiv": "1712.05474",
+              "doi": "10.48550/arxiv.1712.05474",
+              "s2": "89c8aad71433f7638d2e2c009e1ea20e039f832d"
+            },
+            "title": "AI2-THOR: An Interactive 3D Environment for Visual AI",
+            "year": 2017,
+            "venue": "arXiv.org",
+            "citations": 1703,
+            "influential_citations": 210,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1712.05474",
+              "pdf": "https://arxiv.org/pdf/1712.05474",
+              "doi": "https://doi.org/10.48550/arxiv.1712.05474"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1802.08218",
+            "ids": {
+              "arxiv": "1802.08218",
+              "doi": "10.48550/arxiv.1802.08218",
+              "s2": "a9e19e8ab24071a085d1273b9f9d49aa0e4ba48c"
+            },
+            "title": "VizWiz Grand Challenge: Answering Visual Questions from Blind People",
+            "year": 2018,
+            "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+            "citations": 1452,
+            "influential_citations": 175,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1802.08218",
+              "pdf": "https://arxiv.org/pdf/1802.08218",
+              "doi": "https://doi.org/10.48550/arxiv.1802.08218"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1803.02324",
+            "ids": {
+              "arxiv": "1803.02324",
+              "doi": "10.18653/v1/n18-2017",
+              "s2": "2997b26ffb8c291ce478bd8a6e47979d5a55c466"
+            },
+            "title": "Annotation Artifacts in Natural Language Inference Data",
+            "year": 2018,
+            "venue": "North American Chapter of the Association for Computational Linguistics",
+            "citations": 1527,
+            "influential_citations": 149,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1803.02324",
+              "pdf": "https://arxiv.org/pdf/1803.02324",
+              "doi": "https://doi.org/10.18653/v1/n18-2017"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2412.14171",
+            "ids": {
+              "arxiv": "2412.14171",
+              "doi": "10.1109/cvpr52734.2025.00994",
+              "s2": "376461a2c049f6fa51a4303853fdc672e4d07a0d"
+            },
+            "title": "Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces",
+            "year": 2024,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 1088,
+            "influential_citations": 179,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2412.14171",
+              "pdf": "https://arxiv.org/pdf/2412.14171",
+              "doi": "https://doi.org/10.1109/cvpr52734.2025.00994"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.12413",
+            "ids": {
+              "arxiv": "2605.12413",
+              "doi": "10.1145/3767308.3836277",
+              "s2": "29db83f1cb04b7a3725cffc650ead3bb049e6775"
+            },
+            "title": "Beyond Localization: A Comprehensive Benchmark of Perspective-Conditioned Spatial Reasoning in MLLMs from Omnidirectional Images",
+            "year": 2026,
+            "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+            "citations": 2,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.12413",
+              "pdf": "https://arxiv.org/pdf/2605.12413",
+              "doi": "https://doi.org/10.1145/3767308.3836277"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2103.14749",
+            "ids": {
+              "arxiv": "2103.14749",
+              "doi": "10.48550/arxiv.2103.14749",
+              "s2": "a4f9e7e695bba1ffb90b30752a40d5ee907dcb36"
+            },
+            "title": "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks",
+            "year": 2021,
+            "venue": "NeurIPS Datasets and Benchmarks",
+            "citations": 913,
+            "influential_citations": 103,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2103.14749",
+              "pdf": "https://arxiv.org/pdf/2103.14749",
+              "doi": "https://doi.org/10.48550/arxiv.2103.14749"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2206.06994",
+            "ids": {
+              "arxiv": "2206.06994",
+              "doi": "10.48550/arxiv.2206.06994",
+              "s2": "d7bca917b753b996074203cc77ba45935b7c62d7"
+            },
+            "title": "ProcTHOR: Large-Scale Embodied AI Using Procedural Generation",
+            "year": 2022,
+            "venue": "Advances in Neural Information Processing Systems 35",
+            "citations": 716,
+            "influential_citations": 63,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2206.06994",
+              "pdf": "https://arxiv.org/pdf/2206.06994",
+              "doi": "https://doi.org/10.48550/arxiv.2206.06994"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2006.07159",
+            "ids": {
+              "arxiv": "2006.07159",
+              "doi": "10.48550/arxiv.2006.07159",
+              "s2": "f5c8464032a936451b222be1984cabf42d6adfa8"
+            },
+            "title": "Are we done with ImageNet?",
+            "year": 2020,
+            "venue": "arXiv.org",
+            "citations": 529,
+            "influential_citations": 56,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2006.07159",
+              "pdf": "https://arxiv.org/pdf/2006.07159",
+              "doi": "https://doi.org/10.48550/arxiv.2006.07159"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2205.00363",
+            "ids": {
+              "arxiv": "2205.00363",
+              "doi": "10.1162/tacl_a_00566",
+              "s2": "354b48677e314ef2f47512c5a81723cfd17dd05d"
+            },
+            "title": "Visual Spatial Reasoning",
+            "year": 2022,
+            "venue": "Transactions of the Association for Computational Linguistics",
+            "citations": 462,
+            "influential_citations": 41,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2205.00363",
+              "pdf": "https://arxiv.org/pdf/2205.00363",
+              "doi": "https://doi.org/10.1162/tacl_a_00566"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.22434",
+            "ids": {
+              "arxiv": "2611.22434",
+              "s2": "5e7b56cb69e613d4ba39cf05e1d5294a86a086ce"
+            },
+            "title": "Encoding, Decodability, and Use: A Five-Layer Framework for Benchmark Measurement Audits with Evidence from UAV Intent Recognition",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.22434",
+              "pdf": "https://arxiv.org/pdf/2611.22434"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:2505.23764",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:2511.04655",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:1612.00837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "doi:10.1109/cvpr.2019.00686",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:1612.06890",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:1803.09010",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:2004.07780",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:1902.10811",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "doi:10.18653/v1/2026.acl-long.1514",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:1712.05474",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:1802.08218",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:1803.02324",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:2412.14171",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:2605.12413",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:2103.14749",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:2206.06994",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:2006.07159",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.20218",
+          "target": "arxiv:2205.00363",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.22434",
+          "target": "arxiv:2612.20218",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.23764",
+          "target": "arxiv:2205.00363",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.23764",
+          "target": "arxiv:2412.14171",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.23764",
+          "target": "arxiv:1612.06890",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.23764",
+          "target": "doi:10.1109/cvpr.2019.00686",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.04655",
+          "target": "arxiv:1803.02324",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.04655",
+          "target": "arxiv:2004.07780",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.04655",
+          "target": "arxiv:2412.14171",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.04655",
+          "target": "arxiv:1612.00837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1612.00837",
+          "target": "arxiv:1612.06890",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/cvpr.2019.00686",
+          "target": "arxiv:1612.00837",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/cvpr.2019.00686",
+          "target": "arxiv:1612.06890",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2004.07780",
+          "target": "arxiv:1803.02324",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2004.07780",
+          "target": "arxiv:1902.10811",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2004.07780",
+          "target": "arxiv:1612.00837",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2026.acl-long.1514",
+          "target": "arxiv:2412.14171",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.08218",
+          "target": "arxiv:1612.00837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.08218",
+          "target": "arxiv:1612.06890",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1803.02324",
+          "target": "arxiv:1612.00837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.12413",
+          "target": "arxiv:2205.00363",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.12413",
+          "target": "arxiv:2004.07780",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.12413",
+          "target": "arxiv:2412.14171",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.12413",
+          "target": "arxiv:1612.00837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.12413",
+          "target": "arxiv:1612.06890",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.12413",
+          "target": "doi:10.1109/cvpr.2019.00686",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2103.14749",
+          "target": "arxiv:1902.10811",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2206.06994",
+          "target": "arxiv:1803.09010",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2206.06994",
+          "target": "arxiv:1712.05474",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2006.07159",
+          "target": "arxiv:1902.10811",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.00363",
+          "target": "arxiv:1612.00837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.00363",
+          "target": "arxiv:1612.06890",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2205.00363",
+          "target": "doi:10.1109/cvpr.2019.00686",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.22434",
+          "target": "arxiv:2004.07780",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 1,
+      "errors": []
+    }
+  ]
+}
