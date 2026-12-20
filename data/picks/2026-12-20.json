@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:24:53.301215Z",
+  "candidates_file": "candidates/2026-12-20.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.85,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7807,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "7 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.29446",
+        "ids": {
+          "arxiv": "2612.29446",
+          "doi": null,
+          "s2": "1aaddebd7e8521290b0823565ef4515b266155f2",
+          "openalex": "W7252841921"
+        },
+        "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+        "authors": [
+          {
+            "name": "Ritesh Thawkar",
+            "affiliation": null
+          },
+          {
+            "name": "Sara Ghaboura",
+            "affiliation": null
+          },
+          {
+            "name": "Omkar Thawakar",
+            "affiliation": null
+          },
+          {
+            "name": "Salman Khan",
+            "affiliation": null
+          },
+          {
+            "name": "Fahad Shahbaz Khan",
+            "affiliation": null
+          },
+          {
+            "name": "Jorma Laaksonen",
+            "affiliation": null
+          },
+          {
+            "name": "Rao Muhammad Anwer",
+            "affiliation": null
+          }
+        ],
+        "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.",
+        "tldr": "A grounded learning curriculum that separates what to trust from what to learn, preserving the self-evolving setting while grounding its signals in visual evidence, and identifies two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth.",
+        "topics": [
+          "vision",
+          "ml",
+          "ai",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-20",
+          "submitted": "2026-12-17",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 7,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.29446",
+          "pdf": "https://arxiv.org/pdf/2612.29446",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-20T09:21:29.553567Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "graph-theory",
+      "funnel": "waves",
+      "score": 1.0,
+      "adjusted": 0.85,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.95,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9833,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "63 citations, about 6 a month · Published in Bulletin of the American Mathematical Society",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.1090/bull/1880",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.1090/bull/1880",
+          "s2": "4f883cc21ba3389d4dbad1f186ea576e8a7813e4",
+          "openalex": "W7133193824"
+        },
+        "title": "Asymptotic spectra: Theory, applications, and extensions",
+        "authors": [
+          {
+            "name": "Avi Wigderson",
+            "affiliation": null
+          },
+          {
+            "name": "Jeroen Zuiddam",
+            "affiliation": null
+          }
+        ],
+        "abstract": "In 1969, Strassen shocked the computational world with his subcubic algorithm for multiplying matrices. Attempting to understand the best possible algorithm for this problem, Strassen went on to develop his magnificent theory of asymptotic spectra in three papers between 1986–1991. Expressed in the great generality of partially ordered semirings, the centerpiece of this theory is a duality theorem between the asymptotic “rank” of elements and a topological space which is called asymptotic spectrum. This duality theorem is a vast generalization of linear programming duality (in which we have a semigroup rather than a semiring), and indeed also of certain versions of the Positivstellensatz, the duality theorem of polynomial inequalities over the reals. Focusing on understanding the structure of the asymptotic spectrum of matrix multiplication, the theory has provided surprising connectivity and convexity theorems for it. Strassen’s theory has led to many subsequent results, especially new algorithmic, structural, and barrier results on matrix multiplication, and, more generally, for the semiring of tensors (which includes the matrix multiplication tensors). Perhaps even more impressively, the generality of Strassen’s theory has been applied recently to the study of a variety of very different settings and parameters, in diverse fields including communication theory, graph theory, probability theory, quantum information theory and computational complexity. We feel that these developments call for an exposition of this growing field. This paper gives a comprehensive, self-contained, modern survey of Strassen’s theory of asymptotic spectra and its various old and new application areas. For accessibility we provide many examples and high-level discussions of definitions and techniques. The paper contains some new ingredients. We disentangle some proofs to make them more modular, and make each part as general as possible. We introduce some new notions, which sometimes lead to simpler, more intuitive proofs, as well as to some stronger or more general theorems. One such consequence is our connectivity theorem for the asymptotic spectrum of any tensor network, greatly generalizing Strassen’s connectivity theorem for the special case of matrix multiplication. Another consequence is progress on a conjecture of Strassen which generalizes Schönhage’s tau theorem.",
+        "tldr": null,
+        "topics": [
+          "graph-theory",
+          "theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-20",
+          "submitted": null,
+          "published": "2026-02-18"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Bulletin of the American Mathematical Society",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 63,
+          "influential": 14,
+          "last_12_months": 24,
+          "per_month": 6.288,
+          "by_year": {
+            "2026": 24,
+            "2025": 5
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.1090/bull/1880",
+          "pdf": null,
+          "doi": "https://doi.org/10.1090/bull/1880",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-20T09:21:29.553567Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 0.9947,
+      "adjusted": 0.8455,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7719,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "5 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.29437",
+        "ids": {
+          "arxiv": "2612.29437",
+          "doi": null,
+          "s2": "5ef0d81eee3661e3b3c1b91ebd19231923a3c8a7",
+          "openalex": "W7252901937"
+        },
+        "title": "Joint Discrete Diffusion",
+        "authors": [
+          {
+            "name": "Andreas Bjerregaard",
+            "affiliation": null
+          },
+          {
+            "name": "Ole Winther",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single $\\sim$100k-parameter head outperforms native decoding in half the steps ($1.9\\times$ throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer JoDD over both a $1.7\\times$ slower finetuned model and other joint approaches. Finally, a single cross-domain shared head extends these gains to math and code, matching finetuned accuracy roughly $1.2\\times$ faster --- tasks where sampling multiple tokens per step is inherently difficult.",
+        "tldr": "Joint discrete diffusion (JoDD) is introduced, which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling.",
+        "topics": [
+          "ml",
+          "ai",
+          "nlp",
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-20",
+          "submitted": "2026-12-17",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 5,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.29437",
+          "pdf": "https://arxiv.org/pdf/2612.29437",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-20T09:21:29.553567Z"
+      }
+    }
+  ]
+}

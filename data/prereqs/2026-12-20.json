@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:25:03.953059Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.29446",
+      "pick_title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "source": "s2",
+      "references_seen": 49,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:1405.0312",
+            "ids": {
+              "arxiv": "1405.0312",
+              "doi": "10.48550/arxiv.1405.0312",
+              "s2": "71b7178df5d2b112d07e45038cb5637208659ff7"
+            },
+            "title": "Microsoft COCO: Common Objects in Context",
+            "year": 2014,
+            "venue": "European Conference on Computer Vision",
+            "citations": 59326,
+            "influential_citations": 8298,
+            "is_review": false,
+            "tldr": "A new dataset with the goal of advancing the state-of-the-art in object recognition by placing the question of object recognition in the context of the broader question of scene understanding by gathering images of complex everyday scenes containing common objects in their natural context.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1405.0312",
+              "pdf": "https://arxiv.org/pdf/1405.0312",
+              "doi": "https://doi.org/10.48550/arxiv.1405.0312"
+            }
+          },
+          "label": "background",
+          "score": 8.778,
+          "reasons": [
+            "Influential reference for this paper",
+            "59k citations"
+          ],
+          "quote": "5-VL-3B to 32B, the strict-wrong share rises from 41.78% to 76.71% on POPE and from 14.55% to 51.75% on HallusionBench (paired differences of 34.93 [26 .",
+          "supports": [
+            "arxiv:2612.29446"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2408.03326",
+            "ids": {
+              "arxiv": "2408.03326",
+              "doi": "10.48550/arxiv.2408.03326",
+              "s2": "1a71f7b216b710b936da666027014adb83af8e7a"
+            },
+            "title": "LLaVA-OneVision: Easy Visual Task Transfer",
+            "year": 2024,
+            "venue": "Trans. Mach. Learn. Res.",
+            "citations": 3626,
+            "influential_citations": 531,
+            "is_review": false,
+            "tldr": "LLaVA-OneVision is the first single model that can simultaneously push the performance boundaries of open LMMs in three important computer vision scenarios: single-image, multi-image, and video scenarios.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2408.03326",
+              "pdf": "https://arxiv.org/pdf/2408.03326",
+              "doi": "https://doi.org/10.48550/arxiv.2408.03326"
+            }
+          },
+          "label": "background",
+          "score": 7.211,
+          "reasons": [
+            "Influential reference for this paper",
+            "3.6k citations"
+          ],
+          "quote": "5-8B, LLaVA-OneVision-7B, and Gemma3-12B-IT [9, 20, 45] (one seed each), test generality.",
+          "supports": [
+            "arxiv:2612.29446"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.10355",
+            "ids": {
+              "arxiv": "2305.10355",
+              "doi": "10.48550/arxiv.2305.10355",
+              "s2": "206400aba5f12f734cdd2e4ab48ef6014ea60773"
+            },
+            "title": "Evaluating Object Hallucination in Large Vision-Language Models",
+            "year": 2023,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 2484,
+            "influential_citations": 336,
+            "is_review": false,
+            "tldr": "This work presents the first systematic study on object hallucination of LVLMs, and designs an improved evaluation method by proposing a polling-based query method called POPE, which can evaluate the object hallucinated objects in a more stable and flexible way.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.10355",
+              "pdf": "https://arxiv.org/pdf/2305.10355",
+              "doi": "https://doi.org/10.48550/arxiv.2305.10355"
+            }
+          },
+          "label": "background",
+          "score": 6.98,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.5k citations"
+          ],
+          "quote": "5 and LLaVA-OneVision on POPE and HallusionBench [2, 11, 20, 22, 35, 45], unanimous errors make up 14.5% to 76.7% of wrong majority answers (Figure 2a, Appendix B).",
+          "supports": [
+            "arxiv:2612.29446"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "doi:10.1090/bull/1880",
+      "pick_title": "Asymptotic spectra: Theory, applications, and extensions",
+      "source": "s2",
+      "references_seen": 123,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1145/28395.28396",
+            "ids": {
+              "doi": "10.1145/28395.28396",
+              "s2": "1992fee8d33e66e32a213ecf047f9022adbff92e"
+            },
+            "title": "Matrix multiplication via arithmetic progressions",
+            "year": 1987,
+            "venue": "Symposium on the Theory of Computing",
+            "citations": 3199,
+            "influential_citations": 327,
+            "is_review": false,
+            "tldr": "A new method for accelerating matrix multiplication asymptotically is presented, by using a basic trilinear form which is not a matrix product, and making novel use of the Salem-Spencer Theorem.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1992fee8d33e66e32a213ecf047f9022adbff92e",
+              "doi": "https://doi.org/10.1145/28395.28396"
+            }
+          },
+          "label": "background",
+          "score": 4.062,
+          "reasons": [
+            "3.2k citations"
+          ],
+          "supports": [
+            "doi:10.1090/bull/1880"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/bf02165411",
+            "ids": {
+              "doi": "10.1007/bf02165411",
+              "s2": "cb80b424db4c94cbaf4c3ae0e570ac3eb6f3bcf3"
+            },
+            "title": "Gaussian elimination is not optimal",
+            "year": 1969,
+            "citations": 3138,
+            "influential_citations": 245,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/cb80b424db4c94cbaf4c3ae0e570ac3eb6f3bcf3",
+              "doi": "https://doi.org/10.1007/bf02165411"
+            }
+          },
+          "label": "background",
+          "score": 3.993,
+          "reasons": [
+            "3.1k citations"
+          ],
+          "supports": [
+            "doi:10.1090/bull/1880"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.2140/pjm.1958.8.171",
+            "ids": {
+              "doi": "10.2140/pjm.1958.8.171",
+              "s2": "522da3897fedc49e64a31ded9a20c7b740c1f619"
+            },
+            "title": "On general minimax theorems",
+            "year": 1958,
+            "citations": 2496,
+            "influential_citations": 314,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/522da3897fedc49e64a31ded9a20c7b740c1f619",
+              "doi": "https://doi.org/10.2140/pjm.1958.8.171"
+            }
+          },
+          "label": "background",
+          "score": 3.967,
+          "reasons": [
+            "2.5k citations"
+          ],
+          "supports": [
+            "doi:10.1090/bull/1880"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.29437",
+      "pick_title": "Joint Discrete Diffusion",
+      "source": "s2",
+      "references_seen": 25,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2406.07524",
+            "ids": {
+              "arxiv": "2406.07524",
+              "doi": "10.48550/arxiv.2406.07524",
+              "s2": "f8d357d38bbcdd93889fe71762eb57842b2ab063"
+            },
+            "title": "Simple and Effective Masked Diffusion Language Models",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1190,
+            "influential_citations": 273,
+            "is_review": true,
+            "tldr": "An effective training recipe is applied that improves the performance of masked diffusion models and a simplified, Rao-Blackwellized objective is derived that can be used to train encoder-only language models that admit efficient samplers.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.07524",
+              "pdf": "https://arxiv.org/pdf/2406.07524",
+              "doi": "https://doi.org/10.48550/arxiv.2406.07524"
+            }
+          },
+          "label": "background",
+          "score": 7.18,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.2k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "Diffusion language models generate text by repeatedly predicting clean tokens from a masked or corrupted sequence (Sahoo et al., 2024; Ye et al., 2025).",
+          "supports": [
+            "arxiv:2612.29437"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.17557",
+            "ids": {
+              "arxiv": "2406.17557",
+              "doi": "10.48550/arxiv.2406.17557",
+              "s2": "b83a9e35c3aeeb37708e362473c7617d59b815b5"
+            },
+            "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1701,
+            "influential_citations": 282,
+            "is_review": false,
+            "tldr": "FineWeb is introduced, a 15-trillion token dataset derived from 96 Common Crawl snapshots that produces better-performing LLMs than other open pretraining datasets and FineWeb-Edu, a 1.3-trillion token collection of educational text filtered from FineWeb.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.17557",
+              "pdf": "https://arxiv.org/pdf/2406.17557",
+              "doi": "https://doi.org/10.48550/arxiv.2406.17557"
+            }
+          },
+          "label": "background",
+          "score": 6.811,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.7k citations"
+          ],
+          "quote": "We generate 256-token continuations from 32-token prefixes at temperature 1.0 unless stated otherwise, drawn from the same 1,024 held-out FineWeb texts (Penedo et al., 2024) tokenized by each backbone’s own tokenizer.",
+          "supports": [
+            "arxiv:2612.29437"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:f4ba954b0412773d047dc41231c733de0c1f4926",
+            "ids": {
+              "s2": "f4ba954b0412773d047dc41231c733de0c1f4926"
+            },
+            "title": "Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data",
+            "year": 2001,
+            "venue": "International Conference on Machine Learning",
+            "citations": 15927,
+            "influential_citations": 2243,
+            "is_review": false,
+            "tldr": "This work presents iterative parameter estimation algorithms for conditional random fields and compares the performance of the resulting models to HMMs and MEMMs on synthetic and natural-language data.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f4ba954b0412773d047dc41231c733de0c1f4926"
+            }
+          },
+          "label": "background",
+          "score": 5.037,
+          "reasons": [
+            "16k citations"
+          ],
+          "quote": "…factors K i between adjacent positions (favoring pairs like “cat meow” over “cat bark”), defining a linear-chain conditional random field (CRF) (Lafferty et al., 2001): where already-revealed positions i / ∈ U ( z ) are clamped to For any subset R ⊆ U ( z ) , define the partition function…",
+          "supports": [
+            "arxiv:2612.29437"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
