@@ -1,0 +1,1348 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:34:57.124183Z",
+  "graphs": [
+    {
+      "pick_id": "doi:10.1007/s43621-025-01462-9",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.1007/s43621-025-01462-9",
+            "ids": {
+              "doi": "10.1007/s43621-025-01462-9",
+              "s2": "cc6122da655aefe2a6fd48b7cc687d8a9ec74ca2",
+              "openalex": "W4411883234"
+            },
+            "title": "Adaptive reuse as a catalyst for post-2030 urban sustainability: rethinking industrial heritage beyond the SDGs",
+            "year": 2025,
+            "venue": "Discover Sustainability",
+            "citations": 29,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://doi.org/10.1007/s43621-025-01462-9",
+              "doi": "https://doi.org/10.1007/s43621-025-01462-9"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.4324/9781315161440",
+            "ids": {
+              "doi": "10.4324/9781315161440",
+              "s2": "fc3a2c9ceddb1d17d242da9baa0180a79bce5505"
+            },
+            "title": "Adaptive Reuse of the Built Heritage",
+            "year": 2019,
+            "citations": 174,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/fc3a2c9ceddb1d17d242da9baa0180a79bce5505",
+              "doi": "https://doi.org/10.4324/9781315161440"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/urbansci9110456",
+            "ids": {
+              "doi": "10.3390/urbansci9110456",
+              "s2": "fe19311b965f905c401c2613b709a546dd3014c1"
+            },
+            "title": "Economic Feasibility Assessment of Industrial Heritage Reuse Under Multi-Attribute Decision-Based Urban Renewal Design",
+            "year": 2025,
+            "venue": "Urban Science",
+            "citations": 7,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/fe19311b965f905c401c2613b709a546dd3014c1",
+              "doi": "https://doi.org/10.3390/urbansci9110456"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/architecture5040096",
+            "ids": {
+              "doi": "10.3390/architecture5040096",
+              "s2": "0f8c0d5b71c06b97e4c2ac5d73461f7ea82b94f4"
+            },
+            "title": "Interventions in Historic Urban Sites After Earthquake Disasters",
+            "year": 2025,
+            "venue": "Architecture",
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0f8c0d5b71c06b97e4c2ac5d73461f7ea82b94f4",
+              "doi": "https://doi.org/10.3390/architecture5040096"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/urbansci10090497",
+            "ids": {
+              "doi": "10.3390/urbansci10090497",
+              "s2": "7540814522dc648c0db1ad19d7bf2b0f46ac7f07"
+            },
+            "title": "In-Depth Analysis as a Basis for Sustainable Solution in Urban Transport: A Case Study of Rzeszów, Poland",
+            "year": 2026,
+            "venue": "Urban Science",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7540814522dc648c0db1ad19d7bf2b0f46ac7f07",
+              "doi": "https://doi.org/10.3390/urbansci10090497"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su18094434",
+            "ids": {
+              "doi": "10.3390/su18094434",
+              "s2": "b8f39dfea129e9465fab56a2f58293ffb2f81f54"
+            },
+            "title": "Assessment of Redevelopment Potential and Optimization Strategies for Urban Industrial Land in Xi’an from a Functional–Structural Optimization Perspective",
+            "year": 2026,
+            "venue": "Sustainability",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b8f39dfea129e9465fab56a2f58293ffb2f81f54",
+              "doi": "https://doi.org/10.3390/su18094434"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/21650020.2026.2636352",
+            "ids": {
+              "doi": "10.1080/21650020.2026.2636352",
+              "s2": "24e27df70dc741c637fc904cba87e2022d80d32d"
+            },
+            "title": "Recovery as community practice: materiality, memory and heritage",
+            "year": 2026,
+            "venue": "Urban, Planning and Transport Research",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/24e27df70dc741c637fc904cba87e2022d80d32d",
+              "doi": "https://doi.org/10.1080/21650020.2026.2636352"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.17645/up.12553",
+            "ids": {
+              "doi": "10.17645/up.12553",
+              "s2": "898481ec29211e8c6b94dcd4459f3e93009d78c2"
+            },
+            "title": "Digital Tools for Inclusive Planning in West Texas: Between Participation and the (Un)Sustainability of Datafication",
+            "year": 2026,
+            "venue": "Urban Planning",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/898481ec29211e8c6b94dcd4459f3e93009d78c2",
+              "doi": "https://doi.org/10.17645/up.12553"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/buildings16183586",
+            "ids": {
+              "doi": "10.3390/buildings16183586",
+              "s2": "bf730acf00bf2547170b26e5ade5330da3ca02f9"
+            },
+            "title": "Functional Typology Formation in Industrial Heritage Adaptive Reuse: A Multi-Case Configurational Analysis Based on the TOE Framework",
+            "year": 2026,
+            "venue": "Buildings",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bf730acf00bf2547170b26e5ade5330da3ca02f9",
+              "doi": "https://doi.org/10.3390/buildings16183586"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su18189248",
+            "ids": {
+              "doi": "10.3390/su18189248",
+              "s2": "1c5340be3cc5550ef1c782c0b4377d4deb2f2841"
+            },
+            "title": "Beyond the Factory Town: Sustainable New Uses and Cultural Continuity of Olivetti’s Architectural Heritage in Ivrea, Italy",
+            "year": 2026,
+            "venue": "Sustainability",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1c5340be3cc5550ef1c782c0b4377d4deb2f2841",
+              "doi": "https://doi.org/10.3390/su18189248"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.buildenv.2026.115152",
+            "ids": {
+              "doi": "10.1016/j.buildenv.2026.115152",
+              "s2": "6a515dfeffb2f614478fb2b2a9d277c1d6954cbc"
+            },
+            "title": "Indoor environmental quality of underground spaces: Multi-dimensional assessment and interaction effects in a renovated air-raid shelter bookstore in transition season",
+            "year": 2026,
+            "venue": "Building and Environment",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6a515dfeffb2f614478fb2b2a9d277c1d6954cbc",
+              "doi": "https://doi.org/10.1016/j.buildenv.2026.115152"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.culher.2026.04.013",
+            "ids": {
+              "doi": "10.1016/j.culher.2026.04.013",
+              "s2": "451245c7d87cd8b1c76c25504f6d28dcf710575f"
+            },
+            "title": "An integrated assessment framework for adaptive reuse potential of UNESCO heritage buildings based on multisource data",
+            "year": 2026,
+            "venue": "Journal of Cultural Heritage",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/451245c7d87cd8b1c76c25504f6d28dcf710575f",
+              "doi": "https://doi.org/10.1016/j.culher.2026.04.013"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "doi:10.1007/s43621-025-01462-9",
+          "target": "doi:10.4324/9781315161440",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/urbansci9110456",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/architecture5040096",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/urbansci10090497",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/su18094434",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1080/21650020.2026.2636352",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.17645/up.12553",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/buildings16183586",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/su18189248",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.buildenv.2026.115152",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.culher.2026.04.013",
+          "target": "doi:10.1007/s43621-025-01462-9",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/su18094434",
+          "target": "doi:10.3390/urbansci9110456",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/buildings16183586",
+          "target": "doi:10.3390/urbansci9110456",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/su18189248",
+          "target": "doi:10.4324/9781315161440",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 29,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.29491",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.29491",
+            "ids": {
+              "arxiv": "2612.29491"
+            },
+            "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+            "year": 2026,
+            "venue": "ICLR 2027",
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.29491",
+              "pdf": "https://arxiv.org/pdf/2612.29491"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.29491: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29491/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2610.30054",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2610.30054",
+            "ids": {
+              "arxiv": "2610.30054",
+              "s2": "cb0b54906846cbd3c6db8cc45528d0b3dbb9afa1",
+              "openalex": "W7223219691"
+            },
+            "title": "Multiplying matrices via polynomials: exposition and barriers",
+            "year": 2026,
+            "citations": 20,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.30054",
+              "pdf": "https://arxiv.org/pdf/2610.30054"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1515/crll.1987.375-376.406",
+            "ids": {
+              "doi": "10.1515/crll.1987.375-376.406",
+              "s2": "c643d5a3314a0592be3989696fe1732f79a0b42c"
+            },
+            "title": "Relative bilinear complexity and matrix multiplication.",
+            "year": 1987,
+            "citations": 439,
+            "influential_citations": 123,
+            "is_review": true,
+            "tldr": "The significance of this notion lies, above all, in the key role of matrix multiplication for numerical linear algebra, where the following problems all have \"exponent'\": Matrix inversion, LK-decomposition, evaluation of the determinant or of all coefficients of the characteristic polynomial and for k = C also Qß- decomposition and unitary transformation to Hessenberg form.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c643d5a3314a0592be3989696fe1732f79a0b42c",
+              "doi": "https://doi.org/10.1515/crll.1987.375-376.406"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1515/crll.1988.384.102",
+            "ids": {
+              "doi": "10.1515/crll.1988.384.102",
+              "s2": "86bb269141c392036f4d918d774fb4c3626743ea"
+            },
+            "title": "The asymptotic spectrum of tensors.",
+            "year": 1988,
+            "citations": 397,
+            "influential_citations": 137,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/86bb269141c392036f4d918d774fb4c3626743ea",
+              "doi": "https://doi.org/10.1515/crll.1988.384.102"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1137/0210032",
+            "ids": {
+              "doi": "10.1137/0210032",
+              "s2": "3d8be4f0d7fb8a63c94ee5a3cc7feb1b466689a1"
+            },
+            "title": "Partial and Total Matrix Multiplication",
+            "year": 1981,
+            "venue": "SIAM journal on computing (Print)",
+            "citations": 412,
+            "influential_citations": 37,
+            "is_review": false,
+            "tldr": "By combining Pan’s trilinear technique with a strong version of the compression theorem for the case of several disjoint matrix multiplications it is shown that multiplication of N \\times N matrices (over arbitrary fields) is possible in time.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3d8be4f0d7fb8a63c94ee5a3cc7feb1b466689a1",
+              "doi": "https://doi.org/10.1137/0210032"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1812.08731",
+            "ids": {
+              "arxiv": "1812.08731",
+              "doi": "10.48550/arxiv.1812.08731",
+              "s2": "4fb59e5db2be8f976d68a2526167f3c390a81e15"
+            },
+            "title": "Limits on the Universal method for matrix multiplication",
+            "year": 2018,
+            "venue": "Cybersecurity and Cyberforensics Conference",
+            "citations": 184,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1812.08731",
+              "pdf": "https://arxiv.org/pdf/1812.08731",
+              "doi": "https://doi.org/10.48550/arxiv.1812.08731"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1812.06952",
+            "ids": {
+              "arxiv": "1812.06952",
+              "doi": "10.4086/toc.2021.v017a002",
+              "s2": "280bc3efd106889da48caf186d5a94fa81f4f597"
+            },
+            "title": "Barriers for fast matrix multiplication from irreversibility",
+            "year": 2018,
+            "venue": "Cybersecurity and Cyberforensics Conference",
+            "citations": 205,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1812.06952",
+              "pdf": "https://arxiv.org/pdf/1812.06952",
+              "doi": "https://doi.org/10.4086/toc.2021.v017a002"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.10494",
+            "ids": {
+              "arxiv": "2610.10494",
+              "doi": "10.48550/arxiv.2610.10494",
+              "s2": "7394ba6b94708069be62f6c5b36b2fde08490d4b"
+            },
+            "title": "Rectangular matrix multiplication from polynomial products",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 21,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.10494",
+              "pdf": "https://arxiv.org/pdf/2610.10494",
+              "doi": "https://doi.org/10.48550/arxiv.2610.10494"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2003.03019",
+            "ids": {
+              "arxiv": "2003.03019",
+              "doi": "10.1007/s00037-025-00264-9",
+              "s2": "29fd91001160fbe8d4de648c241c061513a66318"
+            },
+            "title": "Barriers for rectangular matrix multiplication",
+            "year": 2020,
+            "venue": "Computational Complexity",
+            "citations": 15,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2003.03019",
+              "pdf": "https://arxiv.org/pdf/2003.03019",
+              "doi": "https://doi.org/10.1007/s00037-025-00264-9"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.07970",
+            "ids": {
+              "arxiv": "2307.07970",
+              "doi": "10.48550/arxiv.2307.07970",
+              "s2": "f61a233233a9769145ba4bde4a0cb50848f64197"
+            },
+            "title": "New Bounds for Matrix Multiplication: from Alpha to Omega",
+            "year": 2023,
+            "venue": "ACM-SIAM Symposium on Discrete Algorithms",
+            "citations": 273,
+            "influential_citations": 20,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.07970",
+              "pdf": "https://arxiv.org/pdf/2307.07970",
+              "doi": "https://doi.org/10.48550/arxiv.2307.07970"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1709.07851",
+            "ids": {
+              "arxiv": "1709.07851",
+              "doi": "10.1145/3188745.3188766",
+              "s2": "949fb3dff449b5321ad481c5b6cf989c07923d79"
+            },
+            "title": "Universal points in the asymptotic spectrum of tensors",
+            "year": 2017,
+            "venue": "Symposium on the Theory of Computing",
+            "citations": 315,
+            "influential_citations": 11,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1709.07851",
+              "pdf": "https://arxiv.org/pdf/1709.07851",
+              "doi": "https://doi.org/10.1145/3188745.3188766"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2404.16349",
+            "ids": {
+              "arxiv": "2404.16349",
+              "doi": "10.48550/arxiv.2404.16349",
+              "s2": "e7dc37045dce6500ba0cc3819d53b430c8c4ecb9"
+            },
+            "title": "More Asymmetry Yields Faster Matrix Multiplication",
+            "year": 2024,
+            "venue": "ACM-SIAM Symposium on Discrete Algorithms",
+            "citations": 238,
+            "influential_citations": 16,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2404.16349",
+              "pdf": "https://arxiv.org/pdf/2404.16349",
+              "doi": "https://doi.org/10.48550/arxiv.2404.16349"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1411.5414",
+            "ids": {
+              "arxiv": "1411.5414",
+              "doi": "10.1145/2746539.2746554",
+              "s2": "45ca7614ea03449812527e523e385f3af91a85ba"
+            },
+            "title": "Fast Matrix Multiplication: Limitations of the Coppersmith-Winograd Method",
+            "year": 2014,
+            "venue": "Symposium on the Theory of Computing",
+            "citations": 193,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1411.5414",
+              "pdf": "https://arxiv.org/pdf/1411.5414",
+              "doi": "https://doi.org/10.1145/2746539.2746554"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0304-3975(83)90054-3",
+            "ids": {
+              "doi": "10.1016/0304-3975(83)90054-3",
+              "s2": "2e61d0582eb9ea222dd3ba6eae58e29a2f0df7a0"
+            },
+            "title": "On the Asymptotic Complexity of Rectangular Matrix Multiplication",
+            "year": 1983,
+            "venue": "Theoretical Computer Science",
+            "citations": 55,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/2e61d0582eb9ea222dd3ba6eae58e29a2f0df7a0",
+              "doi": "https://doi.org/10.1016/0304-3975(83)90054-3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.21553",
+            "ids": {
+              "arxiv": "2601.21553",
+              "doi": "10.48550/arxiv.2601.21553",
+              "s2": "21371f223edf70d596515703e8ff814636201bf6"
+            },
+            "title": "Strassen's support functionals coincide with the quantum functionals",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 8,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.21553",
+              "pdf": "https://arxiv.org/pdf/2601.21553",
+              "doi": "https://doi.org/10.48550/arxiv.2601.21553"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.18914",
+            "ids": {
+              "arxiv": "2610.18914",
+              "doi": "10.48550/arxiv.2610.18914",
+              "s2": "7a9c359918779d47eac53f60a247e3c5151c25c2"
+            },
+            "title": "Polynomial Separation of a Shared Tensor Leg and Matrix Multiplication in Arbitrary Characteristic",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.18914",
+              "pdf": "https://arxiv.org/pdf/2610.18914",
+              "doi": "https://doi.org/10.48550/arxiv.2610.18914"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.37796",
+            "ids": {
+              "arxiv": "2611.37796",
+              "s2": "df96c43194e1012594c7cac61ca7822a91c8eea3"
+            },
+            "title": "Three-Block Bounds for the Asymptotic Rank of Weighted Graph Tensors",
+            "year": 2026,
+            "citations": 17,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.37796",
+              "pdf": "https://arxiv.org/pdf/2611.37796"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.09764",
+            "ids": {
+              "arxiv": "2611.09764",
+              "s2": "747148e075b33fe28baa7bbfcb3a690fc78b2c94"
+            },
+            "title": "The k-Clique hypothesis is dead, for good",
+            "year": 2026,
+            "citations": 8,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.09764",
+              "pdf": "https://arxiv.org/pdf/2611.09764"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "s2:ba1d3433ee3fea350ca9a5e1210c2cce6965ff4c",
+            "ids": {
+              "s2": "ba1d3433ee3fea350ca9a5e1210c2cce6965ff4c"
+            },
+            "title": "The exponents for rectangular matrix multiplication are also tight",
+            "citations": 5,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ba1d3433ee3fea350ca9a5e1210c2cce6965ff4c"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.10117",
+            "ids": {
+              "arxiv": "2612.10117",
+              "s2": "ca0ad27a14f1b26122a8a624b4d2f32a130f8330"
+            },
+            "title": "A Sharp Four-Point CAT(0)-Copositive Bound on the Petersen Graph and Its Conditional Consequence for Graph Tensor Rank",
+            "year": 2026,
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.10117",
+              "pdf": "https://arxiv.org/pdf/2612.10117"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.09716",
+            "ids": {
+              "arxiv": "2611.09716",
+              "s2": "e2d3e1d2aeec539e3b0096cae8480aabe538d5c1"
+            },
+            "title": "Tensor value and the 9/4 bound for matrix multiplication",
+            "year": 2026,
+            "citations": 4,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.09716",
+              "pdf": "https://arxiv.org/pdf/2611.09716"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.04175",
+            "ids": {
+              "arxiv": "2611.04175",
+              "s2": "6a977f26cfd8a7474d62ecffab9935bd742692b8"
+            },
+            "title": "Semidirect sums of tensors and the matrix multiplication exponent",
+            "year": 2026,
+            "citations": 4,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.04175",
+              "pdf": "https://arxiv.org/pdf/2611.04175"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.07975",
+            "ids": {
+              "arxiv": "2612.07975",
+              "s2": "638090e977a7fe63007a4b119c32af03b0ff83c6"
+            },
+            "title": "Optimal Bilinear Complexity for Thin Rectangular Matrix Multiplication",
+            "year": 2026,
+            "citations": 2,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.07975",
+              "pdf": "https://arxiv.org/pdf/2612.07975"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+            "ids": {
+              "s2": "022fc37e72f7fff22a555300a0eff37b74619667"
+            },
+            "title": "Stabilizer Restrictions, Operational Postselection, and Geometric Obstructions in the Asymptotic Spectrum of Tensors",
+            "year": 2026,
+            "venue": "Hexagon",
+            "citations": 2,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/022fc37e72f7fff22a555300a0eff37b74619667"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.09663",
+            "ids": {
+              "arxiv": "2612.09663",
+              "s2": "6138ab5cc6df8092d239b2b923fb77140d34c7ab"
+            },
+            "title": "Exact Geometric Covering via Holes and Hypercliques",
+            "year": 2026,
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.09663",
+              "pdf": "https://arxiv.org/pdf/2612.09663"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.27091",
+            "ids": {
+              "arxiv": "2612.27091",
+              "s2": "d9b08340915dddd35efe01ad1a7a1c2ae96a63b4"
+            },
+            "title": "Rectangular k-Wise Matrix Multiplication, Triangle Listing, and Unified Fine-Grained Refutations",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.27091",
+              "pdf": "https://arxiv.org/pdf/2612.27091"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2610.30054",
+          "target": "doi:10.1515/crll.1987.375-376.406",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "doi:10.1137/0210032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:1812.08731",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:1812.06952",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:2610.10494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:2003.03019",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:2307.07970",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:1709.07851",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:2404.16349",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:1411.5414",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "doi:10.1016/0304-3975(83)90054-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:2601.21553",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.30054",
+          "target": "arxiv:2610.18914",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37796",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.09764",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:ba1d3433ee3fea350ca9a5e1210c2cce6965ff4c",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.10117",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.09716",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.07975",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09663",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.27091",
+          "target": "arxiv:2610.30054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.08731",
+          "target": "arxiv:1411.5414",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.08731",
+          "target": "doi:10.1515/crll.1987.375-376.406",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.08731",
+          "target": "doi:10.1137/0210032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.08731",
+          "target": "arxiv:1709.07851",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.08731",
+          "target": "arxiv:1812.06952",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.06952",
+          "target": "arxiv:1411.5414",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.06952",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.06952",
+          "target": "doi:10.1515/crll.1987.375-376.406",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.06952",
+          "target": "arxiv:1812.08731",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1812.06952",
+          "target": "arxiv:1709.07851",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10494",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.03019",
+          "target": "arxiv:2307.07970",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.03019",
+          "target": "arxiv:1411.5414",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.03019",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.03019",
+          "target": "doi:10.1515/crll.1987.375-376.406",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.03019",
+          "target": "arxiv:2404.16349",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.03019",
+          "target": "arxiv:1812.08731",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.03019",
+          "target": "arxiv:1709.07851",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.03019",
+          "target": "arxiv:1812.06952",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.03019",
+          "target": "doi:10.1016/0304-3975(83)90054-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.07970",
+          "target": "arxiv:1411.5414",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.07970",
+          "target": "arxiv:1812.08731",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.07970",
+          "target": "doi:10.1137/0210032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.07970",
+          "target": "arxiv:1812.06952",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1709.07851",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1709.07851",
+          "target": "doi:10.1515/crll.1987.375-376.406",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2404.16349",
+          "target": "arxiv:2307.07970",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2404.16349",
+          "target": "arxiv:1411.5414",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2404.16349",
+          "target": "doi:10.1515/crll.1987.375-376.406",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2404.16349",
+          "target": "doi:10.1137/0210032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2404.16349",
+          "target": "arxiv:1812.08731",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2404.16349",
+          "target": "arxiv:1812.06952",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1411.5414",
+          "target": "doi:10.1515/crll.1987.375-376.406",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1411.5414",
+          "target": "doi:10.1137/0210032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.21553",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.21553",
+          "target": "arxiv:1709.07851",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37796",
+          "target": "arxiv:2610.10494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.37796",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.09764",
+          "target": "arxiv:2404.16349",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.10117",
+          "target": "arxiv:2404.16349",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.10117",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.10117",
+          "target": "arxiv:2611.37796",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.09716",
+          "target": "arxiv:2307.07970",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.09716",
+          "target": "arxiv:2610.10494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.09716",
+          "target": "doi:10.1137/0210032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.09716",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "arxiv:2307.07970",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "arxiv:2610.10494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "arxiv:1411.5414",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "doi:10.1515/crll.1987.375-376.406",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "arxiv:2404.16349",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "arxiv:2601.21553",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "doi:10.1137/0210032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "arxiv:1812.08731",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "arxiv:1709.07851",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.04175",
+          "target": "arxiv:1812.06952",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.07975",
+          "target": "arxiv:2307.07970",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.07975",
+          "target": "arxiv:2610.10494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.07975",
+          "target": "doi:10.1137/0210032",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.07975",
+          "target": "s2:ba1d3433ee3fea350ca9a5e1210c2cce6965ff4c",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+          "target": "arxiv:2611.09716",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+          "target": "arxiv:2307.07970",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+          "target": "doi:10.1515/crll.1988.384.102",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+          "target": "doi:10.1515/crll.1987.375-376.406",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+          "target": "arxiv:2404.16349",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+          "target": "arxiv:1709.07851",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.09663",
+          "target": "arxiv:2610.10494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.27091",
+          "target": "arxiv:2307.07970",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.27091",
+          "target": "arxiv:2610.10494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.27091",
+          "target": "s2:ba1d3433ee3fea350ca9a5e1210c2cce6965ff4c",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.27091",
+          "target": "arxiv:2611.09764",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 20,
+      "errors": []
+    }
+  ]
+}

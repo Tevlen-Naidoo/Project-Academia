@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:34:57.124183Z",
+  "picks": [
+    {
+      "pick_id": "doi:10.1007/s43621-025-01462-9",
+      "pick_title": "Adaptive reuse as a catalyst for post-2030 urban sustainability: rethinking industrial heritage beyond the SDGs",
+      "source": "s2",
+      "references_seen": 14,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.4324/9781315161440",
+            "ids": {
+              "doi": "10.4324/9781315161440",
+              "s2": "fc3a2c9ceddb1d17d242da9baa0180a79bce5505"
+            },
+            "title": "Adaptive Reuse of the Built Heritage",
+            "year": 2019,
+            "citations": 174,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/fc3a2c9ceddb1d17d242da9baa0180a79bce5505",
+              "doi": "https://doi.org/10.4324/9781315161440"
+            }
+          },
+          "label": "background",
+          "score": 2.272,
+          "reasons": [
+            "174 citations"
+          ],
+          "supports": [
+            "doi:10.1007/s43621-025-01462-9"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.29491",
+      "pick_title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.29491: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.29491/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2612.29491: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.29491?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2610.30054",
+      "pick_title": "Multiplying matrices via polynomials: exposition and barriers",
+      "source": "s2",
+      "references_seen": 16,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1515/crll.1987.375-376.406",
+            "ids": {
+              "doi": "10.1515/crll.1987.375-376.406",
+              "s2": "c643d5a3314a0592be3989696fe1732f79a0b42c"
+            },
+            "title": "Relative bilinear complexity and matrix multiplication.",
+            "year": 1987,
+            "citations": 439,
+            "influential_citations": 123,
+            "is_review": true,
+            "tldr": "The significance of this notion lies, above all, in the key role of matrix multiplication for numerical linear algebra, where the following problems all have \"exponent'\": Matrix inversion, LK-decomposition, evaluation of the determinant or of all coefficients of the characteristic polynomial and for k = C also Qß- decomposition and unitary transformation to Hessenberg form.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c643d5a3314a0592be3989696fe1732f79a0b42c",
+              "doi": "https://doi.org/10.1515/crll.1987.375-376.406"
+            }
+          },
+          "label": "background",
+          "score": 6.661,
+          "reasons": [
+            "Influential reference for this paper",
+            "439 citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "Lemma 2.6 (Strassen [Str87, Theorem 6.1 and (6.6)]) .",
+          "supports": [
+            "arxiv:2610.30054"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1515/crll.1988.384.102",
+            "ids": {
+              "doi": "10.1515/crll.1988.384.102",
+              "s2": "86bb269141c392036f4d918d774fb4c3626743ea"
+            },
+            "title": "The asymptotic spectrum of tensors.",
+            "year": 1988,
+            "citations": 397,
+            "influential_citations": 137,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/86bb269141c392036f4d918d774fb4c3626743ea",
+              "doi": "https://doi.org/10.1515/crll.1988.384.102"
+            }
+          },
+          "label": "background",
+          "score": 6.15,
+          "reasons": [
+            "Influential reference for this paper",
+            "397 citations"
+          ],
+          "quote": "For a, b, c > 0, this follows directly from [Str88, Propositions 4.5 and 3.3].",
+          "supports": [
+            "arxiv:2610.30054"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1137/0210032",
+            "ids": {
+              "doi": "10.1137/0210032",
+              "s2": "3d8be4f0d7fb8a63c94ee5a3cc7feb1b466689a1"
+            },
+            "title": "Partial and Total Matrix Multiplication",
+            "year": 1981,
+            "venue": "SIAM journal on computing (Print)",
+            "citations": 412,
+            "influential_citations": 37,
+            "is_review": false,
+            "tldr": "By combining Pan’s trilinear technique with a strong version of the compression theorem for the case of several disjoint matrix multiplications it is shown that multiplication of N \\times N matrices (over arbitrary fields) is possible in time.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3d8be4f0d7fb8a63c94ee5a3cc7feb1b466689a1",
+              "doi": "https://doi.org/10.1137/0210032"
+            }
+          },
+          "label": "background",
+          "score": 5.883,
+          "reasons": [
+            "Influential reference for this paper",
+            "412 citations"
+          ],
+          "quote": "…natural because of Sch¨onhage’s asymptotic sum inequality: if ⟨ n 1 , n 1 , n 1 ⟩ ⊕ · · · ⊕ ⟨ n p , n p , n p ⟩ ⊴ ⟨ r ⟩ for integers p, n 1 , . . . , n p , r ≥ 1, then we can obtain from this degenerations of the form ⟨ m, m, m ⟩ ⊴ ⟨ s ⟩ that imply n ω 1 + · · · + n ω p ≤ r [Sch81, Theorem 7.1].",
+          "supports": [
+            "arxiv:2610.30054"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

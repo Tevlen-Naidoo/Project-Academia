@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:34:50.634525Z",
+  "candidates_file": "candidates/2026-12-21.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "history",
+      "funnel": "waves",
+      "score": 0.806,
+      "adjusted": 0.806,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.7941,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5312,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "29 citations, about 2 a month · Published in Discover Sustainability",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.1007/s43621-025-01462-9",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.1007/s43621-025-01462-9",
+          "s2": "cc6122da655aefe2a6fd48b7cc687d8a9ec74ca2",
+          "openalex": "W4411883234"
+        },
+        "title": "Adaptive reuse as a catalyst for post-2030 urban sustainability: rethinking industrial heritage beyond the SDGs",
+        "authors": [
+          {
+            "name": "Asma Mehan",
+            "affiliation": null
+          }
+        ],
+        "abstract": "As cities strive to meet the Sustainable Development Goals (SDGs), repurposing industrial heritage is emerging as a crucial yet frequently overlooked approach to fostering urban sustainability, resilience, and social inclusion. While SDG 11 acknowledges heritage’s role in sustainable urbanization, its implementation remains inconsistent, hindered by prevailing economic growth models, voluntary governance structures, and rigid sustainability metrics. This paper examines adaptive reuse as a sustainability tool beyond 2030, drawing from concepts such as placemaking, urban commons, and resilience-based design. Through case studies from diverse urban settings, it highlights how community-led sustainability initiatives challenge top-down, performance-driven SDG frameworks. Emphasizing community-driven placemaking, decolonial heritage approaches, and circular economy principles, the study calls for a fundamental shift in global urban sustainability paradigms. Looking ahead, sustainability strategies must incorporate heritage-led development that prioritizes social and environmental well-being, foster participatory governance to empower local communities, and embrace broader well-being metrics beyond GDP. Additionally, adaptive reuse must facilitate just transitions, preventing displacement and gentrification while ensuring inclusive regeneration. By connecting critical urban theory with practical applications, this paper contributes to the ongoing discussion on how industrial heritage can drive a more transformative and community-centered sustainability agenda beyond 2030.",
+        "tldr": null,
+        "topics": [
+          "history"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-21",
+          "submitted": null,
+          "published": "2025-07-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Discover Sustainability",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 29,
+          "influential": 2,
+          "last_12_months": 48,
+          "per_month": 1.641,
+          "by_year": {
+            "2026": 48,
+            "2025": 10
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.1007/s43621-025-01462-9",
+          "pdf": null,
+          "doi": "https://doi.org/10.1007/s43621-025-01462-9",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-21T10:32:15.363212Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.7225,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8951,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "23 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.29491",
+        "ids": {
+          "arxiv": "2612.29491",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+        "authors": [
+          {
+            "name": "Weize Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Yunhao Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Zongxia Li",
+            "affiliation": null
+          },
+          {
+            "name": "Chen Qian",
+            "affiliation": null
+          },
+          {
+            "name": "Chengcheng Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Jiangtao Guan",
+            "affiliation": null
+          },
+          {
+            "name": "Feng Zhang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capabilities. On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively. These results establish corpus-first trajectory construction as a practical complement to environment-first synthesis for training long-horizon agents.",
+        "tldr": null,
+        "topics": [
+          "ml",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.LG",
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-21",
+          "submitted": "2026-12-17",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 23,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.29491",
+          "pdf": "https://arxiv.org/pdf/2612.29491",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-21T10:32:15.363212Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "waves",
+      "score": 0.6798,
+      "adjusted": 0.6798,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.8611,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.8611,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "20 citations, about 10 a month · 10 influential citations",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2610.30054",
+        "ids": {
+          "arxiv": "2610.30054",
+          "doi": null,
+          "s2": "cb0b54906846cbd3c6db8cc45528d0b3dbb9afa1",
+          "openalex": "W7223219691"
+        },
+        "title": "Multiplying matrices via polynomials: exposition and barriers",
+        "authors": [
+          {
+            "name": "Alimzhan Amanov",
+            "affiliation": null
+          },
+          {
+            "name": "Maxim van den Berg",
+            "affiliation": null
+          },
+          {
+            "name": "Jeroen Zuiddam",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We give an exposition of OpenAI's recent proof that the exponent $ω_\\mathbb{C}$ of matrix multiplication over the complex numbers satisfies $ω_\\mathbb{C}\\leq9/4$. Our version of the proof gives $ω_\\mathbb{F}\\leq9/4$ over every field $\\mathbb{F}$. We also treat the rectangular matrix multiplication exponent $ω_\\mathbb{F}(a,b,c)$. Here we have $ω_\\mathbb{F}(1,k,1)=2$ for $0\\leq k\\leq1/2$ and $ω_\\mathbb{F}(1,k,1)\\leq1+k+1/(4k)$ for $k\\geq1/2$, and, for real numbers $a\\geq b\\geq c\\geq0$, $ω_\\mathbb{F}(a,b,c)=a+b$ if $c(a+b)\\leq ab$ and $ω_\\mathbb{F}(a,b,c)\\leq(a+b+c)/2+(ab/c+ac/b+bc/a)/4$ otherwise. Our exposition is in the language of degeneration inequalities among polynomial multiplication tensors and Strassen's asymptotic spectrum duality. We moreover prove an operational barrier (which can be thought of as coming from an operational asymptotic spectrum) showing that the current analysis of all these upper bounds on $ω_\\mathbb{F}$ and $ω_\\mathbb{F}(a,b,c)$ is optimal and that in fact the current degeneration ingredients cannot improve the bounds.",
+        "tldr": null,
+        "topics": [
+          "theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-21",
+          "submitted": "2026-10-21",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 20,
+          "influential": 10,
+          "last_12_months": 36,
+          "per_month": 9.98,
+          "by_year": {
+            "2026": 36
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2610.30054",
+          "pdf": "https://arxiv.org/pdf/2610.30054",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-21T10:32:15.363212Z"
+      }
+    }
+  ]
+}
