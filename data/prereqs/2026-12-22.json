@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T10:17:30.365635Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.30465",
+      "pick_title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+      "source": "s2",
+      "references_seen": 82,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:1801.03924",
+            "ids": {
+              "arxiv": "1801.03924",
+              "doi": "10.48550/arxiv.1801.03924",
+              "s2": "c468bbde6a22d961829e1970e6ad5795e05418d1"
+            },
+            "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+            "year": 2018,
+            "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+            "citations": 23027,
+            "influential_citations": 2743,
+            "is_review": false,
+            "tldr": "A new dataset of human perceptual similarity judgments is introduced and it is found that deep features outperform all previous metrics by large margins on this dataset, and suggests that perceptual similarity is an emergent property shared across deep visual representations.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1801.03924",
+              "pdf": "https://arxiv.org/pdf/1801.03924",
+              "doi": "https://doi.org/10.48550/arxiv.1801.03924"
+            }
+          },
+          "label": "background",
+          "score": 8.209,
+          "reasons": [
+            "Influential reference for this paper",
+            "23k citations"
+          ],
+          "quote": "We assess reconstruction quality using reconstruction Fr´echet Inception Distance (rFID) (Heusel et al., 2017), LPIPS (Zhang et al., 2018), PSNR, and SSIM.",
+          "supports": [
+            "arxiv:2612.30465"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2207.12598",
+            "ids": {
+              "arxiv": "2207.12598",
+              "doi": "10.48550/arxiv.2207.12598",
+              "s2": "af9f365ed86614c800f082bd8eb14be76072ad16"
+            },
+            "title": "Classifier-Free Diffusion Guidance",
+            "year": 2022,
+            "venue": "arXiv.org",
+            "citations": 8343,
+            "influential_citations": 1236,
+            "is_review": false,
+            "tldr": "This work jointly train a conditional and an unconditional diffusion model, and combines the resulting conditional and unconditional score estimates to attain a trade-off between sample quality and diversity similar to that obtained using classifier guidance.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2207.12598",
+              "pdf": "https://arxiv.org/pdf/2207.12598",
+              "doi": "https://doi.org/10.48550/arxiv.2207.12598"
+            }
+          },
+          "label": "background",
+          "score": 7.683,
+          "reasons": [
+            "Influential reference for this paper",
+            "8.3k citations"
+          ],
+          "quote": "With CFG (Ho & Salimans, 2022), its gFID improves to 1.59, compared with 1.48 for RAR-XXL’s 1.5B generator (Yu et al., 2025b).",
+          "supports": [
+            "arxiv:2612.30465"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2012.09841",
+            "ids": {
+              "arxiv": "2012.09841",
+              "doi": "10.1109/cvpr46437.2021.01268",
+              "s2": "75400de0e514abd0e98663513d348562772db36d"
+            },
+            "title": "Taming Transformers for High-Resolution Image Synthesis",
+            "year": 2020,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 5061,
+            "influential_citations": 732,
+            "is_review": false,
+            "tldr": "It is demonstrated how combining the effectiveness of the inductive bias of CNNs with the expressivity of transformers enables them to model and thereby synthesize high-resolution images.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2012.09841",
+              "pdf": "https://arxiv.org/pdf/2012.09841",
+              "doi": "https://doi.org/10.1109/cvpr46437.2021.01268"
+            }
+          },
+          "label": "background",
+          "score": 7.396,
+          "reasons": [
+            "Influential reference for this paper",
+            "5.1k citations"
+          ],
+          "quote": "A vector quantizer Q next maps each feature to a hard code index u i and a quantized feature f (Esser et al., 2021; Yu et al., 2023a; Lin et al., 2026a).",
+          "supports": [
+            "arxiv:2612.30465"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.34628",
+      "pick_title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.34628: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.34628/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2612.34628: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.34628?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.31180",
+      "pick_title": "Walking and Running on Yielding and Fluidizing Ground",
+      "source": "s2",
+      "references_seen": 30,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1073/pnas.0809095106",
+            "ids": {
+              "doi": "10.1073/pnas.0809095106",
+              "s2": "3135518bf2d6fdaffdd314a848abb8ef5439d023"
+            },
+            "title": "From the Cover: Sensitive dependence of the motion of a legged robot on granular media.",
+            "year": 2009,
+            "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+            "citations": 231,
+            "influential_citations": 11,
+            "is_review": false,
+            "tldr": "A kinematic model of the rotary walking mode based on generic features of penetration and slip of a curved limb in granular media is proposed, which captures the dependence of robot speed on limb frequency and the transition between walking and swimming modes but highlights the need for a deeper understanding of the physics of granularMedia.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3135518bf2d6fdaffdd314a848abb8ef5439d023",
+              "doi": "https://doi.org/10.1073/pnas.0809095106"
+            }
+          },
+          "label": "read_first",
+          "score": 7.932,
+          "reasons": [
+            "Influential reference for this paper",
+            "Cited for its method",
+            "231 citations"
+          ],
+          "quote": "Unlike SandBot which must penetrate a large portion (> 70",
+          "supports": [
+            "arxiv:2612.31180"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1098/rsif.2010.0678",
+            "ids": {
+              "doi": "10.1098/rsif.2010.0678",
+              "s2": "f755d5459781ee0d5c15e23f243764f7c5f06e76"
+            },
+            "title": "Mechanical models of sandfish locomotion reveal principles of high performance subsurface sand-swimming",
+            "year": 2011,
+            "venue": "Journal of the Royal Society Interface",
+            "citations": 209,
+            "influential_citations": 8,
+            "is_review": false,
+            "tldr": "An optimal condition for sand-swimming is demonstrated and the RFT, in agreement with the simulated and physical models, predicts that for a single-period sinusoidal wave, maximal speed occurs for A/λ ≈ 0.2, the same kinematics used by the sandfish.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f755d5459781ee0d5c15e23f243764f7c5f06e76",
+              "doi": "https://doi.org/10.1098/rsif.2010.0678"
+            }
+          },
+          "label": "read_first",
+          "score": 7.335,
+          "reasons": [
+            "Influential reference for this paper",
+            "Cited for its method",
+            "209 citations"
+          ],
+          "quote": "The restitution and friction coefficients were experimentally measured and validated in the rod drag experiment [17].",
+          "supports": [
+            "arxiv:2612.31180"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0021-9290(89)90224-8",
+            "ids": {
+              "doi": "10.1016/0021-9290(89)90224-8",
+              "s2": "3e868a33d37c89644d8c2cf225917c697b89a061"
+            },
+            "title": "The spring-mass model for running and hopping.",
+            "year": 1989,
+            "venue": "Journal of Biomechanics",
+            "citations": 1838,
+            "influential_citations": 134,
+            "is_review": false,
+            "tldr": "The model predicts the mass specific energy fluctuations of the center of mass per distance to be similar for runners and hoppers and similar to empirical data obtained for animals of various size.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3e868a33d37c89644d8c2cf225917c697b89a061",
+              "doi": "https://doi.org/10.1016/0021-9290(89)90224-8"
+            }
+          },
+          "label": "background",
+          "score": 5.677,
+          "reasons": [
+            "Cited for its method",
+            "1.8k citations"
+          ],
+          "quote": "We posit that a generalized locomotion model similar to the Spring-Loaded Inverted Pendulum (SLIP) [26] can be developed based on the force law, and can extend our current study to more generalized conditions.",
+          "supports": [
+            "arxiv:2612.31180"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1303.7292",
+            "ids": {
+              "arxiv": "1303.7292",
+              "doi": "10.1242/jeb.061937",
+              "s2": "ac8ffd80a979b68c06554abbc6423a725b6d3b1d"
+            },
+            "title": "Multi-functional foot use during running in the zebra-tailed lizard (Callisaurus draconoides)",
+            "year": 2012,
+            "venue": "Journal of Experimental Biology",
+            "citations": 88,
+            "influential_citations": 7,
+            "is_review": false,
+            "tldr": "The zebra-tailed lizard (Callisaurus draconoides), a small desert generalist with a large, elongate, tendinous hind foot, runs rapidly across a variety of natural substrates to reveal how leg, foot and substrate mechanics contribute to its high locomotor performance.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1303.7292",
+              "pdf": "https://arxiv.org/pdf/1303.7292",
+              "doi": "https://doi.org/10.1242/jeb.061937"
+            }
+          },
+          "label": "background",
+          "score": 5.011,
+          "reasons": [
+            "Influential reference for this paper",
+            "88 citations"
+          ],
+          "quote": "This may explain why the zebra-tailed lizard, the highestperforming among desert lizards of similar size, has the largest hind feet [5].",
+          "supports": [
+            "arxiv:2612.31180"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1051/jp1:1996129",
+            "ids": {
+              "doi": "10.1051/jp1:1996129",
+              "s2": "3ea85a653237c517cd13c7bed656fb82ec1531b5"
+            },
+            "title": "Force Schemes in Simulations of Granular Materials",
+            "year": 1996,
+            "citations": 680,
+            "influential_citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3ea85a653237c517cd13c7bed656fb82ec1531b5",
+              "doi": "https://doi.org/10.1051/jp1:1996129"
+            }
+          },
+          "label": "background",
+          "score": 4.947,
+          "reasons": [
+            "Cited for its method",
+            "680 citations"
+          ],
+          "quote": "In the DEM simulation, the normal contact force between an interacting pair of particles is given by a standard force law [22], a Hertzian repulsion and a velocity dependent dissipation (to account for a coefficient of restitution):",
+          "supports": [
+            "arxiv:2612.31180"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

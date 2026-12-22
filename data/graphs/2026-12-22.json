@@ -1,0 +1,1578 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T10:17:30.365635Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.30465",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.30465",
+            "ids": {
+              "arxiv": "2612.30465",
+              "s2": "eca68d6a55ad957c7d16db93429638766114edbc",
+              "openalex": "W7253843144"
+            },
+            "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+            "year": 2026,
+            "venue": "ICLR 2027",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "A spatial-pyramid 1D visual representation is introduced that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence and achieves a gFID of 1.21 on ImageNet at $256\\times256$ resolution using 19 sequential decoding steps.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.30465",
+              "pdf": "https://arxiv.org/pdf/2612.30465"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1801.03924",
+            "ids": {
+              "arxiv": "1801.03924",
+              "doi": "10.48550/arxiv.1801.03924",
+              "s2": "c468bbde6a22d961829e1970e6ad5795e05418d1"
+            },
+            "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+            "year": 2018,
+            "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+            "citations": 23027,
+            "influential_citations": 2743,
+            "is_review": false,
+            "tldr": "A new dataset of human perceptual similarity judgments is introduced and it is found that deep features outperform all previous metrics by large margins on this dataset, and suggests that perceptual similarity is an emergent property shared across deep visual representations.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1801.03924",
+              "pdf": "https://arxiv.org/pdf/1801.03924",
+              "doi": "https://doi.org/10.48550/arxiv.1801.03924"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2207.12598",
+            "ids": {
+              "arxiv": "2207.12598",
+              "doi": "10.48550/arxiv.2207.12598",
+              "s2": "af9f365ed86614c800f082bd8eb14be76072ad16"
+            },
+            "title": "Classifier-Free Diffusion Guidance",
+            "year": 2022,
+            "venue": "arXiv.org",
+            "citations": 8343,
+            "influential_citations": 1236,
+            "is_review": false,
+            "tldr": "This work jointly train a conditional and an unconditional diffusion model, and combines the resulting conditional and unconditional score estimates to attain a trade-off between sample quality and diversity similar to that obtained using classifier guidance.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2207.12598",
+              "pdf": "https://arxiv.org/pdf/2207.12598",
+              "doi": "https://doi.org/10.48550/arxiv.2207.12598"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2012.09841",
+            "ids": {
+              "arxiv": "2012.09841",
+              "doi": "10.1109/cvpr46437.2021.01268",
+              "s2": "75400de0e514abd0e98663513d348562772db36d"
+            },
+            "title": "Taming Transformers for High-Resolution Image Synthesis",
+            "year": 2020,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 5061,
+            "influential_citations": 732,
+            "is_review": false,
+            "tldr": "It is demonstrated how combining the effectiveness of the inductive bias of CNNs with the expressivity of transformers enables them to model and thereby synthesize high-resolution images.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2012.09841",
+              "pdf": "https://arxiv.org/pdf/2012.09841",
+              "doi": "https://doi.org/10.1109/cvpr46437.2021.01268"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.11838",
+            "ids": {
+              "arxiv": "2406.11838",
+              "doi": "10.48550/arxiv.2406.11838",
+              "s2": "e46a79cf7c2c9192639f9e1d12280650e06b9d56"
+            },
+            "title": "Autoregressive Image Generation without Vector Quantization",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 872,
+            "influential_citations": 159,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.11838",
+              "pdf": "https://arxiv.org/pdf/2406.11838",
+              "doi": "https://doi.org/10.48550/arxiv.2406.11838"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2010.11929",
+            "ids": {
+              "arxiv": "2010.11929",
+              "doi": "10.48550/arxiv.2010.11929",
+              "s2": "268d347e8a55b5eb82fb5e7d2f800e33c75ab18a"
+            },
+            "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+            "year": 2020,
+            "venue": "International Conference on Learning Representations",
+            "citations": 78082,
+            "influential_citations": 8139,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2010.11929",
+              "pdf": "https://arxiv.org/pdf/2010.11929",
+              "doi": "https://doi.org/10.48550/arxiv.2010.11929"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tip.2003.819861",
+            "ids": {
+              "doi": "10.1109/tip.2003.819861",
+              "s2": "eae2e0fa72e898c289365c0af16daf57a7a6cf40"
+            },
+            "title": "Image quality assessment: from error visibility to structural similarity",
+            "year": 2004,
+            "venue": "IEEE Transactions on Image Processing",
+            "citations": 63880,
+            "influential_citations": 9277,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/eae2e0fa72e898c289365c0af16daf57a7a6cf40",
+              "doi": "https://doi.org/10.1109/tip.2003.819861"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+            "ids": {
+              "s2": "d07284a6811f1b2745d91bdb06b040b57f226882"
+            },
+            "title": "Decoupled Weight Decay Regularization",
+            "year": 2017,
+            "venue": "International Conference on Learning Representations",
+            "citations": 45557,
+            "influential_citations": 7804,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d07284a6811f1b2745d91bdb06b040b57f226882"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2411.00776",
+            "ids": {
+              "arxiv": "2411.00776",
+              "doi": "10.1109/iccv51701.2025.01713",
+              "s2": "1b5d2ca8bf1324f7cd3a2ba3b8a63e254e57245a"
+            },
+            "title": "Randomized Autoregressive Visual Generation",
+            "year": 2024,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 154,
+            "influential_citations": 27,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2411.00776",
+              "pdf": "https://arxiv.org/pdf/2411.00776",
+              "doi": "https://doi.org/10.1109/iccv51701.2025.01713"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1512.00567",
+            "ids": {
+              "arxiv": "1512.00567",
+              "doi": "10.48550/arxiv.1512.00567",
+              "s2": "23ffaa0fe06eae05817f527a47ac3291077f9e58"
+            },
+            "title": "Rethinking the Inception Architecture for Computer Vision",
+            "year": 2015,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 33348,
+            "influential_citations": 3663,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1512.00567",
+              "pdf": "https://arxiv.org/pdf/1512.00567",
+              "doi": "https://doi.org/10.48550/arxiv.1512.00567"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:231af7dc01a166cac3b5b01ca05778238f796e41",
+            "ids": {
+              "s2": "231af7dc01a166cac3b5b01ca05778238f796e41"
+            },
+            "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 21524,
+            "influential_citations": 3295,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/231af7dc01a166cac3b5b01ca05778238f796e41"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2111.06377",
+            "ids": {
+              "arxiv": "2111.06377",
+              "doi": "10.1109/cvpr52688.2022.01553",
+              "s2": "6351ebb4a3287f5f3e1273464b3b91e5df5a16d7"
+            },
+            "title": "Masked Autoencoders Are Scalable Vision Learners",
+            "year": 2021,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 14393,
+            "influential_citations": 2264,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2111.06377",
+              "pdf": "https://arxiv.org/pdf/2111.06377",
+              "doi": "https://doi.org/10.1109/cvpr52688.2022.01553"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.07193",
+            "ids": {
+              "arxiv": "2304.07193",
+              "doi": "10.48550/arxiv.2304.07193",
+              "s2": "5a9cb1b3dc4655218b3deeaf4a2417a9a8cd0891"
+            },
+            "title": "DINOv2: Learning Robust Visual Features without Supervision",
+            "year": 2023,
+            "venue": "Trans. Mach. Learn. Res.",
+            "citations": 14015,
+            "influential_citations": 1936,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.07193",
+              "pdf": "https://arxiv.org/pdf/2304.07193",
+              "doi": "https://doi.org/10.48550/arxiv.2304.07193"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2104.14294",
+            "ids": {
+              "arxiv": "2104.14294",
+              "doi": "10.1109/iccv48922.2021.00951",
+              "s2": "ad4a0938c48e61b7827869e4ac3baffd0aefab35"
+            },
+            "title": "Emerging Properties in Self-Supervised Vision Transformers",
+            "year": 2021,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 11678,
+            "influential_citations": 1857,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2104.14294",
+              "pdf": "https://arxiv.org/pdf/2104.14294",
+              "doi": "https://doi.org/10.1109/iccv48922.2021.00951"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1606.03498",
+            "ids": {
+              "arxiv": "1606.03498",
+              "doi": "10.48550/arxiv.1606.03498",
+              "s2": "571b0750085ae3d939525e62af510ee2cee9d5ea"
+            },
+            "title": "Improved Techniques for Training GANs",
+            "year": 2016,
+            "venue": "Neural Information Processing Systems",
+            "citations": 11133,
+            "influential_citations": 1006,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1606.03498",
+              "pdf": "https://arxiv.org/pdf/1606.03498",
+              "doi": "https://doi.org/10.48550/arxiv.1606.03498"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1711.00937",
+            "ids": {
+              "arxiv": "1711.00937",
+              "doi": "10.48550/arxiv.1711.00937",
+              "s2": "f466157848d1a7772fb6d02cdac9a7a5e7ef982e"
+            },
+            "title": "Neural Discrete Representation Learning",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 8827,
+            "influential_citations": 1095,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1711.00937",
+              "pdf": "https://arxiv.org/pdf/1711.00937",
+              "doi": "https://doi.org/10.48550/arxiv.1711.00937"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2212.09748",
+            "ids": {
+              "arxiv": "2212.09748",
+              "doi": "10.1109/iccv51070.2023.00387",
+              "s2": "736973165f98105fec3729b7db414ae4d80fcbeb"
+            },
+            "title": "Scalable Diffusion Models with Transformers",
+            "year": 2022,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 9069,
+            "influential_citations": 994,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2212.09748",
+              "pdf": "https://arxiv.org/pdf/2212.09748",
+              "doi": "https://doi.org/10.1109/iccv51070.2023.00387"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1611.01144",
+            "ids": {
+              "arxiv": "1611.01144",
+              "doi": "10.48550/arxiv.1611.01144",
+              "s2": "29e944711a354c396fad71936f536e83025b6ce0"
+            },
+            "title": "Categorical Reparameterization with Gumbel-Softmax",
+            "year": 2016,
+            "venue": "International Conference on Learning Representations",
+            "citations": 7158,
+            "influential_citations": 721,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1611.01144",
+              "pdf": "https://arxiv.org/pdf/1611.01144",
+              "doi": "https://doi.org/10.48550/arxiv.1611.01144"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tcom.1983.1095851",
+            "ids": {
+              "doi": "10.1109/tcom.1983.1095851",
+              "s2": "83074157d165b6245915508d891b2d0cd066f3ad"
+            },
+            "title": "The Laplacian Pyramid as a Compact Image Code",
+            "year": 1983,
+            "venue": "IEEE Transactions on Communications",
+            "citations": 7822,
+            "influential_citations": 397,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/83074157d165b6245915508d891b2d0cd066f3ad",
+              "doi": "https://doi.org/10.1109/tcom.1983.1095851"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:1801.03924",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:2207.12598",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:2012.09841",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:2406.11838",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:2010.11929",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "doi:10.1109/tip.2003.819861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:2411.00776",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:1512.00567",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "s2:231af7dc01a166cac3b5b01ca05778238f796e41",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:2111.06377",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:2304.07193",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:2104.14294",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:1606.03498",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:1711.00937",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:2212.09748",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "arxiv:1611.01144",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.30465",
+          "target": "doi:10.1109/tcom.1983.1095851",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 cross-links: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=references.paperId"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.34628",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.34628",
+            "ids": {
+              "arxiv": "2612.34628"
+            },
+            "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+            "year": 2026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.34628",
+              "pdf": "https://arxiv.org/pdf/2612.34628"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.34628: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.34628/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.31180",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.31180",
+            "ids": {
+              "arxiv": "2612.31180",
+              "doi": "10.15607/RSS.2012.VIII.044",
+              "s2": "211fb603cae4044473eb66d4562853525c6edd77",
+              "openalex": "W4230048725"
+            },
+            "title": "Walking and Running on Yielding and Fluidizing Ground",
+            "year": 2012,
+            "venue": "Robotics: Science and Systems Conference",
+            "citations": 44,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "Presented at Robotics: Science and Systems VIII, July 09-July 13, 2012, University of Sydney, Sydney, NSW, Australia.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.31180",
+              "pdf": "https://arxiv.org/pdf/2612.31180",
+              "doi": "https://doi.org/10.15607/RSS.2012.VIII.044"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1073/pnas.0809095106",
+            "ids": {
+              "doi": "10.1073/pnas.0809095106",
+              "s2": "3135518bf2d6fdaffdd314a848abb8ef5439d023"
+            },
+            "title": "From the Cover: Sensitive dependence of the motion of a legged robot on granular media.",
+            "year": 2009,
+            "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+            "citations": 231,
+            "influential_citations": 11,
+            "is_review": false,
+            "tldr": "A kinematic model of the rotary walking mode based on generic features of penetration and slip of a curved limb in granular media is proposed, which captures the dependence of robot speed on limb frequency and the transition between walking and swimming modes but highlights the need for a deeper understanding of the physics of granularMedia.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3135518bf2d6fdaffdd314a848abb8ef5439d023",
+              "doi": "https://doi.org/10.1073/pnas.0809095106"
+            }
+          },
+          "role": "read_first"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1098/rsif.2010.0678",
+            "ids": {
+              "doi": "10.1098/rsif.2010.0678",
+              "s2": "f755d5459781ee0d5c15e23f243764f7c5f06e76"
+            },
+            "title": "Mechanical models of sandfish locomotion reveal principles of high performance subsurface sand-swimming",
+            "year": 2011,
+            "venue": "Journal of the Royal Society Interface",
+            "citations": 209,
+            "influential_citations": 8,
+            "is_review": false,
+            "tldr": "An optimal condition for sand-swimming is demonstrated and the RFT, in agreement with the simulated and physical models, predicts that for a single-period sinusoidal wave, maximal speed occurs for A/λ ≈ 0.2, the same kinematics used by the sandfish.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f755d5459781ee0d5c15e23f243764f7c5f06e76",
+              "doi": "https://doi.org/10.1098/rsif.2010.0678"
+            }
+          },
+          "role": "read_first"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0021-9290(89)90224-8",
+            "ids": {
+              "doi": "10.1016/0021-9290(89)90224-8",
+              "s2": "3e868a33d37c89644d8c2cf225917c697b89a061"
+            },
+            "title": "The spring-mass model for running and hopping.",
+            "year": 1989,
+            "venue": "Journal of Biomechanics",
+            "citations": 1838,
+            "influential_citations": 134,
+            "is_review": false,
+            "tldr": "The model predicts the mass specific energy fluctuations of the center of mass per distance to be similar for runners and hoppers and similar to empirical data obtained for animals of various size.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3e868a33d37c89644d8c2cf225917c697b89a061",
+              "doi": "https://doi.org/10.1016/0021-9290(89)90224-8"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1303.7292",
+            "ids": {
+              "arxiv": "1303.7292",
+              "doi": "10.1242/jeb.061937",
+              "s2": "ac8ffd80a979b68c06554abbc6423a725b6d3b1d"
+            },
+            "title": "Multi-functional foot use during running in the zebra-tailed lizard (Callisaurus draconoides)",
+            "year": 2012,
+            "venue": "Journal of Experimental Biology",
+            "citations": 88,
+            "influential_citations": 7,
+            "is_review": false,
+            "tldr": "The zebra-tailed lizard (Callisaurus draconoides), a small desert generalist with a large, elongate, tendinous hind foot, runs rapidly across a variety of natural substrates to reveal how leg, foot and substrate mechanics contribute to its high locomotor performance.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1303.7292",
+              "pdf": "https://arxiv.org/pdf/1303.7292",
+              "doi": "https://doi.org/10.1242/jeb.061937"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1051/jp1:1996129",
+            "ids": {
+              "doi": "10.1051/jp1:1996129",
+              "s2": "3ea85a653237c517cd13c7bed656fb82ec1531b5"
+            },
+            "title": "Force Schemes in Simulations of Granular Materials",
+            "year": 1996,
+            "citations": 680,
+            "influential_citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3ea85a653237c517cd13c7bed656fb82ec1531b5",
+              "doi": "https://doi.org/10.1051/jp1:1996129"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.33702",
+            "ids": {
+              "arxiv": "2611.33702",
+              "doi": "10.1117/12.851047",
+              "s2": "7f1132b5418a853d8d7b5b099af0275ba04be3cc"
+            },
+            "title": "Systematic study of the performance of small robots on controlled laboratory substrates",
+            "year": 2010,
+            "venue": "Defense + Commercial Sensing",
+            "citations": 34,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.33702",
+              "pdf": "https://arxiv.org/pdf/2611.33702",
+              "doi": "https://doi.org/10.1117/12.851047"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/02783640122067570",
+            "ids": {
+              "doi": "10.1177/02783640122067570",
+              "s2": "6c9e1f46a9109e4dccc2234f59081464056f744e"
+            },
+            "title": "RHex: A Simple and Highly Mobile Hexapod Robot",
+            "year": 2001,
+            "venue": "Int. J. Robotics Res.",
+            "citations": 1508,
+            "influential_citations": 125,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6c9e1f46a9109e4dccc2234f59081464056f744e",
+              "doi": "https://doi.org/10.1177/02783640122067570"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1017/s0022112095210784",
+            "ids": {
+              "doi": "10.1017/s0022112095210784",
+              "s2": "ab54a9ba699f04957565948e5c87f82ae4af575f"
+            },
+            "title": "Statics and Kinematics of Granular Materials. By R. M. NEDDERMAN. Cambridge University Press, 1992. 352 pp. £50.",
+            "year": 1995,
+            "venue": "Journal of Fluid Mechanics",
+            "citations": 498,
+            "influential_citations": 80,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ab54a9ba699f04957565948e5c87f82ae4af575f",
+              "doi": "https://doi.org/10.1017/s0022112095210784"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1017/cbo9780511600043.014",
+            "ids": {
+              "doi": "10.1017/cbo9780511600043.014",
+              "s2": "211c108652be9c0cd24e83f849b2885867106dc1"
+            },
+            "title": "Statics and Kinematics of Granular Materials: Euler's equation and rates of strain",
+            "year": 1992,
+            "citations": 617,
+            "influential_citations": 26,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/211c108652be9c0cd24e83f849b2885867106dc1",
+              "doi": "https://doi.org/10.1017/cbo9780511600043.014"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iros.2009.5354561",
+            "ids": {
+              "doi": "10.1109/iros.2009.5354561",
+              "s2": "e8df8f2ad05d12c5be55c88ad23c662ef711ab4b"
+            },
+            "title": "DASH: A dynamic 16g hexapedal robot",
+            "year": 2009,
+            "venue": "2009 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+            "citations": 303,
+            "influential_citations": 29,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e8df8f2ad05d12c5be55c88ad23c662ef711ab4b",
+              "doi": "https://doi.org/10.1109/iros.2009.5354561"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1115/1.2885509",
+            "ids": {
+              "doi": "10.1115/1.2885509",
+              "s2": "587f8411391bf2f9d7586eed05416977c6024dd0"
+            },
+            "title": "Microrobot Design Using Fiber Reinforced Composites",
+            "year": 2008,
+            "citations": 435,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/587f8411391bf2f9d7586eed05416977c6024dd0",
+              "doi": "https://doi.org/10.1115/1.2885509"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:cond-mat/0703072",
+            "ids": {
+              "arxiv": "cond-mat/0703072",
+              "doi": "10.1038/nphys583",
+              "s2": "a9a07c02b658a0d17dd2d050515761ed8a07653f"
+            },
+            "title": "Unified force law for granular impact cratering",
+            "year": 2007,
+            "citations": 285,
+            "influential_citations": 20,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/cond-mat/0703072",
+              "pdf": "https://arxiv.org/pdf/cond-mat/0703072",
+              "doi": "https://doi.org/10.1038/nphys583"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0021-9290(88)90196-0",
+            "ids": {
+              "doi": "10.1016/0021-9290(88)90196-0",
+              "s2": "757e6ad1bdd0170d93170a31ccc60d651f89e7b1"
+            },
+            "title": "Life in Moving Fluids—The physical biology of flow",
+            "year": 1988,
+            "citations": 210,
+            "influential_citations": 32,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/757e6ad1bdd0170d93170a31ccc60d651f89e7b1",
+              "doi": "https://doi.org/10.1016/0021-9290(88)90196-0"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1103/physrevlett.82.205",
+            "ids": {
+              "doi": "10.1103/physrevlett.82.205",
+              "s2": "fec3d1d617a589447bf03644108eec6fe7e35813"
+            },
+            "title": "Slow Drag in a Granular Medium",
+            "year": 1999,
+            "citations": 276,
+            "influential_citations": 17,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/fec3d1d617a589447bf03644108eec6fe7e35813",
+              "doi": "https://doi.org/10.1103/physrevlett.82.205"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iros.2007.4399617",
+            "ids": {
+              "doi": "10.1109/iros.2007.4399617",
+              "s2": "698ca88c612ba132db0fca64ae4d8c42a27a6eb7"
+            },
+            "title": "Design of a modular snake robot",
+            "year": 2007,
+            "venue": "2007 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+            "citations": 312,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/698ca88c612ba132db0fca64ae4d8c42a27a6eb7",
+              "doi": "https://doi.org/10.1109/iros.2007.4399617"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/robot.2007.363159",
+            "ids": {
+              "doi": "10.1109/robot.2007.363159",
+              "s2": "d428dbddc8df2d830a46a64402ac76c716627673"
+            },
+            "title": "Whole body adhesion: hierarchical, directional and distributed control of adhesive forces for a climbing robot",
+            "year": 2007,
+            "venue": "Proceedings 2007 IEEE International Conference on Robotics and Automation",
+            "citations": 303,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d428dbddc8df2d830a46a64402ac76c716627673",
+              "doi": "https://doi.org/10.1109/robot.2007.363159"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1063/1.881494",
+            "ids": {
+              "doi": "10.1063/1.881494",
+              "s2": "7b44357d7f187e2b619d0e1d5d5a7d55795bce3b"
+            },
+            "title": "The Physics of Granular Materials",
+            "year": 1996,
+            "citations": 456,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7b44357d7f187e2b619d0e1d5d5a7d55795bce3b",
+              "doi": "https://doi.org/10.1063/1.881494"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/0278364906069150",
+            "ids": {
+              "doi": "10.1177/0278364906069150",
+              "s2": "d47f73f28116fb831e73cc445a26f60f28f5783a"
+            },
+            "title": "iSprawl: Design and Tuning for High-speed Autonomous Open-loop Running",
+            "year": 2006,
+            "venue": "Int. J. Robotics Res.",
+            "citations": 319,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d47f73f28116fb831e73cc445a26f60f28f5783a",
+              "doi": "https://doi.org/10.1177/0278364906069150"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:0709.4043",
+            "ids": {
+              "arxiv": "0709.4043",
+              "doi": "10.1103/physreve.77.021308",
+              "s2": "a25cf8657216c6974758f1978abca14a075450ca"
+            },
+            "title": "Scaling and dynamics of sphere and disk impact into granular media.",
+            "year": 2007,
+            "venue": "Physical review. E, Statistical, nonlinear, and soft matter physics",
+            "citations": 203,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/0709.4043",
+              "pdf": "https://arxiv.org/pdf/0709.4043",
+              "doi": "https://doi.org/10.1103/physreve.77.021308"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:0710.5160",
+            "ids": {
+              "arxiv": "0710.5160",
+              "doi": "10.1103/physrevlett.101.018301",
+              "s2": "fb11ba6414266ebf71ef7c2f799597c4c1e826a1"
+            },
+            "title": "Onset of mechanical stability in random packings of frictional spheres.",
+            "year": 2007,
+            "venue": "Physical Review Letters",
+            "citations": 165,
+            "influential_citations": 11,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/0710.5160",
+              "pdf": "https://arxiv.org/pdf/0710.5160",
+              "doi": "https://doi.org/10.1103/physrevlett.101.018301"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1602.04712",
+            "ids": {
+              "arxiv": "1602.04712",
+              "doi": "10.1088/0034-4885/79/11/110001",
+              "s2": "8e65a9819e70b8a269e00ecaf65bf9d3e71246ec"
+            },
+            "title": "A review on locomotion robophysics: the study of movement at the intersection of robotics, soft matter and dynamical systems",
+            "year": 2016,
+            "venue": "Reports on progress in physics. Physical Society",
+            "citations": 281,
+            "influential_citations": 5,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1602.04712",
+              "pdf": "https://arxiv.org/pdf/1602.04712",
+              "doi": "https://doi.org/10.1088/0034-4885/79/11/110001"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1512.05762",
+            "ids": {
+              "arxiv": "1512.05762",
+              "doi": "10.1038/nphys3568",
+              "s2": "1f9556386993215dd5d29b2fd6c781f1e148392b"
+            },
+            "title": "Robophysical study of jumping dynamics on granular media",
+            "year": 2015,
+            "venue": "Nature Physics",
+            "citations": 141,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1512.05762",
+              "pdf": "https://arxiv.org/pdf/1512.05762",
+              "doi": "https://doi.org/10.1038/nphys3568"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iros.2012.6386243",
+            "ids": {
+              "doi": "10.1109/iros.2012.6386243",
+              "s2": "371ad992f337d327d9a231e201b738f16187a945"
+            },
+            "title": "Performance analysis and terrain classification for a legged robot over rough terrain",
+            "year": 2012,
+            "venue": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+            "citations": 78,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/371ad992f337d327d9a231e201b738f16187a945",
+              "doi": "https://doi.org/10.1109/iros.2012.6386243"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1088/1748-3190/10/5/056014",
+            "ids": {
+              "doi": "10.1088/1748-3190/10/5/056014",
+              "s2": "3b44b739bca264227449ddcc42088fc8363f4e58"
+            },
+            "title": "Principles of appendage design in robots and animals determining terradynamic performance on flowable ground",
+            "year": 2015,
+            "venue": "Bioinspiration & Biomimetics",
+            "citations": 76,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3b44b739bca264227449ddcc42088fc8363f4e58",
+              "doi": "https://doi.org/10.1088/1748-3190/10/5/056014"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1093/icb/ics115",
+            "ids": {
+              "doi": "10.1093/icb/ics115",
+              "s2": "3f97d1c0a72f0a7ff310d93434649873495cb2d6"
+            },
+            "title": "Using computational and mechanical models to study animal locomotion.",
+            "year": 2012,
+            "venue": "Integrative and Comparative Biology",
+            "citations": 59,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3f97d1c0a72f0a7ff310d93434649873495cb2d6",
+              "doi": "https://doi.org/10.1093/icb/ics115"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1177/0278364915576336",
+            "ids": {
+              "doi": "10.1177/0278364915576336",
+              "s2": "b582459b6a05562f2b126554138962ba5063996a"
+            },
+            "title": "Probabilistically valid stochastic extensions of deterministic models for systems with uncertainty",
+            "year": 2015,
+            "venue": "Int. J. Robotics Res.",
+            "citations": 39,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b582459b6a05562f2b126554138962ba5063996a",
+              "doi": "https://doi.org/10.1177/0278364915576336"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.aeolia.2017.04.004",
+            "ids": {
+              "doi": "10.1016/j.aeolia.2017.04.004",
+              "s2": "92d04894a3393544319d6082378439278ef9053c"
+            },
+            "title": "Ground robotic measurement of aeolian processes",
+            "year": 2017,
+            "citations": 29,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/92d04894a3393544319d6082378439278ef9053c",
+              "doi": "https://doi.org/10.1016/j.aeolia.2017.04.004"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2201.11984",
+            "ids": {
+              "arxiv": "2201.11984",
+              "doi": "10.1002/aisy.202100195",
+              "s2": "0b07f27e61ebfcc3beabc4ba4dd3855bb8fb71db"
+            },
+            "title": "The Need for and Feasibility of Alternative Ground Robots to Traverse Sandy and Rocky Extraterrestrial Terrain",
+            "year": 2022,
+            "venue": "Advanced Intelligent Systems",
+            "citations": 23,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2201.11984",
+              "pdf": "https://arxiv.org/pdf/2201.11984",
+              "doi": "https://doi.org/10.1002/aisy.202100195"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.15607/rss.2015.xi.030",
+            "ids": {
+              "doi": "10.15607/rss.2015.xi.030",
+              "s2": "ec71193afb9eff92546207c3fbc6786ff35aabcb"
+            },
+            "title": "The dynamics of legged locomotion in heterogeneous terrain: universality in scattering and sensitivity to initial conditions",
+            "year": 2015,
+            "venue": "Robotics: Science and Systems Conference",
+            "citations": 22,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ec71193afb9eff92546207c3fbc6786ff35aabcb",
+              "doi": "https://doi.org/10.15607/rss.2015.xi.030"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/lra.2023.3323123",
+            "ids": {
+              "doi": "10.1109/lra.2023.3323123",
+              "s2": "e0f6198ef422923520e6a56b3f920eab56f70331"
+            },
+            "title": "Adaptation of Flipper-Mud Interactions Enables Effective Terrestrial Locomotion on Muddy Substrates",
+            "year": 2023,
+            "venue": "IEEE Robotics and Automation Letters",
+            "citations": 20,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e0f6198ef422923520e6a56b3f920eab56f70331",
+              "doi": "https://doi.org/10.1109/lra.2023.3323123"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1073/pnas.0809095106",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1098/rsif.2010.0678",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1016/0021-9290(89)90224-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "arxiv:1303.7292",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1051/jp1:1996129",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "arxiv:2611.33702",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1177/02783640122067570",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1017/s0022112095210784",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1017/cbo9780511600043.014",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1109/iros.2009.5354561",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1115/1.2885509",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "arxiv:cond-mat/0703072",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1016/0021-9290(88)90196-0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1103/physrevlett.82.205",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1109/iros.2007.4399617",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1109/robot.2007.363159",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1063/1.881494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "doi:10.1177/0278364906069150",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "arxiv:0709.4043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.31180",
+          "target": "arxiv:0710.5160",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1512.05762",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/iros.2012.6386243",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1088/1748-3190/10/5/056014",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1093/icb/ics115",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1177/0278364915576336",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.aeolia.2017.04.004",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11984",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.15607/rss.2015.xi.030",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1109/lra.2023.3323123",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.7292",
+          "target": "arxiv:0709.4043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.7292",
+          "target": "arxiv:2611.33702",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.7292",
+          "target": "arxiv:2612.31180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.7292",
+          "target": "doi:10.1073/pnas.0809095106",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.7292",
+          "target": "doi:10.1098/rsif.2010.0678",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.7292",
+          "target": "arxiv:cond-mat/0703072",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.7292",
+          "target": "doi:10.1016/0021-9290(89)90224-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.7292",
+          "target": "doi:10.1017/cbo9780511600043.014",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33702",
+          "target": "doi:10.1109/iros.2009.5354561",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33702",
+          "target": "doi:10.1063/1.881494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33702",
+          "target": "doi:10.1177/02783640122067570",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33702",
+          "target": "doi:10.1073/pnas.0809095106",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.33702",
+          "target": "doi:10.1115/1.2885509",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0709.4043",
+          "target": "doi:10.1177/02783640122067570",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0709.4043",
+          "target": "doi:10.1017/cbo9780511600043.014",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:0709.4043",
+          "target": "arxiv:cond-mat/0703072",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "arxiv:1512.05762",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.15607/rss.2015.xi.030",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1088/1748-3190/10/5/056014",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1063/1.881494",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1177/0278364906069150",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1093/icb/ics115",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1098/rsif.2010.0678",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1016/0021-9290(88)90196-0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1016/0021-9290(89)90224-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1177/02783640122067570",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1073/pnas.0809095106",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "arxiv:cond-mat/0703072",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1602.04712",
+          "target": "doi:10.1109/iros.2007.4399617",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1512.05762",
+          "target": "arxiv:1303.7292",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1512.05762",
+          "target": "doi:10.1098/rsif.2010.0678",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1512.05762",
+          "target": "doi:10.1088/1748-3190/10/5/056014",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1512.05762",
+          "target": "arxiv:cond-mat/0703072",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1512.05762",
+          "target": "doi:10.1016/0021-9290(89)90224-8",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1088/1748-3190/10/5/056014",
+          "target": "arxiv:1512.05762",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1088/1748-3190/10/5/056014",
+          "target": "doi:10.1177/02783640122067570",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1088/1748-3190/10/5/056014",
+          "target": "arxiv:1303.7292",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1088/1748-3190/10/5/056014",
+          "target": "doi:10.1073/pnas.0809095106",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.aeolia.2017.04.004",
+          "target": "doi:10.1177/02783640122067570",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.aeolia.2017.04.004",
+          "target": "doi:10.1073/pnas.0809095106",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.aeolia.2017.04.004",
+          "target": "doi:10.1088/1748-3190/10/5/056014",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11984",
+          "target": "doi:10.1177/02783640122067570",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11984",
+          "target": "arxiv:2611.33702",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11984",
+          "target": "doi:10.1073/pnas.0809095106",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11984",
+          "target": "doi:10.1088/1748-3190/10/5/056014",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11984",
+          "target": "doi:10.1016/0021-9290(89)90224-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11984",
+          "target": "arxiv:1602.04712",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11984",
+          "target": "arxiv:1303.7292",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 44,
+      "errors": []
+    }
+  ]
+}

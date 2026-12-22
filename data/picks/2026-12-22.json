@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T10:17:26.219900Z",
+  "candidates_file": "candidates/2026-12-22.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 0.9263,
+      "adjusted": 0.7874,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7379,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "1 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.30465",
+        "ids": {
+          "arxiv": "2612.30465",
+          "doi": null,
+          "s2": "eca68d6a55ad957c7d16db93429638766114edbc",
+          "openalex": "W7253843144"
+        },
+        "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+        "authors": [
+          {
+            "name": "Jinhua Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Leheng Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Wei Long",
+            "affiliation": null
+          },
+          {
+            "name": "Zihong Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Xinchun Ji",
+            "affiliation": null
+          },
+          {
+            "name": "Xun Jiang",
+            "affiliation": null
+          },
+          {
+            "name": "Shuhang Gu",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts each regional level in parallel, conditioned on all coarser groups, yielding a global-to-local factorization. This factorization retains all latent tokens while reducing sequential decoding depth compared with token-wise prediction. We jointly optimize the tokenizer and context model so that the learned representation adapts to the proposed factorization. With distribution-alignment post-training and classifier-free guidance, our large model achieves a gFID of 1.21 on ImageNet at $256\\times256$ resolution using 19 sequential decoding steps.",
+        "tldr": "A spatial-pyramid 1D visual representation is introduced that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence and achieves a gFID of 1.21 on ImageNet at $256\\times256$ resolution using 19 sequential decoding steps.",
+        "topics": [
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-22",
+          "submitted": "2026-12-18",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 1,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.30465",
+          "pdf": "https://arxiv.org/pdf/2612.30465",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-22T10:11:14.913369Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 0.9179,
+      "adjusted": 0.7802,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9845,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "70 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.34628",
+        "ids": {
+          "arxiv": "2612.34628",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+        "authors": [
+          {
+            "name": "Xinglang Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Hang Li",
+            "affiliation": null
+          },
+          {
+            "name": "Donglin Bai",
+            "affiliation": null
+          },
+          {
+            "name": "Yiqiu Guo",
+            "affiliation": null
+          },
+          {
+            "name": "Xueting Han",
+            "affiliation": null
+          },
+          {
+            "name": "Jing Bai",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+        "tldr": null,
+        "topics": [
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-22",
+          "submitted": "2026-12-21",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 70,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.34628",
+          "pdf": "https://arxiv.org/pdf/2612.34628",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-22T10:11:14.913369Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.6998,
+      "adjusted": 0.6998,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.8333,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.8889,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in Robotics: Science and Systems Conference · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.31180",
+        "ids": {
+          "arxiv": "2612.31180",
+          "doi": "10.15607/RSS.2012.VIII.044",
+          "s2": "211fb603cae4044473eb66d4562853525c6edd77",
+          "openalex": "W4230048725"
+        },
+        "title": "Walking and Running on Yielding and Fluidizing Ground",
+        "authors": [
+          {
+            "name": "Feifei Qian",
+            "affiliation": null
+          },
+          {
+            "name": "Tingnan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Chen Li",
+            "affiliation": null
+          },
+          {
+            "name": "Pierangelo Masarati",
+            "affiliation": null
+          },
+          {
+            "name": "Aaron M. Hoover",
+            "affiliation": null
+          },
+          {
+            "name": "Paul Birkmeyer",
+            "affiliation": null
+          },
+          {
+            "name": "Andrew Pullin",
+            "affiliation": null
+          },
+          {
+            "name": "Ronald S. Fearing",
+            "affiliation": null
+          },
+          {
+            "name": "Daniel I. Goldman",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to 50 cm/s (5 body length/s), approaching the performance of small, high-performing, desert-dwelling lizards. To reveal how the robot achieves this high performance, we use high speed imaging to capture kinematics, and develop a numerical multi-body simulation of the robot coupled to an experimentally validated discrete element method (DEM) simulation of the granular media. Average forward speeds measured in both experiment and simulation agreed well, and increased non-linearly with stride frequency, reflecting a change in the mode of propulsion. At low frequencies, the robot used a quasi-static \"rotary walking\" mode, in which the granular material yielded as the legs penetrated and then solidified once vertical force balance was achieved. At high frequencies, duty factor decreased below 0.5 and aerial phases occurred. The propulsion mechanism was qualitatively different: the robot ran rapidly by utilizing the speed-dependent fluid-like inertial response of the material. We also used our simulation tool to vary substrate parameters that were inconvenient to vary in experiment (e.g., granular particle friction) to test performance and reveal limits of stability of the robot. Using small robots as physical models, our study reveals a mechanism by which small animals can achieve high performance on granular substrates, which in return advances the design and control of small robots in deformable terrains.",
+        "tldr": "Presented at Robotics: Science and Systems VIII, July 09-July 13, 2012, University of Sydney, Sydney, NSW, Australia.",
+        "topics": [
+          "robotics"
+        ],
+        "source_categories": [
+          "physics.bio-ph",
+          "cond-mat.soft",
+          "cs.RO",
+          "eess.SY"
+        ],
+        "dates": {
+          "first_seen": "2026-12-22",
+          "submitted": "2026-12-18",
+          "published": "2012-07-09"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Robotics: Science and Systems Conference",
+          "venue_type": "conference",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 44,
+          "influential": 1,
+          "last_12_months": 4,
+          "per_month": 0.254,
+          "by_year": {
+            "2026": 4,
+            "2025": 2,
+            "2023": 2,
+            "2022": 1,
+            "2021": 1,
+            "2020": 1,
+            "2019": 2,
+            "2017": 3,
+            "2016": 1,
+            "2015": 3,
+            "2014": 1,
+            "2013": 2,
+            "2012": 2
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.31180",
+          "pdf": "https://arxiv.org/pdf/2612.31180",
+          "doi": "https://doi.org/10.15607/RSS.2012.VIII.044",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-22T10:11:14.913369Z"
+      }
+    }
+  ]
+}
