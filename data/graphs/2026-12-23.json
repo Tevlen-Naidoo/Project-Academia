@@ -1,0 +1,955 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:02:18.555613Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2603.19020",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2603.19020",
+            "ids": {
+              "arxiv": "2603.19020",
+              "doi": "10.3847/2041-8213/ae907a",
+              "s2": "9d64be9e3748a20b8f581ffc7b010939cdad81de",
+              "openalex": "W7202067969"
+            },
+            "title": "GWTC-4.0: Tests of General Relativity. II. Parameterized Tests",
+            "year": 2026,
+            "venue": "The Astrophysical Journal Letters",
+            "citations": 41,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.19020",
+              "pdf": "https://arxiv.org/pdf/2603.19020",
+              "doi": "https://doi.org/10.3847/2041-8213/ae907a"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/240125a0",
+            "ids": {
+              "doi": "10.1038/240125a0",
+              "s2": "6575b7730fc2a7d2b206900b6f8264397cd1c6f2"
+            },
+            "title": "Gravitational Waves ?",
+            "year": 1972,
+            "venue": "Nature",
+            "citations": 1339,
+            "influential_citations": 123,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6575b7730fc2a7d2b206900b6f8264397cd1c6f2",
+              "doi": "https://doi.org/10.1038/240125a0"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1088/0264-9381/29/12/129603",
+            "ids": {
+              "doi": "10.1088/0264-9381/29/12/129603",
+              "s2": "e6942f3d1b7e7ad6e2b3fa6c3d36d30a0c790dae"
+            },
+            "title": "The VIRGO Collaboration",
+            "year": 2012,
+            "citations": 635,
+            "influential_citations": 79,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e6942f3d1b7e7ad6e2b3fa6c3d36d30a0c790dae",
+              "doi": "https://doi.org/10.1088/0264-9381/29/12/129603"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.08838",
+            "ids": {
+              "arxiv": "2606.08838",
+              "doi": "10.1103/3r53-k7hq",
+              "s2": "65717bfcec61e49cd98abcb1cf2dbdae1ab96208"
+            },
+            "title": "Line-of-sight acceleration in compact binaries with higher harmonics and eccentricity",
+            "year": 2026,
+            "venue": "Physical Review D",
+            "citations": 11,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.08838",
+              "pdf": "https://arxiv.org/pdf/2606.08838",
+              "doi": "https://doi.org/10.1103/3r53-k7hq"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.03009",
+            "ids": {
+              "arxiv": "2609.03009",
+              "s2": "47650ecc277d35ddab3224e9047655d66e33b527"
+            },
+            "title": "Excitation factors and exceptional points of Kerr-de Sitter quasinormal modes",
+            "year": 2026,
+            "citations": 9,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.03009",
+              "pdf": "https://arxiv.org/pdf/2609.03009"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.07520",
+            "ids": {
+              "arxiv": "2511.07520",
+              "doi": "10.1088/1475-7516/2026/09/112",
+              "s2": "1963afb1831b21042935d3edabdb9c1bb798473a"
+            },
+            "title": "Tests of general relativity with Einstein Telescope",
+            "year": 2025,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 8,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.07520",
+              "pdf": "https://arxiv.org/pdf/2511.07520",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/09/112"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.11703",
+            "ids": {
+              "arxiv": "2605.11703",
+              "doi": "10.1103/gzrj-mwv3",
+              "s2": "22129bffa3ee9fbefc945c37294438c88e3fa032"
+            },
+            "title": "GW240925 and GW250207: Astrophysical Calibration of Gravitational Wave Detectors.",
+            "year": 2026,
+            "venue": "Physical Review Letters",
+            "citations": 7,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.11703",
+              "pdf": "https://arxiv.org/pdf/2605.11703",
+              "doi": "https://doi.org/10.1103/gzrj-mwv3"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.24593",
+            "ids": {
+              "arxiv": "2603.24593",
+              "doi": "10.1103/kbkv-vs5t",
+              "s2": "4405e92bbbe57e2bf2285dd008dc7b849269285d"
+            },
+            "title": "Fractal universe and quantum gravity made simple",
+            "year": 2026,
+            "venue": "Physical Review D",
+            "citations": 6,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.24593",
+              "pdf": "https://arxiv.org/pdf/2603.24593",
+              "doi": "https://doi.org/10.1103/kbkv-vs5t"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.11755",
+            "ids": {
+              "arxiv": "2604.11755",
+              "doi": "10.1103/xq7z-gh6p",
+              "s2": "45e7a97bdf884244bfdc739f4f1c790ceebcfe77"
+            },
+            "title": "Ringing of rapidly rotating black holes in effective field theory",
+            "year": 2026,
+            "venue": "Physical Review D",
+            "citations": 5,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.11755",
+              "pdf": "https://arxiv.org/pdf/2604.11755",
+              "doi": "https://doi.org/10.1103/xq7z-gh6p"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.08023",
+            "ids": {
+              "arxiv": "2511.08023",
+              "doi": "10.1088/1475-7516/2026/09/092",
+              "s2": "1dfec812971eb1ae4b09ac7efa221fc8669c84da"
+            },
+            "title": "Gravitational-wave dispersion over inhomogeneous space-times: general relativity, screened theories of gravity and non-minimal dark energy",
+            "year": 2025,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 5,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.08023",
+              "pdf": "https://arxiv.org/pdf/2511.08023",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/09/092"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.13146",
+            "ids": {
+              "arxiv": "2607.13146",
+              "doi": "10.1103/8g6r-dhbr",
+              "s2": "5dcbcf39cf69b27c1d08f2452b3b06adf42c3a23"
+            },
+            "title": "Weyl gauge symmetry at LIGO-Virgo-KAGRA",
+            "year": 2026,
+            "venue": "Physical Review D",
+            "citations": 4,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.13146",
+              "pdf": "https://arxiv.org/pdf/2607.13146",
+              "doi": "https://doi.org/10.1103/8g6r-dhbr"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.14229",
+            "ids": {
+              "arxiv": "2606.14229",
+              "doi": "10.1103/qq4j-1nx6",
+              "s2": "e562e74e565e02560048484d951f1a9553e1955b"
+            },
+            "title": "Fortifying gravitational-wave population inference with normalizing flows",
+            "year": 2026,
+            "venue": "Physical Review D",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.14229",
+              "pdf": "https://arxiv.org/pdf/2606.14229",
+              "doi": "https://doi.org/10.1103/qq4j-1nx6"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.08459",
+            "ids": {
+              "arxiv": "2610.08459",
+              "s2": "c0443b9db5e7e7cffe085381679669d52eb131c0"
+            },
+            "title": "Line-of-sight Acceleration Driven Effects in Eccentric Compact Binary Coalescences",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.08459",
+              "pdf": "https://arxiv.org/pdf/2610.08459"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2603.19020",
+          "target": "doi:10.1038/240125a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.19020",
+          "target": "doi:10.1088/0264-9381/29/12/129603",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.08838",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.03009",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.07520",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.11703",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.24593",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.11755",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08023",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.13146",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.14229",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08459",
+          "target": "arxiv:2603.19020",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08023",
+          "target": "doi:10.1038/240125a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.08023",
+          "target": "doi:10.1088/0264-9381/29/12/129603",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08459",
+          "target": "arxiv:2606.08838",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 41,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.35593",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.35593",
+            "ids": {
+              "arxiv": "2612.35593"
+            },
+            "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+            "year": 2026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.35593",
+              "pdf": "https://arxiv.org/pdf/2612.35593"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.35514",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.35514",
+            "ids": {
+              "arxiv": "2612.35514",
+              "s2": "d65ebf4c22c9c8cb8b00519aa8ee551e079cd012",
+              "openalex": "W7253980370"
+            },
+            "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+            "year": 2026,
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This work presents SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (the authors' odometry-aware global tracker HERO-S), diagnoses failures, and distills skills.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.35514",
+              "pdf": "https://arxiv.org/pdf/2612.35514"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tssc.1968.300136",
+            "ids": {
+              "doi": "10.1109/tssc.1968.300136",
+              "s2": "221aa3be55a4ead8fc2aa83b12aac370bfba72f5"
+            },
+            "title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
+            "year": 1968,
+            "venue": "IEEE Transactions on Systems Science and Cybernetics",
+            "citations": 14593,
+            "influential_citations": 540,
+            "is_review": false,
+            "tldr": "How heuristic information from the problem domain can be incorporated into a formal mathematical theory of graph searching is described and an optimality property of a class of search strategies is demonstrated.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/221aa3be55a4ead8fc2aa83b12aac370bfba72f5",
+              "doi": "https://doi.org/10.1109/tssc.1968.300136"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2210.02747",
+            "ids": {
+              "arxiv": "2210.02747",
+              "s2": "af68f10ab5078bfc519caae377c90ee6d9c504e9"
+            },
+            "title": "Flow Matching for Generative Modeling",
+            "year": 2022,
+            "venue": "International Conference on Learning Representations",
+            "citations": 9266,
+            "influential_citations": 1110,
+            "is_review": false,
+            "tldr": "This work presents the notion of Flow Matching (FM), a simulation-free approach for training CNFs based on regressing vector fields of fixed conditional probability paths, which is compatible with a general family of Gaussian probability paths for transforming between noise and data samples.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2210.02747",
+              "pdf": "https://arxiv.org/pdf/2210.02747"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5555/2503308.2188395",
+            "ids": {
+              "doi": "10.5555/2503308.2188395",
+              "s2": "188e247506ad992b8bc62d6c74789e89891a984f"
+            },
+            "title": "Random Search for Hyper-Parameter Optimization",
+            "year": 2012,
+            "venue": "Journal of machine learning research",
+            "citations": 12597,
+            "influential_citations": 560,
+            "is_review": false,
+            "tldr": "This paper shows empirically and theoretically that randomly chosen trials are more efficient for hyper-parameter optimization than trials on a grid, and shows that random search is a natural baseline against which to judge progress in the development of adaptive (sequential) hyper- parameter optimization algorithms.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/188e247506ad992b8bc62d6c74789e89891a984f",
+              "doi": "https://doi.org/10.5555/2503308.2188395"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2506.05176",
+            "ids": {
+              "arxiv": "2506.05176",
+              "doi": "10.48550/arxiv.2506.05176",
+              "s2": "41a8c615b8fefdddbb28e1c0a9edcaa446d15451"
+            },
+            "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 2306,
+            "influential_citations": 255,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.05176",
+              "pdf": "https://arxiv.org/pdf/2506.05176",
+              "doi": "https://doi.org/10.48550/arxiv.2506.05176"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1023/a:1010091220143",
+            "ids": {
+              "doi": "10.1023/a:1010091220143",
+              "s2": "5f7aeecbb70319a7a224509c1b588391af17618a"
+            },
+            "title": "The Cross-Entropy Method for Combinatorial and Continuous Optimization",
+            "year": 1999,
+            "citations": 1311,
+            "influential_citations": 135,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5f7aeecbb70319a7a224509c1b588391af17618a",
+              "doi": "https://doi.org/10.1023/a:1010091220143"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1706.03762",
+            "ids": {
+              "arxiv": "1706.03762",
+              "doi": "10.48550/arxiv.1706.03762",
+              "s2": "204e3073870fae3d05bcbc2f6a8e263d9b72e776"
+            },
+            "title": "Attention is All you Need",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 211411,
+            "influential_citations": 22088,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1706.03762",
+              "pdf": "https://arxiv.org/pdf/1706.03762",
+              "doi": "https://doi.org/10.48550/arxiv.1706.03762"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.07820",
+            "ids": {
+              "arxiv": "2511.07820",
+              "doi": "10.1126/scirobotics.aed4592",
+              "s2": "13b83398bbe64954d8e49e1102118870753c161f"
+            },
+            "title": "SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control",
+            "year": 2025,
+            "venue": "Sci. Robotics",
+            "citations": 465,
+            "influential_citations": 104,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.07820",
+              "pdf": "https://arxiv.org/pdf/2511.07820",
+              "doi": "https://doi.org/10.1126/scirobotics.aed4592"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-0-387-35973-1_1489",
+            "ids": {
+              "doi": "10.1007/978-0-387-35973-1_1489",
+              "s2": "d55f84f034ee011fd64be2b215dbda559a6460ae"
+            },
+            "title": "WEB services",
+            "year": 2014,
+            "venue": "International Conference on Electronics, Computer and Computation",
+            "citations": 531,
+            "influential_citations": 46,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d55f84f034ee011fd64be2b215dbda559a6460ae",
+              "doi": "https://doi.org/10.1007/978-0-387-35973-1_1489"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2309.16237",
+            "ids": {
+              "arxiv": "2309.16237",
+              "doi": "10.1145/3618333",
+              "s2": "d8d868912202cd7490a388dcbdeb0627f23bd435"
+            },
+            "title": "Object Motion Guided Human Motion Synthesis",
+            "year": 2023,
+            "venue": "ACM Transactions on Graphics",
+            "citations": 350,
+            "influential_citations": 67,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2309.16237",
+              "pdf": "https://arxiv.org/pdf/2309.16237",
+              "doi": "https://doi.org/10.1145/3618333"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.02252",
+            "ids": {
+              "arxiv": "2510.02252",
+              "doi": "10.1109/icra57385.2026.11697263",
+              "s2": "38fa2e81f3b4b0052a24be90108d7c55187ba1a5"
+            },
+            "title": "Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking",
+            "year": 2025,
+            "venue": "IEEE International Conference on Robotics and Automation",
+            "citations": 326,
+            "influential_citations": 56,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.02252",
+              "pdf": "https://arxiv.org/pdf/2510.02252",
+              "doi": "https://doi.org/10.1109/icra57385.2026.11697263"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.26633",
+            "ids": {
+              "arxiv": "2509.26633",
+              "doi": "10.1109/icra57385.2026.11696487",
+              "s2": "234018fa87b6c649830e1e6274362c58445a9fbc"
+            },
+            "title": "OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction",
+            "year": 2025,
+            "venue": "IEEE International Conference on Robotics and Automation",
+            "citations": 279,
+            "influential_citations": 43,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.26633",
+              "pdf": "https://arxiv.org/pdf/2509.26633",
+              "doi": "https://doi.org/10.1109/icra57385.2026.11696487"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.00272",
+            "ids": {
+              "arxiv": "2607.00272",
+              "doi": "10.48550/arxiv.2607.00272",
+              "s2": "0608739f6db8ba222d9075cd3507ad1eb6710f59"
+            },
+            "title": "ASPIRE: Agentic /Skills Discovery for Robotics",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 235,
+            "influential_citations": 46,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.00272",
+              "pdf": "https://arxiv.org/pdf/2607.00272",
+              "doi": "https://doi.org/10.48550/arxiv.2607.00272"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+            "ids": {
+              "s2": "d07284a6811f1b2745d91bdb06b040b57f226882"
+            },
+            "title": "Decoupled Weight Decay Regularization",
+            "year": 2017,
+            "venue": "International Conference on Learning Representations",
+            "citations": 45687,
+            "influential_citations": 7828,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d07284a6811f1b2745d91bdb06b040b57f226882"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1707.06347",
+            "ids": {
+              "arxiv": "1707.06347",
+              "doi": "10.48550/arxiv.1707.06347",
+              "s2": "dce6f9d4017b1785979e7520fd0834ef8cf02f4b"
+            },
+            "title": "Proximal Policy Optimization Algorithms",
+            "year": 2017,
+            "venue": "arXiv.org",
+            "citations": 35487,
+            "influential_citations": 5607,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1707.06347",
+              "pdf": "https://arxiv.org/pdf/1707.06347",
+              "doi": "https://doi.org/10.48550/arxiv.1707.06347"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2512.11130",
+            "ids": {
+              "arxiv": "2512.11130",
+              "doi": "10.1109/cvpr54509.2026.00705",
+              "s2": "0dbae45e9ce81e885cf31342f80dbbeb29f07d65"
+            },
+            "title": "Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching",
+            "year": 2025,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 99,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2512.11130",
+              "pdf": "https://arxiv.org/pdf/2512.11130",
+              "doi": "https://doi.org/10.1109/cvpr54509.2026.00705"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.08278",
+            "ids": {
+              "arxiv": "2606.08278",
+              "doi": "10.48550/arxiv.2606.08278",
+              "s2": "b7ebfd5d3e1185408ae956de2e186d2a34942a6f"
+            },
+            "title": "SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 48,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.08278",
+              "pdf": "https://arxiv.org/pdf/2606.08278",
+              "doi": "https://doi.org/10.48550/arxiv.2606.08278"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1608.03983",
+            "ids": {
+              "arxiv": "1608.03983",
+              "s2": "b022f2a277a4bf5f42382e86e4380b96340b9e86"
+            },
+            "title": "SGDR: Stochastic Gradient Descent with Warm Restarts",
+            "year": 2016,
+            "venue": "International Conference on Learning Representations",
+            "citations": 12441,
+            "influential_citations": 1697,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1608.03983",
+              "pdf": "https://arxiv.org/pdf/1608.03983"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2207.12598",
+            "ids": {
+              "arxiv": "2207.12598",
+              "doi": "10.48550/arxiv.2207.12598",
+              "s2": "af9f365ed86614c800f082bd8eb14be76072ad16"
+            },
+            "title": "Classifier-Free Diffusion Guidance",
+            "year": 2022,
+            "venue": "arXiv.org",
+            "citations": 8368,
+            "influential_citations": 1237,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2207.12598",
+              "pdf": "https://arxiv.org/pdf/2207.12598",
+              "doi": "https://doi.org/10.48550/arxiv.2207.12598"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.22832",
+            "ids": {
+              "arxiv": "2612.22832",
+              "doi": "10.48550/arxiv.2612.22832",
+              "s2": "a40f81745d8b0273dab00f7a369461b86cad36aa"
+            },
+            "title": "Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.22832",
+              "pdf": "https://arxiv.org/pdf/2612.22832",
+              "doi": "https://doi.org/10.48550/arxiv.2612.22832"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.35514",
+          "target": "doi:10.1109/tssc.1968.300136",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2210.02747",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "doi:10.5555/2503308.2188395",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2506.05176",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "doi:10.1023/a:1010091220143",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:1706.03762",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2511.07820",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "doi:10.1007/978-0-387-35973-1_1489",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2309.16237",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2510.02252",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2509.26633",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2607.00272",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:1707.06347",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2512.11130",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2606.08278",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:1608.03983",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2207.12598",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.22832",
+          "target": "arxiv:2612.35514",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35514",
+          "target": "arxiv:2612.22832",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.07820",
+          "target": "arxiv:1707.06347",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.07820",
+          "target": "arxiv:2510.02252",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2309.16237",
+          "target": "arxiv:1706.03762",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.26633",
+          "target": "arxiv:2309.16237",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.08278",
+          "target": "arxiv:2511.07820",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.22832",
+          "target": "arxiv:2511.07820",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 1,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:02:14.070981Z",
+  "candidates_file": "candidates/2026-12-23.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "astronomy",
+      "funnel": "waves",
+      "score": 0.9443,
+      "adjusted": 0.9443,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9861,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.6765,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.2857,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "41 citations, about 41 a month · Published in The Astrophysical Journal Letters",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2603.19020",
+        "ids": {
+          "arxiv": "2603.19020",
+          "doi": "10.3847/2041-8213/ae907a",
+          "s2": "9d64be9e3748a20b8f581ffc7b010939cdad81de",
+          "openalex": "W7202067969"
+        },
+        "title": "GWTC-4.0: Tests of General Relativity. II. Parameterized Tests",
+        "authors": [
+          {
+            "name": "Adrian G. Abac",
+            "affiliation": null
+          },
+          {
+            "name": "I. Abouelfettouh",
+            "affiliation": null
+          },
+          {
+            "name": "F. Acernese",
+            "affiliation": null
+          },
+          {
+            "name": "K.Ackley",
+            "affiliation": null
+          },
+          {
+            "name": "C Adamcewicz",
+            "affiliation": null
+          },
+          {
+            "name": "S Adhicary",
+            "affiliation": null
+          },
+          {
+            "name": "D. Adhikari",
+            "affiliation": null
+          },
+          {
+            "name": "N Adhikari",
+            "affiliation": null
+          },
+          {
+            "name": "Rana X. Adhikari",
+            "affiliation": null
+          },
+          {
+            "name": "V. K. Adkins",
+            "affiliation": null
+          },
+          {
+            "name": "S. Afroz",
+            "affiliation": null
+          },
+          {
+            "name": "Alessandro Agapito",
+            "affiliation": null
+          },
+          {
+            "name": "D. Agarwal",
+            "affiliation": null
+          },
+          {
+            "name": "Michalis Agathos",
+            "affiliation": null
+          },
+          {
+            "name": "N. Aggarwal",
+            "affiliation": null
+          },
+          {
+            "name": "S. Aggarwal",
+            "affiliation": null
+          },
+          {
+            "name": "M. Agathos",
+            "affiliation": null
+          },
+          {
+            "name": "I.-L. Ahrend",
+            "affiliation": null
+          },
+          {
+            "name": "Lorenzo Aiello",
+            "affiliation": null
+          },
+          {
+            "name": "A Ain",
+            "affiliation": null
+          },
+          {
+            "name": "Parameswaran Ajith",
+            "affiliation": null
+          },
+          {
+            "name": "T.Akutsu",
+            "affiliation": null
+          },
+          {
+            "name": "S Albanesi",
+            "affiliation": null
+          },
+          {
+            "name": "W. Ali",
+            "affiliation": null
+          },
+          {
+            "name": "S. Al-Kershi",
+            "affiliation": null
+          },
+          {
+            "name": "C. Alléné",
+            "affiliation": null
+          },
+          {
+            "name": "A Allocca",
+            "affiliation": null
+          },
+          {
+            "name": "S. Al-Shammari",
+            "affiliation": null
+          },
+          {
+            "name": "P. A. Altin",
+            "affiliation": null
+          },
+          {
+            "name": "Sofía Álvarez-López",
+            "affiliation": null
+          },
+          {
+            "name": "W. Amar",
+            "affiliation": null
+          },
+          {
+            "name": "P. A. Altin",
+            "affiliation": null
+          },
+          {
+            "name": "S. Alvarez-Lopez",
+            "affiliation": null
+          },
+          {
+            "name": "Francesco Amicucci",
+            "affiliation": null
+          },
+          {
+            "name": "C. Amra",
+            "affiliation": null
+          },
+          {
+            "name": "A. Amato",
+            "affiliation": null
+          },
+          {
+            "name": "S. B. Anderson",
+            "affiliation": null
+          },
+          {
+            "name": "C. Amra",
+            "affiliation": null
+          },
+          {
+            "name": "Manuel Andia",
+            "affiliation": null
+          },
+          {
+            "name": "M. Ando",
+            "affiliation": null
+          },
+          {
+            "name": "M. Andrés-Carcasona",
+            "affiliation": null
+          },
+          {
+            "name": "M. Andia",
+            "affiliation": null
+          },
+          {
+            "name": "J. Anglin",
+            "affiliation": null
+          },
+          {
+            "name": "Stefano Ansoldi",
+            "affiliation": null
+          },
+          {
+            "name": "J. M. Antelis",
+            "affiliation": null
+          },
+          {
+            "name": "Sarah Antier",
+            "affiliation": null
+          },
+          {
+            "name": "S. Ansoldi",
+            "affiliation": null
+          },
+          {
+            "name": "E.Z Appavuravther",
+            "affiliation": null
+          },
+          {
+            "name": "S. Antier",
+            "affiliation": null
+          },
+          {
+            "name": "S. K. Apple",
+            "affiliation": null
+          },
+          {
+            "name": "K Arai",
+            "affiliation": null
+          },
+          {
+            "name": "A. Araya",
+            "affiliation": null
+          },
+          {
+            "name": "M. C. Araya",
+            "affiliation": null
+          },
+          {
+            "name": "M. Arca Sedda",
+            "affiliation": null
+          },
+          {
+            "name": "J. S. Areeda",
+            "affiliation": null
+          },
+          {
+            "name": "N. Aritomi",
+            "affiliation": null
+          },
+          {
+            "name": "Federico Armato",
+            "affiliation": null
+          },
+          {
+            "name": "Susan M. Armstrong",
+            "affiliation": null
+          },
+          {
+            "name": "N. Arnaud",
+            "affiliation": null
+          },
+          {
+            "name": "M. Arogeti",
+            "affiliation": null
+          },
+          {
+            "name": "Scott Aronson",
+            "affiliation": null
+          },
+          {
+            "name": "N. Arnaud",
+            "affiliation": null
+          },
+          {
+            "name": "Gregory Ashton",
+            "affiliation": null
+          },
+          {
+            "name": "Y. Aso",
+            "affiliation": null
+          },
+          {
+            "name": "L. Asprea",
+            "affiliation": null
+          },
+          {
+            "name": "M. Assiduo",
+            "affiliation": null
+          },
+          {
+            "name": "S. Assis de Souza Melo",
+            "affiliation": null
+          },
+          {
+            "name": "S. M. Aston",
+            "affiliation": null
+          },
+          {
+            "name": "Pia Astone",
+            "affiliation": null
+          },
+          {
+            "name": "Francesca Attadio",
+            "affiliation": null
+          },
+          {
+            "name": "Florian Aubin",
+            "affiliation": null
+          },
+          {
+            "name": "K. AultONeal",
+            "affiliation": null
+          },
+          {
+            "name": "G. Avallone",
+            "affiliation": null
+          },
+          {
+            "name": "F Aubin",
+            "affiliation": null
+          },
+          {
+            "name": "S. Babak",
+            "affiliation": null
+          },
+          {
+            "name": "Charles Badger",
+            "affiliation": null
+          },
+          {
+            "name": "S Bae",
+            "affiliation": null
+          },
+          {
+            "name": "S. Bagnasco",
+            "affiliation": null
+          },
+          {
+            "name": "Luca Baiotti",
+            "affiliation": null
+          },
+          {
+            "name": "Rishabh Bajpai",
+            "affiliation": null
+          },
+          {
+            "name": "Tomasz Baka",
+            "affiliation": null
+          },
+          {
+            "name": "A. M. Baker",
+            "affiliation": null
+          },
+          {
+            "name": "K.A Baker",
+            "affiliation": null
+          },
+          {
+            "name": "T. Baker",
+            "affiliation": null
+          },
+          {
+            "name": "G. Baldi",
+            "affiliation": null
+          },
+          {
+            "name": "N. Baldicchi",
+            "affiliation": null
+          },
+          {
+            "name": "M. Ball",
+            "affiliation": null
+          },
+          {
+            "name": "G. Ballardin",
+            "affiliation": null
+          },
+          {
+            "name": "S. W. Ballmer",
+            "affiliation": null
+          },
+          {
+            "name": "S Banagiri",
+            "affiliation": null
+          },
+          {
+            "name": "B. Banerjee",
+            "affiliation": null
+          },
+          {
+            "name": "S. W. Ballmer",
+            "affiliation": null
+          },
+          {
+            "name": "T. M. Baptiste",
+            "affiliation": null
+          },
+          {
+            "name": "P Baral",
+            "affiliation": null
+          },
+          {
+            "name": "M. Baratti",
+            "affiliation": null
+          },
+          {
+            "name": "J. C. Barayoga",
+            "affiliation": null
+          },
+          {
+            "name": "B. C. Barish",
+            "affiliation": null
+          },
+          {
+            "name": "D. Barker",
+            "affiliation": null
+          },
+          {
+            "name": "Nilaksha Barman",
+            "affiliation": null
+          },
+          {
+            "name": "B Barish",
+            "affiliation": null
+          }
+        ],
+        "abstract": "In this second of three papers on tests of general relativity (GR) applied to the compact binary coalescence signals in the fourth Gravitational-Wave Transient Catalog (GWTC-4.0), we present the results of the parameterized tests of GR and constraints on line-of-sight acceleration (LOSA). We include events up to and including the first part of the fourth observing run (O4a) of the LIGO–Virgo–KAGRA detectors. As in the other two papers in this series, we restrict our analysis to the 42 confident signals, measured by at least two detectors, that have false-alarm rates ≤10 −3 yr −1 from O4a, in addition to the 49 such events from previous observing runs. This Letter focuses on the eight tests that constrain parameterized deviations from the expected GR (or unaccelerated) values. These include modifications of post-Newtonian (PN) parameters, spin-induced quadrupole moments different from those of a binary black hole, and possible dispersive or birefringent propagation effects. Overall, we find no evidence for physics beyond GR, for spin-induced quadrupole moments different from those of a Kerr black hole in GR, or for LOSA, with more than 90% of the events including the null result (no deviation) within their 90% credible intervals. We discuss possible systematics affecting the other events and tests, even though they are statistically not surprising, given noise. The increased number of events analyzed allows us to improve the constraints on deviations from GR. For instance, for the PN coefficients, we improve the constraints by factors of 1.2–5.5, though some of this improvement is due to allowing the PN coefficient deviations to affect more of the waveform. We also provide illustrative translations to some modified theories. Additionally, we update the bound on the mass of the graviton, at 90% credibility, to m g ≤ 1.92 × 10 −23 eV c –2. Many of the bounds on possible deviations derived from our events are the best to date.",
+        "tldr": null,
+        "topics": [
+          "astronomy"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-23",
+          "submitted": null,
+          "published": "2026-12-18"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "The Astrophysical Journal Letters",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 41,
+          "influential": 3,
+          "last_12_months": 138,
+          "per_month": 41.0,
+          "by_year": {
+            "2026": 138,
+            "2025": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2603.19020",
+          "pdf": "https://arxiv.org/pdf/2603.19020",
+          "doi": "https://doi.org/10.3847/2041-8213/ae907a",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-23T09:57:31.253406Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "nlp",
+      "funnel": "fresh",
+      "score": 0.9172,
+      "adjusted": 0.9172,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9709,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "65 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.35593",
+        "ids": {
+          "arxiv": "2612.35593",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "authors": [
+          {
+            "name": "Chang Nie",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaoyu Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Yuhao Ji",
+            "affiliation": null
+          },
+          {
+            "name": "Shaoqi Dong",
+            "affiliation": null
+          },
+          {
+            "name": "Yuxuan Du",
+            "affiliation": null
+          },
+          {
+            "name": "Chaoyou Fu",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+        "tldr": null,
+        "topics": [
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-23",
+          "submitted": "2026-12-21",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 65,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.35593",
+          "pdf": "https://arxiv.org/pdf/2612.35593",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-23T09:57:31.253406Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.9861,
+      "adjusted": 0.8382,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9777,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9091,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "74 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.35514",
+        "ids": {
+          "arxiv": "2612.35514",
+          "doi": null,
+          "s2": "d65ebf4c22c9c8cb8b00519aa8ee551e079cd012",
+          "openalex": "W7253980370"
+        },
+        "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+        "authors": [
+          {
+            "name": "Runpei Dong",
+            "affiliation": null
+          },
+          {
+            "name": "Xialin He",
+            "affiliation": null
+          },
+          {
+            "name": "Saurabh Gupta",
+            "affiliation": null
+          },
+          {
+            "name": "C. Karen Liu",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
+        "tldr": "This work presents SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (the authors' odometry-aware global tracker HERO-S), diagnoses failures, and distills skills.",
+        "topics": [
+          "robotics",
+          "ml",
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-23",
+          "submitted": "2026-12-21",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 1,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 1.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 74,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.35514",
+          "pdf": "https://arxiv.org/pdf/2612.35514",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-23T09:57:31.253406Z"
+      }
+    }
+  ]
+}

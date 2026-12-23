@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:02:18.555613Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2603.19020",
+      "pick_title": "GWTC-4.0: Tests of General Relativity. II. Parameterized Tests",
+      "source": "s2",
+      "references_seen": 4,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1038/240125a0",
+            "ids": {
+              "doi": "10.1038/240125a0",
+              "s2": "6575b7730fc2a7d2b206900b6f8264397cd1c6f2"
+            },
+            "title": "Gravitational Waves ?",
+            "year": 1972,
+            "venue": "Nature",
+            "citations": 1339,
+            "influential_citations": 123,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6575b7730fc2a7d2b206900b6f8264397cd1c6f2",
+              "doi": "https://doi.org/10.1038/240125a0"
+            }
+          },
+          "label": "background",
+          "score": 3.548,
+          "reasons": [
+            "1.3k citations"
+          ],
+          "quote": "The PN approximation (e.g., Einstein et al. 1938; Chandrasekhar 1965; Maggiore 2007; Poisson & Will 2014) is the standard framework for computing and testing corrections to Newtonian gravity.",
+          "supports": [
+            "arxiv:2603.19020"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1088/0264-9381/29/12/129603",
+            "ids": {
+              "doi": "10.1088/0264-9381/29/12/129603",
+              "s2": "e6942f3d1b7e7ad6e2b3fa6c3d36d30a0c790dae"
+            },
+            "title": "The VIRGO Collaboration",
+            "year": 2012,
+            "citations": 635,
+            "influential_citations": 79,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e6942f3d1b7e7ad6e2b3fa6c3d36d30a0c790dae",
+              "doi": "https://doi.org/10.1088/0264-9381/29/12/129603"
+            }
+          },
+          "label": "background",
+          "score": 3.194,
+          "reasons": [
+            "635 citations"
+          ],
+          "supports": [
+            "arxiv:2603.19020"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.35593",
+      "pick_title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "OpenAlex references for doi:10.48550/arXiv.2612.35593: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.35593?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.35514",
+      "pick_title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "source": "s2",
+      "references_seen": 156,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1109/tssc.1968.300136",
+            "ids": {
+              "doi": "10.1109/tssc.1968.300136",
+              "s2": "221aa3be55a4ead8fc2aa83b12aac370bfba72f5"
+            },
+            "title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
+            "year": 1968,
+            "venue": "IEEE Transactions on Systems Science and Cybernetics",
+            "citations": 14593,
+            "influential_citations": 540,
+            "is_review": false,
+            "tldr": "How heuristic information from the problem domain can be incorporated into a formal mathematical theory of graph searching is described and an optimality property of a class of search strategies is demonstrated.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/221aa3be55a4ead8fc2aa83b12aac370bfba72f5",
+              "doi": "https://doi.org/10.1109/tssc.1968.300136"
+            }
+          },
+          "label": "background",
+          "score": 7.698,
+          "reasons": [
+            "Influential reference for this paper",
+            "15k citations"
+          ],
+          "quote": "† Released checkpoint given Kinematic Planner references and simulator object poses; ‡ uses depth plus privileged A ⋆ [37] waypoints and box-carry phase cues (baseline implementations in Appendix F-II).",
+          "supports": [
+            "arxiv:2612.35514"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2210.02747",
+            "ids": {
+              "arxiv": "2210.02747",
+              "s2": "af68f10ab5078bfc519caae377c90ee6d9c504e9"
+            },
+            "title": "Flow Matching for Generative Modeling",
+            "year": 2022,
+            "venue": "International Conference on Learning Representations",
+            "citations": 9266,
+            "influential_citations": 1110,
+            "is_review": false,
+            "tldr": "This work presents the notion of Flow Matching (FM), a simulation-free approach for training CNFs based on regressing vector fields of fixed conditional probability paths, which is compatible with a general family of Gaussian probability paths for transforming between noise and data samples.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2210.02747",
+              "pdf": "https://arxiv.org/pdf/2210.02747"
+            }
+          },
+          "label": "background",
+          "score": 7.696,
+          "reasons": [
+            "Influential reference for this paper",
+            "9.3k citations"
+          ],
+          "quote": "Generative visuomotor policies, from VLAs [9, 48, 52, 165] to diffusion policies [21] and flow-matching transformers [66, 87], hinge on physically feasible demonstrations.",
+          "supports": [
+            "arxiv:2612.35514"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.5555/2503308.2188395",
+            "ids": {
+              "doi": "10.5555/2503308.2188395",
+              "s2": "188e247506ad992b8bc62d6c74789e89891a984f"
+            },
+            "title": "Random Search for Hyper-Parameter Optimization",
+            "year": 2012,
+            "venue": "Journal of machine learning research",
+            "citations": 12597,
+            "influential_citations": 560,
+            "is_review": false,
+            "tldr": "This paper shows empirically and theoretically that randomly chosen trials are more efficient for hyper-parameter optimization than trials on a grid, and shows that random search is a natural baseline against which to judge progress in the development of adaptive (sequential) hyper- parameter optimization algorithms.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/188e247506ad992b8bc62d6c74789e89891a984f",
+              "doi": "https://doi.org/10.5555/2503308.2188395"
+            }
+          },
+          "label": "background",
+          "score": 7.655,
+          "reasons": [
+            "Influential reference for this paper",
+            "13k citations"
+          ],
+          "quote": "By contrast, open-loop Kinematic Planner (A ⋆ [37] footsteps + analytical IK) solves 21.6% (0.0% on floor picks, low clearance, and narrow gaps), while Best-of-N [7] (4.0",
+          "supports": [
+            "arxiv:2612.35514"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
