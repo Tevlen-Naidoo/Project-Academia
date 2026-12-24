@@ -1,0 +1,2223 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:26:42.609498Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.35478",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.35478",
+            "ids": {
+              "arxiv": "2612.35478",
+              "s2": "8f2381d38523eb78a548cc98d267abedebfe08b5",
+              "openalex": "W7253965148"
+            },
+            "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+            "year": 2026,
+            "venue": "ICLR 2027",
+            "citations": 1,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "DMap is presented, a framework that bridges frozen foundation representations with efficient dense optimization, and achieves state-of-the-art accuracy across unordered (ETH3D, Texture-Poor) and sequential (TUM RGB-D, ETH3D-SLAM) benchmarks, improving relative-pose AUC@1^\\circ$ to 88.6% on ETH3D.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.35478",
+              "pdf": "https://arxiv.org/pdf/2612.35478"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/3-540-44480-7_21",
+            "ids": {
+              "doi": "10.1007/3-540-44480-7_21",
+              "s2": "3dd70bc202db0ea2f2442589424dd85c37aab714"
+            },
+            "title": "Bundle Adjustment - A Modern Synthesis",
+            "year": 1999,
+            "venue": "Workshop on Vision Algorithms",
+            "citations": 4308,
+            "influential_citations": 244,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3dd70bc202db0ea2f2442589424dd85c37aab714",
+              "doi": "https://doi.org/10.1007/3-540-44480-7_21"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.11651",
+            "ids": {
+              "arxiv": "2503.11651",
+              "doi": "10.1109/cvpr52734.2025.00499",
+              "s2": "4356b46e5dd1a4ebd579b1cd6eb3eeedddd5a65c"
+            },
+            "title": "VGGT: Visual Geometry Grounded Transformer",
+            "year": 2025,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 2820,
+            "influential_citations": 677,
+            "is_review": false,
+            "tldr": "VGGT is presented, a feed-forward neural network that directly infers all key 3D attributes of a scene, including camera parameters, point maps, depth maps, and 3D point tracks, from one, a few, or hundreds of its views, a step forward in 3D computer vision.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.11651",
+              "pdf": "https://arxiv.org/pdf/2503.11651",
+              "doi": "https://doi.org/10.1109/cvpr52734.2025.00499"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-319-46487-9_31",
+            "ids": {
+              "doi": "10.1007/978-3-319-46487-9_31",
+              "s2": "d277218265a177a8f2cdce7f88b4152fc1eda66c"
+            },
+            "title": "Pixelwise View Selection for Unstructured Multi-View Stereo",
+            "year": 2016,
+            "venue": "European Conference on Computer Vision",
+            "citations": 3175,
+            "influential_citations": 382,
+            "is_review": false,
+            "tldr": "The core contributions are the joint estimation of depth andnormal information, pixelwise view selection using photometric and geometric priors, and a multi-view geometric consistency term for the simultaneous refinement and image-based depth and normal fusion.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d277218265a177a8f2cdce7f88b4152fc1eda66c",
+              "doi": "https://doi.org/10.1007/978-3-319-46487-9_31"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2108.10869",
+            "ids": {
+              "arxiv": "2108.10869",
+              "doi": "10.48550/arxiv.2108.10869",
+              "s2": "67515d1f7df144683b059e684da7974e40aeaca1"
+            },
+            "title": "DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras",
+            "year": 2021,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1489,
+            "influential_citations": 224,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2108.10869",
+              "pdf": "https://arxiv.org/pdf/2108.10869",
+              "doi": "https://doi.org/10.48550/arxiv.2108.10869"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.11417",
+            "ids": {
+              "arxiv": "2308.11417",
+              "doi": "10.1109/iccv51070.2023.00008",
+              "s2": "fc96c4a7d4708bfd6138bfd16482229975404499"
+            },
+            "title": "ScanNet++: A High-Fidelity Dataset of 3D Indoor Scenes",
+            "year": 2023,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 1238,
+            "influential_citations": 208,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.11417",
+              "pdf": "https://arxiv.org/pdf/2308.11417",
+              "doi": "https://doi.org/10.1109/iccv51070.2023.00008"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1706.03762",
+            "ids": {
+              "arxiv": "1706.03762",
+              "doi": "10.48550/arxiv.1706.03762",
+              "s2": "204e3073870fae3d05bcbc2f6a8e263d9b72e776"
+            },
+            "title": "Attention is All you Need",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 211667,
+            "influential_citations": 22098,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1706.03762",
+              "pdf": "https://arxiv.org/pdf/1706.03762",
+              "doi": "https://doi.org/10.48550/arxiv.1706.03762"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.15404",
+            "ids": {
+              "arxiv": "2305.15404",
+              "doi": "10.1109/cvpr52733.2024.01871",
+              "s2": "4217d99affbeab7f9fff8d13e3cf15b40e1f794e"
+            },
+            "title": "RoMa: Robust Dense Feature Matching",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 590,
+            "influential_citations": 98,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.15404",
+              "pdf": "https://arxiv.org/pdf/2305.15404",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.01871"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+            "ids": {
+              "s2": "d07284a6811f1b2745d91bdb06b040b57f226882"
+            },
+            "title": "Decoupled Weight Decay Regularization",
+            "year": 2017,
+            "venue": "International Conference on Learning Representations",
+            "citations": 45797,
+            "influential_citations": 7844,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d07284a6811f1b2745d91bdb06b040b57f226882"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1137/0111030",
+            "ids": {
+              "doi": "10.1137/0111030",
+              "s2": "288f41a655a178bf28d5883f68aa95807edbc950"
+            },
+            "title": "An Algorithm for Least-Squares Estimation of Nonlinear Parameters",
+            "year": 1963,
+            "citations": 31433,
+            "influential_citations": 980,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/288f41a655a178bf28d5883f68aa95807edbc950",
+              "doi": "https://doi.org/10.1137/0111030"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.30215",
+            "ids": {
+              "arxiv": "2605.30215",
+              "doi": "10.48550/arxiv.2605.30215",
+              "s2": "351440d77fd03e1974420037535bd6390ca8eeaf"
+            },
+            "title": "Déjà View: Looping Transformers for Multi-View 3D Reconstruction",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 40,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.30215",
+              "pdf": "https://arxiv.org/pdf/2605.30215",
+              "doi": "https://doi.org/10.48550/arxiv.2605.30215"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2016.445",
+            "ids": {
+              "doi": "10.1109/cvpr.2016.445",
+              "s2": "e7d0c37f4f3589a3b787f39e8307704da5ed8d6c"
+            },
+            "title": "Structure-from-Motion Revisited",
+            "year": 2016,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 8997,
+            "influential_citations": 1026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e7d0c37f4f3589a3b787f39e8307704da5ed8d6c",
+              "doi": "https://doi.org/10.1109/cvpr.2016.445"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2003.12039",
+            "ids": {
+              "arxiv": "2003.12039",
+              "doi": "10.48550/arxiv.2003.12039",
+              "s2": "3230e2d6b4671cc03974af2219c6d3270e6fac70"
+            },
+            "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
+            "year": 2020,
+            "venue": "European Conference on Computer Vision",
+            "citations": 4849,
+            "influential_citations": 778,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2003.12039",
+              "pdf": "https://arxiv.org/pdf/2003.12039",
+              "doi": "https://doi.org/10.48550/arxiv.2003.12039"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iros.2012.6385773",
+            "ids": {
+              "doi": "10.1109/iros.2012.6385773",
+              "s2": "5eb4c55740165defacf08329beaae5314d7fbfe6"
+            },
+            "title": "A benchmark for the evaluation of RGB-D SLAM systems",
+            "year": 2012,
+            "venue": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+            "citations": 4735,
+            "influential_citations": 763,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5eb4c55740165defacf08329beaae5314d7fbfe6",
+              "doi": "https://doi.org/10.1109/iros.2012.6385773"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1609.05158",
+            "ids": {
+              "arxiv": "1609.05158",
+              "doi": "10.1109/cvpr.2016.207",
+              "s2": "03a5b2aac53443e6078f0f63b35d4f95d6d54c5d"
+            },
+            "title": "Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network",
+            "year": 2016,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 6390,
+            "influential_citations": 462,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1609.05158",
+              "pdf": "https://arxiv.org/pdf/1609.05158",
+              "doi": "https://doi.org/10.1109/cvpr.2016.207"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2007.11898",
+            "ids": {
+              "arxiv": "2007.11898",
+              "doi": "10.48550/arxiv.2007.11898",
+              "s2": "77d7e439b3368875199a1327515a3ba212f0a359"
+            },
+            "title": "ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual–Inertial, and Multimap SLAM",
+            "year": 2020,
+            "venue": "IEEE Transactions on robotics",
+            "citations": 5241,
+            "influential_citations": 600,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2007.11898",
+              "pdf": "https://arxiv.org/pdf/2007.11898",
+              "doi": "https://doi.org/10.48550/arxiv.2007.11898"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2008.11762",
+            "ids": {
+              "arxiv": "2008.11762",
+              "doi": "10.48550/arxiv.2008.11762",
+              "s2": "e36de993960663fa3dd4d2abc9352025b3097c38"
+            },
+            "title": "Large Scale Photometric Bundle Adjustment",
+            "year": 2020,
+            "venue": "British Machine Vision Conference",
+            "citations": 16,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2008.11762",
+              "pdf": "https://arxiv.org/pdf/2008.11762",
+              "doi": "https://doi.org/10.48550/arxiv.2008.11762"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.11174",
+            "ids": {
+              "arxiv": "2603.11174",
+              "doi": "10.1109/cvpr54509.2026.02701",
+              "s2": "f689071f60d8d4831ae04fd2a65577ca655ded75"
+            },
+            "title": "GGPT: Geometry-Grounded Point Transformer",
+            "year": 2026,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 11,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.11174",
+              "pdf": "https://arxiv.org/pdf/2603.11174",
+              "doi": "https://doi.org/10.1109/cvpr54509.2026.02701"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.04612",
+            "ids": {
+              "arxiv": "2505.04612",
+              "doi": "10.1109/3dv69130.2026.00010",
+              "s2": "a75b9b7bb77727a9ec3a27b6f14ab9ff4991e2d2"
+            },
+            "title": "FastMap: Revisiting Structure from Motion Through First-Order Optimization",
+            "year": 2025,
+            "venue": "International Conference on 3D Vision",
+            "citations": 11,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.04612",
+              "pdf": "https://arxiv.org/pdf/2505.04612",
+              "doi": "https://doi.org/10.1109/3dv69130.2026.00010"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.33552",
+            "ids": {
+              "arxiv": "2612.33552",
+              "s2": "0d0583ddf34ed46f80b8bc23a8e2b08f44d8b046"
+            },
+            "title": "ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.33552",
+              "pdf": "https://arxiv.org/pdf/2612.33552"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.35478",
+          "target": "doi:10.1007/3-540-44480-7_21",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2503.11651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "doi:10.1007/978-3-319-46487-9_31",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2108.10869",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2308.11417",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:1706.03762",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2305.15404",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "doi:10.1137/0111030",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2605.30215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2003.12039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "doi:10.1109/iros.2012.6385773",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:1609.05158",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2007.11898",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2008.11762",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2603.11174",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.35478",
+          "target": "arxiv:2505.04612",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "arxiv:2612.35478",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.11651",
+          "target": "arxiv:2305.15404",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.11651",
+          "target": "doi:10.1007/978-3-319-46487-9_31",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.11651",
+          "target": "arxiv:2108.10869",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.11651",
+          "target": "arxiv:1706.03762",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.11651",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2108.10869",
+          "target": "arxiv:2007.11898",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2108.10869",
+          "target": "arxiv:2003.12039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2108.10869",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2108.10869",
+          "target": "doi:10.1109/iros.2012.6385773",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.11417",
+          "target": "doi:10.1007/978-3-319-46487-9_31",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.11417",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2305.15404",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.30215",
+          "target": "arxiv:2308.11417",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.30215",
+          "target": "arxiv:2503.11651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.30215",
+          "target": "arxiv:2108.10869",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.30215",
+          "target": "arxiv:2003.12039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.30215",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.30215",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2003.12039",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.11898",
+          "target": "doi:10.1109/iros.2012.6385773",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.11762",
+          "target": "doi:10.1007/978-3-319-46487-9_31",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2008.11762",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11174",
+          "target": "arxiv:1706.03762",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11174",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11174",
+          "target": "arxiv:2308.11417",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11174",
+          "target": "arxiv:2305.15404",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11174",
+          "target": "arxiv:2503.11651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.04612",
+          "target": "arxiv:2108.10869",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.04612",
+          "target": "doi:10.1007/3-540-44480-7_21",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.04612",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.04612",
+          "target": "arxiv:2503.11651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "arxiv:2308.11417",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "arxiv:2305.15404",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "arxiv:2503.11651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "doi:10.1109/iros.2012.6385773",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "arxiv:2007.11898",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "arxiv:2605.30215",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "arxiv:2108.10869",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "doi:10.1007/3-540-44480-7_21",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "arxiv:2003.12039",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "doi:10.1109/cvpr.2016.445",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.33552",
+          "target": "arxiv:2505.04612",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 1,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.34425",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.34425",
+            "ids": {
+              "arxiv": "2612.34425",
+              "s2": "daa2db784ab8222ae9ba17f5798452ee877fc8bb",
+              "openalex": "W7253967096"
+            },
+            "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+            "year": 2026,
+            "venue": "ICLR",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "L Messi is introduced, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression rather than what is merely retrieved.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.34425",
+              "pdf": "https://arxiv.org/pdf/2612.34425"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.09516",
+            "ids": {
+              "arxiv": "2503.09516",
+              "doi": "10.48550/arxiv.2503.09516",
+              "s2": "1fcaafeb72142fe3d1a5d698a072d69778d244b0"
+            },
+            "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+            "year": 2025,
+            "venue": "Second Annual Conference on Language Modeling (COLM 2025)",
+            "citations": 1977,
+            "influential_citations": 377,
+            "is_review": false,
+            "tldr": "Search-R1 is introduced, an extension of reinforcement learning (RL) for reasoning frameworks where the LLM learns to autonomously generate (multiple) search queries during step-by-step reasoning with real-time retrieval.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.09516",
+              "pdf": "https://arxiv.org/pdf/2503.09516",
+              "doi": "https://doi.org/10.48550/arxiv.2503.09516"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.19470",
+            "ids": {
+              "arxiv": "2503.19470",
+              "doi": "10.48550/arxiv.2503.19470",
+              "s2": "fb970ce4383a78ad52c641bc38815d78ad737aad"
+            },
+            "title": "ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 156,
+            "influential_citations": 26,
+            "is_review": false,
+            "tldr": "ReSearch is proposed, a novel framework that trains LLMs to Reason with Search via reinforcement learning without using any supervised data on reasoning steps, and reveals that ReSearch naturally elicits advanced reasoning capabilities such as reflection and self-correction during the reinforcement learning process.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.19470",
+              "pdf": "https://arxiv.org/pdf/2503.19470",
+              "doi": "https://doi.org/10.48550/arxiv.2503.19470"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2005.11401",
+            "ids": {
+              "arxiv": "2005.11401",
+              "doi": "10.48550/arxiv.2005.11401",
+              "s2": "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31"
+            },
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "year": 2020,
+            "venue": "Neural Information Processing Systems",
+            "citations": 23571,
+            "influential_citations": 2037,
+            "is_review": false,
+            "tldr": "A general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation, and finds that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2005.11401",
+              "pdf": "https://arxiv.org/pdf/2005.11401",
+              "doi": "https://doi.org/10.48550/arxiv.2005.11401"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1707.06347",
+            "ids": {
+              "arxiv": "1707.06347",
+              "doi": "10.48550/arxiv.1707.06347",
+              "s2": "dce6f9d4017b1785979e7520fd0834ef8cf02f4b"
+            },
+            "title": "Proximal Policy Optimization Algorithms",
+            "year": 2017,
+            "venue": "arXiv.org",
+            "citations": 35547,
+            "influential_citations": 5611,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1707.06347",
+              "pdf": "https://arxiv.org/pdf/1707.06347",
+              "doi": "https://doi.org/10.48550/arxiv.1707.06347"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.03300",
+            "ids": {
+              "arxiv": "2402.03300",
+              "doi": "10.48550/arxiv.2402.03300",
+              "s2": "35b142ea69598e6241f0011312128031df55895c"
+            },
+            "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 12496,
+            "influential_citations": 3547,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.03300",
+              "pdf": "https://arxiv.org/pdf/2402.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2402.03300"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.07055",
+            "ids": {
+              "arxiv": "2601.07055",
+              "doi": "10.48550/arxiv.2601.07055",
+              "s2": "6caa4069887098d40bb38009c6c94d3188e2256e"
+            },
+            "title": "Dr. Zero: Self-Evolving Search Agents without Training Data",
+            "year": 2026,
+            "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
+            "citations": 59,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.07055",
+              "pdf": "https://arxiv.org/pdf/2601.07055",
+              "doi": "https://doi.org/10.48550/arxiv.2601.07055"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1809.09600",
+            "ids": {
+              "arxiv": "1809.09600",
+              "doi": "10.18653/v1/d18-1259",
+              "s2": "22655979df781d222eaf812b0d325fa9adf11594"
+            },
+            "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+            "year": 2018,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 6518,
+            "influential_citations": 1332,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1809.09600",
+              "pdf": "https://arxiv.org/pdf/1809.09600",
+              "doi": "https://doi.org/10.18653/v1/d18-1259"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2412.15115",
+            "ids": {
+              "arxiv": "2412.15115",
+              "doi": "10.48550/arxiv.2412.15115",
+              "s2": "88aa6b1f37d1fd8e0a40499ce9bb87873f03aaa8"
+            },
+            "title": "Qwen2.5 Technical Report",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 6725,
+            "influential_citations": 835,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2412.15115",
+              "pdf": "https://arxiv.org/pdf/2412.15115",
+              "doi": "https://doi.org/10.48550/arxiv.2412.15115"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.11366",
+            "ids": {
+              "arxiv": "2303.11366",
+              "doi": "10.52202/075280-0377",
+              "s2": "0671fd553dd670a4e820553a974bc48040ba0819"
+            },
+            "title": "Reflexion: language agents with verbal reinforcement learning",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 7819,
+            "influential_citations": 510,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.11366",
+              "pdf": "https://arxiv.org/pdf/2303.11366",
+              "doi": "https://doi.org/10.52202/075280-0377"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.20050",
+            "ids": {
+              "arxiv": "2305.20050",
+              "doi": "10.48550/arxiv.2305.20050",
+              "s2": "be8db99310602d66bba64bcf41a572c45816fbfc"
+            },
+            "title": "Let's Verify Step by Step",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 6104,
+            "influential_citations": 710,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.20050",
+              "pdf": "https://arxiv.org/pdf/2305.20050",
+              "doi": "https://doi.org/10.48550/arxiv.2305.20050"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1162/tacl_a_00276",
+            "ids": {
+              "doi": "10.1162/tacl_a_00276",
+              "s2": "17dbd7b72029181327732e4d11b52a08ed4630d0"
+            },
+            "title": "Natural Questions: A Benchmark for Question Answering Research",
+            "year": 2019,
+            "venue": "Transactions of the Association for Computational Linguistics",
+            "citations": 5756,
+            "influential_citations": 677,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/17dbd7b72029181327732e4d11b52a08ed4630d0",
+              "doi": "https://doi.org/10.1162/tacl_a_00276"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1705.03551",
+            "ids": {
+              "arxiv": "1705.03551",
+              "doi": "10.18653/v1/p17-1147",
+              "s2": "f010affab57b5fcf1cd6be23df79d8ec98c7289c"
+            },
+            "title": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension",
+            "year": 2017,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 4888,
+            "influential_citations": 841,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1705.03551",
+              "pdf": "https://arxiv.org/pdf/1705.03551",
+              "doi": "https://doi.org/10.18653/v1/p17-1147"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.03442",
+            "ids": {
+              "arxiv": "2304.03442",
+              "doi": "10.1145/3586183.3606763",
+              "s2": "5278a8eb2ba2429d4029745caf4e661080073c81"
+            },
+            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+            "year": 2023,
+            "venue": "ACM Symposium on User Interface Software and Technology",
+            "citations": 7201,
+            "influential_citations": 412,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.03442",
+              "pdf": "https://arxiv.org/pdf/2304.03442",
+              "doi": "https://doi.org/10.1145/3586183.3606763"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.03172",
+            "ids": {
+              "arxiv": "2307.03172",
+              "doi": "10.1162/tacl_a_00638",
+              "s2": "1733eb7792f7a43dd21f51f4d1017a1bffd217b5"
+            },
+            "title": "Lost in the Middle: How Language Models Use Long Contexts",
+            "year": 2023,
+            "venue": "Transactions of the Association for Computational Linguistics",
+            "citations": 6780,
+            "influential_citations": 390,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.03172",
+              "pdf": "https://arxiv.org/pdf/2307.03172",
+              "doi": "https://doi.org/10.1162/tacl_a_00638"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.18653/v1/2026.findings-acl.736",
+            "ids": {
+              "doi": "10.18653/v1/2026.findings-acl.736",
+              "s2": "3fb3edded0516e2239051719165c9da0ae13b8c3"
+            },
+            "title": "MemSearcher: Iterative Memory Integration for Search Agent via End-to-End Reinforcement Learning",
+            "year": 2026,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 6,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3fb3edded0516e2239051719165c9da0ae13b8c3",
+              "doi": "https://doi.org/10.18653/v1/2026.findings-acl.736"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.08560",
+            "ids": {
+              "arxiv": "2310.08560",
+              "doi": "10.48550/arxiv.2310.08560",
+              "s2": "908dad62c0e43d80e3e3cb3c0402f7c71c70499c"
+            },
+            "title": "MemGPT: Towards LLMs as Operating Systems",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 2268,
+            "influential_citations": 170,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.08560",
+              "pdf": "https://arxiv.org/pdf/2310.08560",
+              "doi": "https://doi.org/10.48550/arxiv.2310.08560"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2212.10511",
+            "ids": {
+              "arxiv": "2212.10511",
+              "doi": "10.18653/v1/2023.acl-long.546",
+              "s2": "c6ee979c2da4b55a8486abae4cd720422ab09b26"
+            },
+            "title": "When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories",
+            "year": 2022,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 1848,
+            "influential_citations": 205,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2212.10511",
+              "pdf": "https://arxiv.org/pdf/2212.10511",
+              "doi": "https://doi.org/10.18653/v1/2023.acl-long.546"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2108.00573",
+            "ids": {
+              "arxiv": "2108.00573",
+              "doi": "10.1162/tacl_a_00475",
+              "s2": "ec307b17f193b14292206b65a1bcc95bfd8f02ed"
+            },
+            "title": "♫ MuSiQue: Multihop Questions via Single-hop Question Composition",
+            "year": 2021,
+            "venue": "Transactions of the Association for Computational Linguistics",
+            "citations": 1569,
+            "influential_citations": 252,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2108.00573",
+              "pdf": "https://arxiv.org/pdf/2108.00573",
+              "doi": "https://doi.org/10.1162/tacl_a_00475"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2503.09516",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2503.19470",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2005.11401",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:1707.06347",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2601.07055",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2412.15115",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2303.11366",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2305.20050",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "doi:10.1162/tacl_a_00276",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:1705.03551",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2304.03442",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2307.03172",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "doi:10.18653/v1/2026.findings-acl.736",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2310.08560",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2212.10511",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34425",
+          "target": "arxiv:2108.00573",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.09516",
+          "target": "arxiv:2412.15115",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.09516",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.09516",
+          "target": "arxiv:2108.00573",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.09516",
+          "target": "arxiv:2005.11401",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.09516",
+          "target": "arxiv:1705.03551",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.09516",
+          "target": "doi:10.1162/tacl_a_00276",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.09516",
+          "target": "arxiv:1707.06347",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.09516",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.19470",
+          "target": "arxiv:2412.15115",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.19470",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.19470",
+          "target": "arxiv:2108.00573",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.19470",
+          "target": "arxiv:2005.11401",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.19470",
+          "target": "arxiv:1707.06347",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.19470",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.19470",
+          "target": "arxiv:2503.09516",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2005.11401",
+          "target": "arxiv:1705.03551",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2005.11401",
+          "target": "doi:10.1162/tacl_a_00276",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "arxiv:2305.20050",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "arxiv:1707.06347",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.07055",
+          "target": "arxiv:2412.15115",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.07055",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.07055",
+          "target": "arxiv:2108.00573",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.07055",
+          "target": "arxiv:2005.11401",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.07055",
+          "target": "doi:10.1162/tacl_a_00276",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.07055",
+          "target": "arxiv:1707.06347",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.07055",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.07055",
+          "target": "arxiv:2503.09516",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.07055",
+          "target": "arxiv:1705.03551",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1809.09600",
+          "target": "arxiv:1705.03551",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11366",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.11366",
+          "target": "arxiv:2304.03442",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1162/tacl_a_00276",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1162/tacl_a_00276",
+          "target": "arxiv:1705.03551",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.03172",
+          "target": "arxiv:2212.10511",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.03172",
+          "target": "doi:10.1162/tacl_a_00276",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2026.findings-acl.736",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2026.findings-acl.736",
+          "target": "arxiv:2005.11401",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2026.findings-acl.736",
+          "target": "arxiv:2307.03172",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2026.findings-acl.736",
+          "target": "doi:10.1162/tacl_a_00276",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2026.findings-acl.736",
+          "target": "arxiv:1707.06347",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2026.findings-acl.736",
+          "target": "arxiv:2503.09516",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.18653/v1/2026.findings-acl.736",
+          "target": "arxiv:1705.03551",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2310.08560",
+          "target": "arxiv:2005.11401",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2310.08560",
+          "target": "arxiv:2307.03172",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2310.08560",
+          "target": "arxiv:2304.03442",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2212.10511",
+          "target": "arxiv:2005.11401",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2212.10511",
+          "target": "doi:10.1162/tacl_a_00276",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2108.00573",
+          "target": "arxiv:1809.09600",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2108.00573",
+          "target": "doi:10.1162/tacl_a_00276",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.38525",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2611.38525",
+            "ids": {
+              "arxiv": "2611.38525",
+              "s2": "564829b109260349dece08c9442957ce21ab6b0b",
+              "openalex": "W7241984255"
+            },
+            "title": "Asymptotic Spectral Geometry and the Complexity of Tensors",
+            "year": 2026,
+            "citations": 26,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.38525",
+              "pdf": "https://arxiv.org/pdf/2611.38525"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1017/cbo9780511804441",
+            "ids": {
+              "doi": "10.1017/cbo9780511804441",
+              "openalex": "W2296319761"
+            },
+            "title": "Convex Optimization",
+            "year": 2004,
+            "venue": "Cambridge University Press eBooks",
+            "citations": 66170,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2296319761",
+              "doi": "https://doi.org/10.1017/cbo9780511804441"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/01621459.1963.10500830",
+            "ids": {
+              "doi": "10.1080/01621459.1963.10500830",
+              "openalex": "W4233413206"
+            },
+            "title": "Probability Inequalities for Sums of Bounded Random Variables",
+            "year": 1963,
+            "venue": "Journal of the American Statistical Association",
+            "citations": 11035,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4233413206",
+              "doi": "https://doi.org/10.1080/01621459.1963.10500830"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-662-12494-9",
+            "ids": {
+              "doi": "10.1007/978-3-662-12494-9",
+              "openalex": "W2134086356"
+            },
+            "title": "Metric Spaces of Non-Positive Curvature",
+            "year": 1999,
+            "venue": "Grundlehren der mathematischen Wissenschaften",
+            "citations": 5311,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2134086356",
+              "doi": "https://doi.org/10.1007/978-3-662-12494-9"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/227683.227684",
+            "ids": {
+              "doi": "10.1145/227683.227684",
+              "openalex": "W1985123706"
+            },
+            "title": "Improved approximation algorithms for maximum cut and satisfiability problems using semidefinite programming",
+            "year": 1995,
+            "venue": "Journal of the ACM",
+            "citations": 4668,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1985123706",
+              "doi": "https://doi.org/10.1145/227683.227684"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0304-3975(76)90059-1",
+            "ids": {
+              "doi": "10.1016/0304-3975(76)90059-1",
+              "openalex": "W2030087828"
+            },
+            "title": "Some simplified NP-complete graph problems",
+            "year": 1976,
+            "venue": "Theoretical Computer Science",
+            "citations": 2692,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2030087828",
+              "doi": "https://doi.org/10.1016/0304-3975(76)90059-1"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1090/s0273-0979-06-01126-8",
+            "ids": {
+              "doi": "10.1090/s0273-0979-06-01126-8",
+              "openalex": "W2018047324"
+            },
+            "title": "Expander graphs and their applications",
+            "year": 2006,
+            "venue": "Bulletin of the American Mathematical Society",
+            "citations": 2327,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2018047324",
+              "doi": "https://doi.org/10.1090/s0273-0979-06-01126-8"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1006/jcss.2001.1774",
+            "ids": {
+              "doi": "10.1006/jcss.2001.1774",
+              "openalex": "W1995725694"
+            },
+            "title": "Which Problems Have Strongly Exponential Complexity?",
+            "year": 2001,
+            "venue": "Journal of Computer and System Sciences",
+            "citations": 1946,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1995725694",
+              "doi": "https://doi.org/10.1006/jcss.2001.1774"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1006/jcss.2000.1727",
+            "ids": {
+              "doi": "10.1006/jcss.2000.1727",
+              "openalex": "W1985572324"
+            },
+            "title": "On the Complexity of k-SAT",
+            "year": 2001,
+            "venue": "Journal of Computer and System Sciences",
+            "citations": 1784,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1985572324",
+              "doi": "https://doi.org/10.1006/jcss.2000.1727"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1112/plms/s2-17.1.75",
+            "ids": {
+              "doi": "10.1112/plms/s2-17.1.75",
+              "openalex": "W2063302961"
+            },
+            "title": "Asymptotic Formulaae in Combinatory Analysis",
+            "year": 1918,
+            "venue": "Proceedings of the London Mathematical Society",
+            "citations": 1622,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2063302961",
+              "doi": "https://doi.org/10.1112/plms/s2-17.1.75"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-319-16721-3",
+            "ids": {
+              "doi": "10.1007/978-3-319-16721-3",
+              "openalex": "W4240837394"
+            },
+            "title": "Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra",
+            "year": 2015,
+            "venue": "Undergraduate Texts in Mathematics",
+            "citations": 1178,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4240837394",
+              "doi": "https://doi.org/10.1007/978-3-319-16721-3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-662-03338-8",
+            "ids": {
+              "doi": "10.1007/978-3-662-03338-8",
+              "openalex": "W1561337879"
+            },
+            "title": "Algebraic Complexity Theory",
+            "year": 1997,
+            "venue": "Grundlehren der mathematischen Wissenschaften",
+            "citations": 1157,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1561337879",
+              "doi": "https://doi.org/10.1007/978-3-662-03338-8"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-1-4612-0979-9",
+            "ids": {
+              "doi": "10.1007/978-1-4612-0979-9",
+              "openalex": "W4251659063"
+            },
+            "title": "Representation Theory: A First Course",
+            "year": 2004,
+            "venue": "Graduate Texts in Mathematics",
+            "citations": 1081,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4251659063",
+              "doi": "https://doi.org/10.1007/978-1-4612-0979-9"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0196-6774(90)90014-6",
+            "ids": {
+              "doi": "10.1016/0196-6774(90)90014-6",
+              "openalex": "W2106221905"
+            },
+            "title": "Tensor rank is NP-complete",
+            "year": 1990,
+            "venue": "Journal of Algorithms",
+            "citations": 812,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2106221905",
+              "doi": "https://doi.org/10.1016/0196-6774(90)90014-6"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1287/mnsc.12.3.253",
+            "ids": {
+              "doi": "10.1287/mnsc.12.3.253",
+              "openalex": "W1992428442"
+            },
+            "title": "Integer Programming: Methods, Uses, Computations",
+            "year": 1965,
+            "venue": "Management Science",
+            "citations": 774,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1992428442",
+              "doi": "https://doi.org/10.1287/mnsc.12.3.253"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0304-3975(83)90110-x",
+            "ids": {
+              "doi": "10.1016/0304-3975(83)90110-x",
+              "openalex": "W1973342538"
+            },
+            "title": "The complexity of partial derivatives",
+            "year": 1983,
+            "venue": "Theoretical Computer Science",
+            "citations": 633,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1973342538",
+              "doi": "https://doi.org/10.1016/0304-3975(83)90110-x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/322123.322138",
+            "ids": {
+              "doi": "10.1145/322123.322138",
+              "openalex": "W2045717693"
+            },
+            "title": "Relations Among Complexity Measures",
+            "year": 1979,
+            "venue": "Journal of the ACM",
+            "citations": 495,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2045717693",
+              "doi": "https://doi.org/10.1145/322123.322138"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1142/5273",
+            "ids": {
+              "doi": "10.1142/5273",
+              "openalex": "W598314002"
+            },
+            "title": "Completely Positive Matrices",
+            "year": 2003,
+            "venue": "WORLD SCIENTIFIC eBooks",
+            "citations": 450,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W598314002",
+              "doi": "https://doi.org/10.1142/5273"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1515/crll.1973.264.184",
+            "ids": {
+              "doi": "10.1515/crll.1973.264.184",
+              "openalex": "W201320490"
+            },
+            "title": "Vermeidung von Divisionen.",
+            "year": 1973,
+            "venue": "Journal für die reine und angewandte Mathematik (Crelles Journal)",
+            "citations": 376,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W201320490",
+              "doi": "https://doi.org/10.1515/crll.1973.264.184"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.10117",
+            "ids": {
+              "arxiv": "2612.10117",
+              "s2": "ca0ad27a14f1b26122a8a624b4d2f32a130f8330"
+            },
+            "title": "A Sharp Four-Point CAT(0)-Copositive Bound on the Petersen Graph and Its Conditional Consequence for Graph Tensor Rank",
+            "year": 2026,
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.10117",
+              "pdf": "https://arxiv.org/pdf/2612.10117"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "s2:088569226b3d5aa1d80ab70ff3ee082f977919e9",
+            "ids": {
+              "s2": "088569226b3d5aa1d80ab70ff3ee082f977919e9"
+            },
+            "title": "Exact Direct-Sum Defects of the Planar Cut-Rank Integral on the Unit Square",
+            "year": 2026,
+            "venue": "Hexagon",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/088569226b3d5aa1d80ab70ff3ee082f977919e9"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+            "ids": {
+              "s2": "022fc37e72f7fff22a555300a0eff37b74619667"
+            },
+            "title": "Stabilizer Restrictions, Operational Postselection, and Geometric Obstructions in the Asymptotic Spectrum of Tensors",
+            "year": 2026,
+            "venue": "Hexagon",
+            "citations": 2,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/022fc37e72f7fff22a555300a0eff37b74619667"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "s2:c3ef16100ecda58bbd1a08f9b95b1d63440b11c6",
+            "ids": {
+              "s2": "c3ef16100ecda58bbd1a08f9b95b1d63440b11c6"
+            },
+            "title": "Long edges in CAT(0) spaces",
+            "year": 2026,
+            "venue": "Hexagon",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c3ef16100ecda58bbd1a08f9b95b1d63440b11c6"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.13140/rg.2.2.23921.52327",
+            "ids": {
+              "doi": "10.13140/rg.2.2.23921.52327",
+              "s2": "45fbc538bb1517f7e978e9d1126b48eb9dfb8f91"
+            },
+            "title": "Reading OpenAI's Proof of the Extended Riemann Hypothesis: An Introduction to Arithmetic Tensor Geometry",
+            "year": 2026,
+            "venue": "Hexagon",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/45fbc538bb1517f7e978e9d1126b48eb9dfb8f91",
+              "doi": "https://doi.org/10.13140/rg.2.2.23921.52327"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5281/zenodo.25310632",
+            "ids": {
+              "doi": "10.5281/zenodo.25310632",
+              "s2": "aa98bcff184abe83f9f6985fb92af111ae799f04"
+            },
+            "title": "Berger masses, Cayley–Menger determinants and cross-ratios in the geometry of tensor prices",
+            "year": 2026,
+            "venue": "Hexagon",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/aa98bcff184abe83f9f6985fb92af111ae799f04",
+              "doi": "https://doi.org/10.5281/zenodo.25310632"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "s2:ff3713f75d4fe2e27d32a744ecd890c19a91e99b",
+            "ids": {
+              "s2": "ff3713f75d4fe2e27d32a744ecd890c19a91e99b"
+            },
+            "title": "Companion to Clique circuit lower bounds separate VFPT from VW[1] over every field",
+            "year": 2026,
+            "venue": "Hexagon",
+            "citations": 1,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ff3713f75d4fe2e27d32a744ecd890c19a91e99b"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "s2:7e19e2fd41569a3c628cff06122970749829f912",
+            "ids": {
+              "s2": "7e19e2fd41569a3c628cff06122970749829f912"
+            },
+            "title": "When three blocks determine the asymptotic rank of a graph tensor",
+            "year": 2026,
+            "venue": "Hexagon",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7e19e2fd41569a3c628cff06122970749829f912"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "s2:5c05fdde7433eb1c3de90d2bce981c5d320e402b",
+            "ids": {
+              "s2": "5c05fdde7433eb1c3de90d2bce981c5d320e402b"
+            },
+            "title": "Exact Direct-Sum Defects, Multiplicity Saturation, and Six-Party AME Separation for the Planar Cut-Rank Integral on the Regular Hexagon",
+            "year": 2026,
+            "venue": "Hexagon",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5c05fdde7433eb1c3de90d2bce981c5d320e402b"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.34058",
+            "ids": {
+              "arxiv": "2612.34058",
+              "s2": "0581214832dae23456bd16865689a3a354236f52"
+            },
+            "title": "Euclidean Tensor Geometry and Diversity Theory",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.34058",
+              "pdf": "https://arxiv.org/pdf/2612.34058"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1017/cbo9780511804441",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1080/01621459.1963.10500830",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1007/978-3-662-12494-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1145/227683.227684",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1016/0304-3975(76)90059-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1090/s0273-0979-06-01126-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1006/jcss.2001.1774",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1006/jcss.2000.1727",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1112/plms/s2-17.1.75",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1007/978-3-319-16721-3",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1007/978-3-662-03338-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1007/978-1-4612-0979-9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1016/0196-6774(90)90014-6",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1287/mnsc.12.3.253",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1016/0304-3975(83)90110-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1145/322123.322138",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1142/5273",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.38525",
+          "target": "doi:10.1515/crll.1973.264.184",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.10117",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:088569226b3d5aa1d80ab70ff3ee082f977919e9",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:022fc37e72f7fff22a555300a0eff37b74619667",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:c3ef16100ecda58bbd1a08f9b95b1d63440b11c6",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.13140/rg.2.2.23921.52327",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.5281/zenodo.25310632",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:ff3713f75d4fe2e27d32a744ecd890c19a91e99b",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:7e19e2fd41569a3c628cff06122970749829f912",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:5c05fdde7433eb1c3de90d2bce981c5d320e402b",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34058",
+          "target": "arxiv:2611.38525",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:c3ef16100ecda58bbd1a08f9b95b1d63440b11c6",
+          "target": "s2:7e19e2fd41569a3c628cff06122970749829f912",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:7e19e2fd41569a3c628cff06122970749829f912",
+          "target": "s2:c3ef16100ecda58bbd1a08f9b95b1d63440b11c6",
+          "kind": "cites"
+        },
+        {
+          "source": "s2:5c05fdde7433eb1c3de90d2bce981c5d320e402b",
+          "target": "s2:088569226b3d5aa1d80ab70ff3ee082f977919e9",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 26,
+      "errors": []
+    }
+  ]
+}

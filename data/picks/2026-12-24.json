@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:26:10.957662Z",
+  "candidates_file": "candidates/2026-12-24.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.85,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7655,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.7027,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.7162,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "2 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.35478",
+        "ids": {
+          "arxiv": "2612.35478",
+          "doi": null,
+          "s2": "8f2381d38523eb78a548cc98d267abedebfe08b5",
+          "openalex": "W7253965148"
+        },
+        "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+        "authors": [
+          {
+            "name": "Xudong Jiang",
+            "affiliation": null
+          },
+          {
+            "name": "Philipp Lindenberger",
+            "affiliation": null
+          },
+          {
+            "name": "Paul-Edouard Sarlin",
+            "affiliation": null
+          },
+          {
+            "name": "Silvano Galliani",
+            "affiliation": null
+          },
+          {
+            "name": "Christoph Vogel",
+            "affiliation": null
+          },
+          {
+            "name": "Sunghwan Hong",
+            "affiliation": null
+          },
+          {
+            "name": "Marc Pollefeys",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete track building. We present DMap, a framework that bridges frozen foundation representations with efficient dense optimization. First, DMap extracts dense multi-view correspondences from the latent features of a frozen multi-view backbone, amortizing per-view representation computation so that per-pair decoding reduces to lightweight coarse feature matching and local convolutional refinement. Second, we resolve the efficiency bottleneck of dense bundle adjustment by exploiting a regular view graph over regular 2D pixel grids rather than irregular point tracks. By anchoring tracks to source rays, dense warps enter the optimization directly without keypoint quantization or track merging, and millions of depth variables are marginalized in parallel within milliseconds. DMap achieves state-of-the-art accuracy across unordered (ETH3D, Texture-Poor) and sequential (TUM RGB-D, ETH3D-SLAM) benchmarks, improving relative-pose AUC@$1^\\circ$ to 88.6% on ETH3D. Code will be available at https://github.com/cvg/dmap.",
+        "tldr": "DMap is presented, a framework that bridges frozen foundation representations with efficient dense optimization, and achieves state-of-the-art accuracy across unordered (ETH3D, Texture-Poor) and sequential (TUM RGB-D, ETH3D-SLAM) benchmarks, improving relative-pose AUC@1^\\circ$ to 88.6% on ETH3D.",
+        "topics": [
+          "vision"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-24",
+          "submitted": "2026-12-21",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 1,
+          "influential": 1,
+          "last_12_months": null,
+          "per_month": 1.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 2,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.35478",
+          "pdf": "https://arxiv.org/pdf/2612.35478",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-24T10:20:39.068418Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 0.9133,
+      "adjusted": 0.7763,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7828,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "4 upvotes on Hugging Face · Accepted at ICLR",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.34425",
+        "ids": {
+          "arxiv": "2612.34425",
+          "doi": null,
+          "s2": "daa2db784ab8222ae9ba17f5798452ee877fc8bb",
+          "openalex": "W7253967096"
+        },
+        "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+        "authors": [
+          {
+            "name": "Yifan Song",
+            "affiliation": null
+          },
+          {
+            "name": "Zhicheng Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Yihong Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Jing Tang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression rather than what is merely retrieved. For credit assignment, Messi incorporates the resulting feedback into the search and memory conversations, encouraging the reasoning, querying, and memory-writing actions to jointly produce more useful retained states. The framework preserves outcome-level supervision, requires only final-answer annotations, and introduces no additional inference-time scoring module. On seven question-answering benchmarks, Messi achieves 45.41% and 48.89% average exact match with Qwen2.5-3B and Qwen2.5-7B, respectively. The rate of positive-gain memory updates rises by 10.9% relative to MemSearcher.Our code is available at https://github.com/yfsong00/MemCredit",
+        "tldr": "L Messi is introduced, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression rather than what is merely retrieved.",
+        "topics": [
+          "ai",
+          "ml",
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.AI"
+        ],
+        "dates": {
+          "first_seen": "2026-12-24",
+          "submitted": "2026-12-21",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 4,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.34425",
+          "pdf": "https://arxiv.org/pdf/2612.34425",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-24T10:20:39.068418Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "graph-theory",
+      "funnel": "waves",
+      "score": 0.774,
+      "adjusted": 0.774,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9844,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9688,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "26 citations, about 26 a month · 15 influential citations",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2611.38525",
+        "ids": {
+          "arxiv": "2611.38525",
+          "doi": null,
+          "s2": "564829b109260349dece08c9442957ce21ab6b0b",
+          "openalex": "W7241984255"
+        },
+        "title": "Asymptotic Spectral Geometry and the Complexity of Tensors",
+        "authors": [
+          {
+            "name": "Huanyi Zhou",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We develop asymptotic spectral geometry over any field. At spectral points, graph-tensor auxiliary-leg elimination is metric optimization. General-format and graph-format capacities are geometric median and fractional matching optima; equality for all budgets characterizes real-tree hulls. Leg relocation yields local deformation retractions and path-connectedness. Third-order edge weights form a spectrahedron, settling Strassen's rectangular log-convexity question. Let $\\widetilde{\\mathrm R},\\widetilde{\\mathrm C}$ denote asymptotic rank and asymptotic division-free circuit size; $σ_k,γ_k$ are suprema of their base-$n$ logarithms over integers $n\\ge2$ and nonzero tensors of order $k\\ge2$ with local dimensions at most $n$. Superscript $\\mathrm{GT}$ restricts to weighted graph tensors. For integers $m\\ge1$, $$σ_{2m}=σ_{2m}^{\\mathrm{GT}}=m,$$ $$m+\\frac1{8(2m-1)}=σ_{2m+1}^{\\mathrm{GT}}<\\frac{m^2}{\\sqrt{m^2-1/4}}\\leσ_{2m+1}\\le m+O(m^{-1/3}).$$ Thus $σ_k\\ge\\lfloor k/2\\rfloor$, with equality iff $k$ is even. The $k$-vertex complete-graph tensor of edge-label dimension $q\\ge2$ has asymptotic rank $q^{k^2/4}$, refuting maximum-cut equality for odd $k$. For concise $T$ (one-leg flattening ranks equal local dimensions), $$\\widetilde{\\mathrm C}(T)\\le\\widetilde{\\mathrm R}(T)\\le\\widetilde{\\mathrm C}(T)^{\\lfloor k/2\\rfloor}.$$ Ordinary and asymptotic circuit sizes fail Kronecker submultiplicativity. Also, $$Ω(\\sqrt k)\\leγ_k^{\\mathrm{GT}}\\leγ_k\\le O(k/\\sqrt{\\log_2 k}),$$ and $γ_k\\le2(k-1)γ_k^{\\mathrm{GT}}/k$. We recover $\\mathsf{VP}\\ne\\mathsf{VNP}$ and ETH's refutation. For large fixed $k$, the $k$-clique coefficient tensor with $q$ labels per vertex has rank and asymptotic rank $q^k$ but asymptotic circuit size below $q^{3k/4}$. We extend superlinear fan-in-two Boolean lower bounds to specified SAT and promise-USAT encodings.",
+        "tldr": null,
+        "topics": [
+          "graph-theory",
+          "theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-24",
+          "submitted": "2026-11-28",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 26,
+          "influential": 15,
+          "last_12_months": 22,
+          "per_month": 26.0,
+          "by_year": {
+            "2026": 22
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2611.38525",
+          "pdf": "https://arxiv.org/pdf/2611.38525",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-24T10:20:39.068418Z"
+      }
+    }
+  ]
+}

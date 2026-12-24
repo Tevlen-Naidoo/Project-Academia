@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:26:42.609498Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.35478",
+      "pick_title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+      "source": "s2",
+      "references_seen": 84,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1007/3-540-44480-7_21",
+            "ids": {
+              "doi": "10.1007/3-540-44480-7_21",
+              "s2": "3dd70bc202db0ea2f2442589424dd85c37aab714"
+            },
+            "title": "Bundle Adjustment - A Modern Synthesis",
+            "year": 1999,
+            "venue": "Workshop on Vision Algorithms",
+            "citations": 4308,
+            "influential_citations": 244,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3dd70bc202db0ea2f2442589424dd85c37aab714",
+              "doi": "https://doi.org/10.1007/3-540-44480-7_21"
+            }
+          },
+          "label": "background",
+          "score": 7.602,
+          "reasons": [
+            "Influential reference for this paper",
+            "4.3k citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "Classical SfM chains sparse keypoint matches into tracks and refines cameras and points by BA (Triggs et al., 1999; Schonberger & Frahm, 2016; Pan et al., 2024).",
+          "supports": [
+            "arxiv:2612.35478"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.11651",
+            "ids": {
+              "arxiv": "2503.11651",
+              "doi": "10.1109/cvpr52734.2025.00499",
+              "s2": "4356b46e5dd1a4ebd579b1cd6eb3eeedddd5a65c"
+            },
+            "title": "VGGT: Visual Geometry Grounded Transformer",
+            "year": 2025,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 2820,
+            "influential_citations": 677,
+            "is_review": false,
+            "tldr": "VGGT is presented, a feed-forward neural network that directly infers all key 3D attributes of a scene, including camera parameters, point maps, depth maps, and 3D point tracks, from one, a few, or hundreds of its views, a step forward in 3D computer vision.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.11651",
+              "pdf": "https://arxiv.org/pdf/2503.11651",
+              "doi": "https://doi.org/10.1109/cvpr52734.2025.00499"
+            }
+          },
+          "label": "background",
+          "score": 7.176,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.8k citations"
+          ],
+          "quote": "Later models reconstruct many views at once, with memory (Wang & Agapito, 2025; Wang et al., 2025b; Cabon et al., 2025) or with global attention (Yang et al., 2025; Wang et al., 2025a; 2026b; Keetha et al., 2026; Wang et al., 2026a).",
+          "supports": [
+            "arxiv:2612.35478"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-319-46487-9_31",
+            "ids": {
+              "doi": "10.1007/978-3-319-46487-9_31",
+              "s2": "d277218265a177a8f2cdce7f88b4152fc1eda66c"
+            },
+            "title": "Pixelwise View Selection for Unstructured Multi-View Stereo",
+            "year": 2016,
+            "venue": "European Conference on Computer Vision",
+            "citations": 3175,
+            "influential_citations": 382,
+            "is_review": false,
+            "tldr": "The core contributions are the joint estimation of depth andnormal information, pixelwise view selection using photometric and geometric priors, and a multi-view geometric consistency term for the simultaneous refinement and image-based depth and normal fusion.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d277218265a177a8f2cdce7f88b4152fc1eda66c",
+              "doi": "https://doi.org/10.1007/978-3-319-46487-9_31"
+            }
+          },
+          "label": "background",
+          "score": 7.093,
+          "reasons": [
+            "Influential reference for this paper",
+            "3.2k citations"
+          ],
+          "quote": "With ground-truth poses, direct BA dominates every published triangulation method, and fusion suffers less from limited track length and matches or surpasses COLMAP MVS (Schönberger et al., 2016).",
+          "supports": [
+            "arxiv:2612.35478"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.34425",
+      "pick_title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "source": "s2",
+      "references_seen": 43,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2503.09516",
+            "ids": {
+              "arxiv": "2503.09516",
+              "doi": "10.48550/arxiv.2503.09516",
+              "s2": "1fcaafeb72142fe3d1a5d698a072d69778d244b0"
+            },
+            "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+            "year": 2025,
+            "venue": "Second Annual Conference on Language Modeling (COLM 2025)",
+            "citations": 1977,
+            "influential_citations": 377,
+            "is_review": false,
+            "tldr": "Search-R1 is introduced, an extension of reinforcement learning (RL) for reasoning frameworks where the LLM learns to autonomously generate (multiple) search queries during step-by-step reasoning with real-time retrieval.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.09516",
+              "pdf": "https://arxiv.org/pdf/2503.09516",
+              "doi": "https://doi.org/10.48550/arxiv.2503.09516"
+            }
+          },
+          "label": "background",
+          "score": 6.926,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.0k citations"
+          ],
+          "quote": "In interactive settings, extensions of GRPO enable language agents to learn when to search, what to query, and which information to retain across turns (Jin et al., 2025; Yuan et al., 2026).",
+          "supports": [
+            "arxiv:2612.34425"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.19470",
+            "ids": {
+              "arxiv": "2503.19470",
+              "doi": "10.48550/arxiv.2503.19470",
+              "s2": "fb970ce4383a78ad52c641bc38815d78ad737aad"
+            },
+            "title": "ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 156,
+            "influential_citations": 26,
+            "is_review": false,
+            "tldr": "ReSearch is proposed, a novel framework that trains LLMs to Reason with Search via reinforcement learning without using any supervised data on reasoning steps, and reveals that ReSearch naturally elicits advanced reasoning capabilities such as reflection and self-correction during the reinforcement learning process.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.19470",
+              "pdf": "https://arxiv.org/pdf/2503.19470",
+              "doi": "https://doi.org/10.48550/arxiv.2503.19470"
+            }
+          },
+          "label": "background",
+          "score": 5.472,
+          "reasons": [
+            "Influential reference for this paper",
+            "156 citations"
+          ],
+          "quote": "IRCoT (Trivedi et al., 2023) interleaves retrieval with chain-of-thought reasoning, and Search-o1 (Li et al., 2025) equips a reasoning workflow with search.",
+          "supports": [
+            "arxiv:2612.34425"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2005.11401",
+            "ids": {
+              "arxiv": "2005.11401",
+              "doi": "10.48550/arxiv.2005.11401",
+              "s2": "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31"
+            },
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "year": 2020,
+            "venue": "Neural Information Processing Systems",
+            "citations": 23571,
+            "influential_citations": 2037,
+            "is_review": false,
+            "tldr": "A general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation, and finds that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2005.11401",
+              "pdf": "https://arxiv.org/pdf/2005.11401",
+              "doi": "https://doi.org/10.48550/arxiv.2005.11401"
+            }
+          },
+          "label": "background",
+          "score": 5.153,
+          "reasons": [
+            "24k citations"
+          ],
+          "quote": "We compare against direct prompting, retrieval-based methods (RAG, IRCoT, and Search-o1), and training-based methods (SFT, R1-Instruct, Search-R1, Dr.",
+          "supports": [
+            "arxiv:2612.34425"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2611.38525",
+      "pick_title": "Asymptotic Spectral Geometry and the Complexity of Tensors",
+      "source": "openalex",
+      "references_seen": 87,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1017/cbo9780511804441",
+            "ids": {
+              "doi": "10.1017/cbo9780511804441",
+              "openalex": "W2296319761"
+            },
+            "title": "Convex Optimization",
+            "year": 2004,
+            "venue": "Cambridge University Press eBooks",
+            "citations": 66170,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2296319761",
+              "doi": "https://doi.org/10.1017/cbo9780511804441"
+            }
+          },
+          "label": "background",
+          "score": 3.857,
+          "reasons": [
+            "66k citations"
+          ],
+          "supports": [
+            "arxiv:2611.38525"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/01621459.1963.10500830",
+            "ids": {
+              "doi": "10.1080/01621459.1963.10500830",
+              "openalex": "W4233413206"
+            },
+            "title": "Probability Inequalities for Sums of Bounded Random Variables",
+            "year": 1963,
+            "venue": "Journal of the American Statistical Association",
+            "citations": 11035,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4233413206",
+              "doi": "https://doi.org/10.1080/01621459.1963.10500830"
+            }
+          },
+          "label": "background",
+          "score": 3.234,
+          "reasons": [
+            "11k citations"
+          ],
+          "supports": [
+            "arxiv:2611.38525"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-662-12494-9",
+            "ids": {
+              "doi": "10.1007/978-3-662-12494-9",
+              "openalex": "W2134086356"
+            },
+            "title": "Metric Spaces of Non-Positive Curvature",
+            "year": 1999,
+            "venue": "Grundlehren der mathematischen Wissenschaften",
+            "citations": 5311,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2134086356",
+              "doi": "https://doi.org/10.1007/978-3-662-12494-9"
+            }
+          },
+          "label": "background",
+          "score": 2.98,
+          "reasons": [
+            "5.3k citations"
+          ],
+          "supports": [
+            "arxiv:2611.38525"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
