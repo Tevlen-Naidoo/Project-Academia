@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:37:47.228168Z",
+  "candidates_file": "candidates/2026-12-25.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 1.0,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8556,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "21 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.38888",
+        "ids": {
+          "arxiv": "2612.38888",
+          "doi": null,
+          "s2": "6140f165bc507b8d5b3715795217f16d3a188b98",
+          "openalex": "W7254335641"
+        },
+        "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+        "authors": [
+          {
+            "name": "Thomas De Min",
+            "affiliation": null
+          },
+          {
+            "name": "Dawid J. Kopiczko",
+            "affiliation": null
+          },
+          {
+            "name": "Stéphane Lathuilière",
+            "affiliation": null
+          },
+          {
+            "name": "Elisa Ricci",
+            "affiliation": null
+          },
+          {
+            "name": "Massimiliano Mancini",
+            "affiliation": null
+          },
+          {
+            "name": "Yuki M. Asano",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts' recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when aggregate accuracy remains relatively stable. Although changes in the underlying probability of recalling each fact largely explain the magnitude of these fluctuations, sampling variability alone produces a large share of disappearances and reappearances. Thus, we show that prior methods can substantially overestimate persistent knowledge loss. Finally, we derive a certified lower bound on factual knowledge loss, measured in bits. We show that our metric is more consistent than existing ones and can be easily extended to account for recall fluctuations.",
+        "tldr": "It is shown that prior methods can substantially overestimate persistent knowledge loss, and a certified lower bound on factual knowledge loss is derived, measured in bits, which is more consistent than existing ones and can be easily extended to account for recall fluctuations.",
+        "topics": [
+          "ml",
+          "nlp",
+          "ai"
+        ],
+        "source_categories": [
+          "cs.LG",
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-25",
+          "submitted": "2026-12-23",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 21,
+          "hf_comments": 4,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.38888",
+          "pdf": "https://arxiv.org/pdf/2612.38888",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-25T10:29:36.819979Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "waves",
+      "score": 0.8539,
+      "adjusted": 0.8539,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9615,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.2,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "22 citations, about 22 a month · Published in Discrete Mathematics & Theoretical Computer Science",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2602.16355",
+        "ids": {
+          "arxiv": "2602.16355",
+          "doi": "10.46298/dmtcs.17543",
+          "s2": null,
+          "openalex": "W7130567329"
+        },
+        "title": "An assortment of problems in permutation patterns: unimodality, equivalence, derangements, and sorting",
+        "authors": [
+          {
+            "name": "Vincent R. Vatter",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We collect open problems in permutation patterns on four themes: rank-unimodality in the permutation pattern poset and log-convexity of principal classes, Wilf-equivalence and shape-Wilf-equivalence, the enumeration of derangements in permutation classes, and sorting by stacks in series, generalized stacks, and restricted containers (C-machines).",
+        "tldr": null,
+        "topics": [
+          "theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-25",
+          "submitted": null,
+          "published": "2026-11-30"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Discrete Mathematics & Theoretical Computer Science",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 22,
+          "influential": null,
+          "last_12_months": 22,
+          "per_month": 22.0,
+          "by_year": {
+            "2026": 22
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2602.16355",
+          "pdf": "https://arxiv.org/pdf/2602.16355",
+          "doi": "https://doi.org/10.46298/dmtcs.17543",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-25T10:29:36.819979Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "light",
+      "topic": "art",
+      "funnel": "waves",
+      "score": 0.8478,
+      "adjusted": 0.8478,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.95,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.2,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "242 citations, about 14 a month · Published in Annals of Process Engineering and Management",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.48314/apem.vi.35",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.48314/apem.vi.35",
+          "s2": null,
+          "openalex": "W4412096167"
+        },
+        "title": "The Hidden Mathematics to Promote Next- Generation Creative Writing Pedagogy for Professionals: The Algorithmic Muse",
+        "authors": [
+          {
+            "name": "Ismail A Mageed",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Traditionally, the fields of arithmetic and creative writing have been regarded as intellectual opposites: the former praised for its unmistakable artistic and emotional intuition, the latter for its strict logic and objective truth. This work challenges this long-standing split by contending that several mathematical concepts—including algorithms, patterns, combinatorics, and fractal geometry—are not only inherently included inside great literary works but also can be intentionally used as effective teaching aids. Through a mathematical perspective, re-framing narrative form, character development, and poetic style helps educators to offer students a concrete, analytical framework to complement their creative impulses rather than replace them. First examining the theoretical synthesis of these various domains, the current exposition next suggests actual mathematical approaches for the creative writing classroom. Later, it discusses the major open difficulties this method causes, including the possibility of formulaic writing and pedagogic opposition. Finally, it highlights the bright prospects for a new generation of writers, who, armed with a type of \"computational literacy,\" may be better suited to create intricate, resonant, and imaginative narrative worlds. By combining mathematical concepts with computational thinking, the algorithmic muse offers a next-level pedagogy for professional creative writing. By using algorithms and patterns, this method redefines creativity as a process that may be organized and investigated rather than as an elusive gift. Writers may use the underlying mathematical structures of narrative, plot, and character development as a creative scaffold by grasping them. Rather than substituting creative intuition, this \"algorithmic muse improves it by providing fresh techniques for producing ideas, conquering writer's block, and building sophisticated stories. It helps experts innovate by combining logical structures with their creative intuition.",
+        "tldr": null,
+        "topics": [
+          "art"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-25",
+          "submitted": null,
+          "published": "2025-07-07"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Annals of Process Engineering and Management",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 242,
+          "influential": null,
+          "last_12_months": 144,
+          "per_month": 13.743,
+          "by_year": {
+            "2026": 142,
+            "2025": 100
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.48314/apem.vi.35",
+          "pdf": null,
+          "doi": "https://doi.org/10.48314/apem.vi.35",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-25T10:29:36.819979Z"
+      }
+    }
+  ]
+}

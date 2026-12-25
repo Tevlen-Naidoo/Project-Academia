@@ -1,0 +1,1767 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:38:05.724553Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.38888",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.38888",
+            "ids": {
+              "arxiv": "2612.38888",
+              "s2": "6140f165bc507b8d5b3715795217f16d3a188b98",
+              "openalex": "W7254335641"
+            },
+            "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+            "year": 2026,
+            "venue": "ICLR 2027",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "It is shown that prior methods can substantially overestimate persistent knowledge loss, and a certified lower bound on factual knowledge loss is derived, measured in bits, which is more consistent than existing ones and can be easily extended to account for recall fluctuations.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.38888",
+              "pdf": "https://arxiv.org/pdf/2612.38888"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2005.14165",
+            "ids": {
+              "arxiv": "2005.14165",
+              "doi": "10.48550/arxiv.2005.14165",
+              "s2": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0"
+            },
+            "title": "Language Models are Few-Shot Learners",
+            "year": 2020,
+            "venue": "Neural Information Processing Systems",
+            "citations": 69187,
+            "influential_citations": 5793,
+            "is_review": false,
+            "tldr": "GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2005.14165",
+              "pdf": "https://arxiv.org/pdf/2005.14165",
+              "doi": "https://doi.org/10.48550/arxiv.2005.14165"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2411.04368",
+            "ids": {
+              "arxiv": "2411.04368",
+              "doi": "10.48550/arxiv.2411.04368",
+              "s2": "3f99d8e6dada94f5bcfc650be3aab7a24e39bab3"
+            },
+            "title": "Measuring short-form factuality in large language models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 432,
+            "influential_citations": 80,
+            "is_review": false,
+            "tldr": "SimpleQA is a simple, targeted evaluation for whether models\"know what they know,\" and the hope is that this benchmark will remain relevant for the next few generations of frontier models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2411.04368",
+              "pdf": "https://arxiv.org/pdf/2411.04368",
+              "doi": "https://doi.org/10.48550/arxiv.2411.04368"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2302.04166",
+            "ids": {
+              "arxiv": "2302.04166",
+              "doi": "10.18653/v1/2024.naacl-long.365",
+              "s2": "40c318400809abf5e50aba5a5a80c8012a7715d5"
+            },
+            "title": "GPTScore: Evaluate as You Desire",
+            "year": 2023,
+            "venue": "North American Chapter of the Association for Computational Linguistics",
+            "citations": 547,
+            "influential_citations": 44,
+            "is_review": false,
+            "tldr": "A novel evaluation framework, GPTScore, which utilizes the emergent abilities of generative pre-trained models to score generated texts simply by natural language instructions to overcome several long-standing challenges in text evaluation.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2302.04166",
+              "pdf": "https://arxiv.org/pdf/2302.04166",
+              "doi": "https://doi.org/10.18653/v1/2024.naacl-long.365"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2109.08535",
+            "ids": {
+              "arxiv": "2109.08535",
+              "doi": "10.18653/v1/2021.emnlp-main.496",
+              "s2": "f7a6b57adebb5f6a10d16e120f0b0ef55aab7b2b"
+            },
+            "title": "Simple Entity-Centric Questions Challenge Dense Retrievers",
+            "year": 2021,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 267,
+            "influential_citations": 34,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2109.08535",
+              "pdf": "https://arxiv.org/pdf/2109.08535",
+              "doi": "https://doi.org/10.18653/v1/2021.emnlp-main.496"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+            "ids": {
+              "s2": "d07284a6811f1b2745d91bdb06b040b57f226882"
+            },
+            "title": "Decoupled Weight Decay Regularization",
+            "year": 2017,
+            "venue": "International Conference on Learning Representations",
+            "citations": 45941,
+            "influential_citations": 7874,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d07284a6811f1b2745d91bdb06b040b57f226882"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2203.02155",
+            "ids": {
+              "arxiv": "2203.02155",
+              "doi": "10.52202/068431-2011",
+              "s2": "d766bffc357127e0dc86dd69561d5aeb520d6f4c"
+            },
+            "title": "Training language models to follow instructions with human feedback",
+            "year": 2022,
+            "venue": "Neural Information Processing Systems",
+            "citations": 27285,
+            "influential_citations": 2627,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2203.02155",
+              "pdf": "https://arxiv.org/pdf/2203.02155",
+              "doi": "https://doi.org/10.52202/068431-2011"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.09288",
+            "ids": {
+              "arxiv": "2307.09288",
+              "s2": "104b0bb1da562d53cbda87aec79ef6a2827d191a"
+            },
+            "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+            "year": 2023,
+            "venue": "arXiv.org",
+            "citations": 19646,
+            "influential_citations": 2409,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.09288",
+              "pdf": "https://arxiv.org/pdf/2307.09288"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2201.11903",
+            "ids": {
+              "arxiv": "2201.11903",
+              "doi": "10.48550/arxiv.2201.11903",
+              "s2": "1b6e810ce0afd0dd093f789d2b2742d047e316d5"
+            },
+            "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+            "year": 2022,
+            "venue": "Neural Information Processing Systems",
+            "citations": 25566,
+            "influential_citations": 1550,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2201.11903",
+              "pdf": "https://arxiv.org/pdf/2201.11903",
+              "doi": "https://doi.org/10.48550/arxiv.2201.11903"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.03300",
+            "ids": {
+              "arxiv": "2402.03300",
+              "doi": "10.48550/arxiv.2402.03300",
+              "s2": "35b142ea69598e6241f0011312128031df55895c"
+            },
+            "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 12531,
+            "influential_citations": 3558,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.03300",
+              "pdf": "https://arxiv.org/pdf/2402.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2402.03300"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.18290",
+            "ids": {
+              "arxiv": "2305.18290",
+              "doi": "10.52202/075280-2338",
+              "s2": "0d1c76d45afa012ded7ab741194baf142117c495"
+            },
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 12416,
+            "influential_citations": 2490,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.18290",
+              "pdf": "https://arxiv.org/pdf/2305.18290",
+              "doi": "https://doi.org/10.52202/075280-2338"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.07968",
+            "ids": {
+              "arxiv": "2509.07968",
+              "doi": "10.48550/arxiv.2509.07968",
+              "s2": "f299355b92f9d8ad9471a2ffb8071748952934c1"
+            },
+            "title": "SimpleQA Verified: A Reliable Factuality Benchmark to Measure Parametric Knowledge",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 68,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.07968",
+              "pdf": "https://arxiv.org/pdf/2509.07968",
+              "doi": "https://doi.org/10.48550/arxiv.2509.07968"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1612.00796",
+            "ids": {
+              "arxiv": "1612.00796",
+              "doi": "10.1073/pnas.1611835114",
+              "s2": "2e55ba6c97ce5eb55abd959909403fe8da7e9fe9"
+            },
+            "title": "Overcoming catastrophic forgetting in neural networks",
+            "year": 2016,
+            "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+            "citations": 12467,
+            "influential_citations": 1599,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1612.00796",
+              "pdf": "https://arxiv.org/pdf/1612.00796",
+              "doi": "https://doi.org/10.1073/pnas.1611835114"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2309.06180",
+            "ids": {
+              "arxiv": "2309.06180",
+              "doi": "10.1145/3600006.3613165",
+              "s2": "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05"
+            },
+            "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+            "year": 2023,
+            "venue": "Symposium on Operating Systems Principles",
+            "citations": 11812,
+            "influential_citations": 1693,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2309.06180",
+              "pdf": "https://arxiv.org/pdf/2309.06180",
+              "doi": "https://doi.org/10.1145/3600006.3613165"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.09906",
+            "ids": {
+              "arxiv": "2603.09906",
+              "doi": "10.48550/arxiv.2603.09906",
+              "s2": "67e944545988c74bede1421d7ebd869531854d1a"
+            },
+            "title": "Thinking to Recall: How Reasoning Unlocks Parametric Knowledge in LLMs",
+            "year": 2026,
+            "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
+            "citations": 25,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.09906",
+              "pdf": "https://arxiv.org/pdf/2603.09906",
+              "doi": "https://doi.org/10.48550/arxiv.2603.09906"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.16634",
+            "ids": {
+              "arxiv": "2303.16634",
+              "doi": "10.18653/v1/2023.emnlp-main.153",
+              "s2": "381ab7a640f5b46b62f7e08d1af4a8e0d3eadd55"
+            },
+            "title": "G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment",
+            "year": 2023,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 4036,
+            "influential_citations": 462,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.16634",
+              "pdf": "https://arxiv.org/pdf/2303.16634",
+              "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.153"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1909.01066",
+            "ids": {
+              "arxiv": "1909.01066",
+              "doi": "10.18653/v1/d19-1250",
+              "s2": "d0086b86103a620a86bc918746df0aa642e2a8a3"
+            },
+            "title": "Language Models as Knowledge Bases?",
+            "year": 2019,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 3523,
+            "influential_citations": 327,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1909.01066",
+              "pdf": "https://arxiv.org/pdf/1909.01066",
+              "doi": "https://doi.org/10.18653/v1/d19-1250"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/s0079-7421(08)60536-8",
+            "ids": {
+              "doi": "10.1016/s0079-7421(08)60536-8",
+              "s2": "c213af6582c0d518a6e8e14217611c733eeb1ef1"
+            },
+            "title": "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem",
+            "year": 1989,
+            "citations": 5768,
+            "influential_citations": 137,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c213af6582c0d518a6e8e14217611c733eeb1ef1",
+              "doi": "https://doi.org/10.1016/s0079-7421(08)60536-8"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2202.12837",
+            "ids": {
+              "arxiv": "2202.12837",
+              "doi": "10.48550/arxiv.2202.12837",
+              "s2": "f4df78183261538e718066331898ee5cad7cad05"
+            },
+            "title": "Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?",
+            "year": 2022,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 2447,
+            "influential_citations": 139,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2202.12837",
+              "pdf": "https://arxiv.org/pdf/2202.12837",
+              "doi": "https://doi.org/10.48550/arxiv.2202.12837"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2005.14165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2411.04368",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2302.04166",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2109.08535",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2203.02155",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2307.09288",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2201.11903",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2305.18290",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2509.07968",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:1612.00796",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2309.06180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2603.09906",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2303.16634",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:1909.01066",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "doi:10.1016/s0079-7421(08)60536-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38888",
+          "target": "arxiv:2202.12837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2005.14165",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2302.04166",
+          "target": "arxiv:2005.14165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2302.04166",
+          "target": "arxiv:2201.11903",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2302.04166",
+          "target": "arxiv:2203.02155",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2302.04166",
+          "target": "arxiv:2202.12837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2203.02155",
+          "target": "arxiv:2005.14165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.09288",
+          "target": "arxiv:1612.00796",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.09288",
+          "target": "arxiv:2201.11903",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.09288",
+          "target": "arxiv:2005.14165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.09288",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2307.09288",
+          "target": "arxiv:2203.02155",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11903",
+          "target": "arxiv:2202.12837",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11903",
+          "target": "arxiv:2005.14165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2201.11903",
+          "target": "arxiv:2203.02155",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "arxiv:2305.18290",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "arxiv:2309.06180",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "arxiv:2201.11903",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "arxiv:2203.02155",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2402.03300",
+          "target": "arxiv:2307.09288",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2305.18290",
+          "target": "arxiv:2005.14165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2305.18290",
+          "target": "arxiv:2203.02155",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.07968",
+          "target": "arxiv:2411.04368",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1612.00796",
+          "target": "doi:10.1016/s0079-7421(08)60536-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2309.06180",
+          "target": "arxiv:2005.14165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.09906",
+          "target": "arxiv:2411.04368",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.09906",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.09906",
+          "target": "arxiv:2201.11903",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.09906",
+          "target": "arxiv:2509.07968",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.09906",
+          "target": "arxiv:2109.08535",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.16634",
+          "target": "arxiv:2201.11903",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.16634",
+          "target": "arxiv:2203.02155",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.16634",
+          "target": "arxiv:2302.04166",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2202.12837",
+          "target": "arxiv:2005.14165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2202.12837",
+          "target": "arxiv:2201.11903",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2602.16355",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2602.16355",
+            "ids": {
+              "arxiv": "2602.16355",
+              "doi": "10.46298/dmtcs.17543",
+              "openalex": "W7130567329"
+            },
+            "title": "An assortment of problems in permutation patterns: unimodality, equivalence, derangements, and sorting",
+            "year": 2026,
+            "venue": "Discrete Mathematics & Theoretical Computer Science",
+            "citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2602.16355",
+              "pdf": "https://arxiv.org/pdf/2602.16355",
+              "doi": "https://doi.org/10.46298/dmtcs.17543"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "s2:7acf06e8131c4c6f337b7640cad3c6ebc2bf6f1d",
+            "ids": {
+              "s2": "7acf06e8131c4c6f337b7640cad3c6ebc2bf6f1d"
+            },
+            "title": "The Art of Computer Programming, Vol. 2",
+            "year": 1981,
+            "citations": 1329,
+            "influential_citations": 136,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7acf06e8131c4c6f337b7640cad3c6ebc2bf6f1d"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.disc.2007.12.043",
+            "ids": {
+              "doi": "10.1016/j.disc.2007.12.043",
+              "s2": "18588c4c3741287fb70eaa58481cca12f08f6753"
+            },
+            "title": "A survey of known results and research areas for n-queens",
+            "year": 2009,
+            "venue": "Discrete Mathematics",
+            "citations": 219,
+            "influential_citations": 14,
+            "is_review": true,
+            "tldr": "This paper surveys known results for the n-queens problem of placing n nonattacking queens on an nxn chessboard and considers extensions of the problem, e.g. other board topologies and dimensions, and investigates a number of open research areas.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/18588c4c3741287fb70eaa58481cca12f08f6753",
+              "doi": "https://doi.org/10.1016/j.disc.2007.12.043"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0012-365x(94)00067-1",
+            "ids": {
+              "doi": "10.1016/0012-365x(94)00067-1",
+              "s2": "e9cbad58c77d978ffde44c88bbdcadb80ff34daa"
+            },
+            "title": "Generating trees and the Catalan and Schröder numbers",
+            "year": 1995,
+            "venue": "Discrete Mathematics",
+            "citations": 341,
+            "influential_citations": 34,
+            "is_review": false,
+            "tldr": "A new bijective proof of the well-known result that /vbSn(123)/vb = /v bSn(132)/ vb = cn, the nth Catalan number is presented and an asymptotic formula for the vexillary permutations is given.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e9cbad58c77d978ffde44c88bbdcadb80ff34daa",
+              "doi": "https://doi.org/10.1016/0012-365x(94)00067-1"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:9291a1d956da1c74abbf61d235b9b595d3d33fc1",
+            "ids": {
+              "s2": "9291a1d956da1c74abbf61d235b9b595d3d33fc1"
+            },
+            "title": "Permutations with forbidden subsequences, and, stack-sortable permutations",
+            "year": 1990,
+            "citations": 199,
+            "influential_citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9291a1d956da1c74abbf61d235b9b595d3d33fc1"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/321694.321704",
+            "ids": {
+              "doi": "10.1145/321694.321704",
+              "s2": "394c458153f65c814deda2b433f7b0e1b79ee3df"
+            },
+            "title": "Sorting Using Networks of Queues and Stacks",
+            "year": 1972,
+            "venue": "Journal of the ACM",
+            "citations": 223,
+            "influential_citations": 16,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/394c458153f65c814deda2b433f7b0e1b79ee3df",
+              "doi": "https://doi.org/10.1145/321694.321704"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:math/0103152",
+            "ids": {
+              "arxiv": "math/0103152",
+              "doi": "10.1023/a:1015016625432",
+              "s2": "0557359632278267686c605d6c8a6880cb27a03c"
+            },
+            "title": "A New Class of Wilf-Equivalent Permutations",
+            "year": 2001,
+            "citations": 72,
+            "influential_citations": 16,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/math/0103152",
+              "pdf": "https://arxiv.org/pdf/math/0103152",
+              "doi": "https://doi.org/10.1023/a:1015016625432"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0304-3975(93)90321-j",
+            "ids": {
+              "doi": "10.1016/0304-3975(93)90321-j",
+              "s2": "50a5b365f41fa2742e4eac3fa26bbe32e74d9fe3"
+            },
+            "title": "Sorting Twice Through a Stack",
+            "year": 1993,
+            "venue": "Theoretical Computer Science",
+            "citations": 100,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/50a5b365f41fa2742e4eac3fa26bbe32e74d9fe3",
+              "doi": "https://doi.org/10.1016/0304-3975(93)90321-j"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:7cd3fb25b7d86ec75121453113a9251a0eb5a17f",
+            "ids": {
+              "s2": "7cd3fb25b7d86ec75121453113a9251a0eb5a17f"
+            },
+            "title": "Restricted permutations, antichains, atomic classes and stack sorting",
+            "year": 2003,
+            "citations": 77,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7cd3fb25b7d86ec75121453113a9251a0eb5a17f"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:math/0311211",
+            "ids": {
+              "arxiv": "math/0311211",
+              "doi": "10.37236/1804",
+              "s2": "ca109f9caf2c9bf2f1fe72f38fc73a3526a162d0"
+            },
+            "title": "Multiple Pattern Avoidance with respect to Fixed Points and Excedances",
+            "year": 2003,
+            "venue": "Electronic Journal of Combinatorics",
+            "citations": 37,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/math/0311211",
+              "pdf": "https://arxiv.org/pdf/math/0311211",
+              "doi": "https://doi.org/10.37236/1804"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/s0195-6698(86)80007-5",
+            "ids": {
+              "doi": "10.1016/s0195-6698(86)80007-5",
+              "s2": "4a6ed6e456b12b375641adbc1d86047325ee7987"
+            },
+            "title": "Sperner Properties for Groups and Relations",
+            "year": 1986,
+            "venue": "European journal of combinatorics (Print)",
+            "citations": 30,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4a6ed6e456b12b375641adbc1d86047325ee7987",
+              "doi": "https://doi.org/10.1016/s0195-6698(86)80007-5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:math/0505504",
+            "ids": {
+              "arxiv": "math/0505504",
+              "s2": "73256b18f16fb08e18510630cfcbf2ea61e1c65f"
+            },
+            "title": "Problems and conjectures presented at the Third International Conference on Permutation Patterns (University of Florida, March 7-11, 2005)",
+            "year": 2005,
+            "citations": 28,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/math/0505504",
+              "pdf": "https://arxiv.org/pdf/math/0505504"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2001.00393",
+            "ids": {
+              "arxiv": "2001.00393",
+              "doi": "10.48550/arxiv.2001.00393",
+              "s2": "80b9f3b3765b9f33af172423de1508933e096d0b"
+            },
+            "title": "Stieltjes moment sequences for pattern-avoiding permutations",
+            "year": 2020,
+            "venue": "Electronic Journal of Combinatorics",
+            "citations": 21,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2001.00393",
+              "pdf": "https://arxiv.org/pdf/2001.00393",
+              "doi": "https://doi.org/10.48550/arxiv.2001.00393"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2202.07715",
+            "ids": {
+              "arxiv": "2202.07715",
+              "doi": "10.1090/memo/1611",
+              "s2": "12650f22b86c0426d56535a87301b8b1009f7faf"
+            },
+            "title": "Combinatorial Exploration: An Algorithmic Framework for Enumeration",
+            "year": 2022,
+            "venue": "Memoirs of the American Mathematical Society",
+            "citations": 20,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2202.07715",
+              "pdf": "https://arxiv.org/pdf/2202.07715",
+              "doi": "https://doi.org/10.1090/memo/1611"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1017/s096354839800354x",
+            "ids": {
+              "doi": "10.1017/s096354839800354x",
+              "s2": "b323e601dda8ad09391a774a935b96c234fe20f3"
+            },
+            "title": "Generalized Stack Permutations",
+            "year": 1998,
+            "venue": "Combinatorics, probability & computing",
+            "citations": 14,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/b323e601dda8ad09391a774a935b96c234fe20f3",
+              "doi": "https://doi.org/10.1017/s096354839800354x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1303.1395",
+            "ids": {
+              "arxiv": "1303.1395",
+              "s2": "8910b5b7e5e5d42438b4c077884abf913b5a55b1"
+            },
+            "title": "A stack and pop stack in series",
+            "year": 2013,
+            "venue": "The Australasian Journal of Combinatorics",
+            "citations": 12,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1303.1395",
+              "pdf": "https://arxiv.org/pdf/1303.1395"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.aam.2019.01.009",
+            "ids": {
+              "doi": "10.1016/j.aam.2019.01.009",
+              "s2": "8d76016d8b789b8f94c41a7b3ae5531a92c98d13"
+            },
+            "title": "(q, t)-Catalan numbers: gamma expansions, pattern avoidances, and the (-1)-phenomenon",
+            "year": 2019,
+            "venue": "Advances in Applied Mathematics",
+            "citations": 11,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8d76016d8b789b8f94c41a7b3ae5531a92c98d13",
+              "doi": "https://doi.org/10.1016/j.aam.2019.01.009"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:0707.1052",
+            "ids": {
+              "arxiv": "0707.1052",
+              "doi": "10.1007/s10801-008-0140-5",
+              "s2": "e51c98d3924af2a2316ff2362dc1640c181748d3"
+            },
+            "title": "Compositions inside a rectangle and unimodality",
+            "year": 2007,
+            "citations": 11,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/0707.1052",
+              "pdf": "https://arxiv.org/pdf/0707.1052",
+              "doi": "https://doi.org/10.1007/s10801-008-0140-5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1802.09856",
+            "ids": {
+              "arxiv": "1802.09856",
+              "doi": "10.1016/j.aam.2018.05.006",
+              "s2": "f57eb199f8a68545fa4f12babeff5d290002caec"
+            },
+            "title": "On (shape-)Wilf-equivalence for words",
+            "year": 2018,
+            "venue": "Advances in Applied Mathematics",
+            "citations": 7,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1802.09856",
+              "pdf": "https://arxiv.org/pdf/1802.09856",
+              "doi": "https://doi.org/10.1016/j.aam.2018.05.006"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2408.02782",
+            "ids": {
+              "arxiv": "2408.02782",
+              "doi": "10.1007/s11083-026-09735-2",
+              "s2": "5cb43f05da4f11a95cdc2af44946f0c47c62bc37"
+            },
+            "title": "Log-Concavity and Log-Convexity via Distributive Lattices",
+            "year": 2024,
+            "venue": "Order",
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2408.02782",
+              "pdf": "https://arxiv.org/pdf/2408.02782",
+              "doi": "https://doi.org/10.1007/s11083-026-09735-2"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.09078",
+            "ids": {
+              "arxiv": "2608.09078",
+              "s2": "5e2f7a79c0db9863acb25804477b02b603b0dad5"
+            },
+            "title": "$q$-Difference Equations for two classes of Pattern Avoiding Permutations",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.09078",
+              "pdf": "https://arxiv.org/pdf/2608.09078"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.26140",
+            "ids": {
+              "arxiv": "2612.26140",
+              "s2": "3ec1095b9ada82441739c86c48292f386d703ff9"
+            },
+            "title": "Pattern-avoiding permutations and differential transcendence",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.26140",
+              "pdf": "https://arxiv.org/pdf/2612.26140"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.28619",
+            "ids": {
+              "arxiv": "2611.28619",
+              "s2": "bf7a6457266d34001dc9fbce2607bb154d96aa6d"
+            },
+            "title": "Rank-unimodality of one-descent composition ideals",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.28619",
+              "pdf": "https://arxiv.org/pdf/2611.28619"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2602.16355",
+          "target": "s2:7acf06e8131c4c6f337b7640cad3c6ebc2bf6f1d",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "doi:10.1016/j.disc.2007.12.043",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "doi:10.1016/0012-365x(94)00067-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "s2:9291a1d956da1c74abbf61d235b9b595d3d33fc1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "doi:10.1145/321694.321704",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "arxiv:math/0103152",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "doi:10.1016/0304-3975(93)90321-j",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "s2:7cd3fb25b7d86ec75121453113a9251a0eb5a17f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "arxiv:math/0311211",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "doi:10.1016/s0195-6698(86)80007-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "arxiv:math/0505504",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "arxiv:2001.00393",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "arxiv:2202.07715",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "doi:10.1017/s096354839800354x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "arxiv:1303.1395",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "doi:10.1016/j.aam.2019.01.009",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "arxiv:0707.1052",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.16355",
+          "target": "arxiv:1802.09856",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2408.02782",
+          "target": "arxiv:2602.16355",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.09078",
+          "target": "arxiv:2602.16355",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.26140",
+          "target": "arxiv:2602.16355",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.28619",
+          "target": "arxiv:2602.16355",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:math/0103152",
+          "target": "doi:10.1016/0012-365x(94)00067-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:math/0103152",
+          "target": "s2:9291a1d956da1c74abbf61d235b9b595d3d33fc1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:math/0311211",
+          "target": "doi:10.1016/0012-365x(94)00067-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:math/0505504",
+          "target": "s2:7cd3fb25b7d86ec75121453113a9251a0eb5a17f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:math/0505504",
+          "target": "doi:10.1016/0012-365x(94)00067-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:math/0505504",
+          "target": "arxiv:math/0103152",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:math/0505504",
+          "target": "doi:10.1145/321694.321704",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2001.00393",
+          "target": "doi:10.1145/321694.321704",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2202.07715",
+          "target": "doi:10.1016/0012-365x(94)00067-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.1395",
+          "target": "s2:7cd3fb25b7d86ec75121453113a9251a0eb5a17f",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.1395",
+          "target": "doi:10.1016/0304-3975(93)90321-j",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.1395",
+          "target": "doi:10.1017/s096354839800354x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1303.1395",
+          "target": "doi:10.1145/321694.321704",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.09856",
+          "target": "arxiv:math/0103152",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.26140",
+          "target": "arxiv:2608.09078",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.28619",
+          "target": "arxiv:0707.1052",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.28619",
+          "target": "doi:10.1016/s0195-6698(86)80007-5",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 4,
+      "errors": []
+    },
+    {
+      "pick_id": "doi:10.48314/apem.vi.35",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.48314/apem.vi.35",
+            "ids": {
+              "doi": "10.48314/apem.vi.35",
+              "openalex": "W4412096167"
+            },
+            "title": "The Hidden Mathematics to Promote Next- Generation Creative Writing Pedagogy for Professionals: The Algorithmic Muse",
+            "year": 2025,
+            "venue": "Annals of Process Engineering and Management",
+            "citations": 242,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://doi.org/10.48314/apem.vi.35",
+              "doi": "https://doi.org/10.48314/apem.vi.35"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.7208/chicago/9780226612973.001.0001",
+            "ids": {
+              "doi": "10.7208/chicago/9780226612973.001.0001",
+              "openalex": "W4245628022"
+            },
+            "title": "Distant Horizons: Digital Evidence and Literary Change",
+            "year": 2018,
+            "venue": "University of Chicago Press eBooks",
+            "citations": 730,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4245628022",
+              "doi": "https://doi.org/10.7208/chicago/9780226612973.001.0001"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.7551/mitpress/12523.001.0001",
+            "ids": {
+              "doi": "10.7551/mitpress/12523.001.0001",
+              "openalex": "W4230379463"
+            },
+            "title": "Visualization and Interpretation: Humanistic Approaches to Display",
+            "year": 2020,
+            "venue": "The MIT Press eBooks",
+            "citations": 271,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4230379463",
+              "doi": "https://doi.org/10.7551/mitpress/12523.001.0001"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.48314/apem.v1i1.21",
+            "ids": {
+              "doi": "10.48314/apem.v1i1.21",
+              "openalex": "W4406185320"
+            },
+            "title": "AI-Generated Abstract Expressionism Inspiring Creativity Through Ismail A Mageed's Internal Monologues in Poetic Form",
+            "year": 2025,
+            "venue": "Annals of Process Engineering and Management",
+            "citations": 267,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4406185320",
+              "doi": "https://doi.org/10.48314/apem.v1i1.21"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.4159/9780674054240",
+            "ids": {
+              "doi": "10.4159/9780674054240",
+              "openalex": "W4214495250"
+            },
+            "title": "The Program Era: Postwar Fiction and the Rise of Creative Writing",
+            "year": 2011,
+            "venue": "Harvard University Press eBooks",
+            "citations": 198,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4214495250",
+              "doi": "https://doi.org/10.4159/9780674054240"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1093/oso/9780198849070.001.0001",
+            "ids": {
+              "doi": "10.1093/oso/9780198849070.001.0001",
+              "openalex": "W4234087962"
+            },
+            "title": "Civilization and the Culture of Science: Science and the Shaping of Modernity, 1795-1935",
+            "year": 2020,
+            "citations": 61,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4234087962",
+              "doi": "https://doi.org/10.1093/oso/9780198849070.001.0001"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/02666286.2024.2330335",
+            "ids": {
+              "doi": "10.1080/02666286.2024.2330335",
+              "openalex": "W4400085332"
+            },
+            "title": "Operative ekphrasis: the collapse of the text/image distinction in multimodal AI",
+            "year": 2024,
+            "venue": "Word & Image",
+            "citations": 47,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4400085332",
+              "doi": "https://doi.org/10.1080/02666286.2024.2330335"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.4324/9781003118244",
+            "ids": {
+              "doi": "10.4324/9781003118244",
+              "openalex": "W4240153989"
+            },
+            "title": "The Writing Experiment: Strategies for innovative creative writing",
+            "year": 2005,
+            "venue": "Routledge eBooks",
+            "citations": 41,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4240153989",
+              "doi": "https://doi.org/10.4324/9781003118244"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.18653/v1/2023.bigpicture-1.3",
+            "ids": {
+              "doi": "10.18653/v1/2023.bigpicture-1.3",
+              "openalex": "W4389518289"
+            },
+            "title": "Computational Narrative Understanding: A Big Picture Analysis",
+            "year": 2023,
+            "citations": 27,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4389518289",
+              "doi": "https://doi.org/10.18653/v1/2023.bigpicture-1.3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-030-48713-3",
+            "ids": {
+              "doi": "10.1007/978-3-030-48713-3",
+              "openalex": "W4243250894"
+            },
+            "title": "Script Development: Critical Approaches, Creative Practices, International Perspectives",
+            "year": 2021,
+            "venue": "Springer eBooks",
+            "citations": 20,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4243250894",
+              "doi": "https://doi.org/10.1007/978-3-030-48713-3"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3389/fpsyg.2021.599063",
+            "ids": {
+              "doi": "10.3389/fpsyg.2021.599063",
+              "openalex": "W3081007298"
+            },
+            "title": "Fractality and Variability in Canonical and Non-Canonical English Fiction and in Non-Fictional Texts",
+            "year": 2021,
+            "venue": "Frontiers in Psychology",
+            "citations": 18,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3081007298",
+              "doi": "https://doi.org/10.3389/fpsyg.2021.599063"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.5040/9781501363474.ch-001",
+            "ids": {
+              "doi": "10.5040/9781501363474.ch-001",
+              "openalex": "W3113343681"
+            },
+            "title": "The Origins of Electronic Literature: An Overview",
+            "year": 2020,
+            "citations": 16,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3113343681",
+              "doi": "https://doi.org/10.5040/9781501363474.ch-001"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.62637/sup.ghst9020",
+            "ids": {
+              "doi": "10.62637/sup.ghst9020",
+              "openalex": "W4409918653"
+            },
+            "title": "Digital editing and publishing in the twenty-first century",
+            "year": 2025,
+            "citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4409918653",
+              "doi": "https://doi.org/10.62637/sup.ghst9020"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-031-20769-3_2",
+            "ids": {
+              "doi": "10.1007/978-3-031-20769-3_2",
+              "openalex": "W4385313829"
+            },
+            "title": "How to Think About Screenwriting",
+            "year": 2023,
+            "venue": "Springer eBooks",
+            "citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4385313829",
+              "doi": "https://doi.org/10.1007/978-3-031-20769-3_2"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-031-60859-9_4",
+            "ids": {
+              "doi": "10.1007/978-3-031-60859-9_4",
+              "openalex": "W4403729293"
+            },
+            "title": "Making the Strange Familiar: Getting Intimate with Toxicity",
+            "year": 2024,
+            "venue": "Springer eBooks",
+            "citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4403729293",
+              "doi": "https://doi.org/10.1007/978-3-031-60859-9_4"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1353/mfs.2020.0022",
+            "ids": {
+              "doi": "10.1353/mfs.2020.0022",
+              "openalex": "W4240174105"
+            },
+            "title": "Cultivating the Classical Style: The Stanford-Denver Creative Writing Axis",
+            "year": 2020,
+            "venue": "Modern fiction studies",
+            "citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4240174105",
+              "doi": "https://doi.org/10.1353/mfs.2020.0022"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "openalex:W3203136357",
+            "ids": {
+              "openalex": "W3203136357"
+            },
+            "title": "Form and Formlessness in English Language Poetry",
+            "year": 2021,
+            "venue": "UWA Profiles and Research Repository (University of Western Australia)",
+            "citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3203136357"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.7208/chicago/9780226612973.001.0001",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.7551/mitpress/12523.001.0001",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.48314/apem.v1i1.21",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.4159/9780674054240",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.1093/oso/9780198849070.001.0001",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.1080/02666286.2024.2330335",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.4324/9781003118244",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.18653/v1/2023.bigpicture-1.3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.1007/978-3-030-48713-3",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.3389/fpsyg.2021.599063",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.5040/9781501363474.ch-001",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.62637/sup.ghst9020",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.1007/978-3-031-20769-3_2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.1007/978-3-031-60859-9_4",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "doi:10.1353/mfs.2020.0022",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.48314/apem.vi.35",
+          "target": "openalex:W3203136357",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for DOI:10.48314/apem.vi.35: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/DOI:10.48314/apem.vi.35/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

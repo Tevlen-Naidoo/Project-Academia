@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:38:05.724553Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.38888",
+      "pick_title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "source": "s2",
+      "references_seen": 39,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2005.14165",
+            "ids": {
+              "arxiv": "2005.14165",
+              "doi": "10.48550/arxiv.2005.14165",
+              "s2": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0"
+            },
+            "title": "Language Models are Few-Shot Learners",
+            "year": 2020,
+            "venue": "Neural Information Processing Systems",
+            "citations": 69187,
+            "influential_citations": 5793,
+            "is_review": false,
+            "tldr": "GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2005.14165",
+              "pdf": "https://arxiv.org/pdf/2005.14165",
+              "doi": "https://doi.org/10.48550/arxiv.2005.14165"
+            }
+          },
+          "label": "background",
+          "score": 8.754,
+          "reasons": [
+            "Influential reference for this paper",
+            "69k citations"
+          ],
+          "quote": "During pretraining, randomly initialized LLMs acquire language structure, in-context learning behavior (Brown et al., 2020), general task capabilities (Ouyang et al., 2022), and large-scale world knowledge (Petroni et al., 2019).",
+          "supports": [
+            "arxiv:2612.38888"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2411.04368",
+            "ids": {
+              "arxiv": "2411.04368",
+              "doi": "10.48550/arxiv.2411.04368",
+              "s2": "3f99d8e6dada94f5bcfc650be3aab7a24e39bab3"
+            },
+            "title": "Measuring short-form factuality in large language models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 432,
+            "influential_citations": 80,
+            "is_review": false,
+            "tldr": "SimpleQA is a simple, targeted evaluation for whether models\"know what they know,\" and the hope is that this benchmark will remain relevant for the next few generations of frontier models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2411.04368",
+              "pdf": "https://arxiv.org/pdf/2411.04368",
+              "doi": "https://doi.org/10.48550/arxiv.2411.04368"
+            }
+          },
+          "label": "background",
+          "score": 6.063,
+          "reasons": [
+            "Influential reference for this paper",
+            "432 citations"
+          ],
+          "quote": "SimpleQA Verified is a collection of realistic factual knowledge questions obtained by filtering noisy samples from SimpleQA (Wei et al., 2024), resulting in 1 k queries.",
+          "supports": [
+            "arxiv:2612.38888"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2302.04166",
+            "ids": {
+              "arxiv": "2302.04166",
+              "doi": "10.18653/v1/2024.naacl-long.365",
+              "s2": "40c318400809abf5e50aba5a5a80c8012a7715d5"
+            },
+            "title": "GPTScore: Evaluate as You Desire",
+            "year": 2023,
+            "venue": "North American Chapter of the Association for Computational Linguistics",
+            "citations": 547,
+            "influential_citations": 44,
+            "is_review": false,
+            "tldr": "A novel evaluation framework, GPTScore, which utilizes the emergent abilities of generative pre-trained models to score generated texts simply by natural language instructions to overcome several long-standing challenges in text evaluation.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2302.04166",
+              "pdf": "https://arxiv.org/pdf/2302.04166",
+              "doi": "https://doi.org/10.18653/v1/2024.naacl-long.365"
+            }
+          },
+          "label": "background",
+          "score": 6.018,
+          "reasons": [
+            "Influential reference for this paper",
+            "547 citations"
+          ],
+          "quote": "To assess the amount of false negatives, we uniformly sampled 1000 model answers that exact match classified as incorrect and re-evaluated them using an LLM-as-judge (Fu et al., 2024; Liu et al., 2023; Chandak et al., 2025).",
+          "supports": [
+            "arxiv:2612.38888"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2602.16355",
+      "pick_title": "An assortment of problems in permutation patterns: unimodality, equivalence, derangements, and sorting",
+      "source": "s2",
+      "references_seen": 106,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "s2:7acf06e8131c4c6f337b7640cad3c6ebc2bf6f1d",
+            "ids": {
+              "s2": "7acf06e8131c4c6f337b7640cad3c6ebc2bf6f1d"
+            },
+            "title": "The Art of Computer Programming, Vol. 2",
+            "year": 1981,
+            "citations": 1329,
+            "influential_citations": 136,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7acf06e8131c4c6f337b7640cad3c6ebc2bf6f1d"
+            }
+          },
+          "label": "background",
+          "score": 6.567,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.3k citations"
+          ],
+          "quote": "The permutations sortable by a single stack are precisely Av(231), as observed by Knuth [51, Exercise 2.2.1-5].",
+          "supports": [
+            "arxiv:2602.16355"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.disc.2007.12.043",
+            "ids": {
+              "doi": "10.1016/j.disc.2007.12.043",
+              "s2": "18588c4c3741287fb70eaa58481cca12f08f6753"
+            },
+            "title": "A survey of known results and research areas for n-queens",
+            "year": 2009,
+            "venue": "Discrete Mathematics",
+            "citations": 219,
+            "influential_citations": 14,
+            "is_review": true,
+            "tldr": "This paper surveys known results for the n-queens problem of placing n nonattacking queens on an nxn chessboard and considers extensions of the problem, e.g. other board topologies and dimensions, and investigates a number of open research areas.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/18588c4c3741287fb70eaa58481cca12f08f6753",
+              "doi": "https://doi.org/10.1016/j.disc.2007.12.043"
+            }
+          },
+          "label": "background",
+          "score": 5.962,
+          "reasons": [
+            "Influential reference for this paper",
+            "219 citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "He gives a formula [37, Theorem 3.3] for the number of 123-avoiding permutations with exactly two fixed points, but it involves a quadruple sum.",
+          "supports": [
+            "arxiv:2602.16355"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0012-365x(94)00067-1",
+            "ids": {
+              "doi": "10.1016/0012-365x(94)00067-1",
+              "s2": "e9cbad58c77d978ffde44c88bbdcadb80ff34daa"
+            },
+            "title": "Generating trees and the Catalan and Schröder numbers",
+            "year": 1995,
+            "venue": "Discrete Mathematics",
+            "citations": 341,
+            "influential_citations": 34,
+            "is_review": false,
+            "tldr": "A new bijective proof of the well-known result that /vbSn(123)/vb = /v bSn(132)/ vb = cn, the nth Catalan number is presented and an asymptotic formula for the vexillary permutations is given.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e9cbad58c77d978ffde44c88bbdcadb80ff34daa",
+              "doi": "https://doi.org/10.1016/0012-365x(94)00067-1"
+            }
+          },
+          "label": "background",
+          "score": 5.799,
+          "reasons": [
+            "Influential reference for this paper",
+            "341 citations"
+          ],
+          "quote": "Suppose that the permutations π and σ can be sorted by t stacks in series.",
+          "supports": [
+            "arxiv:2602.16355"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "doi:10.48314/apem.vi.35",
+      "pick_title": "The Hidden Mathematics to Promote Next- Generation Creative Writing Pedagogy for Professionals: The Algorithmic Muse",
+      "source": "openalex",
+      "references_seen": 40,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.7208/chicago/9780226612973.001.0001",
+            "ids": {
+              "doi": "10.7208/chicago/9780226612973.001.0001",
+              "openalex": "W4245628022"
+            },
+            "title": "Distant Horizons: Digital Evidence and Literary Change",
+            "year": 2018,
+            "venue": "University of Chicago Press eBooks",
+            "citations": 730,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4245628022",
+              "doi": "https://doi.org/10.7208/chicago/9780226612973.001.0001"
+            }
+          },
+          "label": "background",
+          "score": 2.291,
+          "reasons": [
+            "730 citations"
+          ],
+          "supports": [
+            "doi:10.48314/apem.vi.35"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.7551/mitpress/12523.001.0001",
+            "ids": {
+              "doi": "10.7551/mitpress/12523.001.0001",
+              "openalex": "W4230379463"
+            },
+            "title": "Visualization and Interpretation: Humanistic Approaches to Display",
+            "year": 2020,
+            "venue": "The MIT Press eBooks",
+            "citations": 271,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4230379463",
+              "doi": "https://doi.org/10.7551/mitpress/12523.001.0001"
+            }
+          },
+          "label": "background",
+          "score": 1.948,
+          "reasons": [
+            "271 citations"
+          ],
+          "supports": [
+            "doi:10.48314/apem.vi.35"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.48314/apem.v1i1.21",
+            "ids": {
+              "doi": "10.48314/apem.v1i1.21",
+              "openalex": "W4406185320"
+            },
+            "title": "AI-Generated Abstract Expressionism Inspiring Creativity Through Ismail A Mageed's Internal Monologues in Poetic Form",
+            "year": 2025,
+            "venue": "Annals of Process Engineering and Management",
+            "citations": 267,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4406185320",
+              "doi": "https://doi.org/10.48314/apem.v1i1.21"
+            }
+          },
+          "label": "background",
+          "score": 1.943,
+          "reasons": [
+            "267 citations"
+          ],
+          "supports": [
+            "doi:10.48314/apem.vi.35"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": [
+        "S2 references for DOI:10.48314/apem.vi.35: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/DOI:10.48314/apem.vi.35/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}
