@@ -1,0 +1,2556 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:00:31.424850Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.41291",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.41291",
+            "ids": {
+              "arxiv": "2612.41291",
+              "s2": "a16f22d66adcf38e6ab1b39c987227320ea70d66",
+              "openalex": "W7254621708"
+            },
+            "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests, is introduced, a benchmark that follows agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.41291",
+              "pdf": "https://arxiv.org/pdf/2612.41291"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.21833",
+            "ids": {
+              "arxiv": "2608.21833",
+              "doi": "10.48550/arxiv.2608.21833",
+              "s2": "0ad48e2881ab7dddd64cb5bacb9f6fa06359fb42"
+            },
+            "title": "GameXpert-Bench: How Far Are Coding Agents from Expert Game Development?",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 21,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "GameXpert-Bench is introduced, which operationalizes the three lifecycle stages of game development with a coding agent as three complementary benchmark tracks, and finds current agents are more reliable at producing playable foundations and implementing explicit requirements than at discovering defects, verifying runtime behavior, and preserving functionality across changes.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.21833",
+              "pdf": "https://arxiv.org/pdf/2608.21833",
+              "doi": "https://doi.org/10.48550/arxiv.2608.21833"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2602.11103",
+            "ids": {
+              "arxiv": "2602.11103",
+              "doi": "10.48550/arxiv.2602.11103",
+              "s2": "dad94952d180a360552c2b6d8bda9efd77853d32"
+            },
+            "title": "GameDevBench: Evaluating Agentic Capabilities Through Game Development",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 57,
+            "influential_citations": 3,
+            "is_review": true,
+            "tldr": "This work presents GameDevBench, the first benchmark for evaluating agents on game development tasks, and introduces two simple image- and video-based feedback mechanisms for agents that consistently improve performance, increasing GPT-5.4's performance.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2602.11103",
+              "pdf": "https://arxiv.org/pdf/2602.11103",
+              "doi": "https://doi.org/10.48550/arxiv.2602.11103"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.17861",
+            "ids": {
+              "arxiv": "2606.17861",
+              "doi": "10.48550/arxiv.2606.17861",
+              "s2": "8cb45ae5a462dae4dfdbaefe1159b3fa8e321b5d"
+            },
+            "title": "GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 50,
+            "influential_citations": 17,
+            "is_review": false,
+            "tldr": "This work proposes an interaction-grounded evaluation framework that assesses executable gameplay through replayed demonstrations and rubric-guided multimodal judging, and instantiates this framework as GameCraft-Bench, a benchmark comprising 140 Godot tasks across 15 game families.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.17861",
+              "pdf": "https://arxiv.org/pdf/2606.17861",
+              "doi": "https://doi.org/10.48550/arxiv.2606.17861"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.35488",
+            "ids": {
+              "arxiv": "2610.35488",
+              "doi": "10.48550/arxiv.2610.35488",
+              "s2": "8bfdac81303552df633313ee14142f3598dce42a"
+            },
+            "title": "Benchmarking Coding Agents under Evolving Requirements",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 3,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.35488",
+              "pdf": "https://arxiv.org/pdf/2610.35488",
+              "doi": "https://doi.org/10.48550/arxiv.2610.35488"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.17637",
+            "ids": {
+              "arxiv": "2605.17637",
+              "doi": "10.48550/arxiv.2605.17637",
+              "s2": "139efbc8a74e6d7a0ed1dbf6625e9d0080a9c800"
+            },
+            "title": "WebGameBench: Requirement-to-Application Evaluation for Coding Agents via Browser-Native Games",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 22,
+            "influential_citations": 4,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.17637",
+              "pdf": "https://arxiv.org/pdf/2605.17637",
+              "doi": "https://doi.org/10.48550/arxiv.2605.17637"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.24755",
+            "ids": {
+              "arxiv": "2603.24755",
+              "s2": "8a8ecdd3c8ad68dabe3e656f644944536578d5b0"
+            },
+            "title": "SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 58,
+            "influential_citations": 8,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.24755",
+              "pdf": "https://arxiv.org/pdf/2603.24755"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.06160",
+            "ids": {
+              "arxiv": "2509.06160",
+              "doi": "10.48550/arxiv.2509.06160",
+              "s2": "b3c13dc7d84369678f16a19fd19e829fd80b9253"
+            },
+            "title": "Reverse-Engineered Reasoning for Open-Ended Generation",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 53,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.06160",
+              "pdf": "https://arxiv.org/pdf/2509.06160",
+              "doi": "https://doi.org/10.48550/arxiv.2509.06160"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.03646",
+            "ids": {
+              "arxiv": "2509.03646",
+              "doi": "10.48550/arxiv.2509.03646",
+              "s2": "98eb8d20b64f3c799b99fd5730113f59899990ca"
+            },
+            "title": "Emergent Hierarchical Reasoning in LLMs through Reinforcement Learning",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 50,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.03646",
+              "pdf": "https://arxiv.org/pdf/2509.03646",
+              "doi": "https://doi.org/10.48550/arxiv.2509.03646"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.01869",
+            "ids": {
+              "arxiv": "2606.01869",
+              "doi": "10.48550/arxiv.2606.01869",
+              "s2": "e72186dfc37c14282e4a79210a7f8e70e7ab1c11"
+            },
+            "title": "WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 38,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.01869",
+              "pdf": "https://arxiv.org/pdf/2606.01869",
+              "doi": "https://doi.org/10.48550/arxiv.2606.01869"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.33678",
+            "ids": {
+              "arxiv": "2609.33678",
+              "doi": "10.48550/arxiv.2609.33678",
+              "s2": "e9f8d4606abcdb810529452ca5c904f8eee89aaf"
+            },
+            "title": "SWE-Game: Can Coding Agents Build the Games We Want?",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 9,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.33678",
+              "pdf": "https://arxiv.org/pdf/2609.33678",
+              "doi": "https://doi.org/10.48550/arxiv.2609.33678"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.11626",
+            "ids": {
+              "arxiv": "2604.11626",
+              "doi": "10.48550/arxiv.2604.11626",
+              "s2": "96fedaabf1787b64b396f720dfda9c329a1cf043"
+            },
+            "title": "RationalRewards: Reasoning Rewards Scale Visual Generation Both Training and Test Time",
+            "year": 2026,
+            "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
+            "citations": 22,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.11626",
+              "pdf": "https://arxiv.org/pdf/2604.11626",
+              "doi": "https://doi.org/10.48550/arxiv.2604.11626"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.07442",
+            "ids": {
+              "arxiv": "2605.07442",
+              "doi": "10.48550/arxiv.2605.07442",
+              "s2": "be8ae40c5deb387aeff42b8583b62a12d05d6ce1"
+            },
+            "title": "GameGen-Verifier: Parallel Keypoint-Based Verification for LLM-Generated Games via Runtime State Injection",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 20,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.07442",
+              "pdf": "https://arxiv.org/pdf/2605.07442",
+              "doi": "https://doi.org/10.48550/arxiv.2605.07442"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.30000",
+            "ids": {
+              "arxiv": "2605.30000",
+              "doi": "10.48550/arxiv.2605.30000",
+              "s2": "81ab06bbfb8dd13fd7a993b8c50eee9c27b57aac"
+            },
+            "title": "Cookie-Bench: Continuous On-screen Key Interaction Evaluation for Web Generation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 10,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.30000",
+              "pdf": "https://arxiv.org/pdf/2605.30000",
+              "doi": "https://doi.org/10.48550/arxiv.2605.30000"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.18394",
+            "ids": {
+              "arxiv": "2604.18394",
+              "doi": "10.48550/arxiv.2604.18394",
+              "s2": "b328ff5776d297c43b8d5848ff4ae03744af1551"
+            },
+            "title": "OpenGame: Open Agentic Coding for Games",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 29,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.18394",
+              "pdf": "https://arxiv.org/pdf/2604.18394",
+              "doi": "https://doi.org/10.48550/arxiv.2604.18394"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.24110",
+            "ids": {
+              "arxiv": "2605.24110",
+              "doi": "10.48550/arxiv.2605.24110",
+              "s2": "8ac30c29b98b6ee5725d77f8b80df79fa83a6444"
+            },
+            "title": "EvoCode-Bench: Evaluating Coding Agents in Multi-Turn Iterative Interactions",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 17,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.24110",
+              "pdf": "https://arxiv.org/pdf/2605.24110",
+              "doi": "https://doi.org/10.48550/arxiv.2605.24110"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.36777",
+            "ids": {
+              "arxiv": "2609.36777",
+              "doi": "10.48550/arxiv.2609.36777",
+              "s2": "8e96f229a55b1bf0ab8568cee5f65ebeb53dfb06"
+            },
+            "title": "Code4Scene: Benchmarking Coding Agents for Constructing and Editing 3D Scenes",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 22,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.36777",
+              "pdf": "https://arxiv.org/pdf/2609.36777",
+              "doi": "https://doi.org/10.48550/arxiv.2609.36777"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.21293",
+            "ids": {
+              "arxiv": "2609.21293",
+              "doi": "10.48550/arxiv.2609.21293",
+              "s2": "006fbcc0d37eaef3ec3c8b62c6e28f7fd2ebb951"
+            },
+            "title": "GameASG-Bench: Benchmarking Autonomous Software Generation for Game Development",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 12,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.21293",
+              "pdf": "https://arxiv.org/pdf/2609.21293",
+              "doi": "https://doi.org/10.48550/arxiv.2609.21293"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.05382",
+            "ids": {
+              "arxiv": "2607.05382",
+              "doi": "10.48550/arxiv.2607.05382",
+              "s2": "26048b0a5645806091c659b949b9e96242efe411"
+            },
+            "title": "Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 13,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.05382",
+              "pdf": "https://arxiv.org/pdf/2607.05382",
+              "doi": "https://doi.org/10.48550/arxiv.2607.05382"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2608.21833",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2602.11103",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2606.17861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2610.35488",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2605.17637",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2603.24755",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2509.06160",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2509.03646",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2606.01869",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2609.33678",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2604.11626",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2605.07442",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2605.30000",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2604.18394",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2605.24110",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2609.36777",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2609.21293",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41291",
+          "target": "arxiv:2607.05382",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.21833",
+          "target": "arxiv:2605.17637",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.21833",
+          "target": "arxiv:2604.18394",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.21833",
+          "target": "arxiv:2605.07442",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.21833",
+          "target": "arxiv:2606.17861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.21833",
+          "target": "arxiv:2602.11103",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.17861",
+          "target": "arxiv:2605.07442",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.17861",
+          "target": "arxiv:2605.17637",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.17861",
+          "target": "arxiv:2604.18394",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.17861",
+          "target": "arxiv:2602.11103",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.06160",
+          "target": "arxiv:2509.03646",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.01869",
+          "target": "arxiv:2602.11103",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.33678",
+          "target": "arxiv:2605.07442",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.33678",
+          "target": "arxiv:2605.17637",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.33678",
+          "target": "arxiv:2608.21833",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.33678",
+          "target": "arxiv:2604.18394",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.33678",
+          "target": "arxiv:2606.17861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.33678",
+          "target": "arxiv:2602.11103",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.11626",
+          "target": "arxiv:2509.06160",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.36777",
+          "target": "arxiv:2606.01869",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.21293",
+          "target": "arxiv:2605.07442",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.21293",
+          "target": "arxiv:2605.17637",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.21293",
+          "target": "arxiv:2608.21833",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.21293",
+          "target": "arxiv:2604.18394",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.21293",
+          "target": "arxiv:2606.17861",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.21293",
+          "target": "arxiv:2602.11103",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.05382",
+          "target": "arxiv:2509.03646",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.05382",
+          "target": "arxiv:2604.11626",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.05382",
+          "target": "arxiv:2509.06160",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.41450",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.41450",
+            "ids": {
+              "arxiv": "2612.41450",
+              "s2": "90b282ca609b07c4d983be3fcc36c859167c5099",
+              "openalex": "W7254613981"
+            },
+            "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.41450",
+              "pdf": "https://arxiv.org/pdf/2612.41450"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.11868",
+            "ids": {
+              "arxiv": "2601.11868",
+              "doi": "10.48550/arxiv.2601.11868",
+              "s2": "ef0fcf2f99c74918ceed21f529c1b99f782ac33e"
+            },
+            "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 968,
+            "influential_citations": 299,
+            "is_review": false,
+            "tldr": "Terminal-Bench 2.0 is presented: a carefully curated hard benchmark composed of 89 tasks in computer terminal environments inspired by problems from real workflows and shows that frontier models and agents score less than 65\\% on the benchmark and conducts an error analysis to identify areas for model and agent improvement.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.11868",
+              "pdf": "https://arxiv.org/pdf/2601.11868",
+              "doi": "https://doi.org/10.48550/arxiv.2601.11868"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.05080",
+            "ids": {
+              "arxiv": "2410.05080",
+              "doi": "10.48550/arxiv.2410.05080",
+              "s2": "45b7c7448768b51b6dbd9b76495c9cd9d110bd91"
+            },
+            "title": "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 400,
+            "influential_citations": 34,
+            "is_review": true,
+            "tldr": "This work calls for rigorous assessment of agents on individual tasks in a scientific workflow before making bold claims on end-to-end automation, and presents ScienceAgentBench, a new benchmark for evaluating language agents for data-driven scientific discovery.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.05080",
+              "pdf": "https://arxiv.org/pdf/2410.05080",
+              "doi": "https://doi.org/10.48550/arxiv.2410.05080"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.09498",
+            "ids": {
+              "arxiv": "2606.09498",
+              "doi": "10.48550/arxiv.2606.09498",
+              "s2": "4dec5269852e0efd76770601dc96271ab8dfb24c"
+            },
+            "title": "Self-Harness: Harnesses That Improve Themselves",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 185,
+            "influential_citations": 14,
+            "is_review": false,
+            "tldr": "Self-Harness is introduced, a new paradigm in which an LLM-based agent improves its own operating harness, without relying on human engineers or stronger external agents, and is suggested a path toward LLM-based agents that are not merely shaped by their harnesses, but can also participate in reshaping them.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.09498",
+              "pdf": "https://arxiv.org/pdf/2606.09498",
+              "doi": "https://doi.org/10.48550/arxiv.2606.09498"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.07946",
+            "ids": {
+              "arxiv": "2607.07946",
+              "doi": "10.48550/arxiv.2607.07946",
+              "s2": "f6d7e917a781793918642fe626490257cabdd441"
+            },
+            "title": "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 152,
+            "influential_citations": 40,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.07946",
+              "pdf": "https://arxiv.org/pdf/2607.07946",
+              "doi": "https://doi.org/10.48550/arxiv.2607.07946"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.07316",
+            "ids": {
+              "arxiv": "2502.07316",
+              "doi": "10.48550/arxiv.2502.07316",
+              "s2": "77904afcad72c97335e9d95a585a2f73c744ce01"
+            },
+            "title": "CodeI/O: Condensing Reasoning Patterns via Code Input-Output Prediction",
+            "year": 2025,
+            "venue": "International Conference on Machine Learning",
+            "citations": 77,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.07316",
+              "pdf": "https://arxiv.org/pdf/2502.07316",
+              "doi": "https://doi.org/10.48550/arxiv.2502.07316"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2310.06770",
+            "ids": {
+              "arxiv": "2310.06770",
+              "doi": "10.48550/arxiv.2310.06770",
+              "s2": "94a5f96308729e31c1ffbc0f0618db87795092fe"
+            },
+            "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 5832,
+            "influential_citations": 923,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2310.06770",
+              "pdf": "https://arxiv.org/pdf/2310.06770",
+              "doi": "https://doi.org/10.48550/arxiv.2310.06770"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.16789",
+            "ids": {
+              "arxiv": "2307.16789",
+              "doi": "10.48550/arxiv.2307.16789",
+              "s2": "0bfc804e31eecfd77f45e4ee7f4d629fffdcd628"
+            },
+            "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 2926,
+            "influential_citations": 330,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.16789",
+              "pdf": "https://arxiv.org/pdf/2307.16789",
+              "doi": "https://doi.org/10.48550/arxiv.2307.16789"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.07095",
+            "ids": {
+              "arxiv": "2410.07095",
+              "doi": "10.48550/arxiv.2410.07095",
+              "s2": "7c44b7fdcec2e517799f6c54f6ba42bf1a89d2e6"
+            },
+            "title": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 757,
+            "influential_citations": 80,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.07095",
+              "pdf": "https://arxiv.org/pdf/2410.07095",
+              "doi": "https://doi.org/10.48550/arxiv.2410.07095"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.22954",
+            "ids": {
+              "arxiv": "2505.22954",
+              "doi": "10.70777/si.v2i3.15063",
+              "s2": "65aaec926a2d1fa71a1562e001ac7f4060b0ca76"
+            },
+            "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+            "year": 2025,
+            "venue": "Robotics",
+            "citations": 743,
+            "influential_citations": 46,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.22954",
+              "pdf": "https://arxiv.org/pdf/2505.22954",
+              "doi": "https://doi.org/10.70777/si.v2i3.15063"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.19457",
+            "ids": {
+              "arxiv": "2507.19457",
+              "s2": "f1c0aad419cd942d5a135b47fcce58d101dbb3bd"
+            },
+            "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 900,
+            "influential_citations": 154,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.19457",
+              "pdf": "https://arxiv.org/pdf/2507.19457"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.04618",
+            "ids": {
+              "arxiv": "2510.04618",
+              "doi": "10.48550/arxiv.2510.04618",
+              "s2": "7d5b2865243015196ffaf0543f579c3d8901af40"
+            },
+            "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 736,
+            "influential_citations": 87,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.04618",
+              "pdf": "https://arxiv.org/pdf/2510.04618",
+              "doi": "https://doi.org/10.48550/arxiv.2510.04618"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.10762",
+            "ids": {
+              "arxiv": "2410.10762",
+              "doi": "10.48550/arxiv.2410.10762",
+              "s2": "53132ea6c107479d4557631299d3ed525109b464"
+            },
+            "title": "AFlow: Automating Agentic Workflow Generation",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 656,
+            "influential_citations": 78,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.10762",
+              "pdf": "https://arxiv.org/pdf/2410.10762",
+              "doi": "https://doi.org/10.48550/arxiv.2410.10762"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2408.08435",
+            "ids": {
+              "arxiv": "2408.08435",
+              "doi": "10.48550/arxiv.2408.08435",
+              "s2": "c9537f656e7d9713fd4108ce7bf512290f48e562"
+            },
+            "title": "Automated Design of Agentic Systems",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 673,
+            "influential_citations": 66,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2408.08435",
+              "pdf": "https://arxiv.org/pdf/2408.08435",
+              "doi": "https://doi.org/10.48550/arxiv.2408.08435"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.28052",
+            "ids": {
+              "arxiv": "2603.28052",
+              "doi": "10.5281/zenodo.20578272",
+              "s2": "64cd8a551607d5d004e37bb0c6cbd6d65241fbfb"
+            },
+            "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+            "year": 2026,
+            "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
+            "citations": 518,
+            "influential_citations": 96,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.28052",
+              "pdf": "https://arxiv.org/pdf/2603.28052",
+              "doi": "https://doi.org/10.5281/zenodo.20578272"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/s0065-2458(08)60418-0",
+            "ids": {
+              "doi": "10.1016/s0065-2458(08)60418-0",
+              "s2": "d7d9d643a378b6fd69fff63d113f4eae1983adc8"
+            },
+            "title": "Speculations Concerning the First Ultraintelligent Machine",
+            "year": 1965,
+            "venue": "Advances in Computing",
+            "citations": 707,
+            "influential_citations": 28,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d7d9d643a378b6fd69fff63d113f4eae1983adc8",
+              "doi": "https://doi.org/10.1016/s0065-2458(08)60418-0"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.25850",
+            "ids": {
+              "arxiv": "2604.25850",
+              "doi": "10.48550/arxiv.2604.25850",
+              "s2": "40dd05a8a95d0dd76ecdf43b5e66b92f6e315871"
+            },
+            "title": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 227,
+            "influential_citations": 41,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.25850",
+              "pdf": "https://arxiv.org/pdf/2604.25850",
+              "doi": "https://doi.org/10.48550/arxiv.2604.25850"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-540-68677-4_7",
+            "ids": {
+              "doi": "10.1007/978-3-540-68677-4_7",
+              "s2": "402a5f749c99c75c98a626539553c2e4b5939c29"
+            },
+            "title": "Gödel Machines: Fully Self-referential Optimal Universal Self-improvers",
+            "year": 2007,
+            "venue": "Artificial General Intelligence",
+            "citations": 230,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/402a5f749c99c75c98a626539553c2e4b5939c29",
+              "doi": "https://doi.org/10.1007/978-3-540-68677-4_7"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.20857",
+            "ids": {
+              "arxiv": "2511.20857",
+              "doi": "10.48550/arxiv.2511.20857",
+              "s2": "87dc9cf7adf0a6446c07231c6ff2ae71d48235d3"
+            },
+            "title": "Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 181,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.20857",
+              "pdf": "https://arxiv.org/pdf/2511.20857",
+              "doi": "https://doi.org/10.48550/arxiv.2511.20857"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2410.05080",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2606.09498",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2607.07946",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2502.07316",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2310.06770",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2307.16789",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2410.07095",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2505.22954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2507.19457",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2510.04618",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2410.10762",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2408.08435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2603.28052",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "doi:10.1016/s0065-2458(08)60418-0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2604.25850",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "doi:10.1007/978-3-540-68677-4_7",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.41450",
+          "target": "arxiv:2511.20857",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.09498",
+          "target": "arxiv:2510.04618",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.09498",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.09498",
+          "target": "arxiv:2603.28052",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.09498",
+          "target": "arxiv:2310.06770",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.09498",
+          "target": "arxiv:2505.22954",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.09498",
+          "target": "arxiv:2307.16789",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.09498",
+          "target": "arxiv:2604.25850",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.07946",
+          "target": "arxiv:2310.06770",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.07946",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.07095",
+          "target": "arxiv:2310.06770",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.22954",
+          "target": "arxiv:2410.10762",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.22954",
+          "target": "doi:10.1016/s0065-2458(08)60418-0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.22954",
+          "target": "arxiv:2408.08435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.22954",
+          "target": "arxiv:2310.06770",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.22954",
+          "target": "doi:10.1007/978-3-540-68677-4_7",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.04618",
+          "target": "arxiv:2507.19457",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.10762",
+          "target": "arxiv:2408.08435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2408.08435",
+          "target": "arxiv:2310.06770",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.28052",
+          "target": "arxiv:2408.08435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.28052",
+          "target": "arxiv:2510.04618",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.28052",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.28052",
+          "target": "arxiv:2507.19457",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2408.08435",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2510.04618",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2601.11868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2603.28052",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2310.06770",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2507.19457",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2410.07095",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.25850",
+          "target": "arxiv:2410.10762",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "doi:10.1017/fms.2025.10112",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.1017/fms.2025.10112",
+            "ids": {
+              "doi": "10.1017/fms.2025.10112",
+              "s2": "735852704909712450f91417cd21888233ae03da",
+              "openalex": "W4414518855"
+            },
+            "title": "Random independent sets in triangle-free graphs",
+            "year": 2025,
+            "venue": "Forum of Mathematics, Sigma",
+            "citations": 17,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://doi.org/10.1017/fms.2025.10112",
+              "doi": "https://doi.org/10.1017/fms.2025.10112"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0012-365x(83)90273-x",
+            "ids": {
+              "doi": "10.1016/0012-365x(83)90273-x",
+              "s2": "f9c4f1876d78c9d8f31f813c7c03cd652e30fa62"
+            },
+            "title": "A note on the independence number of triangle-free graphs",
+            "year": 1983,
+            "venue": "Discrete Mathematics",
+            "citations": 331,
+            "influential_citations": 53,
+            "is_review": false,
+            "tldr": "This note gives a simple proof that @a >= n (d ln d - d + 1)/(d - 1)^2 and considers what happens when G contains a limited number of triangles.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f9c4f1876d78c9d8f31f813c7c03cd652e30fa62",
+              "doi": "https://doi.org/10.1016/0012-365x(83)90273-x"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1006/jctb.1999.1910",
+            "ids": {
+              "doi": "10.1006/jctb.1999.1910",
+              "s2": "5b9a24be189d9ed561fc87d27bd86b67b11cfa2a"
+            },
+            "title": "Coloring Graphs with Sparse Neighborhoods",
+            "year": 1999,
+            "venue": "J. Comb. Theory B",
+            "citations": 259,
+            "influential_citations": 37,
+            "is_review": false,
+            "tldr": "It is shown that the chromatic number of any graph with maximum degree d in which the number of edges in the induced subgraph on the set of all neighbors of any vertex does not exceed d2/f is at most O(d/logf).",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5b9a24be189d9ed561fc87d27bd86b67b11cfa2a",
+              "doi": "https://doi.org/10.1006/jctb.1999.1910"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1802.03727",
+            "ids": {
+              "arxiv": "1802.03727",
+              "doi": "10.1017/s0963548319000026",
+              "s2": "837a7f7e5cb37868ae1f82964d3b11cfd5df8df7"
+            },
+            "title": "Separation Choosability and Dense Bipartite Induced Subgraphs",
+            "year": 2018,
+            "venue": "Combinatorics, probability & computing",
+            "citations": 33,
+            "influential_citations": 9,
+            "is_review": false,
+            "tldr": "It is shown for bipartite graphs that separation choosability increases with (the logarithm of) the minimum degree, and strengthens results of Molloy and Thron and, partially, of Alon.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1802.03727",
+              "pdf": "https://arxiv.org/pdf/1802.03727",
+              "doi": "https://doi.org/10.1017/s0963548319000026"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.jctb.2022.06.002",
+            "ids": {
+              "doi": "10.1016/j.jctb.2022.06.002",
+              "s2": "95a0eade1c32fa269f9dca0abae077d07bddba07"
+            },
+            "title": "Bounding χ by a fraction of Δ for graphs without large cliques",
+            "year": 2022,
+            "venue": "J. Comb. Theory B",
+            "citations": 32,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/95a0eade1c32fa269f9dca0abae077d07bddba07",
+              "doi": "https://doi.org/10.1016/j.jctb.2022.06.002"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1810.12144",
+            "ids": {
+              "arxiv": "1810.12144",
+              "doi": "10.1007/s00493-019-4086-0",
+              "s2": "efe53d2c975040bc310c6b7284e2f7d13d17764f"
+            },
+            "title": "Dense Induced Bipartite Subgraphs in Triangle-Free Graphs",
+            "year": 2018,
+            "venue": "Combinatorica",
+            "citations": 31,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1810.12144",
+              "pdf": "https://arxiv.org/pdf/1810.12144",
+              "doi": "https://doi.org/10.1007/s00493-019-4086-0"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2110.05230",
+            "ids": {
+              "arxiv": "2110.05230",
+              "doi": "10.1002/rsa.21181",
+              "s2": "9ca90f8c98d144fdf524ea0e11bda76a3237c928"
+            },
+            "title": "Packing list‐colorings",
+            "year": 2021,
+            "venue": "Random Struct. Algorithms",
+            "citations": 17,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2110.05230",
+              "pdf": "https://arxiv.org/pdf/2110.05230",
+              "doi": "https://doi.org/10.1002/rsa.21181"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1811.11806",
+            "ids": {
+              "arxiv": "1811.11806",
+              "doi": "10.1016/j.jctb.2024.07.002",
+              "s2": "5fe068d8f39a31b4cf5d3e291f6cced54052ccb0"
+            },
+            "title": "Fractional coloring with local demands and applications to degree-sequence bounds on the independence number",
+            "year": 2018,
+            "venue": "J. Comb. Theory B",
+            "citations": 16,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1811.11806",
+              "pdf": "https://arxiv.org/pdf/1811.11806",
+              "doi": "https://doi.org/10.1016/j.jctb.2024.07.002"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1808.02512",
+            "ids": {
+              "arxiv": "1808.02512",
+              "doi": "10.48550/arxiv.1808.02512",
+              "s2": "34f2d33c5342de8c4c58cc4f9f97fa155856f241"
+            },
+            "title": "Bipartite induced density in triangle-free graphs",
+            "year": 2018,
+            "venue": "Electronic Journal of Combinatorics",
+            "citations": 17,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1808.02512",
+              "pdf": "https://arxiv.org/pdf/1808.02512",
+              "doi": "https://doi.org/10.48550/arxiv.1808.02512"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.01246",
+            "ids": {
+              "arxiv": "2303.01246",
+              "doi": "10.1017/s0963548324000191",
+              "s2": "9f848702c839392002472d81e07a454ed7a275b1"
+            },
+            "title": "List packing number of bounded degree graphs",
+            "year": 2023,
+            "venue": "Combinatorics, probability & computing",
+            "citations": 16,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.01246",
+              "pdf": "https://arxiv.org/pdf/2303.01246",
+              "doi": "https://doi.org/10.1017/s0963548324000191"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.02437",
+            "ids": {
+              "arxiv": "2410.02437",
+              "doi": "10.1112/blms.70262",
+              "s2": "b4e409de7014d55c4bf22d8d6b3abd57fbe66dd0"
+            },
+            "title": "Chromatic number and regular subgraphs",
+            "year": 2024,
+            "venue": "Bulletin of the London Mathematical Society",
+            "citations": 8,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.02437",
+              "pdf": "https://arxiv.org/pdf/2410.02437",
+              "doi": "https://doi.org/10.1112/blms.70262"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.15367",
+            "ids": {
+              "arxiv": "2303.15367",
+              "doi": "10.1145/3564246.3585242",
+              "s2": "74301a4aa041229d6c58ad311e4c534ca8fae74c"
+            },
+            "title": "Uniformly Random Colourings of Sparse Graphs",
+            "year": 2023,
+            "venue": "Symposium on the Theory of Computing",
+            "citations": 7,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.15367",
+              "pdf": "https://arxiv.org/pdf/2303.15367",
+              "doi": "https://doi.org/10.1145/3564246.3585242"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1904.05618",
+            "ids": {
+              "arxiv": "1904.05618",
+              "doi": "10.1137/20m1382283",
+              "s2": "aaf1b6bd73c7154fbe073d8717580fd01fd3f3b4"
+            },
+            "title": "Fractional Chromatic Number, Maximum Degree, and Girth",
+            "year": 2019,
+            "venue": "SIAM Journal on Discrete Mathematics",
+            "citations": 7,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1904.05618",
+              "pdf": "https://arxiv.org/pdf/1904.05618",
+              "doi": "https://doi.org/10.1137/20m1382283"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0097-3165(78)90022-5",
+            "ids": {
+              "doi": "10.1016/0097-3165(78)90022-5",
+              "s2": "1055ffc3e0b865d5efde7d52ee7f3e4d564e8943"
+            },
+            "title": "Kneser's Conjecture, Chromatic Number, and Homotopy",
+            "year": 1978,
+            "venue": "Journal of Combinatorial Theory",
+            "citations": 996,
+            "influential_citations": 114,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1055ffc3e0b865d5efde7d52ee7f3e4d564e8943",
+              "doi": "https://doi.org/10.1016/0097-3165(78)90022-5"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.4064/cm-3-2-161-162",
+            "ids": {
+              "doi": "10.4064/cm-3-2-161-162",
+              "s2": "103653a15c1a1c08c14683b064c70cce742c9ee3"
+            },
+            "title": "Sur le coloriage des graphs",
+            "year": 1955,
+            "citations": 640,
+            "influential_citations": 56,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/103653a15c1a1c08c14683b064c70cce742c9ee3",
+              "doi": "https://doi.org/10.4064/cm-3-2-161-162"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:e47f58edd1af4ee6b236d771b1e863920382c45d",
+            "ids": {
+              "s2": "e47f58edd1af4ee6b236d771b1e863920382c45d"
+            },
+            "title": "Fractional Graph Theory: A Rational Approach to the Theory of Graphs",
+            "year": 1997,
+            "citations": 514,
+            "influential_citations": 78,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e47f58edd1af4ee6b236d771b1e863920382c45d"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0097-3165(80)90030-8",
+            "ids": {
+              "doi": "10.1016/0097-3165(80)90030-8",
+              "s2": "d53fe59df3a4170aed21ab5afe4571dd609bf5e5"
+            },
+            "title": "A Note on Ramsey Numbers",
+            "year": 1980,
+            "venue": "Journal of Combinatorial Theory",
+            "citations": 495,
+            "influential_citations": 60,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d53fe59df3a4170aed21ab5afe4571dd609bf5e5",
+              "doi": "https://doi.org/10.1016/0097-3165(80)90030-8"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1701.09133",
+            "ids": {
+              "arxiv": "1701.09133",
+              "doi": "10.1016/j.jctb.2018.06.007",
+              "s2": "9a93cf37524ff8f2a6850dd3de39140c958a3b68"
+            },
+            "title": "The list chromatic number of graphs with small clique number",
+            "year": 2017,
+            "venue": "J. Comb. Theory B",
+            "citations": 209,
+            "influential_citations": 104,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1701.09133",
+              "pdf": "https://arxiv.org/pdf/1701.09133",
+              "doi": "https://doi.org/10.1016/j.jctb.2018.06.007"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1111/j.1749-6632.1970.tb56474.x",
+            "ids": {
+              "doi": "10.1111/j.1749-6632.1970.tb56474.x",
+              "s2": "a48110b80ce954e6e130ba239ac33d07de4d9c65"
+            },
+            "title": "ON EIGENVALUES AND COLORINGS OF GRAPHS, II",
+            "year": 1970,
+            "citations": 307,
+            "influential_citations": 42,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a48110b80ce954e6e130ba239ac33d07de4d9c65",
+              "doi": "https://doi.org/10.1111/j.1749-6632.1970.tb56474.x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.17191",
+            "ids": {
+              "arxiv": "2511.17191",
+              "s2": "11b394e038510eec57580d6ebccf9bf9674cc054"
+            },
+            "title": "Independent sets and colorings of $K_{t,t,t}$-free graphs",
+            "year": 2025,
+            "citations": 12,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.17191",
+              "pdf": "https://arxiv.org/pdf/2511.17191"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.17730",
+            "ids": {
+              "arxiv": "2603.17730",
+              "doi": "10.48550/arxiv.2603.17730",
+              "s2": "125e215c283cbac77acc3aede3a8a3906139aa2f"
+            },
+            "title": "Fractional coloring via entropy",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 11,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.17730",
+              "pdf": "https://arxiv.org/pdf/2603.17730",
+              "doi": "https://doi.org/10.48550/arxiv.2603.17730"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.26271",
+            "ids": {
+              "arxiv": "2607.26271",
+              "doi": "10.48550/arxiv.2607.26271",
+              "s2": "95c5328a924d8b90831dc999d6406e67e3e336b6"
+            },
+            "title": "Sharp bounds for the fractional chromatic number of high-girth d-degenerate graphs",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 8,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.26271",
+              "pdf": "https://arxiv.org/pdf/2607.26271",
+              "doi": "https://doi.org/10.48550/arxiv.2607.26271"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.04654",
+            "ids": {
+              "arxiv": "2609.04654",
+              "s2": "0ba92144d5b38cc181bca4f81d820c0328011ea7"
+            },
+            "title": "Random independent sets and local sparsity",
+            "year": 2026,
+            "citations": 4,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.04654",
+              "pdf": "https://arxiv.org/pdf/2609.04654"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.02483",
+            "ids": {
+              "arxiv": "2611.02483",
+              "s2": "ec839b7b4edcd0dcebc56e0f7a4ed1f889097981"
+            },
+            "title": "Large independent sets via neighborhood block dynamics, Glauber dynamics, and local occupancy",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.02483",
+              "pdf": "https://arxiv.org/pdf/2611.02483"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.06499",
+            "ids": {
+              "arxiv": "2610.06499",
+              "s2": "7aad4fa7e9b4d5259c5a1f4cbd223cd5a301ce83"
+            },
+            "title": "Random independent sets in triangle-free and linear Berge-$C_4$-free hypergraphs",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.06499",
+              "pdf": "https://arxiv.org/pdf/2610.06499"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.10978",
+            "ids": {
+              "arxiv": "2609.10978",
+              "s2": "8a1ba53f4b64ff9dfd2fddfe4945cfa8f9740c05"
+            },
+            "title": "Fractional DP-colorings of $d$-degenerate locally sparse graphs",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.10978",
+              "pdf": "https://arxiv.org/pdf/2609.10978"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.01717",
+            "ids": {
+              "arxiv": "2604.01717",
+              "s2": "c7845b8b86f3be30b1746898c5538d89e1dab4b2"
+            },
+            "title": "On the Variance Fraction of the Hard-Core Model on Graphs with Bounded Maximum Degree",
+            "year": 2026,
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.01717",
+              "pdf": "https://arxiv.org/pdf/2604.01717"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.08707",
+            "ids": {
+              "arxiv": "2610.08707",
+              "s2": "93a600fccc51c04bf57aecbcae5b24c80fdd6caa"
+            },
+            "title": "Random independent sets in uncrowded hypergraphs",
+            "year": 2026,
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.08707",
+              "pdf": "https://arxiv.org/pdf/2610.08707"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.18171",
+            "ids": {
+              "arxiv": "2606.18171",
+              "s2": "663beeade3bad275055720df376f0ca8e31792da"
+            },
+            "title": "On independent sets in uncrowded uniform hypergraphs",
+            "year": 2026,
+            "citations": 2,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.18171",
+              "pdf": "https://arxiv.org/pdf/2606.18171"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:1802.03727",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "doi:10.1016/j.jctb.2022.06.002",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:1810.12144",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:2110.05230",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:1811.11806",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:1808.02512",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:2303.01246",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:2410.02437",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:2303.15367",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:1904.05618",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "doi:10.1016/0097-3165(78)90022-5",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "doi:10.4064/cm-3-2-161-162",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "s2:e47f58edd1af4ee6b236d771b1e863920382c45d",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "doi:10.1016/0097-3165(80)90030-8",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1017/fms.2025.10112",
+          "target": "doi:10.1111/j.1749-6632.1970.tb56474.x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.17191",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.17730",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26271",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04654",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.06499",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10978",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.01717",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.18171",
+          "target": "doi:10.1017/fms.2025.10112",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.03727",
+          "target": "arxiv:1808.02512",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.03727",
+          "target": "arxiv:1810.12144",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.03727",
+          "target": "doi:10.1016/0097-3165(80)90030-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1802.03727",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1810.12144",
+          "target": "arxiv:1808.02512",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1810.12144",
+          "target": "arxiv:1802.03727",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1810.12144",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1810.12144",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2110.05230",
+          "target": "arxiv:1808.02512",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2110.05230",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2110.05230",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2110.05230",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1811.11806",
+          "target": "arxiv:1808.02512",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1811.11806",
+          "target": "arxiv:1802.03727",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1811.11806",
+          "target": "doi:10.1016/j.jctb.2022.06.002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1811.11806",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1811.11806",
+          "target": "s2:e47f58edd1af4ee6b236d771b1e863920382c45d",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1811.11806",
+          "target": "doi:10.1016/0097-3165(80)90030-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1811.11806",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1808.02512",
+          "target": "arxiv:1802.03727",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1808.02512",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1808.02512",
+          "target": "arxiv:1810.12144",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1808.02512",
+          "target": "doi:10.1016/0097-3165(80)90030-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1808.02512",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.02437",
+          "target": "arxiv:1811.11806",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.02437",
+          "target": "arxiv:1810.12144",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.15367",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.15367",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2303.15367",
+          "target": "arxiv:1904.05618",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1904.05618",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1904.05618",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1701.09133",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1701.09133",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.17191",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.17191",
+          "target": "doi:10.1016/j.jctb.2022.06.002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.17191",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.17191",
+          "target": "doi:10.1016/0097-3165(80)90030-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.17191",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.17730",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.17730",
+          "target": "doi:10.1016/j.jctb.2022.06.002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.17730",
+          "target": "arxiv:1811.11806",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.17730",
+          "target": "arxiv:2511.17191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.17730",
+          "target": "arxiv:2606.18171",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.17730",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.17730",
+          "target": "arxiv:2607.26271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26271",
+          "target": "arxiv:1802.03727",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26271",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26271",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26271",
+          "target": "arxiv:2603.17730",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26271",
+          "target": "arxiv:2303.15367",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26271",
+          "target": "arxiv:2511.17191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.26271",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04654",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04654",
+          "target": "doi:10.1016/j.jctb.2022.06.002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04654",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04654",
+          "target": "arxiv:1811.11806",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04654",
+          "target": "arxiv:2603.17730",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04654",
+          "target": "arxiv:2607.26271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "arxiv:1811.11806",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "arxiv:2603.17730",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "arxiv:2609.04654",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "arxiv:2511.17191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "doi:10.1016/0097-3165(80)90030-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.02483",
+          "target": "arxiv:2607.26271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.06499",
+          "target": "doi:10.1016/0097-3165(80)90030-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.06499",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.06499",
+          "target": "arxiv:2607.26271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.06499",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.06499",
+          "target": "arxiv:1811.11806",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10978",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10978",
+          "target": "doi:10.1016/j.jctb.2022.06.002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10978",
+          "target": "arxiv:1811.11806",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10978",
+          "target": "arxiv:2603.17730",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10978",
+          "target": "arxiv:2609.04654",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10978",
+          "target": "arxiv:2511.17191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10978",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10978",
+          "target": "arxiv:2607.26271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.01717",
+          "target": "doi:10.1016/j.jctb.2022.06.002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.01717",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.01717",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "doi:10.1006/jctb.1999.1910",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "doi:10.1016/j.jctb.2022.06.002",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "arxiv:1811.11806",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "arxiv:2603.17730",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "arxiv:2610.06499",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "doi:10.1016/0097-3165(80)90030-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "arxiv:2606.18171",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "arxiv:1701.09133",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.08707",
+          "target": "arxiv:2607.26271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.18171",
+          "target": "doi:10.1016/0097-3165(80)90030-8",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.18171",
+          "target": "doi:10.1016/0012-365x(83)90273-x",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.18171",
+          "target": "arxiv:2511.17191",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.18171",
+          "target": "arxiv:1811.11806",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 17,
+      "errors": []
+    }
+  ]
+}

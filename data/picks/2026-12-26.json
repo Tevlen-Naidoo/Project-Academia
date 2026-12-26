@@ -1,0 +1,935 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:00:26.994685Z",
+  "candidates_file": "candidates/2026-12-26.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 0.8014,
+      "adjusted": 0.6812,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9872,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "136 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.41291",
+        "ids": {
+          "arxiv": "2612.41291",
+          "doi": null,
+          "s2": "a16f22d66adcf38e6ab1b39c987227320ea70d66",
+          "openalex": "W7254621708"
+        },
+        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+        "authors": [
+          {
+            "name": "Yuanhang Xiao",
+            "affiliation": null
+          },
+          {
+            "name": "Weijia Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Qiyi Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Dongming Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Zetao Lian",
+            "affiliation": null
+          },
+          {
+            "name": "Ruiqi Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Yuhang Tian",
+            "affiliation": null
+          },
+          {
+            "name": "Haozhe Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Haotian Ren",
+            "affiliation": null
+          },
+          {
+            "name": "Honglin Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Huanxuan Liao",
+            "affiliation": null
+          },
+          {
+            "name": "Zichen Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Xiatao Sun",
+            "affiliation": null
+          },
+          {
+            "name": "Shuo Lu",
+            "affiliation": null
+          },
+          {
+            "name": "Yunyi Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Juanxi Tian",
+            "affiliation": null
+          },
+          {
+            "name": "Runkun Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Liyang Li",
+            "affiliation": null
+          },
+          {
+            "name": "Jianyong Xia",
+            "affiliation": null
+          },
+          {
+            "name": "Guangyue Peng",
+            "affiliation": null
+          },
+          {
+            "name": "Cheng Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Fanjunduo Wei",
+            "affiliation": null
+          },
+          {
+            "name": "Shijie Guo",
+            "affiliation": null
+          },
+          {
+            "name": "Ellis Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Qiuhe Hong",
+            "affiliation": null
+          },
+          {
+            "name": "Yanjie Liang",
+            "affiliation": null
+          },
+          {
+            "name": "Chenxin Li",
+            "affiliation": null
+          },
+          {
+            "name": "Ming Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Shubo Li",
+            "affiliation": null
+          },
+          {
+            "name": "Zequn Xie",
+            "affiliation": null
+          },
+          {
+            "name": "Haoyang Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Guanyu Jiang",
+            "affiliation": null
+          },
+          {
+            "name": "Qiliang Liang",
+            "affiliation": null
+          },
+          {
+            "name": "Shuwen Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Haodong Li",
+            "affiliation": null
+          },
+          {
+            "name": "Zhenheng Tang",
+            "affiliation": null
+          },
+          {
+            "name": "Yanjun Zhao",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Xianpan Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Dubing Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Zihan Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Weijie Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Pyuyi Chufeng Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Yifan Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Hongbo Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Tianfu Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Hongshan Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Junwei He",
+            "affiliation": null
+          },
+          {
+            "name": "Jianye Pang",
+            "affiliation": null
+          },
+          {
+            "name": "Junyi Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Yunhao Zhuang",
+            "affiliation": null
+          },
+          {
+            "name": "Zenghao Guan",
+            "affiliation": null
+          },
+          {
+            "name": "Wei Feng",
+            "affiliation": null
+          },
+          {
+            "name": "Chunji Lv",
+            "affiliation": null
+          },
+          {
+            "name": "Songhan Zuo",
+            "affiliation": null
+          },
+          {
+            "name": "Xinyi Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Yuchen Li",
+            "affiliation": null
+          },
+          {
+            "name": "Xiuyuan Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Zihao Ji",
+            "affiliation": null
+          },
+          {
+            "name": "Muzhen Cai",
+            "affiliation": null
+          },
+          {
+            "name": "Siyuan Liang",
+            "affiliation": null
+          },
+          {
+            "name": "Yuan Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Haoning Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Xuanyi Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Junlong Li",
+            "affiliation": null
+          },
+          {
+            "name": "Wenkui Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Yuzhe Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Liyang Gao",
+            "affiliation": null
+          },
+          {
+            "name": "Quan He",
+            "affiliation": null
+          },
+          {
+            "name": "Siyuan Qiu",
+            "affiliation": null
+          },
+          {
+            "name": "Juntao Li",
+            "affiliation": null
+          },
+          {
+            "name": "Yupu Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Meng Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Ziyi Guo",
+            "affiliation": null
+          },
+          {
+            "name": "Dehan Li",
+            "affiliation": null
+          },
+          {
+            "name": "Jun Feng",
+            "affiliation": null
+          },
+          {
+            "name": "Xiao Cui",
+            "affiliation": null
+          },
+          {
+            "name": "Chenyue Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Junhao Shi",
+            "affiliation": null
+          },
+          {
+            "name": "Bizhe Bai",
+            "affiliation": null
+          },
+          {
+            "name": "Dongyang Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Jialin Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Yuzheng Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Yifan Jiang",
+            "affiliation": null
+          },
+          {
+            "name": "Jiehang Zhong",
+            "affiliation": null
+          },
+          {
+            "name": "Diandian Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Donghao Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Yanzhe Liang",
+            "affiliation": null
+          },
+          {
+            "name": "Chen Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Yucong Sun",
+            "affiliation": null
+          },
+          {
+            "name": "Haojie Hu",
+            "affiliation": null
+          },
+          {
+            "name": "Youxin Jiang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+        "tldr": "3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests, is introduced, a benchmark that follows agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist.",
+        "topics": [
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "dates": {
+          "first_seen": "2026-12-26",
+          "submitted": "2026-12-24",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 136,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.41291",
+          "pdf": "https://arxiv.org/pdf/2612.41291",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-26T09:56:44.599059Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "nlp",
+      "funnel": "fresh",
+      "score": 0.7971,
+      "adjusted": 0.6775,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9799,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "110 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.41450",
+        "ids": {
+          "arxiv": "2612.41450",
+          "doi": null,
+          "s2": "90b282ca609b07c4d983be3fcc36c859167c5099",
+          "openalex": "W7254613981"
+        },
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "authors": [
+          {
+            "name": "Yuxuan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Haoxiang Cao",
+            "affiliation": null
+          },
+          {
+            "name": "Weicheng Gu",
+            "affiliation": null
+          },
+          {
+            "name": "Weichu Xie",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Yiwen Xie",
+            "affiliation": null
+          },
+          {
+            "name": "Zhishang Xiang",
+            "affiliation": null
+          },
+          {
+            "name": "Junwen Miao",
+            "affiliation": null
+          },
+          {
+            "name": "Dingjie Song",
+            "affiliation": null
+          },
+          {
+            "name": "Zining Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Liya Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Jiarong Liang",
+            "affiliation": null
+          },
+          {
+            "name": "Cong Wei",
+            "affiliation": null
+          },
+          {
+            "name": "Rui-Jie Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Ruoxi Ning",
+            "affiliation": null
+          },
+          {
+            "name": "Haohang Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Xuan Lu",
+            "affiliation": null
+          },
+          {
+            "name": "Wenlong Deng",
+            "affiliation": null
+          },
+          {
+            "name": "Jingzhe Ding",
+            "affiliation": null
+          },
+          {
+            "name": "Yifu Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Zehao Jin",
+            "affiliation": null
+          },
+          {
+            "name": "Zelin Zhao",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Yu",
+            "affiliation": null
+          },
+          {
+            "name": "Shukai Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Siwei Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Zhiheng Lyu",
+            "affiliation": null
+          },
+          {
+            "name": "Jiajun Shi",
+            "affiliation": null
+          },
+          {
+            "name": "Yu Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Yueyang Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Yuxuan Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Jingyuan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Han Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Penghui Du",
+            "affiliation": null
+          },
+          {
+            "name": "Xingwei Qu",
+            "affiliation": null
+          },
+          {
+            "name": "Haodong Duan",
+            "affiliation": null
+          },
+          {
+            "name": "Ziyang Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Cheng Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Jun Feng",
+            "affiliation": null
+          },
+          {
+            "name": "Yuyu Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Mohan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaoyu Shen",
+            "affiliation": null
+          },
+          {
+            "name": "Yaxin Du",
+            "affiliation": null
+          },
+          {
+            "name": "Chengyi Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Zhiling Yan",
+            "affiliation": null
+          },
+          {
+            "name": "Yuwen Li",
+            "affiliation": null
+          },
+          {
+            "name": "Haotian Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Xian Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Jiajun Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Shaoyong Li",
+            "affiliation": null
+          },
+          {
+            "name": "Yipeng Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Zhengkang Guo",
+            "affiliation": null
+          },
+          {
+            "name": "Tuney Zheng",
+            "affiliation": null
+          },
+          {
+            "name": "Jian Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Yuhao Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Chenghua Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Ge Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Dongfu Jiang",
+            "affiliation": null
+          },
+          {
+            "name": "Ping Nie",
+            "affiliation": null
+          },
+          {
+            "name": "Rui Meng",
+            "affiliation": null
+          },
+          {
+            "name": "Wenhu Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Shen Yan",
+            "affiliation": null
+          },
+          {
+            "name": "Kelsey R. Allen",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+        "tldr": "RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks.",
+        "topics": [
+          "nlp",
+          "ml",
+          "ai"
+        ],
+        "source_categories": [
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-26",
+          "submitted": "2026-12-24",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 110,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.41450",
+          "pdf": "https://arxiv.org/pdf/2612.41450",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-26T09:56:44.599059Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "graph-theory",
+      "funnel": "waves",
+      "score": 0.789,
+      "adjusted": 0.6706,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5857,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9286,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "17 citations, about 1 a month · Published in Forum of Mathematics, Sigma",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.1017/fms.2025.10112",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.1017/fms.2025.10112",
+          "s2": "735852704909712450f91417cd21888233ae03da",
+          "openalex": "W4414518855"
+        },
+        "title": "Random independent sets in triangle-free graphs",
+        "authors": [
+          {
+            "name": "Anders Martinsson",
+            "affiliation": null
+          },
+          {
+            "name": "Raphael Steiner",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We establish several new results on the existence of probability distributions on the independent sets in triangle-free graphs where each vertex is present with a given probability. This setting was introduced and studied under the name of “fractional coloring with local demands” by Kelly and Postle and is closely related to the well-studied fractional chromatic number of graphs. Our first main result strengthens Shearer’s classic bound on independence number, proving that for every triangle-free graph G there exists a distribution over independent sets where each vertex v appears with probability $(1-o(1))\\frac {\\ln d_G(v)}{d_G(v)}$, resolving a conjecture by Kelly and Postle. This in turn implies new upper bounds on the fractional chromatic number of triangle-free graphs with a prescribed number of vertices or edges, which resolves a conjecture by Cames van Batenburg et al. and addresses yet another one by the same authors. Our second main result resolves Harris’ conjecture on triangle-free d -degenerate graphs, showing that such graphs have fractional chromatic number at most $(4+o(1))\\frac {d}{\\ln d}$. As previously observed by various authors, this in turn has several interesting consequences. A notable example is that every triangle-free graph with minimum degree d contains a bipartite induced subgraph of minimum degree $\\Omega (\\log d)$. This settles a conjecture by Esperet, Kang, and Thomassé. The main technique employed to obtain our results is the analysis of carefully designed random processes on vertex-weighted triangle-free graphs that preserve weights in expectation. The analysis of these processes yields weighted generalizations of the aforementioned results that may be of independent interest.",
+        "tldr": null,
+        "topics": [
+          "graph-theory",
+          "theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-26",
+          "submitted": null,
+          "published": "2025-09-25"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Forum of Mathematics, Sigma",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 17,
+          "influential": 9,
+          "last_12_months": 20,
+          "per_month": 1.132,
+          "by_year": {
+            "2026": 20,
+            "2025": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.1017/fms.2025.10112",
+          "pdf": null,
+          "doi": "https://doi.org/10.1017/fms.2025.10112",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-26T09:56:44.599059Z"
+      }
+    }
+  ]
+}

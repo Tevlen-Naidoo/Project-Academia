@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:00:31.424850Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.41291",
+      "pick_title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "source": "s2",
+      "references_seen": 27,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2608.21833",
+            "ids": {
+              "arxiv": "2608.21833",
+              "doi": "10.48550/arxiv.2608.21833",
+              "s2": "0ad48e2881ab7dddd64cb5bacb9f6fa06359fb42"
+            },
+            "title": "GameXpert-Bench: How Far Are Coding Agents from Expert Game Development?",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 21,
+            "influential_citations": 1,
+            "is_review": false,
+            "tldr": "GameXpert-Bench is introduced, which operationalizes the three lifecycle stages of game development with a coding agent as three complementary benchmark tracks, and finds current agents are more reliable at producing playable foundations and implementing explicit requirements than at discovering defects, verifying runtime behavior, and preserving functionality across changes.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.21833",
+              "pdf": "https://arxiv.org/pdf/2608.21833",
+              "doi": "https://doi.org/10.48550/arxiv.2608.21833"
+            }
+          },
+          "label": "background",
+          "score": 4.224,
+          "reasons": [
+            "Influential reference for this paper",
+            "21 citations"
+          ],
+          "quote": "GameXpert GameOpt [Chen et al., 2026a] A game after six requests Accumulated requirements at delivery.",
+          "supports": [
+            "arxiv:2612.41291"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2602.11103",
+            "ids": {
+              "arxiv": "2602.11103",
+              "doi": "10.48550/arxiv.2602.11103",
+              "s2": "dad94952d180a360552c2b6d8bda9efd77853d32"
+            },
+            "title": "GameDevBench: Evaluating Agentic Capabilities Through Game Development",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 57,
+            "influential_citations": 3,
+            "is_review": true,
+            "tldr": "This work presents GameDevBench, the first benchmark for evaluating agents on game development tasks, and introduces two simple image- and video-based feedback mechanisms for agents that consistently improve performance, increasing GPT-5.4's performance.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2602.11103",
+              "pdf": "https://arxiv.org/pdf/2602.11103",
+              "doi": "https://doi.org/10.48550/arxiv.2602.11103"
+            }
+          },
+          "label": "background",
+          "score": 2.212,
+          "reasons": [
+            "57 citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "Existing benchmarks such as GameDevBench and GameCraft-Bench [Chi et al., 2026a, Luo et al., 2026] use fixed requirements.",
+          "supports": [
+            "arxiv:2612.41291"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.17861",
+            "ids": {
+              "arxiv": "2606.17861",
+              "doi": "10.48550/arxiv.2606.17861",
+              "s2": "8cb45ae5a462dae4dfdbaefe1159b3fa8e321b5d"
+            },
+            "title": "GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 50,
+            "influential_citations": 17,
+            "is_review": false,
+            "tldr": "This work proposes an interaction-grounded evaluation framework that assesses executable gameplay through replayed demonstrations and rubric-guided multimodal judging, and instantiates this framework as GameCraft-Bench, a benchmark comprising 140 Godot tasks across 15 game families.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.17861",
+              "pdf": "https://arxiv.org/pdf/2606.17861",
+              "doi": "https://doi.org/10.48550/arxiv.2606.17861"
+            }
+          },
+          "label": "background",
+          "score": 1.994,
+          "reasons": [
+            "50 citations"
+          ],
+          "quote": "Existing benchmarks such as GameDevBench and GameCraft-Bench [Chi et al., 2026a, Luo et al., 2026] use fixed requirements.",
+          "supports": [
+            "arxiv:2612.41291"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.41450",
+      "pick_title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "s2",
+      "references_seen": 37,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2601.11868",
+            "ids": {
+              "arxiv": "2601.11868",
+              "doi": "10.48550/arxiv.2601.11868",
+              "s2": "ef0fcf2f99c74918ceed21f529c1b99f782ac33e"
+            },
+            "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 968,
+            "influential_citations": 299,
+            "is_review": false,
+            "tldr": "Terminal-Bench 2.0 is presented: a carefully curated hard benchmark composed of 89 tasks in computer terminal environments inspired by problems from real workflows and shows that frontier models and agents score less than 65\\% on the benchmark and conducts an error analysis to identify areas for model and agent improvement.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.11868",
+              "pdf": "https://arxiv.org/pdf/2601.11868",
+              "doi": "https://doi.org/10.48550/arxiv.2601.11868"
+            }
+          },
+          "label": "background",
+          "score": 6.628,
+          "reasons": [
+            "Influential reference for this paper",
+            "968 citations"
+          ],
+          "quote": "RSIB ENCH comprises 100 verifier-backed tasks drawn from Terminal-Bench 2.1 (Merrill et al., 2026), EdgeBench (Zhu et al., 2026), DeepSWE (Huang et al., 2026b), and ScienceAgent-Bench (Chen et al., 2025).",
+          "supports": [
+            "arxiv:2612.41450"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.05080",
+            "ids": {
+              "arxiv": "2410.05080",
+              "doi": "10.48550/arxiv.2410.05080",
+              "s2": "45b7c7448768b51b6dbd9b76495c9cd9d110bd91"
+            },
+            "title": "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 400,
+            "influential_citations": 34,
+            "is_review": true,
+            "tldr": "This work calls for rigorous assessment of agents on individual tasks in a scientific workflow before making bold claims on end-to-end automation, and presents ScienceAgentBench, a new benchmark for evaluating language agents for data-driven scientific discovery.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.05080",
+              "pdf": "https://arxiv.org/pdf/2410.05080",
+              "doi": "https://doi.org/10.48550/arxiv.2410.05080"
+            }
+          },
+          "label": "background",
+          "score": 6.355,
+          "reasons": [
+            "Influential reference for this paper",
+            "400 citations",
+            "Survey: a good entry point"
+          ],
+          "quote": "RSIB ENCH comprises 100 verifier-backed tasks drawn from Terminal-Bench 2.1 (Merrill et al., 2026), EdgeBench (Zhu et al., 2026), DeepSWE (Huang et al., 2026b), and ScienceAgent-Bench (Chen et al., 2025).",
+          "supports": [
+            "arxiv:2612.41450"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.09498",
+            "ids": {
+              "arxiv": "2606.09498",
+              "doi": "10.48550/arxiv.2606.09498",
+              "s2": "4dec5269852e0efd76770601dc96271ab8dfb24c"
+            },
+            "title": "Self-Harness: Harnesses That Improve Themselves",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 185,
+            "influential_citations": 14,
+            "is_review": false,
+            "tldr": "Self-Harness is introduced, a new paradigm in which an LLM-based agent improves its own operating harness, without relying on human engineers or stronger external agents, and is suggested a path toward LLM-based agents that are not merely shaped by their harnesses, but can also participate in reshaping them.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.09498",
+              "pdf": "https://arxiv.org/pdf/2606.09498",
+              "doi": "https://doi.org/10.48550/arxiv.2606.09498"
+            }
+          },
+          "label": "background",
+          "score": 5.404,
+          "reasons": [
+            "Influential reference for this paper",
+            "185 citations"
+          ],
+          "quote": "Evaluation boundaries also matter: Self-Harness uses its held-out split for regression-based acceptance, even though those task traces are hidden from the proposer (Zhang et al., 2026a).",
+          "supports": [
+            "arxiv:2612.41450"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "doi:10.1017/fms.2025.10112",
+      "pick_title": "Random independent sets in triangle-free graphs",
+      "source": "s2",
+      "references_seen": 46,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1016/0012-365x(83)90273-x",
+            "ids": {
+              "doi": "10.1016/0012-365x(83)90273-x",
+              "s2": "f9c4f1876d78c9d8f31f813c7c03cd652e30fa62"
+            },
+            "title": "A note on the independence number of triangle-free graphs",
+            "year": 1983,
+            "venue": "Discrete Mathematics",
+            "citations": 331,
+            "influential_citations": 53,
+            "is_review": false,
+            "tldr": "This note gives a simple proof that @a >= n (d ln d - d + 1)/(d - 1)^2 and considers what happens when G contains a limited number of triangles.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/f9c4f1876d78c9d8f31f813c7c03cd652e30fa62",
+              "doi": "https://doi.org/10.1016/0012-365x(83)90273-x"
+            }
+          },
+          "label": "background",
+          "score": 5.883,
+          "reasons": [
+            "Influential reference for this paper",
+            "331 citations"
+          ],
+          "quote": "By a result of Bollobás [11], it is known that Shearer’s bounds are tight up to a multiplicative factor of 2.",
+          "supports": [
+            "doi:10.1017/fms.2025.10112"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1006/jctb.1999.1910",
+            "ids": {
+              "doi": "10.1006/jctb.1999.1910",
+              "s2": "5b9a24be189d9ed561fc87d27bd86b67b11cfa2a"
+            },
+            "title": "Coloring Graphs with Sparse Neighborhoods",
+            "year": 1999,
+            "venue": "J. Comb. Theory B",
+            "citations": 259,
+            "influential_citations": 37,
+            "is_review": false,
+            "tldr": "It is shown that the chromatic number of any graph with maximum degree d in which the number of edges in the induced subgraph on the set of all neighbors of any vertex does not exceed d2/f is at most O(d/logf).",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5b9a24be189d9ed561fc87d27bd86b67b11cfa2a",
+              "doi": "https://doi.org/10.1006/jctb.1999.1910"
+            }
+          },
+          "label": "background",
+          "score": 5.722,
+          "reasons": [
+            "Influential reference for this paper",
+            "259 citations"
+          ],
+          "quote": "Several interesting strengthenings and generalizations of Johansson’s and Molloy’s results have been proved in the literature, see, for example, [15, 4, 5, 6, 8, 12, 13, 19, 35, 36, 49] for some selected examples.",
+          "supports": [
+            "doi:10.1017/fms.2025.10112"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1802.03727",
+            "ids": {
+              "arxiv": "1802.03727",
+              "doi": "10.1017/s0963548319000026",
+              "s2": "837a7f7e5cb37868ae1f82964d3b11cfd5df8df7"
+            },
+            "title": "Separation Choosability and Dense Bipartite Induced Subgraphs",
+            "year": 2018,
+            "venue": "Combinatorics, probability & computing",
+            "citations": 33,
+            "influential_citations": 9,
+            "is_review": false,
+            "tldr": "It is shown for bipartite graphs that separation choosability increases with (the logarithm of) the minimum degree, and strengthens results of Molloy and Thron and, partially, of Alon.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1802.03727",
+              "pdf": "https://arxiv.org/pdf/1802.03727",
+              "doi": "https://doi.org/10.1017/s0963548319000026"
+            }
+          },
+          "label": "background",
+          "score": 4.725,
+          "reasons": [
+            "Influential reference for this paper",
+            "33 citations"
+          ],
+          "quote": "We refer to [30, Theorem 3.1] for further details on the calculations.",
+          "supports": [
+            "doi:10.1017/fms.2025.10112"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
