@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:20:15.761034Z",
+  "candidates_file": "candidates/2026-12-27.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.7289,
+      "adjusted": 0.7289,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.7727,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.95,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in IEEE Robotics and Automation Letters · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.40285",
+        "ids": {
+          "arxiv": "2612.40285",
+          "doi": "10.1109/LRA.2025.3598666",
+          "s2": "d844a2740643d1f9c24174e9e3887c944ba79511",
+          "openalex": "W4413157325"
+        },
+        "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+        "authors": [
+          {
+            "name": "Yifan Guo",
+            "affiliation": null
+          },
+          {
+            "name": "Kartik A. Pant",
+            "affiliation": null
+          },
+          {
+            "name": "Inseok Hwang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "The secure operation of Unmanned Aerial Vehicle (UAV) systems requires assurance of safety and reliability. However, their security aspect can be challenged by various unexpected anomalies, which can significantly compromise a UAV's performance or lead to catastrophic failures. The UAV's runtime safety assurance in dynamic environments remains an open problem. To address this challenge, we propose a novel physics-informed anomaly detection framework called Physics-informed Prediction for Detection (PIPD) and instantiate the framework into two specific models, PIPD$_{\\text{all}}$ and PIPD$_{\\text{res}}$. The proposed framework efficiently integrates the knowledge of physical dynamics into a deep anomaly detection model, exhibiting significantly better detection accuracies and a superior generalization ability to unseen anomalies. Unlike typical physics-informed frameworks, which often sharpen the loss landscape, our framework further smoothens it, thereby facilitating an efficient training process. We validate our framework using emulated Global Navigation Satellite System (GNSS) spoofing attacks with linear and sinusoidal profiles, which are covered under different noise levels. The simulation results present a performance improvement of up to 17.77% in the ROC-AUC score of our models compared to the baselines. Through real-world experiments, we confirm the effectiveness of our framework against multi-noise GNSS spoofing attacks and extend our validation to other complex scenarios, including aperiodic GNSS attacks and wind disturbance.",
+        "tldr": "A novel physics-informed anomaly detection framework called Physics-informed Prediction for Detection (PIPD) is proposed and instantiate the framework into two specific models, PIPDall and PIPDres, exhibiting significantly better detection accuracies and a superior generalization ability to unseen anomalies.",
+        "topics": [
+          "robotics",
+          "ml",
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-27",
+          "submitted": "2026-12-24",
+          "published": "2025-10-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "IEEE Robotics and Automation Letters",
+          "venue_type": null,
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 4,
+          "influential": 1,
+          "last_12_months": 3,
+          "per_month": 0.269,
+          "by_year": {
+            "2026": 3,
+            "2025": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.40285",
+          "pdf": "https://arxiv.org/pdf/2612.40285",
+          "doi": "https://doi.org/10.1109/LRA.2025.3598666",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-27T10:15:36.221889Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "waves",
+      "score": 0.7576,
+      "adjusted": 0.644,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9595,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9583,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "436 citations, about 38 a month · 81 influential citations",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2601.04720",
+        "ids": {
+          "arxiv": "2601.04720",
+          "doi": null,
+          "s2": "d7ff3693d6d8f5e695334e7a19ac0591242e3a0c",
+          "openalex": "W7120003758"
+        },
+        "title": "Qwen3-VL-Embedding and Qwen3-VL-Reranker: A Unified Framework for State-of-the-Art Multimodal Retrieval and Ranking",
+        "authors": [
+          {
+            "name": "Mingxin Li",
+            "affiliation": null
+          },
+          {
+            "name": "Yanzhao Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Dingkun Long",
+            "affiliation": null
+          },
+          {
+            "name": "Keqin Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Sibo Song",
+            "affiliation": null
+          },
+          {
+            "name": "Shuai Bai",
+            "affiliation": null
+          },
+          {
+            "name": "Zhibo Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Pengjun Xie",
+            "affiliation": null
+          },
+          {
+            "name": "An Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Dayiheng Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Jingren Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Junyang Lin",
+            "affiliation": null
+          }
+        ],
+        "abstract": "In this report, we introduce the Qwen3-VL-Embedding and Qwen3-VL-Reranker model series, the latest extensions of the Qwen family built on the Qwen3-VL foundation model. Together, they provide an end-to-end pipeline for high-precision multimodal search by mapping diverse modalities, including text, images, document images, and video, into a unified representation space. The Qwen3-VL-Embedding model employs a multi-stage training paradigm, progressing from large-scale contrastive pre-training to reranking model distillation, to generate semantically rich high-dimensional vectors. It supports Matryoshka Representation Learning, enabling flexible embedding dimensions, and handles inputs up to 32k tokens. Complementing this, Qwen3-VL-Reranker performs fine-grained relevance estimation for query-document pairs using a cross-encoder architecture with cross-attention mechanisms. Both model series inherit the multilingual capabilities of Qwen3-VL, supporting more than 30 languages, and are released in $\\textbf{2B}$ and $\\textbf{8B}$ parameter sizes to accommodate diverse deployment requirements. Empirical evaluations demonstrate that the Qwen3-VL-Embedding series achieves state-of-the-art results across diverse multimodal embedding evaluation benchmarks. Specifically, Qwen3-VL-Embedding-8B attains an overall score of $\\textbf{77.8}$ on MMEB-V2, ranking first among all models (as of January 8, 2025). This report presents the architecture, training methodology, and practical capabilities of the series, demonstrating their effectiveness on various multimodal retrieval tasks, including image-text retrieval, visual question answering, and video-text matching.",
+        "tldr": "The Qwen3-VL-Embedding and Qwen3-VL-Reranker model series provide an end-to-end pipeline for high-precision multimodal search by mapping diverse modalities, including text, images, document images, and video, into a unified representation space.",
+        "topics": [
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-27",
+          "submitted": "2026-01-08",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 436,
+          "influential": 81,
+          "last_12_months": 486,
+          "per_month": 37.597,
+          "by_year": {
+            "2026": 486,
+            "2025": 4
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2601.04720",
+          "pdf": "https://arxiv.org/pdf/2601.04720",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-27T10:15:36.221889Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "waves",
+      "score": 0.7411,
+      "adjusted": 0.6299,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9151,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9904,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "833 citations, about 89 a month · 285 influential citations",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2603.16666",
+        "ids": {
+          "arxiv": "2603.16666",
+          "doi": null,
+          "s2": "b5be12ccbb037be57a1dbc03fbd43d379170055f",
+          "openalex": "W7138923929"
+        },
+        "title": "Fast-WAM: Do World Action Models Need Test-time Future Imagination?",
+        "authors": [
+          {
+            "name": "Tianyuan Yuan",
+            "affiliation": null
+          },
+          {
+            "name": "Zibin Dong",
+            "affiliation": null
+          },
+          {
+            "name": "Yicheng Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Hang Zhao",
+            "affiliation": null
+          }
+        ],
+        "abstract": "World Action Models (WAMs) have emerged as a promising alternative to Vision-Language-Action (VLA) models for embodied control because they explicitly model how visual observations may evolve under action. Most existing WAMs follow an imagine-then-execute paradigm, incurring substantial test-time latency from iterative video denoising, yet it remains unclear whether explicit future imagination is actually necessary for strong action performance. In this paper, we ask whether WAMs need explicit future imagination at test time, or whether their benefit comes primarily from video modeling during training. We disentangle the role of video modeling during training from explicit future generation during inference by proposing \\textbf{Fast-WAM}, a WAM architecture that retains video co-training during training but skips future prediction at test time. We further instantiate several Fast-WAM variants to enable a controlled comparison of these two factors. Across these variants, we find that Fast-WAM remains competitive with imagine-then-execute variants, while removing video co-training causes a much larger performance drop. Empirically, Fast-WAM achieves competitive results with state-of-the-art methods both on simulation benchmarks (LIBERO and RoboTwin) and real-world tasks, without embodied pretraining. It runs in real time with 190ms latency, over 4$\\times$ faster than existing imagine-then-execute WAMs. These results suggest that the main value of video prediction in WAMs may lie in improving world representations during training rather than generating future observations at test time. Project page: https://yuantianyuan01.github.io/FastWAM/",
+        "tldr": "The proposed Fast-WAM architecture, a WAM architecture that retains video co-training during training but skips future prediction at test time, suggests that the main value of video prediction in WAMs may lie in improving world representations during training rather than generating future observations at test time.",
+        "topics": [
+          "ml",
+          "ai",
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-27",
+          "submitted": "2026-03-17",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 833,
+          "influential": 285,
+          "last_12_months": 905,
+          "per_month": 88.97,
+          "by_year": {
+            "2026": 905,
+            "2025": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2603.16666",
+          "pdf": "https://arxiv.org/pdf/2603.16666",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-27T10:15:36.221889Z"
+      }
+    }
+  ]
+}

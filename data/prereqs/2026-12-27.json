@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:20:20.013412Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.40285",
+      "pick_title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+      "source": "s2",
+      "references_seen": 35,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:1906.02694",
+            "ids": {
+              "arxiv": "1906.02694",
+              "doi": "10.48550/arxiv.1906.02694",
+              "s2": "4c1abd8969fc1c360f50373f6552bcfb3cc408b7"
+            },
+            "title": "Deep Semi-Supervised Anomaly Detection",
+            "year": 2019,
+            "venue": "International Conference on Learning Representations",
+            "citations": 781,
+            "influential_citations": 120,
+            "is_review": false,
+            "tldr": "This work presents Deep SAD, an end-to-end deep methodology for general semi-supervised anomaly detection, and introduces an information-theoretic framework for deep anomaly detection based on the idea that the entropy of the latent distribution for normal data should be lower than the entropy the anomalous distribution, which can serve as a theoretical interpretation for the method.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1906.02694",
+              "pdf": "https://arxiv.org/pdf/1906.02694",
+              "doi": "https://doi.org/10.48550/arxiv.1906.02694"
+            }
+          },
+          "label": "background",
+          "score": 6.356,
+          "reasons": [
+            "Influential reference for this paper",
+            "781 citations"
+          ],
+          "quote": "Some works crafttheiralgorithmsinasemi-supervisedlearningenvironment, providinganefﬁcientwaytoincorporatelabelinformationand makinganomalydatasamplesbeneﬁcialformodeltraining[15], [19],[20].",
+          "supports": [
+            "arxiv:2612.40285"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.13239",
+            "ids": {
+              "arxiv": "2307.13239",
+              "doi": "10.1016/j.ipm.2023.103459",
+              "s2": "1922cfc82f3d3817b7dcca95adb609c607525979"
+            },
+            "title": "RoSAS: Deep Semi-Supervised Anomaly Detection with Contamination-Resilient Continuous Supervision",
+            "year": 2023,
+            "venue": "Information Processing & Management",
+            "citations": 59,
+            "influential_citations": 5,
+            "is_review": false,
+            "tldr": "This paper proposes a novel semi-supervised anomaly detection method, which devises a mass interpolation method to diffuse the abnormality of labeled anomalies, thereby creating new data samples labeled with continuous abnormal degrees.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.13239",
+              "pdf": "https://arxiv.org/pdf/2307.13239",
+              "doi": "https://doi.org/10.1016/j.ipm.2023.103459"
+            }
+          },
+          "label": "background",
+          "score": 4.812,
+          "reasons": [
+            "Influential reference for this paper",
+            "59 citations"
+          ],
+          "quote": "GNSS spooﬁng is a representative case of UAV anomaly since it is the most common cyberattack against UAVs and can be designed in a stealthy manner [3].",
+          "supports": [
+            "arxiv:2612.40285"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iros.2004.1389727",
+            "ids": {
+              "doi": "10.1109/iros.2004.1389727",
+              "s2": "df0295715f8b43a8cbaa19f74a3dceb06e610eaf"
+            },
+            "title": "Design and use paradigms for Gazebo, an open-source multi-robot simulator",
+            "year": 2004,
+            "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+            "citations": 4103,
+            "influential_citations": 356,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/df0295715f8b43a8cbaa19f74a3dceb06e610eaf",
+              "doi": "https://doi.org/10.1109/iros.2004.1389727"
+            }
+          },
+          "label": "background",
+          "score": 4.167,
+          "reasons": [
+            "4.1k citations"
+          ],
+          "quote": "Index Terms —Anomaly detection, deep learning.",
+          "supports": [
+            "arxiv:2612.40285"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2601.04720",
+      "pick_title": "Qwen3-VL-Embedding and Qwen3-VL-Reranker: A Unified Framework for State-of-the-Art Multimodal Retrieval and Ranking",
+      "source": "s2",
+      "references_seen": 43,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2511.21631",
+            "ids": {
+              "arxiv": "2511.21631",
+              "doi": "10.48550/arxiv.2511.21631",
+              "s2": "15538df854dd33351dfb5cefd7e8f3340c8936c3"
+            },
+            "title": "Qwen3-VL Technical Report",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 4554,
+            "influential_citations": 872,
+            "is_review": false,
+            "tldr": "Qwen3-VL is introduced, the most capable vision-language model in the Qwen series to date, achieving superior performance across a broad range of multimodal benchmarks, and three key upgrades are introduced, including an enhanced interleaved-MRoPE for stronger spatial-temporal modeling across images and video.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.21631",
+              "pdf": "https://arxiv.org/pdf/2511.21631",
+              "doi": "https://doi.org/10.48550/arxiv.2511.21631"
+            }
+          },
+          "label": "background",
+          "score": 7.397,
+          "reasons": [
+            "Influential reference for this paper",
+            "4.6k citations"
+          ],
+          "quote": "As the development of foundation models accelerates, multimodal pre-trained vision-language models (VLMs) such as Qwen-VL (Wang et al., 2024b; Bai et al., 2025) and GPT-4o (Hurst et al., 2024) have achieved unprecedented success in multimodal comprehension.",
+          "supports": [
+            "arxiv:2601.04720"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1308.3432",
+            "ids": {
+              "arxiv": "1308.3432",
+              "doi": "10.48550/arxiv.1308.3432",
+              "s2": "62c76ca0b2790c34e85ba1cce09d47be317c7235"
+            },
+            "title": "Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation",
+            "year": 2013,
+            "venue": "arXiv.org",
+            "citations": 4806,
+            "influential_citations": 406,
+            "is_review": false,
+            "tldr": "This work considers a small-scale version of {\\em conditional computation}, where sparse stochastic units form a distributed representation of gaters that can turn off in combinatorially many ways large chunks of the computation performed in the rest of the neural network.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1308.3432",
+              "pdf": "https://arxiv.org/pdf/1308.3432",
+              "doi": "https://doi.org/10.48550/arxiv.1308.3432"
+            }
+          },
+          "label": "background",
+          "score": 7.25,
+          "reasons": [
+            "Influential reference for this paper",
+            "4.8k citations"
+          ],
+          "quote": "STEP 1 - Visual Analysis (less or equal than 300 {language} words) - General overview of the video content.",
+          "supports": [
+            "arxiv:2601.04720"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1902.08153",
+            "ids": {
+              "arxiv": "1902.08153",
+              "doi": "10.48550/arxiv.1902.08153",
+              "s2": "dc160709bbe528b506a37ead334f60d258413357"
+            },
+            "title": "Learned Step Size Quantization",
+            "year": 2019,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1265,
+            "influential_citations": 234,
+            "is_review": false,
+            "tldr": "This work introduces a novel means to estimate and scale the task loss gradient at each weight and activation layer's quantizer step size, such that it can be learned in conjunction with other network parameters.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1902.08153",
+              "pdf": "https://arxiv.org/pdf/1902.08153",
+              "doi": "https://doi.org/10.48550/arxiv.1902.08153"
+            }
+          },
+          "label": "background",
+          "score": 6.667,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.3k citations"
+          ],
+          "quote": "Quantization-Aware Training (QAT) Storing embeddings with lower numerical precision (int8 or binary) can further reduce both storage and compute overhead.",
+          "supports": [
+            "arxiv:2601.04720"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2603.16666",
+      "pick_title": "Fast-WAM: Do World Action Models Need Test-time Future Imagination?",
+      "source": "s2",
+      "references_seen": 32,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2506.18088",
+            "ids": {
+              "arxiv": "2506.18088",
+              "doi": "10.48550/arxiv.2506.18088",
+              "s2": "1002f84d1b487e49d3bc2d353dfb77e1495d3c58"
+            },
+            "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 1174,
+            "influential_citations": 623,
+            "is_review": false,
+            "tldr": "An expert data synthesis pipeline that leverages multimodal language models (MLLMs) and simulation-in-the-loop refinement to automatically generate task-level execution code and highlights the effectiveness of RoboTwin 2.0 in strengthening sim-to-real transfer and robustness to environmental variations.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.18088",
+              "pdf": "https://arxiv.org/pdf/2506.18088",
+              "doi": "https://doi.org/10.48550/arxiv.2506.18088"
+            }
+          },
+          "label": "background",
+          "score": 6.854,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.2k citations"
+          ],
+          "quote": "We evaluate Fast-WAM and its variants on both simulation benchmarks, namely LIBERO [37] and RoboTwin 2.0 [38], as well as on a real-world manipulation task.",
+          "supports": [
+            "arxiv:2603.16666"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.21998",
+            "ids": {
+              "arxiv": "2601.21998",
+              "doi": "10.48550/arxiv.2601.21998",
+              "s2": "fede426322c5c40242f6642b816caa8adf782676"
+            },
+            "title": "Causal World Modeling for Robot Control",
+            "year": 2026,
+            "venue": "Robotics",
+            "citations": 684,
+            "influential_citations": 172,
+            "is_review": false,
+            "tldr": "LingBot-VA is introduced, an autoregressive diffusion framework that learns frame prediction and policy execution simultaneously, and shows significant promise in long-horizon manipulation, data efficiency in post-training, and strong generalizability to novel configurations.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.21998",
+              "pdf": "https://arxiv.org/pdf/2601.21998",
+              "doi": "https://doi.org/10.48550/arxiv.2601.21998"
+            }
+          },
+          "label": "background",
+          "score": 6.388,
+          "reasons": [
+            "Influential reference for this paper",
+            "684 citations"
+          ],
+          "quote": "Recent methods further scale this idea by jointly modeling future video and robot actions in a unified framework [6, 2, 32, 33, 1, 3, 5, 4].",
+          "supports": [
+            "arxiv:2603.16666"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.09246",
+            "ids": {
+              "arxiv": "2406.09246",
+              "doi": "10.48550/arxiv.2406.09246",
+              "s2": "8f9ceb5ffad8e7a066dfc9d9aaa5153b714740ee"
+            },
+            "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+            "year": 2024,
+            "venue": "Conference on Robot Learning",
+            "citations": 5474,
+            "influential_citations": 682,
+            "is_review": false,
+            "tldr": "OpenVLA, a 7B-parameter open-source VLA trained on a diverse collection of 970k real-world robot demonstrations, is introduced and it is shown that it can effectively fine-tune OpenVLA for new settings, with especially strong generalization results in multi-task environments involving multiple objects and strong language grounding abilities.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.09246",
+              "pdf": "https://arxiv.org/pdf/2406.09246",
+              "doi": "https://doi.org/10.48550/arxiv.2406.09246"
+            }
+          },
+          "label": "background",
+          "score": 4.408,
+          "reasons": [
+            "5.5k citations"
+          ],
+          "quote": "Recent progress in embodied foundation models has been driven by Vision-Language-Action (VLA) policies, which directly map visual observations and language instructions to robot actions using large pretrained vision-language backbones [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19].",
+          "supports": [
+            "arxiv:2603.16666"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
