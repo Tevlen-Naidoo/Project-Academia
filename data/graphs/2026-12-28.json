@@ -1,0 +1,1602 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T11:33:13.207060Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2508.20721",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2508.20721",
+            "ids": {
+              "arxiv": "2508.20721",
+              "doi": "10.1103/wq57-sjt2",
+              "s2": "20a77a9e36238377294d167091355e6e910ed06a",
+              "openalex": "W4417212323"
+            },
+            "title": "Upper limits on the isotropic gravitational-wave background from the first part of LIGO, Virgo, and KAGRA’s fourth observing run",
+            "year": 2026,
+            "venue": "Physical Review D",
+            "citations": 48,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.20721",
+              "pdf": "https://arxiv.org/pdf/2508.20721",
+              "doi": "https://doi.org/10.1103/wq57-sjt2"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "s2:642063b1a7b12e47d913b255c63bd179239c2c8a",
+            "ids": {
+              "s2": "642063b1a7b12e47d913b255c63bd179239c2c8a"
+            },
+            "title": "The LIGO Scientific Collaboration",
+            "year": 2015,
+            "citations": 1367,
+            "influential_citations": 235,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/642063b1a7b12e47d913b255c63bd179239c2c8a"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:6eb9ac45014553ae3eee3a7c9484d0c8314fe4df",
+            "ids": {
+              "s2": "6eb9ac45014553ae3eee3a7c9484d0c8314fe4df"
+            },
+            "title": "Observation of Gravitational Waves from a Binary Black Hole Merger by the LIGO Scientific Collaboration and the Virgo Collaboration",
+            "year": 2016,
+            "citations": 501,
+            "influential_citations": 34,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6eb9ac45014553ae3eee3a7c9484d0c8314fe4df"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:1dcfb1a1718f825a159521a0582a6600a3f3d1ed",
+            "ids": {
+              "s2": "1dcfb1a1718f825a159521a0582a6600a3f3d1ed"
+            },
+            "title": "Upper Limits on the Isotropic Gravitational-Wave Background from Advanced LIGO’s and Advanced Virgo’s Third Observing Run",
+            "citations": 41,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1dcfb1a1718f825a159521a0582a6600a3f3d1ed"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1088/0264-9381/29/12/129603",
+            "ids": {
+              "doi": "10.1088/0264-9381/29/12/129603",
+              "s2": "e6942f3d1b7e7ad6e2b3fa6c3d36d30a0c790dae"
+            },
+            "title": "The VIRGO Collaboration",
+            "year": 2012,
+            "citations": 634,
+            "influential_citations": 79,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e6942f3d1b7e7ad6e2b3fa6c3d36d30a0c790dae",
+              "doi": "https://doi.org/10.1088/0264-9381/29/12/129603"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:3ce6e62dc7fb26eef5a7abb07f4f711001b0eb25",
+            "ids": {
+              "s2": "3ce6e62dc7fb26eef5a7abb07f4f711001b0eb25"
+            },
+            "title": "Application of gating to stochastic searches in O3",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3ce6e62dc7fb26eef5a7abb07f4f711001b0eb25"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2512.16347",
+            "ids": {
+              "arxiv": "2512.16347",
+              "doi": "10.3847/1538-4357/ae9744",
+              "s2": "a8abda55db30ab38ceb9b2923a62d019e0662526"
+            },
+            "title": "GWTC-4.0: Searches for Gravitational-wave Lensing Signatures",
+            "year": 2025,
+            "venue": "Astrophysical Journal",
+            "citations": 29,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2512.16347",
+              "pdf": "https://arxiv.org/pdf/2512.16347",
+              "doi": "https://doi.org/10.3847/1538-4357/ae9744"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.16649",
+            "ids": {
+              "arxiv": "2511.16649",
+              "doi": "10.1088/1475-7516/2026/06/053",
+              "s2": "a7faf298f06c97fd101e9f8673ebfda24b3052a0"
+            },
+            "title": "Domain walls in the scaling regime: Equal Time Correlator and gravitational waves",
+            "year": 2025,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 18,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.16649",
+              "pdf": "https://arxiv.org/pdf/2511.16649",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/06/053"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.00996",
+            "ids": {
+              "arxiv": "2511.00996",
+              "doi": "10.1103/2xy8-9y1r",
+              "s2": "2899f940a0a454882b328fbf9e9f54574c87a54e"
+            },
+            "title": "Measuring gravitational wave spectrum from electroweak phase transition and Higgs self-couplings",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 11,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.00996",
+              "pdf": "https://arxiv.org/pdf/2511.00996",
+              "doi": "https://doi.org/10.1103/2xy8-9y1r"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.12193",
+            "ids": {
+              "arxiv": "2608.12193",
+              "doi": "10.1088/1361-6382/aeb525",
+              "s2": "963d12a648c4a3e8eeffb87e8f4bd077da885fa2"
+            },
+            "title": "LIGO detector characterization in the second and third parts of the fourth observing run",
+            "year": 2026,
+            "venue": "Classical and quantum gravity",
+            "citations": 9,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.12193",
+              "pdf": "https://arxiv.org/pdf/2608.12193",
+              "doi": "https://doi.org/10.1088/1361-6382/aeb525"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.18107",
+            "ids": {
+              "arxiv": "2607.18107",
+              "s2": "37ecb8c190fede140fef09150c2db6ead1d0af1d"
+            },
+            "title": "Biased Domain Wall Networks and their Gravitational Waves",
+            "year": 2026,
+            "citations": 9,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.18107",
+              "pdf": "https://arxiv.org/pdf/2607.18107"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.00272",
+            "ids": {
+              "arxiv": "2603.00272",
+              "s2": "3b122046d4c14306aec165bdf86bf5883d09f91c"
+            },
+            "title": "Cosmological and Astrophysical Constraints on Late First-Order Phase Transitions",
+            "year": 2026,
+            "citations": 9,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.00272",
+              "pdf": "https://arxiv.org/pdf/2603.00272"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2510.18663",
+            "ids": {
+              "arxiv": "2510.18663",
+              "doi": "10.1088/1475-7516/2026/02/011",
+              "s2": "8fc03ec4e47961986b3acd381c9c80ad8e43bc38"
+            },
+            "title": "Comprehensive analysis of dissipative effects in the induced gravitational waves",
+            "year": 2025,
+            "venue": "Journal of Cosmology and Astroparticle Physics",
+            "citations": 8,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2510.18663",
+              "pdf": "https://arxiv.org/pdf/2510.18663",
+              "doi": "https://doi.org/10.1088/1475-7516/2026/02/011"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.15749",
+            "ids": {
+              "arxiv": "2605.15749",
+              "s2": "2eb0ee91bed4e74ec841b52cfc9008a01f21a73a"
+            },
+            "title": "Constraints on primordial black holes from the first part of LIGO-Virgo-KAGRA fourth observing run",
+            "year": 2026,
+            "citations": 6,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.15749",
+              "pdf": "https://arxiv.org/pdf/2605.15749"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.25083",
+            "ids": {
+              "arxiv": "2509.25083",
+              "doi": "10.1103/d876-1jxk",
+              "s2": "8cddf549b8b6fdeec62db2deb98aba968b6a99bb"
+            },
+            "title": "Extended mass distribution of PBHs during the QCD phase transition: Stochastic gravitational wave backgrounds and mini-extreme mass ratio inspirals",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 6,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.25083",
+              "pdf": "https://arxiv.org/pdf/2509.25083",
+              "doi": "https://doi.org/10.1103/d876-1jxk"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.21488",
+            "ids": {
+              "arxiv": "2511.21488",
+              "doi": "10.1103/j5l2-hddr",
+              "s2": "29123cc11dfc3d65b7794988cfd402db766d4bb2"
+            },
+            "title": "Bayesian analysis of the complex singlet model with phase transition gravitational waves",
+            "year": 2025,
+            "venue": "Physical Review D",
+            "citations": 5,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.21488",
+              "pdf": "https://arxiv.org/pdf/2511.21488",
+              "doi": "https://doi.org/10.1103/j5l2-hddr"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2508.20721",
+          "target": "s2:642063b1a7b12e47d913b255c63bd179239c2c8a",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20721",
+          "target": "s2:6eb9ac45014553ae3eee3a7c9484d0c8314fe4df",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20721",
+          "target": "s2:1dcfb1a1718f825a159521a0582a6600a3f3d1ed",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20721",
+          "target": "doi:10.1088/0264-9381/29/12/129603",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2508.20721",
+          "target": "s2:3ce6e62dc7fb26eef5a7abb07f4f711001b0eb25",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2512.16347",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.16649",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.00996",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.12193",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.18107",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.00272",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2510.18663",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.15749",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.25083",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.21488",
+          "target": "arxiv:2508.20721",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.12193",
+          "target": "doi:10.1088/0264-9381/29/12/129603",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.18107",
+          "target": "arxiv:2511.16649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.25083",
+          "target": "s2:1dcfb1a1718f825a159521a0582a6600a3f3d1ed",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.25083",
+          "target": "s2:642063b1a7b12e47d913b255c63bd179239c2c8a",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.21488",
+          "target": "arxiv:2511.00996",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 48,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.34357",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.34357",
+            "ids": {
+              "arxiv": "2612.34357",
+              "s2": "605b088bbc5779ae4206a0b232f79e8bbfeb17ad",
+              "openalex": "W7253937352"
+            },
+            "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+            "year": 2026,
+            "venue": "ICLR 2027",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "Angle-Scheduled Muon (ASM) is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations, and consistently improves over Muon and recent Muon variants with limited overhead.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.34357",
+              "pdf": "https://arxiv.org/pdf/2612.34357"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "s2:5d90f06bb70a0a3dced62413346235c02b1aa086",
+            "ids": {
+              "s2": "5d90f06bb70a0a3dced62413346235c02b1aa086"
+            },
+            "title": "Learning Multiple Layers of Features from Tiny Images",
+            "year": 2009,
+            "citations": 47062,
+            "influential_citations": 9303,
+            "is_review": false,
+            "tldr": "It is shown how to train a multi-layer generative model that learns to extract meaningful features which resemble those found in the human visual cortex, using a novel parallelization algorithm to distribute the work among multiple machines connected on a network.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5d90f06bb70a0a3dced62413346235c02b1aa086"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+            "ids": {
+              "s2": "d07284a6811f1b2745d91bdb06b040b57f226882"
+            },
+            "title": "Decoupled Weight Decay Regularization",
+            "year": 2017,
+            "venue": "International Conference on Learning Representations",
+            "citations": 46165,
+            "influential_citations": 7919,
+            "is_review": false,
+            "tldr": "This work proposes a simple modification to recover the original formulation of weight decay regularization by decoupling the weight decay from the optimization steps taken w.r.t. the loss function, and provides empirical evidence that this modification substantially improves Adam's generalization performance.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d07284a6811f1b2745d91bdb06b040b57f226882"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1608.03983",
+            "ids": {
+              "arxiv": "1608.03983",
+              "s2": "b022f2a277a4bf5f42382e86e4380b96340b9e86"
+            },
+            "title": "SGDR: Stochastic Gradient Descent with Warm Restarts",
+            "year": 2016,
+            "venue": "International Conference on Learning Representations",
+            "citations": 12522,
+            "influential_citations": 1711,
+            "is_review": false,
+            "tldr": "This paper proposes a simple warm restart technique for stochastic gradient descent to improve its anytime performance when training deep neural networks and empirically studies its performance on the CIFAR-10 and CIFARS datasets.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1608.03983",
+              "pdf": "https://arxiv.org/pdf/1608.03983"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2010.11929",
+            "ids": {
+              "arxiv": "2010.11929",
+              "doi": "10.48550/arxiv.2010.11929",
+              "s2": "268d347e8a55b5eb82fb5e7d2f800e33c75ab18a"
+            },
+            "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+            "year": 2020,
+            "venue": "International Conference on Learning Representations",
+            "citations": 78639,
+            "influential_citations": 8182,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2010.11929",
+              "pdf": "https://arxiv.org/pdf/2010.11929",
+              "doi": "https://doi.org/10.48550/arxiv.2010.11929"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1512.03385",
+            "ids": {
+              "arxiv": "1512.03385",
+              "doi": "10.1109/cvpr.2016.90",
+              "s2": "2c03df8b48bf3fa39054345bafabfeff15bfd11d"
+            },
+            "title": "Deep Residual Learning for Image Recognition",
+            "year": 2015,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 254674,
+            "influential_citations": 33866,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1512.03385",
+              "pdf": "https://arxiv.org/pdf/1512.03385",
+              "doi": "https://doi.org/10.1109/cvpr.2016.90"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.16982",
+            "ids": {
+              "arxiv": "2502.16982",
+              "doi": "10.48550/arxiv.2502.16982",
+              "s2": "1d239507d99278b79b85c04eab7b59fd7e3e3216"
+            },
+            "title": "Muon is Scalable for LLM Training",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 618,
+            "influential_citations": 95,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.16982",
+              "pdf": "https://arxiv.org/pdf/2502.16982",
+              "doi": "https://doi.org/10.48550/arxiv.2502.16982"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2103.14030",
+            "ids": {
+              "arxiv": "2103.14030",
+              "doi": "10.1109/iccv48922.2021.00986",
+              "s2": "c8b25fab5608c3e033d34b4483ec47e68ba109b7"
+            },
+            "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+            "year": 2021,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 39786,
+            "influential_citations": 4481,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2103.14030",
+              "pdf": "https://arxiv.org/pdf/2103.14030",
+              "doi": "https://doi.org/10.1109/iccv48922.2021.00986"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2506.15054",
+            "ids": {
+              "arxiv": "2506.15054",
+              "doi": "10.48550/arxiv.2506.15054",
+              "s2": "508fcbb1689ff20e90ef741d86620ebf483550bf"
+            },
+            "title": "Muon Optimizes Under Spectral Norm Constraints",
+            "year": 2025,
+            "venue": "Trans. Mach. Learn. Res.",
+            "citations": 109,
+            "influential_citations": 17,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.15054",
+              "pdf": "https://arxiv.org/pdf/2506.15054",
+              "doi": "https://doi.org/10.48550/arxiv.2506.15054"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2305.17212",
+            "ids": {
+              "arxiv": "2305.17212",
+              "s2": "8df063d355e17d2f958d9d4a83068f16447156b7"
+            },
+            "title": "Rotational Equilibrium: How Weight Decay Balances Learning Across Neural Networks",
+            "year": 2023,
+            "venue": "International Conference on Machine Learning",
+            "citations": 81,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2305.17212",
+              "pdf": "https://arxiv.org/pdf/2305.17212"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.16899",
+            "ids": {
+              "arxiv": "2606.16899",
+              "doi": "10.48550/arxiv.2606.16899",
+              "s2": "d90159d04db78db63e04ebd03a8d65f985b5eb85"
+            },
+            "title": "Fantastic Pretraining Optimizers and Where to Find Them II: Hyperball Optimization",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 35,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.16899",
+              "pdf": "https://arxiv.org/pdf/2606.16899",
+              "doi": "https://doi.org/10.48550/arxiv.2606.16899"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.23637",
+            "ids": {
+              "arxiv": "2606.23637",
+              "doi": "10.48550/arxiv.2606.23637",
+              "s2": "b2b0aa5cbfe239aad2deb0deed4f34a5df1de2e3"
+            },
+            "title": "Muown Implicitly Performs Angular Step-size Decay",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 7,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.23637",
+              "pdf": "https://arxiv.org/pdf/2606.23637",
+              "doi": "https://doi.org/10.48550/arxiv.2606.23637"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.17557",
+            "ids": {
+              "arxiv": "2406.17557",
+              "doi": "10.48550/arxiv.2406.17557",
+              "s2": "b83a9e35c3aeeb37708e362473c7617d59b815b5"
+            },
+            "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+            "year": 2024,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1762,
+            "influential_citations": 291,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.17557",
+              "pdf": "https://arxiv.org/pdf/2406.17557",
+              "doi": "https://doi.org/10.48550/arxiv.2406.17557"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1904.00962",
+            "ids": {
+              "arxiv": "1904.00962",
+              "s2": "bc789aef715498e79a74f857fa090ece9e383bf1"
+            },
+            "title": "Large Batch Optimization for Deep Learning: Training BERT in 76 minutes",
+            "year": 2019,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1321,
+            "influential_citations": 179,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1904.00962",
+              "pdf": "https://arxiv.org/pdf/1904.00962"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1708.03888",
+            "ids": {
+              "arxiv": "1708.03888",
+              "s2": "1e3d18beaf3921f561e1b999780f29f2b23f3b7d"
+            },
+            "title": "Large Batch Training of Convolutional Networks",
+            "year": 2017,
+            "citations": 1027,
+            "influential_citations": 177,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1708.03888",
+              "pdf": "https://arxiv.org/pdf/1708.03888"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2404.06395",
+            "ids": {
+              "arxiv": "2404.06395",
+              "doi": "10.48550/arxiv.2404.06395",
+              "s2": "49873ee415619efd9e1e4c16f73ee066ff008c1f"
+            },
+            "title": "MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies",
+            "year": 2024,
+            "venue": "First Annual Conference on Language Modeling (COLM 2024)",
+            "citations": 945,
+            "influential_citations": 98,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2404.06395",
+              "pdf": "https://arxiv.org/pdf/2404.06395",
+              "doi": "https://doi.org/10.48550/arxiv.2404.06395"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2007.01547",
+            "ids": {
+              "arxiv": "2007.01547",
+              "doi": "10.48550/arxiv.2007.01547",
+              "s2": "0b72faba82f0b652a5a082b57872c1c8ecaf7e9a"
+            },
+            "title": "Descending through a Crowded Valley - Benchmarking Deep Learning Optimizers",
+            "year": 2020,
+            "venue": "International Conference on Machine Learning",
+            "citations": 231,
+            "influential_citations": 17,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2007.01547",
+              "pdf": "https://arxiv.org/pdf/2007.01547",
+              "doi": "https://doi.org/10.48550/arxiv.2007.01547"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1706.05350",
+            "ids": {
+              "arxiv": "1706.05350",
+              "doi": "10.48550/arxiv.1706.05350",
+              "s2": "7379455504274d7ff46a37bb4a0ccf81b60df86f"
+            },
+            "title": "L2 Regularization versus Batch and Weight Normalization",
+            "year": 2017,
+            "venue": "arXiv.org",
+            "citations": 376,
+            "influential_citations": 34,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1706.05350",
+              "pdf": "https://arxiv.org/pdf/1706.05350",
+              "doi": "https://doi.org/10.48550/arxiv.1706.05350"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.07529",
+            "ids": {
+              "arxiv": "2502.07529",
+              "doi": "10.48550/arxiv.2502.07529",
+              "s2": "dd3fabfc7b9c1e866661e777325674a4e96b2466"
+            },
+            "title": "Training Deep Learning Models with Norm-Constrained LMOs",
+            "year": 2025,
+            "venue": "International Conference on Machine Learning",
+            "citations": 252,
+            "influential_citations": 59,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.07529",
+              "pdf": "https://arxiv.org/pdf/2502.07529",
+              "doi": "https://doi.org/10.48550/arxiv.2502.07529"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.34357",
+          "target": "s2:5d90f06bb70a0a3dced62413346235c02b1aa086",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:1608.03983",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2010.11929",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2502.16982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2103.14030",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2506.15054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2305.17212",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2606.16899",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2606.23637",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2406.17557",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:1904.00962",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:1708.03888",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2404.06395",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2007.01547",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:1706.05350",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.34357",
+          "target": "arxiv:2502.07529",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1608.03983",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1608.03983",
+          "target": "s2:5d90f06bb70a0a3dced62413346235c02b1aa086",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2010.11929",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2010.11929",
+          "target": "s2:5d90f06bb70a0a3dced62413346235c02b1aa086",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1512.03385",
+          "target": "s2:5d90f06bb70a0a3dced62413346235c02b1aa086",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.16982",
+          "target": "arxiv:2502.07529",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.16982",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2103.14030",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2103.14030",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2103.14030",
+          "target": "arxiv:2010.11929",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.15054",
+          "target": "arxiv:2502.07529",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.15054",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.15054",
+          "target": "arxiv:2502.16982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2305.17212",
+          "target": "arxiv:1708.03888",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2305.17212",
+          "target": "arxiv:1904.00962",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2305.17212",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2305.17212",
+          "target": "s2:5d90f06bb70a0a3dced62413346235c02b1aa086",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2305.17212",
+          "target": "arxiv:1706.05350",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2305.17212",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.16899",
+          "target": "arxiv:2305.17212",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.16899",
+          "target": "arxiv:2406.17557",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.16899",
+          "target": "arxiv:1706.05350",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.16899",
+          "target": "arxiv:2506.15054",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.16899",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.16899",
+          "target": "arxiv:2502.16982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.23637",
+          "target": "arxiv:2305.17212",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.23637",
+          "target": "arxiv:2406.17557",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.23637",
+          "target": "arxiv:2404.06395",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.23637",
+          "target": "arxiv:2502.07529",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.23637",
+          "target": "arxiv:1706.05350",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.23637",
+          "target": "arxiv:2502.16982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1904.00962",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1708.03888",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2404.06395",
+          "target": "arxiv:1608.03983",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2404.06395",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.01547",
+          "target": "arxiv:1904.00962",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.01547",
+          "target": "arxiv:1608.03983",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.01547",
+          "target": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.01547",
+          "target": "arxiv:1512.03385",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2007.01547",
+          "target": "arxiv:1708.03888",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1706.05350",
+          "target": "s2:5d90f06bb70a0a3dced62413346235c02b1aa086",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.07529",
+          "target": "arxiv:1708.03888",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.07529",
+          "target": "arxiv:1904.00962",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.07529",
+          "target": "arxiv:2502.16982",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2608.16753",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2608.16753",
+            "ids": {
+              "arxiv": "2608.16753",
+              "s2": "24705d79f4892683385c21baf5d8c8f5255604f7",
+              "openalex": "W7203687038"
+            },
+            "title": "Mathematics in the age of AI",
+            "year": 2026,
+            "citations": 54,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.16753",
+              "pdf": "https://arxiv.org/pdf/2608.16753"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/sdata.2016.18",
+            "ids": {
+              "doi": "10.1038/sdata.2016.18",
+              "s2": "e936f248b2c0489316ed1521656af2564c3502c3"
+            },
+            "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+            "year": 2016,
+            "venue": "Scientific Data",
+            "citations": 19146,
+            "influential_citations": 769,
+            "is_review": false,
+            "tldr": "This Comment is the first formal publication of the FAIR Principles, and includes the rationale behind them, and some exemplar implementations in the community.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e936f248b2c0489316ed1521656af2564c3502c3",
+              "doi": "https://doi.org/10.1038/sdata.2016.18"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-030-79876-5_37",
+            "ids": {
+              "doi": "10.1007/978-3-030-79876-5_37",
+              "s2": "c4c0d6ffd70081d143b32be53b06fec1259b3ad8"
+            },
+            "title": "The Lean 4 Theorem Prover and Programming Language",
+            "year": 2021,
+            "venue": "CADE",
+            "citations": 2124,
+            "influential_citations": 337,
+            "is_review": false,
+            "tldr": "Lean 4 is a reimplementation of the Lean interactive theorem prover (ITP) in Lean itself and contains many new features, addressing significant performance problems reported by the growing user base.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c4c0d6ffd70081d143b32be53b06fec1259b3ad8",
+              "doi": "https://doi.org/10.1007/978-3-030-79876-5_37"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/068410a0",
+            "ids": {
+              "doi": "10.1038/068410a0",
+              "s2": "490455829a8237514536e0b70991ea394af6ffe5"
+            },
+            "title": "The Principles of Mathematics",
+            "venue": "Nature",
+            "citations": 1081,
+            "influential_citations": 86,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/490455829a8237514536e0b70991ea394af6ffe5",
+              "doi": "https://doi.org/10.1038/068410a0"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2009.06736",
+            "ids": {
+              "arxiv": "2009.06736",
+              "doi": "10.1090/bull/1716",
+              "s2": "05eb68146ba75ef9c4777c2062a22f2af2a744c0"
+            },
+            "title": "Exploring the toolkit of Jean Bourgain",
+            "year": 2020,
+            "venue": "Bulletin of the American Mathematical Society",
+            "citations": 20,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2009.06736",
+              "pdf": "https://arxiv.org/pdf/2009.06736",
+              "doi": "https://doi.org/10.1090/bull/1716"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1090/noti3386",
+            "ids": {
+              "doi": "10.1090/noti3386",
+              "s2": "c6a5dfb29021a9ad72dbaa37c3c24a3d6b2d02f9"
+            },
+            "title": "A Call for Action: The “Leiden Declaration on Artificial Intelligence and Mathematics”",
+            "year": 2026,
+            "venue": "Notices of the American Mathematical Society",
+            "citations": 15,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c6a5dfb29021a9ad72dbaa37c3c24a3d6b2d02f9",
+              "doi": "https://doi.org/10.1090/noti3386"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.14189",
+            "ids": {
+              "arxiv": "2509.14189",
+              "doi": "10.1016/j.patter.2026.101751",
+              "s2": "728d2eac0523f674ec550b4138a0d9fc94a3d48d"
+            },
+            "title": "AI and the Future of Academic Peer Review",
+            "year": 2025,
+            "venue": "Patterns",
+            "citations": 25,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.14189",
+              "pdf": "https://arxiv.org/pdf/2509.14189",
+              "doi": "https://doi.org/10.1016/j.patter.2026.101751"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.02535",
+            "ids": {
+              "arxiv": "2610.02535",
+              "s2": "7bea215fafe342bf2fe17429a3997636250d75a6"
+            },
+            "title": "Shuffle automata and the growth of 1324-avoiding permutations",
+            "year": 2026,
+            "citations": 8,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.02535",
+              "pdf": "https://arxiv.org/pdf/2610.02535"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.23691",
+            "ids": {
+              "arxiv": "2608.23691",
+              "doi": "10.48550/arxiv.2608.23691",
+              "s2": "6b352d5a6c9631cd5c5bb5f3b7a09985851794f5"
+            },
+            "title": "Autonomous Mathematical Discovery in an Open-World Multi-Agent Environment",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 8,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.23691",
+              "pdf": "https://arxiv.org/pdf/2608.23691",
+              "doi": "https://doi.org/10.48550/arxiv.2608.23691"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.13799",
+            "ids": {
+              "arxiv": "2612.13799",
+              "s2": "300cdf3a541393240b56c55fd6202d18ad9e82af"
+            },
+            "title": "Accelerating research through human-AI collaboration: A case study in quantum foundations",
+            "year": 2026,
+            "citations": 7,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.13799",
+              "pdf": "https://arxiv.org/pdf/2612.13799"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.07779",
+            "ids": {
+              "arxiv": "2607.07779",
+              "s2": "798a558b078a7b17b8af46d4d217be6df27542bc"
+            },
+            "title": "From Solvers to Research: Large Language Model-Driven Formal Mathematics at the Research Frontier",
+            "year": 2026,
+            "citations": 6,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.07779",
+              "pdf": "https://arxiv.org/pdf/2607.07779"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.05921",
+            "ids": {
+              "arxiv": "2605.05921",
+              "s2": "fd4a9811872f0d8fcbff3e75c4a10e50fd3f6ce7"
+            },
+            "title": "Intentmaking and Sensemaking: Human Interaction with AI-Guided Mathematical Discovery",
+            "year": 2026,
+            "citations": 6,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.05921",
+              "pdf": "https://arxiv.org/pdf/2605.05921"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.28452",
+            "ids": {
+              "arxiv": "2609.28452",
+              "doi": "10.48550/arxiv.2609.28452",
+              "s2": "d37439b423061f7b91a029d2441987cc3db8d7b3"
+            },
+            "title": "Stochastic Domination of Gaussian Maxima by the Regular Simplex",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 5,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.28452",
+              "pdf": "https://arxiv.org/pdf/2609.28452",
+              "doi": "https://doi.org/10.48550/arxiv.2609.28452"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.01728",
+            "ids": {
+              "arxiv": "2610.01728",
+              "doi": "10.48550/arxiv.2610.01728",
+              "s2": "1bee4876a97f77c2602b9575266ecb61e77a2c02"
+            },
+            "title": "Removing spurious minima for planar features by skip connections",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 4,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.01728",
+              "pdf": "https://arxiv.org/pdf/2610.01728",
+              "doi": "https://doi.org/10.48550/arxiv.2610.01728"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.13359",
+            "ids": {
+              "arxiv": "2609.13359",
+              "doi": "10.48550/arxiv.2609.13359",
+              "s2": "af5018e49123dd9bfe6d8ba7a0dcaaf46c446aae"
+            },
+            "title": "Medvedev logic is undecidable",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 4,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.13359",
+              "pdf": "https://arxiv.org/pdf/2609.13359",
+              "doi": "https://doi.org/10.48550/arxiv.2609.13359"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.24961",
+            "ids": {
+              "arxiv": "2608.24961",
+              "doi": "10.48550/arxiv.2608.24961",
+              "s2": "12be3debb256eeb75073da6200d6d6b4fb9dafd2"
+            },
+            "title": "The Gold Rush in AI4Math: Where Are We Now?",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 4,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.24961",
+              "pdf": "https://arxiv.org/pdf/2608.24961",
+              "doi": "https://doi.org/10.48550/arxiv.2608.24961"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2608.16753",
+          "target": "doi:10.1038/sdata.2016.18",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.16753",
+          "target": "doi:10.1007/978-3-030-79876-5_37",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.16753",
+          "target": "doi:10.1038/068410a0",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.16753",
+          "target": "arxiv:2009.06736",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.16753",
+          "target": "doi:10.1090/noti3386",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2509.14189",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.02535",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.23691",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13799",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.07779",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.05921",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.28452",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01728",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.13359",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.24961",
+          "target": "arxiv:2608.16753",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13799",
+          "target": "doi:10.1007/978-3-030-79876-5_37",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.13799",
+          "target": "arxiv:2607.07779",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.07779",
+          "target": "doi:10.1007/978-3-030-79876-5_37",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.07779",
+          "target": "arxiv:2608.24961",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01728",
+          "target": "doi:10.1007/978-3-030-79876-5_37",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.24961",
+          "target": "doi:10.1090/noti3386",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 54,
+      "errors": []
+    }
+  ]
+}

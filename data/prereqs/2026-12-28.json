@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T11:33:13.207060Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2508.20721",
+      "pick_title": "Upper limits on the isotropic gravitational-wave background from the first part of LIGO, Virgo, and KAGRA’s fourth observing run",
+      "source": "s2",
+      "references_seen": 7,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "s2:642063b1a7b12e47d913b255c63bd179239c2c8a",
+            "ids": {
+              "s2": "642063b1a7b12e47d913b255c63bd179239c2c8a"
+            },
+            "title": "The LIGO Scientific Collaboration",
+            "year": 2015,
+            "citations": 1367,
+            "influential_citations": 235,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/642063b1a7b12e47d913b255c63bd179239c2c8a"
+            }
+          },
+          "label": "background",
+          "score": 3.695,
+          "reasons": [
+            "1.4k citations"
+          ],
+          "supports": [
+            "arxiv:2508.20721"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:6eb9ac45014553ae3eee3a7c9484d0c8314fe4df",
+            "ids": {
+              "s2": "6eb9ac45014553ae3eee3a7c9484d0c8314fe4df"
+            },
+            "title": "Observation of Gravitational Waves from a Binary Black Hole Merger by the LIGO Scientific Collaboration and the Virgo Collaboration",
+            "year": 2016,
+            "citations": 501,
+            "influential_citations": 34,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/6eb9ac45014553ae3eee3a7c9484d0c8314fe4df"
+            }
+          },
+          "label": "background",
+          "score": 2.933,
+          "reasons": [
+            "501 citations"
+          ],
+          "quote": "To model the GWB from binary systems we follow in part the approach of LVK isotropic search papers from the O1 to O3 observing runs [74, 106, 107, 166], and additionally we introduce advances in our knowledge of the CBC population [89, 167, 168].",
+          "supports": [
+            "arxiv:2508.20721"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:1dcfb1a1718f825a159521a0582a6600a3f3d1ed",
+            "ids": {
+              "s2": "1dcfb1a1718f825a159521a0582a6600a3f3d1ed"
+            },
+            "title": "Upper Limits on the Isotropic Gravitational-Wave Background from Advanced LIGO’s and Advanced Virgo’s Third Observing Run",
+            "citations": 41,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1dcfb1a1718f825a159521a0582a6600a3f3d1ed"
+            }
+          },
+          "label": "background",
+          "score": 1.537,
+          "reasons": [
+            "41 citations"
+          ],
+          "supports": [
+            "arxiv:2508.20721"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.34357",
+      "pick_title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "source": "s2",
+      "references_seen": 43,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "s2:5d90f06bb70a0a3dced62413346235c02b1aa086",
+            "ids": {
+              "s2": "5d90f06bb70a0a3dced62413346235c02b1aa086"
+            },
+            "title": "Learning Multiple Layers of Features from Tiny Images",
+            "year": 2009,
+            "citations": 47062,
+            "influential_citations": 9303,
+            "is_review": false,
+            "tldr": "It is shown how to train a multi-layer generative model that learns to extract meaningful features which resemble those found in the human visual cortex, using a novel parallelization algorithm to distribute the work among multiple machines connected on a network.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5d90f06bb70a0a3dced62413346235c02b1aa086"
+            }
+          },
+          "label": "background",
+          "score": 8.722,
+          "reasons": [
+            "Influential reference for this paper",
+            "47k citations"
+          ],
+          "quote": "For image classification, we train ResNet-50 (He et al., 2016) and ViT-S (Dosovitskiy et al., 2021) on CIFAR-100 (Krizhevsky, 2009).",
+          "supports": [
+            "arxiv:2612.34357"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:d07284a6811f1b2745d91bdb06b040b57f226882",
+            "ids": {
+              "s2": "d07284a6811f1b2745d91bdb06b040b57f226882"
+            },
+            "title": "Decoupled Weight Decay Regularization",
+            "year": 2017,
+            "venue": "International Conference on Learning Representations",
+            "citations": 46165,
+            "influential_citations": 7919,
+            "is_review": false,
+            "tldr": "This work proposes a simple modification to recover the original formulation of weight decay regularization by decoupling the weight decay from the optimization steps taken w.r.t. the loss function, and provides empirical evidence that this modification substantially improves Adam's generalization performance.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d07284a6811f1b2745d91bdb06b040b57f226882"
+            }
+          },
+          "label": "background",
+          "score": 8.681,
+          "reasons": [
+            "Influential reference for this paper",
+            "46k citations"
+          ],
+          "quote": "With decoupled weight decay λ , the weights evolve as W i,t +1 = (1 − η t λ ) W i,t + ∆ W i,t (Loshchilov & Hutter, 2019).",
+          "supports": [
+            "arxiv:2612.34357"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1608.03983",
+            "ids": {
+              "arxiv": "1608.03983",
+              "s2": "b022f2a277a4bf5f42382e86e4380b96340b9e86"
+            },
+            "title": "SGDR: Stochastic Gradient Descent with Warm Restarts",
+            "year": 2016,
+            "venue": "International Conference on Learning Representations",
+            "citations": 12522,
+            "influential_citations": 1711,
+            "is_review": false,
+            "tldr": "This paper proposes a simple warm restart technique for stochastic gradient descent to improve its anytime performance when training deep neural networks and empirically studies its performance on the CIFAR-10 and CIFARS datasets.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1608.03983",
+              "pdf": "https://arxiv.org/pdf/1608.03983"
+            }
+          },
+          "label": "background",
+          "score": 7.895,
+          "reasons": [
+            "Influential reference for this paper",
+            "13k citations"
+          ],
+          "quote": "Its learning-rate factor uses 5% linear warmup followed by cosine decay (Loshchilov & Hutter, 2017) to 0.1 of the maximum.",
+          "supports": [
+            "arxiv:2612.34357"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2608.16753",
+      "pick_title": "Mathematics in the age of AI",
+      "source": "s2",
+      "references_seen": 13,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1038/sdata.2016.18",
+            "ids": {
+              "doi": "10.1038/sdata.2016.18",
+              "s2": "e936f248b2c0489316ed1521656af2564c3502c3"
+            },
+            "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+            "year": 2016,
+            "venue": "Scientific Data",
+            "citations": 19146,
+            "influential_citations": 769,
+            "is_review": false,
+            "tldr": "This Comment is the first formal publication of the FAIR Principles, and includes the rationale behind them, and some exemplar implementations in the community.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e936f248b2c0489316ed1521656af2564c3502c3",
+              "doi": "https://doi.org/10.1038/sdata.2016.18"
+            }
+          },
+          "label": "background",
+          "score": 4.869,
+          "reasons": [
+            "19k citations"
+          ],
+          "supports": [
+            "arxiv:2608.16753"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-3-030-79876-5_37",
+            "ids": {
+              "doi": "10.1007/978-3-030-79876-5_37",
+              "s2": "c4c0d6ffd70081d143b32be53b06fec1259b3ad8"
+            },
+            "title": "The Lean 4 Theorem Prover and Programming Language",
+            "year": 2021,
+            "venue": "CADE",
+            "citations": 2124,
+            "influential_citations": 337,
+            "is_review": false,
+            "tldr": "Lean 4 is a reimplementation of the Lean interactive theorem prover (ITP) in Lean itself and contains many new features, addressing significant performance problems reported by the growing user base.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c4c0d6ffd70081d143b32be53b06fec1259b3ad8",
+              "doi": "https://doi.org/10.1007/978-3-030-79876-5_37"
+            }
+          },
+          "label": "background",
+          "score": 3.926,
+          "reasons": [
+            "2.1k citations"
+          ],
+          "quote": "Advances in AI, and in autoformalization into proof assistant languages 2 such as Rocq, HOL, or Lean [10, 12], have significantly accelerated both proof generation and proof verification in many cases, and under the Working Hypothesis this acceleration will continue.",
+          "supports": [
+            "arxiv:2608.16753"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1038/068410a0",
+            "ids": {
+              "doi": "10.1038/068410a0",
+              "s2": "490455829a8237514536e0b70991ea394af6ffe5"
+            },
+            "title": "The Principles of Mathematics",
+            "venue": "Nature",
+            "citations": 1081,
+            "influential_citations": 86,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/490455829a8237514536e0b70991ea394af6ffe5",
+              "doi": "https://doi.org/10.1038/068410a0"
+            }
+          },
+          "label": "background",
+          "score": 3.397,
+          "reasons": [
+            "1.1k citations"
+          ],
+          "quote": "But in the early twentieth century, discoveries such as Russell’s paradox in 1901 [14] and the G¨odel incompleteness theorems in 1931 [8] forced mathematicians to critically re-examine assumptions about their subject that had previously been left implicit.",
+          "supports": [
+            "arxiv:2608.16753"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

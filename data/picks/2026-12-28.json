@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T11:33:04.383433Z",
+  "candidates_file": "candidates/2026-12-28.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "astronomy",
+      "funnel": "waves",
+      "score": 0.919,
+      "adjusted": 0.919,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9028,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.75,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "48 citations, about 11 a month · Published in Physical Review D",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2508.20721",
+        "ids": {
+          "arxiv": "2508.20721",
+          "doi": "10.1103/wq57-sjt2",
+          "s2": "20a77a9e36238377294d167091355e6e910ed06a",
+          "openalex": "W4417212323"
+        },
+        "title": "Upper limits on the isotropic gravitational-wave background from the first part of LIGO, Virgo, and KAGRA’s fourth observing run",
+        "authors": [
+          {
+            "name": "A.G Abac",
+            "affiliation": null
+          },
+          {
+            "name": "I. Abouelfettouh",
+            "affiliation": null
+          },
+          {
+            "name": "F. Acernese",
+            "affiliation": null
+          },
+          {
+            "name": "K. Ackley",
+            "affiliation": null
+          },
+          {
+            "name": "Christian Adamcewicz",
+            "affiliation": null
+          },
+          {
+            "name": "S. Adhicary",
+            "affiliation": null
+          },
+          {
+            "name": "D. Adhikari",
+            "affiliation": null
+          },
+          {
+            "name": "Naresh Adhikari",
+            "affiliation": null
+          },
+          {
+            "name": "Rana X. Adhikari",
+            "affiliation": null
+          },
+          {
+            "name": "V. K. Adkins",
+            "affiliation": null
+          },
+          {
+            "name": "Samsuzzaman Afroz",
+            "affiliation": null
+          },
+          {
+            "name": "A. Agapito",
+            "affiliation": null
+          },
+          {
+            "name": "D. Agarwal",
+            "affiliation": null
+          },
+          {
+            "name": "Michalis Agathos",
+            "affiliation": null
+          },
+          {
+            "name": "Nancy Aggarwal",
+            "affiliation": null
+          },
+          {
+            "name": "S. Aggarwal",
+            "affiliation": null
+          },
+          {
+            "name": "O. D. Aguiar",
+            "affiliation": null
+          },
+          {
+            "name": "I.-L. Ahrend",
+            "affiliation": null
+          },
+          {
+            "name": "Lorenzo Aiello",
+            "affiliation": null
+          },
+          {
+            "name": "Anirban Ain",
+            "affiliation": null
+          },
+          {
+            "name": "Parameswaran Ajith",
+            "affiliation": null
+          },
+          {
+            "name": "Tomotada Akutsu",
+            "affiliation": null
+          },
+          {
+            "name": "Simone Albanesi",
+            "affiliation": null
+          },
+          {
+            "name": "W. Ali",
+            "affiliation": null
+          },
+          {
+            "name": "S. Al-Kershi",
+            "affiliation": null
+          },
+          {
+            "name": "C. Alléné",
+            "affiliation": null
+          },
+          {
+            "name": "Annalisa Allocca",
+            "affiliation": null
+          },
+          {
+            "name": "S. Al-Shammari",
+            "affiliation": null
+          },
+          {
+            "name": "P. A. Altin",
+            "affiliation": null
+          },
+          {
+            "name": "Sofía Álvarez-López",
+            "affiliation": null
+          },
+          {
+            "name": "W. Amar",
+            "affiliation": null
+          },
+          {
+            "name": "O. Amarasinghe",
+            "affiliation": null
+          },
+          {
+            "name": "Alex Amato",
+            "affiliation": null
+          },
+          {
+            "name": "F. Amicucci",
+            "affiliation": null
+          },
+          {
+            "name": "Claude Amra",
+            "affiliation": null
+          },
+          {
+            "name": "A. Ananyeva",
+            "affiliation": null
+          },
+          {
+            "name": "S. B. Anderson",
+            "affiliation": null
+          },
+          {
+            "name": "W. G. Anderson",
+            "affiliation": null
+          },
+          {
+            "name": "Manuel Andia",
+            "affiliation": null
+          },
+          {
+            "name": "M. Ando",
+            "affiliation": null
+          },
+          {
+            "name": "Marc Andrés-Carcasona",
+            "affiliation": null
+          },
+          {
+            "name": "Tomislav Andric",
+            "affiliation": null
+          },
+          {
+            "name": "J. Anglin",
+            "affiliation": null
+          },
+          {
+            "name": "Stefano Ansoldi",
+            "affiliation": null
+          },
+          {
+            "name": "Javier Mauricio Antelis",
+            "affiliation": null
+          },
+          {
+            "name": "Sarah Antier",
+            "affiliation": null
+          },
+          {
+            "name": "M. Aoumi",
+            "affiliation": null
+          },
+          {
+            "name": "E. Z. Appavuravther",
+            "affiliation": null
+          },
+          {
+            "name": "S. Appert",
+            "affiliation": null
+          },
+          {
+            "name": "S. K. Apple",
+            "affiliation": null
+          },
+          {
+            "name": "K. Arai",
+            "affiliation": null
+          },
+          {
+            "name": "A. Araya",
+            "affiliation": null
+          },
+          {
+            "name": "M. C. Araya",
+            "affiliation": null
+          },
+          {
+            "name": "Manuel Arca Sedda",
+            "affiliation": null
+          },
+          {
+            "name": "Joseph S. Areeda",
+            "affiliation": null
+          },
+          {
+            "name": "N. Aritomi",
+            "affiliation": null
+          },
+          {
+            "name": "F. Armato",
+            "affiliation": null
+          },
+          {
+            "name": "Sharon Armstrong",
+            "affiliation": null
+          },
+          {
+            "name": "N. Arnaud",
+            "affiliation": null
+          },
+          {
+            "name": "M. Arogeti",
+            "affiliation": null
+          },
+          {
+            "name": "Scott Aronson",
+            "affiliation": null
+          },
+          {
+            "name": "Gregory Ashton",
+            "affiliation": null
+          },
+          {
+            "name": "Yoichi Aso",
+            "affiliation": null
+          },
+          {
+            "name": "L. Asprea",
+            "affiliation": null
+          },
+          {
+            "name": "M. Assiduo",
+            "affiliation": null
+          },
+          {
+            "name": "S. Assis de Souza Melo",
+            "affiliation": null
+          },
+          {
+            "name": "S. M. Aston",
+            "affiliation": null
+          },
+          {
+            "name": "P. Astone",
+            "affiliation": null
+          },
+          {
+            "name": "Francesca Attadio",
+            "affiliation": null
+          },
+          {
+            "name": "Florian Aubin",
+            "affiliation": null
+          },
+          {
+            "name": "K. AultONeal",
+            "affiliation": null
+          },
+          {
+            "name": "Guerino Avallone",
+            "affiliation": null
+          },
+          {
+            "name": "E. A. Avila",
+            "affiliation": null
+          },
+          {
+            "name": "Stanislav Babak",
+            "affiliation": null
+          },
+          {
+            "name": "C. Badger",
+            "affiliation": null
+          },
+          {
+            "name": "Sangwook Bae",
+            "affiliation": null
+          },
+          {
+            "name": "Stefano Bagnasco",
+            "affiliation": null
+          },
+          {
+            "name": "Luca Baiotti",
+            "affiliation": null
+          },
+          {
+            "name": "Rishabh Bajpai",
+            "affiliation": null
+          },
+          {
+            "name": "Tomasz Baka",
+            "affiliation": null
+          },
+          {
+            "name": "A. M. Baker",
+            "affiliation": null
+          },
+          {
+            "name": "K. A. Baker",
+            "affiliation": null
+          },
+          {
+            "name": "T. Baker",
+            "affiliation": null
+          },
+          {
+            "name": "Giacomo Baldi",
+            "affiliation": null
+          },
+          {
+            "name": "N. Baldicchi",
+            "affiliation": null
+          },
+          {
+            "name": "M. Ball",
+            "affiliation": null
+          },
+          {
+            "name": "G. Ballardin",
+            "affiliation": null
+          },
+          {
+            "name": "S. W. Ballmer",
+            "affiliation": null
+          },
+          {
+            "name": "Sharan Banagiri",
+            "affiliation": null
+          },
+          {
+            "name": "Biswajit Banerjee",
+            "affiliation": null
+          },
+          {
+            "name": "D. Bankar",
+            "affiliation": null
+          },
+          {
+            "name": "T. M. Baptiste",
+            "affiliation": null
+          },
+          {
+            "name": "P Baral",
+            "affiliation": null
+          },
+          {
+            "name": "M. Baratti",
+            "affiliation": null
+          },
+          {
+            "name": "J. C. B. Barayoga",
+            "affiliation": null
+          },
+          {
+            "name": "Barry C. Barish",
+            "affiliation": null
+          },
+          {
+            "name": "D. Barker",
+            "affiliation": null
+          },
+          {
+            "name": "Nilaksha Barman",
+            "affiliation": null
+          },
+          {
+            "name": "P. Barneo",
+            "affiliation": null
+          },
+          {
+            "name": "F. Barone",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We present results from the search for an isotropic gravitational-wave background using Advanced LIGO and Advanced Virgo data from O1 through O4a, the first part of the fourth observing run. This background is the accumulated signal from unresolved sources throughout cosmic history and encodes information about the merger history of compact binaries throughout the Universe, as well as exotic physics and potentially primordial processes from the early cosmos. Our cross-correlation analysis reveals no statistically significant background signal, enabling us to constrain several theoretical scenarios. For compact binary coalescences which approximately follow a 2 / 3 power-law spectrum, we constrain the fractional energy density to Ω GW (25 Hz) ≤ 2.0 × 10 − 9 (95% credibility), a factor of 1.7 improvement over previous results. Scale-invariant backgrounds are constrained to Ω GW (25 Hz) ≤ 2.8 × 10 − 9, representing a 2.1 × sensitivity gain. We also place new limits on alternative gravity theories predicting nonstandard polarization modes and confirm that terrestrial magnetic noise sources remain below our detection threshold. Combining these spectral limits with population models for Gravitational-Wave Transient Catalog (GWTC)-4, the latest gravitational-wave event catalog, we find our constraints remain above predicted merger backgrounds but are approaching detectability. The joint analysis combining the background limits shown here with GWTC-4 enables improved inference of the binary black hole merger rate evolution across cosmic time. Furthermore, employing GWTC-4 inference results and standard modeling choices, we estimate that the total background arising from compact binary coalescences is Ω CBC (25 Hz) = 0.9 − 0.5 + 1.1 × 10 − 9 at 90% confidence, where the largest contribution is due to binary black holes only, Ω BBH (25 Hz) = 0.8 − 0.5 + 1.1 × 10 − 9.",
+        "tldr": null,
+        "topics": [
+          "astronomy"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-28",
+          "submitted": null,
+          "published": "2026-08-20"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Physical Review D",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 48,
+          "influential": 4,
+          "last_12_months": 106,
+          "per_month": 11.239,
+          "by_year": {
+            "2026": 106,
+            "2025": 8
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2508.20721",
+          "pdf": "https://arxiv.org/pdf/2508.20721",
+          "doi": "https://doi.org/10.1103/wq57-sjt2",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-28T11:27:49.765304Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 0.9127,
+      "adjusted": 0.6594,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.9396,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "49 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.34357",
+        "ids": {
+          "arxiv": "2612.34357",
+          "doi": null,
+          "s2": "605b088bbc5779ae4206a0b232f79e8bbfeb17ad",
+          "openalex": "W7253937352"
+        },
+        "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+        "authors": [
+          {
+            "name": "Chengxiang Huang",
+            "affiliation": null
+          },
+          {
+            "name": "Haopeng Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Rui Dai",
+            "affiliation": null
+          },
+          {
+            "name": "Kaikui Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Xiangxiang Chu",
+            "affiliation": null
+          },
+          {
+            "name": "Piotr Koniusz",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix follows the same angular-step schedule. Crucially, ASM is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations. Experiments on language modeling and image classification show that ASM consistently improves over Muon and recent Muon variants with limited overhead.",
+        "tldr": "Angle-Scheduled Muon (ASM) is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations, and consistently improves over Muon and recent Muon variants with limited overhead.",
+        "topics": [
+          "ml",
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.LG"
+        ],
+        "dates": {
+          "first_seen": "2026-12-28",
+          "submitted": "2026-12-21",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 49,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.34357",
+          "pdf": "https://arxiv.org/pdf/2612.34357",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-28T11:27:49.765304Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "waves",
+      "score": 0.752,
+      "adjusted": 0.6392,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9615,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9306,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "54 citations, about 12 a month · 4 influential citations",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2608.16753",
+        "ids": {
+          "arxiv": "2608.16753",
+          "doi": null,
+          "s2": "24705d79f4892683385c21baf5d8c8f5255604f7",
+          "openalex": "W7203687038"
+        },
+        "title": "Mathematics in the age of AI",
+        "authors": [
+          {
+            "name": "Terence C. Tao",
+            "affiliation": null
+          }
+        ],
+        "abstract": "An essay, based on a public lecture delivered at the 2026 International Congress of Mathematicians, on how the mathematical community might respond to the arrival of artificial intelligence tools that are capable of performing research-level mathematical tasks. Rather than debating the capabilities of such tools, we condition on the hypothesis that these capabilities will arrive, and examine instead a question that is orthogonal to it: what the goals and values of mathematical research actually are. The problem-solving component of mathematics is used as a case study.",
+        "tldr": null,
+        "topics": [
+          "ai",
+          "theory",
+          "history"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-28",
+          "submitted": "2026-08-17",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 54,
+          "influential": 4,
+          "last_12_months": 108,
+          "per_month": 12.359,
+          "by_year": {
+            "2026": 108
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2608.16753",
+          "pdf": "https://arxiv.org/pdf/2608.16753",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-28T11:27:49.765304Z"
+      }
+    }
+  ]
+}
