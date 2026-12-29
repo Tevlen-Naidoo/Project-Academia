@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T11:02:43.535031Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.44985",
+      "pick_title": "Near Optimal Online Bipartite Matching on the Line with Amortized Logarithmic Recourse",
+      "source": "openalex",
+      "references_seen": 17,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1137/0218069",
+            "ids": {
+              "doi": "10.1137/0218069",
+              "openalex": "W1969357318"
+            },
+            "title": "Faster Scaling Algorithms for Network Problems",
+            "year": 1989,
+            "venue": "SIAM Journal on Computing",
+            "citations": 509,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1969357318",
+              "doi": "https://doi.org/10.1137/0218069"
+            }
+          },
+          "label": "background",
+          "score": 2.166,
+          "reasons": [
+            "509 citations"
+          ],
+          "supports": [
+            "arxiv:2612.44985"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": [
+        "S2 references for ARXIV:2612.44985: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.44985/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.43340",
+      "pick_title": "Source-Free Adaptive Gaze Estimation by Uncertainty Reduction",
+      "source": "openalex",
+      "references_seen": 58,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2016.90",
+            "ids": {
+              "doi": "10.1109/cvpr.2016.90",
+              "openalex": "W2194775991"
+            },
+            "title": "Deep Residual Learning for Image Recognition",
+            "year": 2016,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 299603,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2194775991",
+              "doi": "https://doi.org/10.1109/cvpr.2016.90"
+            }
+          },
+          "label": "background",
+          "score": 4.381,
+          "reasons": [
+            "300k citations"
+          ],
+          "supports": [
+            "arxiv:2612.43340"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1412.6980",
+            "ids": {
+              "arxiv": "1412.6980",
+              "doi": "10.48550/arxiv.1412.6980",
+              "openalex": "W1522301498"
+            },
+            "title": "Adam: A Method for Stochastic Optimization",
+            "year": 2014,
+            "venue": "arXiv",
+            "citations": 107694,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1412.6980",
+              "pdf": "https://arxiv.org/pdf/1412.6980",
+              "doi": "https://doi.org/10.48550/arxiv.1412.6980"
+            }
+          },
+          "label": "background",
+          "score": 4.026,
+          "reasons": [
+            "108k citations"
+          ],
+          "supports": [
+            "arxiv:2612.43340"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tpami.2020.2970919",
+            "ids": {
+              "doi": "10.1109/tpami.2020.2970919",
+              "openalex": "W2904367110"
+            },
+            "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+            "year": 2019,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 13124,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2904367110",
+              "doi": "https://doi.org/10.1109/tpami.2020.2970919"
+            }
+          },
+          "label": "background",
+          "score": 3.294,
+          "reasons": [
+            "13k citations"
+          ],
+          "supports": [
+            "arxiv:2612.43340"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": [
+        "S2 references for ARXIV:2612.43340: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.43340/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.38570",
+      "pick_title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "source": "s2",
+      "references_seen": 32,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2504.06821",
+            "ids": {
+              "arxiv": "2504.06821",
+              "doi": "10.48550/arxiv.2504.06821",
+              "s2": "eda5889e6ebcdd761512d1b544c4adeccb9a1981"
+            },
+            "title": "Inducing Programmatic Skills for Agentic Tasks",
+            "year": 2025,
+            "venue": "Second Annual Conference on Language Modeling (COLM 2025)",
+            "citations": 148,
+            "influential_citations": 15,
+            "is_review": false,
+            "tldr": "This work proposes agent skill induction (ASI), which allows agents to adapt themselves by inducing, verifying, and utilizing program-based skills on the fly, and finds that ASI can effectively reuse common skills, while also updating incompatible skills to versatile website changes.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.06821",
+              "pdf": "https://arxiv.org/pdf/2504.06821",
+              "doi": "https://doi.org/10.48550/arxiv.2504.06821"
+            }
+          },
+          "label": "background",
+          "score": 5.341,
+          "reasons": [
+            "Influential reference for this paper",
+            "148 citations"
+          ],
+          "quote": "0% for ASI (Appendix A.11).",
+          "supports": [
+            "arxiv:2612.38570"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.3233/aic-1994-7104",
+            "ids": {
+              "doi": "10.3233/aic-1994-7104",
+              "s2": "11f48f7ddd9cf79bc4351e8642efff2224757c9e"
+            },
+            "title": "Case-Based Reasoning: Foundational Issues, Methodological Variations, and System Approaches",
+            "year": 1994,
+            "venue": "AI Communications",
+            "citations": 6978,
+            "influential_citations": 515,
+            "is_review": true,
+            "tldr": "An overview of the foundational issues related to case-based reasoning is given, some of the leading methodological approaches within the field are described, and the current state of the field is exemplified through pointers to some systems.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/11f48f7ddd9cf79bc4351e8642efff2224757c9e",
+              "doi": "https://doi.org/10.3233/aic-1994-7104"
+            }
+          },
+          "label": "background",
+          "score": 4.931,
+          "reasons": [
+            "7.0k citations",
+            "Survey: a good entry point"
+          ],
+          "supports": [
+            "arxiv:2612.38570"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0004-3702(71)90010-5",
+            "ids": {
+              "doi": "10.1016/0004-3702(71)90010-5",
+              "s2": "c547e1f79e6039d05c5ae433a36612d7f8e4d3f5"
+            },
+            "title": "STRIPS: A New Approach to the Application of Theorem Proving to Problem Solving",
+            "year": 1971,
+            "venue": "International Joint Conference on Artificial Intelligence",
+            "citations": 6507,
+            "influential_citations": 496,
+            "is_review": false,
+            "tldr": "A new problem solver called STRIPS is described that attempts to find a sequence of operators in a space of world models to transform a given initial world model into a model in which a given goal formula can be proven to be true.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c547e1f79e6039d05c5ae433a36612d7f8e4d3f5",
+              "doi": "https://doi.org/10.1016/0004-3702(71)90010-5"
+            }
+          },
+          "label": "background",
+          "score": 4.399,
+          "reasons": [
+            "6.5k citations"
+          ],
+          "supports": [
+            "arxiv:2612.38570"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,1059 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T11:02:43.535031Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.44985",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.44985",
+            "ids": {
+              "arxiv": "2612.44985",
+              "doi": "10.4230/LIPIcs.FSTTCS.2026.24",
+              "openalex": "W7247768829"
+            },
+            "title": "Near Optimal Online Bipartite Matching on the Line with Amortized Logarithmic Recourse",
+            "year": 2026,
+            "venue": "FSTTCS 2026, LIPIcs 400, 24:1-24:22 (2026)",
+            "citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.44985",
+              "pdf": "https://arxiv.org/pdf/2612.44985",
+              "doi": "https://doi.org/10.4230/LIPIcs.FSTTCS.2026.24"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1137/0218069",
+            "ids": {
+              "doi": "10.1137/0218069",
+              "openalex": "W1969357318"
+            },
+            "title": "Faster Scaling Algorithms for Network Problems",
+            "year": 1989,
+            "venue": "SIAM Journal on Computing",
+            "citations": 509,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1969357318",
+              "doi": "https://doi.org/10.1137/0218069"
+            }
+          },
+          "role": "background"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.44985",
+          "target": "doi:10.1137/0218069",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.44985: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.44985/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.43340",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.43340",
+            "ids": {
+              "arxiv": "2612.43340",
+              "doi": "10.1109/CVPR52729.2023.02110",
+              "openalex": "W4386075646"
+            },
+            "title": "Source-Free Adaptive Gaze Estimation by Uncertainty Reduction",
+            "year": 2026,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 70,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.43340",
+              "pdf": "https://arxiv.org/pdf/2612.43340",
+              "doi": "https://doi.org/10.1109/CVPR52729.2023.02110"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2016.90",
+            "ids": {
+              "doi": "10.1109/cvpr.2016.90",
+              "openalex": "W2194775991"
+            },
+            "title": "Deep Residual Learning for Image Recognition",
+            "year": 2016,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 299603,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2194775991",
+              "doi": "https://doi.org/10.1109/cvpr.2016.90"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1412.6980",
+            "ids": {
+              "arxiv": "1412.6980",
+              "doi": "10.48550/arxiv.1412.6980",
+              "openalex": "W1522301498"
+            },
+            "title": "Adam: A Method for Stochastic Optimization",
+            "year": 2014,
+            "venue": "arXiv",
+            "citations": 107694,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1412.6980",
+              "pdf": "https://arxiv.org/pdf/1412.6980",
+              "doi": "https://doi.org/10.48550/arxiv.1412.6980"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tpami.2020.2970919",
+            "ids": {
+              "doi": "10.1109/tpami.2020.2970919",
+              "openalex": "W2904367110"
+            },
+            "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+            "year": 2019,
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "citations": 13124,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2904367110",
+              "doi": "https://doi.org/10.1109/tpami.2020.2970919"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1506.02142",
+            "ids": {
+              "arxiv": "1506.02142",
+              "doi": "10.48550/arxiv.1506.02142",
+              "openalex": "W582134693"
+            },
+            "title": "Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning",
+            "year": 2016,
+            "venue": "International Conference on Machine Learning",
+            "citations": 11275,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1506.02142",
+              "pdf": "https://arxiv.org/pdf/1506.02142",
+              "doi": "https://doi.org/10.48550/arxiv.1506.02142"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1612.01474",
+            "ids": {
+              "arxiv": "1612.01474",
+              "doi": "10.48550/arxiv.1612.01474",
+              "openalex": "W2560321925"
+            },
+            "title": "Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles",
+            "year": 2017,
+            "venue": "neural information processing systems",
+            "citations": 8208,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1612.01474",
+              "pdf": "https://arxiv.org/pdf/1612.01474",
+              "doi": "https://doi.org/10.48550/arxiv.1612.01474"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2017.316",
+            "ids": {
+              "doi": "10.1109/cvpr.2017.316",
+              "openalex": "W2593768305"
+            },
+            "title": "Adversarial Discriminative Domain Adaptation",
+            "year": 2017,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 6023,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2593768305",
+              "doi": "https://doi.org/10.1109/cvpr.2017.316"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1703.04977",
+            "ids": {
+              "arxiv": "1703.04977",
+              "doi": "10.48550/arxiv.1703.04977",
+              "openalex": "W2600383743"
+            },
+            "title": "What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?",
+            "year": 2017,
+            "venue": "neural information processing systems",
+            "citations": 5349,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1703.04977",
+              "pdf": "https://arxiv.org/pdf/1703.04977",
+              "doi": "https://doi.org/10.48550/arxiv.1703.04977"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/iccvw54120.2021.00217",
+            "ids": {
+              "doi": "10.1109/iccvw54120.2021.00217",
+              "openalex": "W3204971388"
+            },
+            "title": "Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Data",
+            "year": 2021,
+            "venue": "IEEE International Conference on Computer Vision Workshops",
+            "citations": 3165,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3204971388",
+              "doi": "https://doi.org/10.1109/iccvw54120.2021.00217"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2006.10726",
+            "ids": {
+              "arxiv": "2006.10726",
+              "doi": "10.48550/arxiv.2006.10726",
+              "openalex": "W3119543788"
+            },
+            "title": "Tent: Fully Test-time Adaptation by Entropy Minimization",
+            "year": 2021,
+            "venue": "International Conference on Learning Representations",
+            "citations": 2583,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2006.10726",
+              "pdf": "https://arxiv.org/pdf/2006.10726",
+              "doi": "https://doi.org/10.48550/arxiv.2006.10726"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1803.05407",
+            "ids": {
+              "arxiv": "1803.05407",
+              "doi": "10.48550/arxiv.1803.05407",
+              "openalex": "W2792287754"
+            },
+            "title": "Averaging Weights Leads to Wider Optima and Better Generalization",
+            "year": 2018,
+            "venue": "Uncertainty in Artificial Intelligence",
+            "citations": 2574,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1803.05407",
+              "pdf": "https://arxiv.org/pdf/1803.05407",
+              "doi": "https://doi.org/10.48550/arxiv.1803.05407"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tkde.2022.3178128",
+            "ids": {
+              "doi": "10.1109/tkde.2022.3178128",
+              "openalex": "W3133542152"
+            },
+            "title": "Generalizing to Unseen Domains: A Survey on Domain Generalization",
+            "year": 2022,
+            "venue": "IEEE Transactions on Knowledge and Data Engineering",
+            "citations": 2126,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3133542152",
+              "doi": "https://doi.org/10.1109/tkde.2022.3178128"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/b978-044451020-4/50031-1",
+            "ids": {
+              "doi": "10.1016/b978-044451020-4/50031-1",
+              "openalex": "W1517003397"
+            },
+            "title": "Eye Tracking in Human-Computer Interaction and Usability Research",
+            "year": 2003,
+            "venue": "Elsevier eBooks",
+            "citations": 1621,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W1517003397",
+              "doi": "https://doi.org/10.1016/b978-044451020-4/50031-1"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1909.13231",
+            "ids": {
+              "arxiv": "1909.13231",
+              "doi": "10.48550/arxiv.1909.13231",
+              "openalex": "W3038628659"
+            },
+            "title": "Test-Time Training with Self-Supervision for Generalization under Distribution Shifts",
+            "year": 2020,
+            "venue": "International Conference on Machine Learning",
+            "citations": 1495,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1909.13231",
+              "pdf": "https://arxiv.org/pdf/1909.13231",
+              "doi": "https://doi.org/10.48550/arxiv.1909.13231"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3400066",
+            "ids": {
+              "doi": "10.1145/3400066",
+              "openalex": "W2940156133"
+            },
+            "title": "A Survey of Unsupervised Deep Domain Adaptation",
+            "year": 2020,
+            "venue": "ACM Transactions on Intelligent Systems and Technology",
+            "citations": 1359,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2940156133",
+              "doi": "https://doi.org/10.1145/3400066"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2002.08546",
+            "ids": {
+              "arxiv": "2002.08546",
+              "doi": "10.48550/arxiv.2002.08546",
+              "openalex": "W3007769536"
+            },
+            "title": "Do We Really Need to Access the Source Data? Source Hypothesis Transfer for Unsupervised Domain Adaptation",
+            "year": 2020,
+            "venue": "International Conference on Machine Learning",
+            "citations": 1325,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2002.08546",
+              "pdf": "https://arxiv.org/pdf/2002.08546",
+              "doi": "https://doi.org/10.48550/arxiv.2002.08546"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tcsvt.2018.2886771",
+            "ids": {
+              "doi": "10.1109/tcsvt.2018.2886771",
+              "openalex": "W2905544033"
+            },
+            "title": "Blind Image Quality Assessment Using a Deep Bilinear Convolutional Neural Network",
+            "year": 2018,
+            "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+            "citations": 1294,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2905544033",
+              "doi": "https://doi.org/10.1109/tcsvt.2018.2886771"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2016.239",
+            "ids": {
+              "doi": "10.1109/cvpr.2016.239",
+              "openalex": "W2468114283"
+            },
+            "title": "Eye Tracking for Everyone",
+            "year": 2016,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 1292,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2468114283",
+              "doi": "https://doi.org/10.1109/cvpr.2016.239"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/cvpr.2015.7299081",
+            "ids": {
+              "doi": "10.1109/cvpr.2015.7299081",
+              "openalex": "W2027879843"
+            },
+            "title": "Appearance-based gaze estimation in the wild",
+            "year": 2015,
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+            "citations": 1171,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2027879843",
+              "doi": "https://doi.org/10.1109/cvpr.2015.7299081"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1109/cvpr.2016.90",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "arxiv:1412.6980",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1109/tpami.2020.2970919",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "arxiv:1506.02142",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "arxiv:1612.01474",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1109/cvpr.2017.316",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "arxiv:1703.04977",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1109/iccvw54120.2021.00217",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "arxiv:2006.10726",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "arxiv:1803.05407",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1109/tkde.2022.3178128",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1016/b978-044451020-4/50031-1",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "arxiv:1909.13231",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1145/3400066",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "arxiv:2002.08546",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1109/tcsvt.2018.2886771",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1109/cvpr.2016.239",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.43340",
+          "target": "doi:10.1109/cvpr.2015.7299081",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.43340: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.43340/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.38570",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.38570",
+            "ids": {
+              "arxiv": "2612.38570",
+              "s2": "8446b92fd99362b808ca2b9baa88fdb63fa70d3b",
+              "openalex": "W7254218814"
+            },
+            "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+            "year": 2026,
+            "venue": "ICLR 2027",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This work introduces Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience, allowing executable programs to compare their decision contexts and use the associated feedback.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.38570",
+              "pdf": "https://arxiv.org/pdf/2612.38570"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.06821",
+            "ids": {
+              "arxiv": "2504.06821",
+              "doi": "10.48550/arxiv.2504.06821",
+              "s2": "eda5889e6ebcdd761512d1b544c4adeccb9a1981"
+            },
+            "title": "Inducing Programmatic Skills for Agentic Tasks",
+            "year": 2025,
+            "venue": "Second Annual Conference on Language Modeling (COLM 2025)",
+            "citations": 148,
+            "influential_citations": 15,
+            "is_review": false,
+            "tldr": "This work proposes agent skill induction (ASI), which allows agents to adapt themselves by inducing, verifying, and utilizing program-based skills on the fly, and finds that ASI can effectively reuse common skills, while also updating incompatible skills to versatile website changes.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.06821",
+              "pdf": "https://arxiv.org/pdf/2504.06821",
+              "doi": "https://doi.org/10.48550/arxiv.2504.06821"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3233/aic-1994-7104",
+            "ids": {
+              "doi": "10.3233/aic-1994-7104",
+              "s2": "11f48f7ddd9cf79bc4351e8642efff2224757c9e"
+            },
+            "title": "Case-Based Reasoning: Foundational Issues, Methodological Variations, and System Approaches",
+            "year": 1994,
+            "venue": "AI Communications",
+            "citations": 6978,
+            "influential_citations": 515,
+            "is_review": true,
+            "tldr": "An overview of the foundational issues related to case-based reasoning is given, some of the leading methodological approaches within the field are described, and the current state of the field is exemplified through pointers to some systems.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/11f48f7ddd9cf79bc4351e8642efff2224757c9e",
+              "doi": "https://doi.org/10.3233/aic-1994-7104"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/0004-3702(71)90010-5",
+            "ids": {
+              "doi": "10.1016/0004-3702(71)90010-5",
+              "s2": "c547e1f79e6039d05c5ae433a36612d7f8e4d3f5"
+            },
+            "title": "STRIPS: A New Approach to the Application of Theorem Proving to Problem Solving",
+            "year": 1971,
+            "venue": "International Joint Conference on Artificial Intelligence",
+            "citations": 6507,
+            "influential_citations": 496,
+            "is_review": false,
+            "tldr": "A new problem solver called STRIPS is described that attempts to find a sequence of operators in a space of world models to transform a given initial world model into a model in which a given goal formula can be proven to be true.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c547e1f79e6039d05c5ae433a36612d7f8e4d3f5",
+              "doi": "https://doi.org/10.1016/0004-3702(71)90010-5"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2307.13854",
+            "ids": {
+              "arxiv": "2307.13854",
+              "doi": "10.48550/arxiv.2307.13854",
+              "s2": "e41482f4ee984f17382f6cdd900df094d928be06"
+            },
+            "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 2885,
+            "influential_citations": 289,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2307.13854",
+              "pdf": "https://arxiv.org/pdf/2307.13854",
+              "doi": "https://doi.org/10.48550/arxiv.2307.13854"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3770855.3817981",
+            "ids": {
+              "doi": "10.1145/3770855.3817981",
+              "s2": "8fb38fed3fdb2976fc6e242bd27089f621d8bf09"
+            },
+            "title": "SkillTracer: Structural Failure Attribution and Refinement of Agentic Skills in Long-Horizon Web Tasks",
+            "year": 2026,
+            "venue": "Knowledge Discovery and Data Mining",
+            "citations": 9,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8fb38fed3fdb2976fc6e242bd27089f621d8bf09",
+              "doi": "https://doi.org/10.1145/3770855.3817981"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.12110",
+            "ids": {
+              "arxiv": "2502.12110",
+              "doi": "10.48550/arxiv.2502.12110",
+              "s2": "1f35a15fe9df43d24ec6ea551ec6c9766c17eccf"
+            },
+            "title": "A-MEM: Agentic Memory for LLM Agents",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1687,
+            "influential_citations": 216,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.12110",
+              "pdf": "https://arxiv.org/pdf/2502.12110",
+              "doi": "https://doi.org/10.48550/arxiv.2502.12110"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1606.01868",
+            "ids": {
+              "arxiv": "1606.01868",
+              "doi": "10.48550/arxiv.1606.01868",
+              "s2": "6e90fd78e8a3b98af3954aae5209703aa966603e"
+            },
+            "title": "Unifying Count-Based Exploration and Intrinsic Motivation",
+            "year": 2016,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1821,
+            "influential_citations": 157,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1606.01868",
+              "pdf": "https://arxiv.org/pdf/1606.01868",
+              "doi": "https://doi.org/10.48550/arxiv.1606.01868"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.19413",
+            "ids": {
+              "arxiv": "2504.19413",
+              "doi": "10.48550/arxiv.2504.19413",
+              "s2": "1d9c21a0fdb1cc16a32c5d490ebaf98436a23382"
+            },
+            "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+            "year": 2025,
+            "venue": "European Conference on Artificial Intelligence",
+            "citations": 1119,
+            "influential_citations": 209,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.19413",
+              "pdf": "https://arxiv.org/pdf/2504.19413",
+              "doi": "https://doi.org/10.48550/arxiv.2504.19413"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1708.08611",
+            "ids": {
+              "arxiv": "1708.08611",
+              "doi": "10.48550/arxiv.1708.08611",
+              "s2": "e4b4066e46fd160cb84e246b0895a4cd674d8ce4"
+            },
+            "title": "Safe Reinforcement Learning via Shielding",
+            "year": 2017,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 1424,
+            "influential_citations": 94,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1708.08611",
+              "pdf": "https://arxiv.org/pdf/1708.08611",
+              "doi": "https://doi.org/10.48550/arxiv.1708.08611"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2409.07429",
+            "ids": {
+              "arxiv": "2409.07429",
+              "doi": "10.48550/arxiv.2409.07429",
+              "s2": "c68cc84ec7808d7bbd5686a6bd1393752a9d8e8d"
+            },
+            "title": "Agent Workflow Memory",
+            "year": 2024,
+            "venue": "International Conference on Machine Learning",
+            "citations": 619,
+            "influential_citations": 51,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2409.07429",
+              "pdf": "https://arxiv.org/pdf/2409.07429",
+              "doi": "https://doi.org/10.48550/arxiv.2409.07429"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2509.25140",
+            "ids": {
+              "arxiv": "2509.25140",
+              "doi": "10.48550/arxiv.2509.25140",
+              "s2": "9c03c7b9ae5bc182134edd736c6d48946f4aaaaf"
+            },
+            "title": "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 452,
+            "influential_citations": 75,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2509.25140",
+              "pdf": "https://arxiv.org/pdf/2509.25140",
+              "doi": "https://doi.org/10.48550/arxiv.2509.25140"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1606.04460",
+            "ids": {
+              "arxiv": "1606.04460",
+              "doi": "10.48550/arxiv.1606.04460",
+              "s2": "ba378579fb44007db9f02699889721dcd2b5b3a0"
+            },
+            "title": "Model-Free Episodic Control",
+            "year": 2016,
+            "venue": "arXiv.org",
+            "citations": 360,
+            "influential_citations": 55,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1606.04460",
+              "pdf": "https://arxiv.org/pdf/1606.04460",
+              "doi": "https://doi.org/10.48550/arxiv.1606.04460"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2411.02337",
+            "ids": {
+              "arxiv": "2411.02337",
+              "doi": "10.48550/arxiv.2411.02337",
+              "s2": "bde841b0dbbf7a15ee69966a828c7fe2cf532ad9"
+            },
+            "title": "WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 355,
+            "influential_citations": 26,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2411.02337",
+              "pdf": "https://arxiv.org/pdf/2411.02337",
+              "doi": "https://doi.org/10.48550/arxiv.2411.02337"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.01382",
+            "ids": {
+              "arxiv": "2504.01382",
+              "doi": "10.48550/arxiv.2504.01382",
+              "s2": "e17d67990721add9597890e777cb337ef9a20973"
+            },
+            "title": "An Illusion of Progress? Assessing the Current State of Web Agents",
+            "year": 2025,
+            "venue": "Second Annual Conference on Language Modeling (COLM 2025)",
+            "citations": 235,
+            "influential_citations": 50,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.01382",
+              "pdf": "https://arxiv.org/pdf/2504.01382",
+              "doi": "https://doi.org/10.48550/arxiv.2504.01382"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.09572",
+            "ids": {
+              "arxiv": "2503.09572",
+              "doi": "10.48550/arxiv.2503.09572",
+              "s2": "81d0a2c6001e2b9a8770d36737ec4022436a9e4c"
+            },
+            "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+            "year": 2025,
+            "venue": "International Conference on Machine Learning",
+            "citations": 285,
+            "influential_citations": 25,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.09572",
+              "pdf": "https://arxiv.org/pdf/2503.09572",
+              "doi": "https://doi.org/10.48550/arxiv.2503.09572"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.07079",
+            "ids": {
+              "arxiv": "2504.07079",
+              "doi": "10.48550/arxiv.2504.07079",
+              "s2": "69768fdcb8c2bbf5c658c737b33d9c95ea98f60f"
+            },
+            "title": "SkillWeaver: Web Agents can Self-Improve by Discovering and Honing Skills",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 261,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.07079",
+              "pdf": "https://arxiv.org/pdf/2504.07079",
+              "doi": "https://doi.org/10.48550/arxiv.2504.07079"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2407.01476",
+            "ids": {
+              "arxiv": "2407.01476",
+              "doi": "10.48550/arxiv.2407.01476",
+              "s2": "9345e55a21959948499cee997522aa5eac7ed588"
+            },
+            "title": "Tree Search for Language Model Agents",
+            "year": 2024,
+            "venue": "Trans. Mach. Learn. Res.",
+            "citations": 179,
+            "influential_citations": 21,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2407.01476",
+              "pdf": "https://arxiv.org/pdf/2407.01476",
+              "doi": "https://doi.org/10.48550/arxiv.2407.01476"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.13825",
+            "ids": {
+              "arxiv": "2410.13825",
+              "doi": "10.48550/arxiv.2410.13825",
+              "s2": "2d80b8305ac9297d35d085895f8b8d3984731dce"
+            },
+            "title": "AgentOccam: A Simple Yet Strong Baseline for LLM-Based Web Agents",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 162,
+            "influential_citations": 23,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.13825",
+              "pdf": "https://arxiv.org/pdf/2410.13825",
+              "doi": "https://doi.org/10.48550/arxiv.2410.13825"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2504.06821",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "doi:10.3233/aic-1994-7104",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "doi:10.1016/0004-3702(71)90010-5",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2307.13854",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "doi:10.1145/3770855.3817981",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2502.12110",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:1606.01868",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2504.19413",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:1708.08611",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2409.07429",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2509.25140",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:1606.04460",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2411.02337",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2504.01382",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2503.09572",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2504.07079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2407.01476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.38570",
+          "target": "arxiv:2410.13825",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": [
+        "S2 cross-links: RetryableStatusError: HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=references.paperId"
+      ]
+    }
+  ]
+}

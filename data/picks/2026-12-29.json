@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T11:01:53.789374Z",
+  "candidates_file": "candidates/2026-12-29.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "fresh",
+      "score": 0.7854,
+      "adjusted": 0.7854,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.4667,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in FSTTCS 2026, LIPIcs 400, 24:1-24:22 (2026) · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.44985",
+        "ids": {
+          "arxiv": "2612.44985",
+          "doi": "10.4230/LIPIcs.FSTTCS.2026.24",
+          "s2": null,
+          "openalex": "W7247768829"
+        },
+        "title": "Near Optimal Online Bipartite Matching on the Line with Amortized Logarithmic Recourse",
+        "authors": [
+          {
+            "name": "Syamantak Das",
+            "affiliation": null
+          },
+          {
+            "name": "Sharath Raghvendra",
+            "affiliation": null
+          },
+          {
+            "name": "Ritesh Seth",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We study online minimum-cost bipartite matching with recourse on the line metric. Servers are known in advance, requests arrive online, and after each arrival the algorithm must maintain a matching of all requests to distinct servers. The objective is to minimize the total matching cost, while limiting changes to previously matched requests. For general instances on the line, two independent works obtained deterministic constant-competitive algorithms with $O(\\log n)$ amortized recourse: Gupta et al. [APPROX/RANDOM 2020] achieved a competitive ratio of 3, while Megow and Nölke [APPROX/RANDOM 2020; Algorithmica 2025] obtained an $O(1)$-competitive guarantee with an unspecified constant. We improve this to a $(1+\\varepsilon)$-competitive algorithm, for every fixed $\\varepsilon > 0$, while preserving $O({(1/\\varepsilon)}^4\\log n)$-amortized recourse. We further show that any online algorithm maintaining optimality requires $Ω(n)$-amortized recourse. Our algorithm is a variant of the Robust Matching (RM) framework by Raghvendra [APPROX/RANDOM 2016]- on each arrival, it computes certain minimum-cost augmenting paths and augments the matching along them. The main technical contribution is to show that the total length of the resulting augmenting paths can be bounded by $O(n \\log n)$ upon $n$ arrivals, which, in turn, bounds the total recourse. Conceptually, our result may be viewed as a first step toward a weighted geometric generalization of the seminal work by Bernstein et al. [SODA 2018] on online bipartite unweighted matching with replacements. While this work showed that shortest augmenting paths lead to $O(\\log^2 n)$ recourse in the unweighted replacement model, our result shows that an analogous phenomenon persists in a genuinely metric, weighted setting: carefully chosen augmenting paths can simultaneously deliver near-optimal matching cost and logarithmic recourse.",
+        "tldr": null,
+        "topics": [
+          "theory"
+        ],
+        "source_categories": [
+          "cs.DS"
+        ],
+        "dates": {
+          "first_seen": "2026-12-29",
+          "submitted": "2026-12-28",
+          "published": null
+        },
+        "publication": {
+          "status": "published",
+          "venue": "FSTTCS 2026, LIPIcs 400, 24:1-24:22 (2026)",
+          "venue_type": null,
+          "evidence": "arxiv_journal_ref"
+        },
+        "citations": {
+          "total": 1,
+          "influential": null,
+          "last_12_months": 1,
+          "per_month": 1.0,
+          "by_year": {
+            "2026": 1
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.44985",
+          "pdf": "https://arxiv.org/pdf/2612.44985",
+          "doi": "https://doi.org/10.4230/LIPIcs.FSTTCS.2026.24",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-29T10:57:14.485805Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 0.8208,
+      "adjusted": 0.6977,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9857,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.43340",
+        "ids": {
+          "arxiv": "2612.43340",
+          "doi": "10.1109/CVPR52729.2023.02110",
+          "s2": null,
+          "openalex": "W4386075646"
+        },
+        "title": "Source-Free Adaptive Gaze Estimation by Uncertainty Reduction",
+        "authors": [
+          {
+            "name": "Xin Cai",
+            "affiliation": null
+          },
+          {
+            "name": "Jiabei Zeng",
+            "affiliation": null
+          },
+          {
+            "name": "Shiguang Shan",
+            "affiliation": null
+          },
+          {
+            "name": "Xilin Chen",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Gaze estimation across domains has been explored recently because the training data are usually collected under controlled conditions while the trained gaze estimators are used in nature and diverse environments. However, due to privacy and efficiency concerns, simultaneous access to annotated source data and to-be-predicted target data can be challenging. In light of this, we present an unsupervised source-free domain adaptation approach for gaze estimation, which adapts a source-trained gaze estimator to unlabeled target domains without source data. We propose the Uncertainty Reduction Gaze Adaptation (UnReGA) framework, which achieves adaptation by reducing both sample and model uncertainty. Sample uncertainty is mitigated by enhancing image quality and making them gaze-estimation-friendly, whereas model uncertainty is reduced by minimizing prediction variance on the same inputs. Extensive experiments are conducted on six cross-domain tasks, demonstrating the effectiveness of UnReGA and its components. Results show that UnReGA outperforms other state-of-the-art cross-domain gaze estimation methods under both protocols, with and without source data. The code is available at https://github.com/caixin1998/UnReGA.",
+        "tldr": null,
+        "topics": [
+          "vision",
+          "ml",
+          "ai",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-29",
+          "submitted": "2026-12-27",
+          "published": null
+        },
+        "publication": {
+          "status": "published",
+          "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+          "venue_type": "conference",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 70,
+          "influential": null,
+          "last_12_months": 31,
+          "per_month": 70.0,
+          "by_year": {
+            "2026": 31,
+            "2025": 19,
+            "2024": 20
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.43340",
+          "pdf": "https://arxiv.org/pdf/2612.43340",
+          "doi": "https://doi.org/10.1109/CVPR52729.2023.02110",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-29T10:57:14.485805Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 0.92,
+      "adjusted": 0.6647,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8457,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.1429,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "15 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.38570",
+        "ids": {
+          "arxiv": "2612.38570",
+          "doi": null,
+          "s2": "8446b92fd99362b808ca2b9baa88fdb63fa70d3b",
+          "openalex": "W7254218814"
+        },
+        "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+        "authors": [
+          {
+            "name": "Tianyi Tang",
+            "affiliation": null
+          },
+          {
+            "name": "Yuyang Li",
+            "affiliation": null
+          },
+          {
+            "name": "Jie-Jing Shao",
+            "affiliation": null
+          },
+          {
+            "name": "Haiyan Yin",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is insufficient. Interaction feedback updates MemAP's program state, revising where stored experience applies and how it influences subsequent decisions while leaving program definitions fixed. On WebArena, MemAP achieves 61.9% success with GPT-4o, outperforming the evaluated memory-based baselines in overall success, and reaches 68.7% with GPT-5. Ablations also show that executing the same experience outperforms contextual reuse and that program-state adaptation further improves success. MemAP also better preserves transferable-precedent retrieval as memory grows, achieving twice A-MEM's Hit@5 at the largest tested scale, and reuses fixed source-site memory on held-out real-world websites with higher success and shorter successful trajectories than A-MEM. Code is available at https://github.com/MemoryAsProgram/MemAP-code.",
+        "tldr": "This work introduces Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience, allowing executable programs to compare their decision contexts and use the associated feedback.",
+        "topics": [
+          "ml",
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "dates": {
+          "first_seen": "2026-12-29",
+          "submitted": "2026-12-23",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 15,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.38570",
+          "pdf": "https://arxiv.org/pdf/2612.38570",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-29T10:57:14.485805Z"
+      }
+    }
+  ]
+}
