@@ -1,0 +1,1384 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:48:45.193506Z",
+  "graphs": [
+    {
+      "pick_id": "doi:10.20885/tarbawi.vol18.iss1.art1",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.20885/tarbawi.vol18.iss1.art1",
+            "ids": {
+              "doi": "10.20885/tarbawi.vol18.iss1.art1",
+              "s2": "42be50284348fc2f04a00c2c49e506344fd53f8f",
+              "openalex": "W4415167332"
+            },
+            "title": "Integrating Eco-Theology In Islamic Education: A Case Study On Fostering Ecological Awareness Through Religious Pedagogy",
+            "year": 2025,
+            "venue": "el-Tarbawi",
+            "citations": 42,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://doi.org/10.20885/tarbawi.vol18.iss1.art1",
+              "doi": "https://doi.org/10.20885/tarbawi.vol18.iss1.art1"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1188/14.onf.545-547",
+            "ids": {
+              "doi": "10.1188/14.onf.545-547",
+              "openalex": "W2067652191"
+            },
+            "title": "The Use of Triangulation in Qualitative Research",
+            "year": 2014,
+            "venue": "Oncology nursing forum",
+            "citations": 7856,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2067652191",
+              "doi": "https://doi.org/10.1188/14.onf.545-547"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "openalex:W72158160",
+            "ids": {
+              "openalex": "W72158160"
+            },
+            "title": "Sustainable education : re-visioning learning and change",
+            "year": 2001,
+            "citations": 1717,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W72158160"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.4018/979-8-3693-3306-8",
+            "ids": {
+              "doi": "10.4018/979-8-3693-3306-8",
+              "openalex": "W4400953882"
+            },
+            "title": "Principles of Conducting Qualitative Research in Multicultural Settings",
+            "year": 2024,
+            "venue": "Advances in library and information science (ALIS) book series",
+            "citations": 261,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4400953882",
+              "doi": "https://doi.org/10.4018/979-8-3693-3306-8"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.21315/aamj2022.27.2.10",
+            "ids": {
+              "doi": "10.21315/aamj2022.27.2.10",
+              "openalex": "W4311717115"
+            },
+            "title": "Environmental sustainability and contemporary Islamic society: A Shariah perspective",
+            "year": 2022,
+            "venue": "Asian Academy of Management Journal",
+            "citations": 149,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4311717115",
+              "doi": "https://doi.org/10.21315/aamj2022.27.2.10"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.4337/9781035317189",
+            "ids": {
+              "doi": "10.4337/9781035317189",
+              "openalex": "W4402799848"
+            },
+            "title": "Encyclopedia of Sport Management: Second Edition",
+            "year": 2024,
+            "venue": "Edward Elgar Publishing eBooks",
+            "citations": 147,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4402799848",
+              "doi": "https://doi.org/10.4337/9781035317189"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s11217-013-9387-y",
+            "ids": {
+              "doi": "10.1007/s11217-013-9387-y",
+              "openalex": "W2030037517"
+            },
+            "title": "Islamic Education, Eco-ethics and Community",
+            "year": 2013,
+            "venue": "Studies in Philosophy and Education",
+            "citations": 139,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2030037517",
+              "doi": "https://doi.org/10.1007/s11217-013-9387-y"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1002/berj.3816",
+            "ids": {
+              "doi": "10.1002/berj.3816",
+              "openalex": "W4282938177"
+            },
+            "title": "Putting climate change at the heart of education: Is England's strategy a placebo for policy?",
+            "year": 2022,
+            "venue": "British Educational Research Journal",
+            "citations": 135,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4282938177",
+              "doi": "https://doi.org/10.1002/berj.3816"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/su16093562",
+            "ids": {
+              "doi": "10.3390/su16093562",
+              "openalex": "W4395110690"
+            },
+            "title": "Values-Based Education for Sustainable Development (VbESD): Introducing a Pedagogical Framework for Education for Sustainable Development (ESD) Using a Values-Based Education (VbE) Approach",
+            "year": 2024,
+            "venue": "Sustainability",
+            "citations": 106,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4395110690",
+              "doi": "https://doi.org/10.3390/su16093562"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.36681/tused.2023.028",
+            "ids": {
+              "doi": "10.36681/tused.2023.028",
+              "openalex": "W4387369657"
+            },
+            "title": "Curriculum development for environmental education at an Islamic boarding school",
+            "year": 2023,
+            "venue": "Journal of Turkish Science Education",
+            "citations": 87,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4387369657",
+              "doi": "https://doi.org/10.36681/tused.2023.028"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1088/1755-1315/156/1/012035",
+            "ids": {
+              "doi": "10.1088/1755-1315/156/1/012035",
+              "openalex": "W2805656448"
+            },
+            "title": "Islamic Education on Formation of Environmental Awareness in Pondok Pesantren Indonesia",
+            "year": 2018,
+            "venue": "IOP Conference Series: Earth and Environmental Science",
+            "citations": 81,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2805656448",
+              "doi": "https://doi.org/10.1088/1755-1315/156/1/012035"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.17509/ijost.v9i3.74385",
+            "ids": {
+              "doi": "10.17509/ijost.v9i3.74385",
+              "openalex": "W4407111458"
+            },
+            "title": "Assessment of Student Awareness and Application of Eco-Friendly Curriculum and Technologies in Indonesian Higher Education for Supporting Sustainable Development Goals (SDGs): A Case Study on Environmental Challenges",
+            "year": 2024,
+            "venue": "Indonesian Journal of Science and Technology",
+            "citations": 75,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4407111458",
+              "doi": "https://doi.org/10.17509/ijost.v9i3.74385"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.15575/jpi.v9i2.29347",
+            "ids": {
+              "doi": "10.15575/jpi.v9i2.29347",
+              "openalex": "W4390685506"
+            },
+            "title": "Ecopedagogy in Action: An Ethnographic Exploration of Environmental Preservation Strategies in Pesantren",
+            "year": 2023,
+            "venue": "Jurnal Pendidikan Islam",
+            "citations": 74,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4390685506",
+              "doi": "https://doi.org/10.15575/jpi.v9i2.29347"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.52541/isiri.v60i2.1438",
+            "ids": {
+              "doi": "10.52541/isiri.v60i2.1438",
+              "openalex": "W3186506905"
+            },
+            "title": "Islam and Environmental Ethics: A Qur’ānic Approach",
+            "year": 2021,
+            "venue": "ISLAMIC STUDIES",
+            "citations": 74,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W3186506905",
+              "doi": "https://doi.org/10.52541/isiri.v60i2.1438"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1051/e3sconf/202448204014",
+            "ids": {
+              "doi": "10.1051/e3sconf/202448204014",
+              "openalex": "W4391318373"
+            },
+            "title": "Environmental Education through Islamic Lens: Values and Practices",
+            "year": 2024,
+            "venue": "E3S Web of Conferences",
+            "citations": 71,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4391318373",
+              "doi": "https://doi.org/10.1051/e3sconf/202448204014"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.24857/rgsa.v18n8-047",
+            "ids": {
+              "doi": "10.24857/rgsa.v18n8-047",
+              "openalex": "W4394963579"
+            },
+            "title": "Prophetic Approach in Environmental Education and Community Empowerment: A Case Study of Sustainable Pesantren Development",
+            "year": 2024,
+            "venue": "Revista de Gestão Social e Ambiental",
+            "citations": 69,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4394963579",
+              "doi": "https://doi.org/10.24857/rgsa.v18n8-047"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.24090/volksgeist.v7i2.12205",
+            "ids": {
+              "doi": "10.24090/volksgeist.v7i2.12205",
+              "openalex": "W4405393054"
+            },
+            "title": "Islamic Environmental Stewardship: A Sociological Approach to Hadith and Legal Frameworks for Ecological Responsibility",
+            "year": 2024,
+            "venue": "Volksgeist: Jurnal Ilmu Hukum dan Konstitusi",
+            "citations": 62,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4405393054",
+              "doi": "https://doi.org/10.24090/volksgeist.v7i2.12205"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.21697/seb.5821",
+            "ids": {
+              "doi": "10.21697/seb.5821",
+              "openalex": "W4400663016"
+            },
+            "title": "Freedom that is not Absolute: Ecological Ethics and Human-Nature Relationship in the Qur'an",
+            "year": 2024,
+            "venue": "Studia Ecologiae et Bioethicae",
+            "citations": 56,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4400663016",
+              "doi": "https://doi.org/10.21697/seb.5821"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.15575/jpi.v10i1.35204",
+            "ids": {
+              "doi": "10.15575/jpi.v10i1.35204",
+              "openalex": "W4400218929"
+            },
+            "title": "Integrating Problem-Based and Flipped Learning in Islamic Religious Education: A Pathway to Achieving Sustainable Development Goals",
+            "year": 2024,
+            "venue": "Jurnal Pendidikan Islam",
+            "citations": 52,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4400218929",
+              "doi": "https://doi.org/10.15575/jpi.v10i1.35204"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.22373/jie.v8i2.34136",
+            "ids": {
+              "doi": "10.22373/jie.v8i2.34136",
+              "s2": "57d333a3aa4f84d7a74b8ebf06defe0fb0b4a0be"
+            },
+            "title": "Integrating Ecotheology into Islamic Religious Education: A Systematic Literature Review on Students’ Spiritual, Social, and Cognitive Character Development",
+            "year": 2025,
+            "venue": "DAYAH: Journal of Islamic Education",
+            "citations": 27,
+            "influential_citations": 6,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/57d333a3aa4f84d7a74b8ebf06defe0fb0b4a0be",
+              "doi": "https://doi.org/10.22373/jie.v8i2.34136"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.21697/seb.5894",
+            "ids": {
+              "doi": "10.21697/seb.5894",
+              "s2": "888e0b32958ce02d486bbf2429928d3dd3e12d50"
+            },
+            "title": "Eco-pesantren in Indonesia: A Faith-Based Sustainability Education Model Integrating Islamic Environmental Ethics and Institutional Practices",
+            "year": 2026,
+            "venue": "Studia Ecologiae et Bioethicae",
+            "citations": 12,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/888e0b32958ce02d486bbf2429928d3dd3e12d50",
+              "doi": "https://doi.org/10.21697/seb.5894"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.21093/di.v25i2.13027",
+            "ids": {
+              "doi": "10.21093/di.v25i2.13027",
+              "s2": "a5c83140676af554101910ce6c78fa300009a8a0"
+            },
+            "title": "Integrating Ecotheology into Islamic Education: A Multicultural Perspective Study among Kindergarten Students",
+            "year": 2025,
+            "venue": "Dinamika Ilmu",
+            "citations": 6,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a5c83140676af554101910ce6c78fa300009a8a0",
+              "doi": "https://doi.org/10.21093/di.v25i2.13027"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.61815/khazanah.v1i2.870",
+            "ids": {
+              "doi": "10.61815/khazanah.v1i2.870",
+              "s2": "a27c19c8a8caf52e904a62ca7cd5975e3f670f86"
+            },
+            "title": "Integration of Environmental Theology in an Integrative Science Curriculum to Build Ecological Literacy among Muslim Students",
+            "year": 2025,
+            "venue": "Khazanah",
+            "citations": 5,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a27c19c8a8caf52e904a62ca7cd5975e3f670f86",
+              "doi": "https://doi.org/10.61815/khazanah.v1i2.870"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.52366/edusoshum.v6i1.351",
+            "ids": {
+              "doi": "10.52366/edusoshum.v6i1.351",
+              "s2": "c2bef582966534f0adca63397b904573ae41f771"
+            },
+            "title": "Advancing Eco-theology in Islamic Educational Framework: A Systematic Review of Indonesian Research Landscape",
+            "year": 2026,
+            "venue": "EDUSOSHUM Journal of Islamic Education and Social Humanities",
+            "citations": 4,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c2bef582966534f0adca63397b904573ae41f771",
+              "doi": "https://doi.org/10.52366/edusoshum.v6i1.351"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.14421/jpi.2026.151.149-164",
+            "ids": {
+              "doi": "10.14421/jpi.2026.151.149-164",
+              "s2": "a27d66ed307539bf091d63ca019e410defe2b8fd"
+            },
+            "title": "Eco-Theology-Based Al-Islam and Kemuhammadiyahan Teaching Materials: A Mixed-Methods Needs Analysis at Universitas Muhammadiyah Mataram",
+            "year": 2026,
+            "venue": "Jurnal Pendidikan Islam",
+            "citations": 3,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a27d66ed307539bf091d63ca019e410defe2b8fd",
+              "doi": "https://doi.org/10.14421/jpi.2026.151.149-164"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.24256/jiis.v6i1.12093",
+            "ids": {
+              "doi": "10.24256/jiis.v6i1.12093",
+              "s2": "29f06747861db07e10bd7fa1a710f0893fe26c7f"
+            },
+            "title": "Integrating Ecotheological Values to Strengthen Ecological Awareness in Aqidah Akhlak Learning",
+            "year": 2026,
+            "venue": "Journal of Indonesian Islamic Studies",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/29f06747861db07e10bd7fa1a710f0893fe26c7f",
+              "doi": "https://doi.org/10.24256/jiis.v6i1.12093"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.65793/j.j.khazanah-tarbawi.2026.106",
+            "ids": {
+              "doi": "10.65793/j.j.khazanah-tarbawi.2026.106",
+              "s2": "8069e9de8823889dd81cd11f2ecf8b3abe6b035a"
+            },
+            "title": "Reframing Islamic Ecology as a Transformative Ethical Paradigm: Khalīfah, Tawḥīd, Mīzān, and the Global Ecological Crisis",
+            "year": 2026,
+            "venue": "Jurnal Pendidikan Islam",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/8069e9de8823889dd81cd11f2ecf8b3abe6b035a",
+              "doi": "https://doi.org/10.65793/j.j.khazanah-tarbawi.2026.106"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.32332/an-nabighoh.v28i1.145-170",
+            "ids": {
+              "doi": "10.32332/an-nabighoh.v28i1.145-170",
+              "s2": "0eb7919a4e1170e2e50e70080da4eb31c4f8f737"
+            },
+            "title": "Paperless Arabic Language Learning: Integrating Ecotheology, Bilingual Education, and the Love-Based Curriculum in Madrasah",
+            "year": 2026,
+            "venue": "An Nabighoh",
+            "citations": 2,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0eb7919a4e1170e2e50e70080da4eb31c4f8f737",
+              "doi": "https://doi.org/10.32332/an-nabighoh.v28i1.145-170"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.61987/jemr.v5i1.1603",
+            "ids": {
+              "doi": "10.61987/jemr.v5i1.1603",
+              "s2": "e02a4496f66f5d5dab94d2ad3b30591fccd6600b"
+            },
+            "title": "Integrating Ecotheology into Organizational Dynamics of Islamic Education: A Conceptual Model Based on Systematic Review",
+            "year": 2026,
+            "venue": "Journal of Educational Management Research",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e02a4496f66f5d5dab94d2ad3b30591fccd6600b",
+              "doi": "https://doi.org/10.61987/jemr.v5i1.1603"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.1188/14.onf.545-547",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "openalex:W72158160",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.4018/979-8-3693-3306-8",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.21315/aamj2022.27.2.10",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.4337/9781035317189",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.1007/s11217-013-9387-y",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.1002/berj.3816",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.3390/su16093562",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.36681/tused.2023.028",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.1088/1755-1315/156/1/012035",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.17509/ijost.v9i3.74385",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.15575/jpi.v9i2.29347",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.52541/isiri.v60i2.1438",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.1051/e3sconf/202448204014",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.24857/rgsa.v18n8-047",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.24090/volksgeist.v7i2.12205",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.21697/seb.5821",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "target": "doi:10.15575/jpi.v10i1.35204",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.22373/jie.v8i2.34136",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.21697/seb.5894",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.21093/di.v25i2.13027",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.61815/khazanah.v1i2.870",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.52366/edusoshum.v6i1.351",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.14421/jpi.2026.151.149-164",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.24256/jiis.v6i1.12093",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.65793/j.j.khazanah-tarbawi.2026.106",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.32332/an-nabighoh.v28i1.145-170",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.61987/jemr.v5i1.1603",
+          "target": "doi:10.20885/tarbawi.vol18.iss1.art1",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.21093/di.v25i2.13027",
+          "target": "doi:10.22373/jie.v8i2.34136",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.24256/jiis.v6i1.12093",
+          "target": "doi:10.22373/jie.v8i2.34136",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.32332/an-nabighoh.v28i1.145-170",
+          "target": "doi:10.22373/jie.v8i2.34136",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 42,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.47044",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.47044",
+            "ids": {
+              "arxiv": "2612.47044",
+              "doi": "10.61091/ars169-17"
+            },
+            "title": "Optimal radio labelings of trees",
+            "year": 2026,
+            "venue": "Optimal radio labelings of trees, Ars Combinatoria, 169 (2026), 311-338",
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.47044",
+              "pdf": "https://arxiv.org/pdf/2612.47044",
+              "doi": "https://doi.org/10.61091/ars169-17"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.47044: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.47044/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.45348",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.45348",
+            "ids": {
+              "arxiv": "2612.45348",
+              "s2": "e7f21f02a5d91dde49247654337cacb0af93354a",
+              "openalex": "W7255063288"
+            },
+            "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+            "year": 2026,
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "This work introduces CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families, and examines the pipeline with untextured agent-built guides for code-to-video generation.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.45348",
+              "pdf": "https://arxiv.org/pdf/2612.45348"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2108.05997",
+            "ids": {
+              "arxiv": "2108.05997",
+              "doi": "10.1109/iccv48922.2021.00510",
+              "s2": "e3d06054af531ee2f42270d43100b309c28546ef"
+            },
+            "title": "MUSIQ: Multi-scale Image Quality Transformer",
+            "year": 2021,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 2130,
+            "influential_citations": 220,
+            "is_review": false,
+            "tldr": "A novel hash-based 2D spatial embedding and a scale embedding is proposed to support the positional embedding in the multi-scale representation of IQA, which can achieve state-of-the-art performance on multiple large scale IQA datasets.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2108.05997",
+              "pdf": "https://arxiv.org/pdf/2108.05997",
+              "doi": "https://doi.org/10.1109/iccv48922.2021.00510"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1214/aoms/1177732186",
+            "ids": {
+              "doi": "10.1214/aoms/1177732186",
+              "s2": "e6d55ec9324158fc82f1f0ef8286fafaab132f69"
+            },
+            "title": "The Problem of $m$ Rankings",
+            "year": 1939,
+            "citations": 1264,
+            "influential_citations": 66,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e6d55ec9324158fc82f1f0ef8286fafaab132f69",
+              "doi": "https://doi.org/10.1214/aoms/1177732186"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-0-387-75692-9_9",
+            "ids": {
+              "doi": "10.1007/978-0-387-75692-9_9",
+              "s2": "ea825c57ffebc7065f5279165e6fc261ac317691"
+            },
+            "title": "Bootstrap Methods: Another Look at the Jackknife",
+            "year": 2008,
+            "citations": 10825,
+            "influential_citations": 840,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ea825c57ffebc7065f5279165e6fc261ac317691",
+              "doi": "https://doi.org/10.1007/978-0-387-75692-9_9"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1109/tip.2012.2214050",
+            "ids": {
+              "doi": "10.1109/tip.2012.2214050",
+              "s2": "a2cad4e4fd946adf6cc87e483b2ba18579de1264"
+            },
+            "title": "No-Reference Image Quality Assessment in the Spatial Domain",
+            "year": 2012,
+            "venue": "IEEE Transactions on Image Processing",
+            "citations": 6563,
+            "influential_citations": 855,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/a2cad4e4fd946adf6cc87e483b2ba18579de1264",
+              "doi": "https://doi.org/10.1109/tip.2012.2214050"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2311.17982",
+            "ids": {
+              "arxiv": "2311.17982",
+              "doi": "10.1109/cvpr52733.2024.02060",
+              "s2": "4e9a8141da2a8c603722b07d096109207f8e0b66"
+            },
+            "title": "VBench: Comprehensive Benchmark Suite for Video Generative Models",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 2808,
+            "influential_citations": 486,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2311.17982",
+              "pdf": "https://arxiv.org/pdf/2311.17982",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.02060"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2312.03641",
+            "ids": {
+              "arxiv": "2312.03641",
+              "doi": "10.1145/3641519.3657518",
+              "s2": "44999d9bae3976d38e91b742c4541a21c7000260"
+            },
+            "title": "MotionCtrl: A Unified and Flexible Motion Controller for Video Generation",
+            "year": 2023,
+            "venue": "International Conference on Computer Graphics and Interactive Techniques",
+            "citations": 893,
+            "influential_citations": 89,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2312.03641",
+              "pdf": "https://arxiv.org/pdf/2312.03641",
+              "doi": "https://doi.org/10.1145/3641519.3657518"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2211.04894",
+            "ids": {
+              "arxiv": "2211.04894",
+              "doi": "10.1109/iccv51070.2023.01843",
+              "s2": "b8ac29f2da80cf3f7f367cf6ebabe3b18114a2e6"
+            },
+            "title": "Exploring Video Quality Assessment on User Generated Contents from Aesthetic and Technical Perspectives",
+            "year": 2022,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 567,
+            "influential_citations": 68,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2211.04894",
+              "pdf": "https://arxiv.org/pdf/2211.04894",
+              "doi": "https://doi.org/10.1109/iccv51070.2023.01843"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.02800",
+            "ids": {
+              "arxiv": "2606.02800",
+              "doi": "10.48550/arxiv.2606.02800",
+              "s2": "3e381da585aab631ec29e97d3f7a084281247df1"
+            },
+            "title": "Cosmos 3: Omnimodal World Models for Physical AI",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 434,
+            "influential_citations": 88,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.02800",
+              "pdf": "https://arxiv.org/pdf/2606.02800",
+              "doi": "https://doi.org/10.48550/arxiv.2606.02800"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.21755",
+            "ids": {
+              "arxiv": "2503.21755",
+              "doi": "10.48550/arxiv.2503.21755",
+              "s2": "6d4def9e60c21ccf6e7620f619cd621b50363c5b"
+            },
+            "title": "VBench-2.0: Advancing Video Generation Benchmark Suite for Intrinsic Faithfulness",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 460,
+            "influential_citations": 35,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.21755",
+              "pdf": "https://arxiv.org/pdf/2503.21755",
+              "doi": "https://doi.org/10.48550/arxiv.2503.21755"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.00983",
+            "ids": {
+              "arxiv": "2504.00983",
+              "doi": "10.1109/iccv51701.2025.02573",
+              "s2": "d6a5f0339ddf541482b39ab4e25d670191ef1903"
+            },
+            "title": "WorldScore: A Unified Evaluation Benchmark for World Generation",
+            "year": 2025,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 249,
+            "influential_citations": 45,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.00983",
+              "pdf": "https://arxiv.org/pdf/2504.00983",
+              "doi": "https://doi.org/10.1109/iccv51701.2025.02573"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2407.14505",
+            "ids": {
+              "arxiv": "2407.14505",
+              "doi": "10.1109/cvpr52734.2025.00787",
+              "s2": "af9a0a099c00629431a1d9096001570e60974faf"
+            },
+            "title": "T2V-CompBench: A Comprehensive Benchmark for Compositional Text-to-video Generation",
+            "year": 2024,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 293,
+            "influential_citations": 27,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2407.14505",
+              "pdf": "https://arxiv.org/pdf/2407.14505",
+              "doi": "https://doi.org/10.1109/cvpr52734.2025.00787"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2403.01248",
+            "ids": {
+              "arxiv": "2403.01248",
+              "doi": "10.48550/arxiv.2403.01248",
+              "s2": "ecd3091debcd2f393379508df70bceb94db0be3b"
+            },
+            "title": "SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code",
+            "year": 2024,
+            "venue": "International Conference on Machine Learning",
+            "citations": 301,
+            "influential_citations": 16,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2403.01248",
+              "pdf": "https://arxiv.org/pdf/2403.01248",
+              "doi": "https://doi.org/10.48550/arxiv.2403.01248"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2311.01813",
+            "ids": {
+              "arxiv": "2311.01813",
+              "doi": "10.48550/arxiv.2311.01813",
+              "s2": "426b58e945044f89137f19a76e162c20065ff362"
+            },
+            "title": "FETV: A Benchmark for Fine-Grained Evaluation of Open-Domain Text-to-Video Generation",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 171,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2311.01813",
+              "pdf": "https://arxiv.org/pdf/2311.01813",
+              "doi": "https://doi.org/10.48550/arxiv.2311.01813"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.25927",
+            "ids": {
+              "arxiv": "2608.25927",
+              "doi": "10.48550/arxiv.2608.25927",
+              "s2": "ab32e3259a87453e9bab6edad85d673a6701bc96"
+            },
+            "title": "Code World Model: Coding Agent as World Brain",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 103,
+            "influential_citations": 20,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.25927",
+              "pdf": "https://arxiv.org/pdf/2608.25927",
+              "doi": "https://doi.org/10.48550/arxiv.2608.25927"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.23266",
+            "ids": {
+              "arxiv": "2410.23266",
+              "doi": "10.48550/arxiv.2410.23266",
+              "s2": "38a8dbafcca1ab3abfc419c2a309b8f8e4cd8d23"
+            },
+            "title": "TOMATO: Assessing Visual Temporal Reasoning Capabilities in Multimodal Foundation Models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 102,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.23266",
+              "pdf": "https://arxiv.org/pdf/2410.23266",
+              "doi": "https://doi.org/10.48550/arxiv.2410.23266"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.27999",
+            "ids": {
+              "arxiv": "2610.27999",
+              "doi": "10.48550/arxiv.2610.27999",
+              "s2": "21a80b3147c91b403b7ef2f7b60c68ceefee8f32"
+            },
+            "title": "Matrix-Game 4.0: Harnessing Video Models for Real-Time Playable Game Worlds",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 35,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.27999",
+              "pdf": "https://arxiv.org/pdf/2610.27999",
+              "doi": "https://doi.org/10.48550/arxiv.2610.27999"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.28630",
+            "ids": {
+              "arxiv": "2610.28630",
+              "doi": "10.48550/arxiv.2610.28630",
+              "s2": "0ccd5c4f1e50808af695430434b8ad4b2124fb62"
+            },
+            "title": "SolarRenderer: Few-Step Generative Reference Rendering",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 37,
+            "influential_citations": 9,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.28630",
+              "pdf": "https://arxiv.org/pdf/2610.28630",
+              "doi": "https://doi.org/10.48550/arxiv.2610.28630"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.10540",
+            "ids": {
+              "arxiv": "2609.10540",
+              "doi": "10.48550/arxiv.2609.10540",
+              "s2": "426220aec22d28000acda1fba42ddab2d6286d0f"
+            },
+            "title": "Programmable World Model",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 64,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.10540",
+              "pdf": "https://arxiv.org/pdf/2609.10540",
+              "doi": "https://doi.org/10.48550/arxiv.2609.10540"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2108.05997",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "doi:10.1214/aoms/1177732186",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "doi:10.1007/978-0-387-75692-9_9",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "doi:10.1109/tip.2012.2214050",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2311.17982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2312.03641",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2211.04894",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2606.02800",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2503.21755",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2504.00983",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2407.14505",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2403.01248",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2311.01813",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2608.25927",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2410.23266",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2610.27999",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2610.28630",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.45348",
+          "target": "arxiv:2609.10540",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2108.05997",
+          "target": "doi:10.1109/tip.2012.2214050",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.17982",
+          "target": "arxiv:2311.01813",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.17982",
+          "target": "arxiv:2211.04894",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.17982",
+          "target": "arxiv:2108.05997",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.03641",
+          "target": "arxiv:2311.17982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2211.04894",
+          "target": "doi:10.1109/tip.2012.2214050",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.21755",
+          "target": "arxiv:2311.01813",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.21755",
+          "target": "arxiv:2311.17982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.21755",
+          "target": "arxiv:2407.14505",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.00983",
+          "target": "arxiv:2311.01813",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.00983",
+          "target": "arxiv:2108.05997",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.00983",
+          "target": "arxiv:2311.17982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.00983",
+          "target": "arxiv:2312.03641",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.00983",
+          "target": "arxiv:2407.14505",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2407.14505",
+          "target": "arxiv:2311.01813",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2407.14505",
+          "target": "arxiv:2311.17982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.27999",
+          "target": "arxiv:2608.25927",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.27999",
+          "target": "arxiv:2609.10540",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.27999",
+          "target": "arxiv:2610.28630",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.28630",
+          "target": "arxiv:2608.25927",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.28630",
+          "target": "arxiv:2311.17982",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.28630",
+          "target": "arxiv:2211.04894",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.10540",
+          "target": "arxiv:2503.21755",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    }
+  ]
+}

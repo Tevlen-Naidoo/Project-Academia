@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:48:40.640465Z",
+  "candidates_file": "candidates/2026-12-30.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "culture",
+      "funnel": "waves",
+      "score": 1.0,
+      "adjusted": 0.8,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9583,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.9583,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "42 citations, about 3 a month · Published in el-Tarbawi",
+      "repick": true,
+      "paper": {
+        "id": "doi:10.20885/tarbawi.vol18.iss1.art1",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.20885/tarbawi.vol18.iss1.art1",
+          "s2": "42be50284348fc2f04a00c2c49e506344fd53f8f",
+          "openalex": "W4415167332"
+        },
+        "title": "Integrating Eco-Theology In Islamic Education: A Case Study On Fostering Ecological Awareness Through Religious Pedagogy",
+        "authors": [
+          {
+            "name": "Taufikin Taufikin",
+            "affiliation": null
+          }
+        ],
+        "abstract": "This study investigates the operationalization of eco-theology in Islamic education and its effects on students’ environmental awareness and behavior. Anchored in the Qur’anic principles of khilāfah (vicegerency), amānah (trusteeship), and mizān (balance), the research employs a qualitative case-study design across three Islamic elementary schools in Demak that have instituted eco-theology–based programs. Data were collected through semi-structured interviews, classroom and schoolyard observations, and document analysis. The analytic procedure involved iterative reduction, categorical coding, and interpretive synthesis, followed by source triangulation to enhance credibility. The findings show that integrating eco-theology into the curriculum substantially strengthens students’ understanding of the connection between Islamic teachings and ecological responsibility while fostering tangible pro-environmental practices, including reforestation activities, structured waste management, and prudent energy use. Experiential learning and consistent teacher modeling emerged as decisive drivers of students’ ecological conduct. Nonetheless, implementation is constrained by limited instructional materials, uneven teacher training, and the absence of systematic, school-wide eco-theological policies. Policy implications indicate the need for comprehensive eco-theology curricula, sustained professional development for teachers, and governance frameworks that institutionalize environmental stewardship. Schools should formalize supportive policies and cultivate partnerships among educational institutions, academics, and environmental organizations to build a more sustainable and integrated learning ecosystem.",
+        "tldr": null,
+        "topics": [
+          "culture"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2026-12-30",
+          "submitted": null,
+          "published": "2025-10-02"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "el-Tarbawi",
+          "venue_type": null,
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 42,
+          "influential": 6,
+          "last_12_months": 99,
+          "per_month": 2.816,
+          "by_year": {
+            "2026": 99,
+            "2025": 7
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.20885/tarbawi.vol18.iss1.art1",
+          "pdf": null,
+          "doi": "https://doi.org/10.20885/tarbawi.vol18.iss1.art1",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2026-12-30T10:43:51.307387Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "graph-theory",
+      "funnel": "fresh",
+      "score": 0.7565,
+      "adjusted": 0.7565,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "Published in Optimal radio labelings of trees, Ars Combinatoria, 169 (2026), 311-338 · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.47044",
+        "ids": {
+          "arxiv": "2612.47044",
+          "doi": "10.61091/ars169-17",
+          "s2": null,
+          "openalex": null
+        },
+        "title": "Optimal radio labelings of trees",
+        "authors": [
+          {
+            "name": "Devsi Bantva",
+            "affiliation": null
+          },
+          {
+            "name": "Payal Vasoya",
+            "affiliation": null
+          }
+        ],
+        "abstract": "For a simple finite connected graph $G$, let $d(u,v)$ denote the distance between $u$ and $v$ in $G$. A radio labeling of a graph $G$ of diameter $d$ is a mapping $f : V(G) \\rightarrow \\{0, 1, 2,...\\}$ such that $|f(u)-f(v)| \\geq d + 1 - d(u,v)$ for every pair of distinct vertices $u,v$ of $G$. The radio number $rn(G)$ of $G$ is the smallest number $k$ such that $G$ has radio labeling $f$ with $\\max{f(v):v \\in V(G)}$ = $k$. In [11, Theorem 3], Liu gave a lower bound for the radio number of trees and presented a special class of trees, namely spiders, achieving the lower bound. Denote by $lb(T)$ the lower bound for the radio number of trees given in [11, Theorem 3]. A tree $T$ is called a lower bound tree for the radio number if $rn(T) = lb(T)$, and a non-lower bound tree otherwise. In this paper, we give four sufficient conditions for a tree to be a non-lower bound tree and five sufficient conditions for a tree to be a lower bound tree. We give a technique that converts any tree $T$ to a lower bound tree. We introduce a lower bound index for the radio number of trees and determine the lower bound index for the radio number of two specific trees.",
+        "tldr": null,
+        "topics": [
+          "graph-theory"
+        ],
+        "source_categories": [
+          "math.CO",
+          "cs.DM"
+        ],
+        "dates": {
+          "first_seen": "2026-12-30",
+          "submitted": "2026-12-29",
+          "published": null
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Optimal radio labelings of trees, Ars Combinatoria, 169 (2026), 311-338",
+          "venue_type": null,
+          "evidence": "arxiv_journal_ref"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.47044",
+          "pdf": "https://arxiv.org/pdf/2612.47044",
+          "doi": "https://doi.org/10.61091/ars169-17",
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-30T10:43:51.307387Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "nlp",
+      "funnel": "fresh",
+      "score": 0.7256,
+      "adjusted": 0.7256,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8931,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "19 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.45348",
+        "ids": {
+          "arxiv": "2612.45348",
+          "doi": null,
+          "s2": "e7f21f02a5d91dde49247654337cacb0af93354a",
+          "openalex": "W7255063288"
+        },
+        "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+        "authors": [
+          {
+            "name": "Yunqiao Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Yuhao Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Jiale Yuan",
+            "affiliation": null
+          },
+          {
+            "name": "Rongjin Guo",
+            "affiliation": null
+          },
+          {
+            "name": "Dong Liang",
+            "affiliation": null
+          },
+          {
+            "name": "Yanghao Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Ka Chun Leung",
+            "affiliation": null
+          },
+          {
+            "name": "Yiling Kuang",
+            "affiliation": null
+          },
+          {
+            "name": "Hongrui Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Rui Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Hongsheng Li",
+            "affiliation": null
+          }
+        ],
+        "abstract": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100, about two thirds of the gain with reference guides. Generators also reproduce errors in the plans they follow. We change one event in each of ten reference programs while keeping the request fixed. Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in none of the 40 controls.",
+        "tldr": "This work introduces CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families, and examines the pipeline with untextured agent-built guides for code-to-video generation.",
+        "topics": [
+          "nlp",
+          "vision"
+        ],
+        "source_categories": [
+          "cs.CL"
+        ],
+        "dates": {
+          "first_seen": "2026-12-30",
+          "submitted": "2026-12-28",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 19,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.45348",
+          "pdf": "https://arxiv.org/pdf/2612.45348",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-30T10:43:51.307387Z"
+      }
+    }
+  ]
+}

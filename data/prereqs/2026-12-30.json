@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:48:45.193506Z",
+  "picks": [
+    {
+      "pick_id": "doi:10.20885/tarbawi.vol18.iss1.art1",
+      "pick_title": "Integrating Eco-Theology In Islamic Education: A Case Study On Fostering Ecological Awareness Through Religious Pedagogy",
+      "source": "openalex",
+      "references_seen": 36,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1188/14.onf.545-547",
+            "ids": {
+              "doi": "10.1188/14.onf.545-547",
+              "openalex": "W2067652191"
+            },
+            "title": "The Use of Triangulation in Qualitative Research",
+            "year": 2014,
+            "venue": "Oncology nursing forum",
+            "citations": 7856,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W2067652191",
+              "doi": "https://doi.org/10.1188/14.onf.545-547"
+            }
+          },
+          "label": "background",
+          "score": 3.116,
+          "reasons": [
+            "7.9k citations"
+          ],
+          "supports": [
+            "doi:10.20885/tarbawi.vol18.iss1.art1"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "openalex:W72158160",
+            "ids": {
+              "openalex": "W72158160"
+            },
+            "title": "Sustainable education : re-visioning learning and change",
+            "year": 2001,
+            "citations": 1717,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W72158160"
+            }
+          },
+          "label": "background",
+          "score": 2.588,
+          "reasons": [
+            "1.7k citations"
+          ],
+          "supports": [
+            "doi:10.20885/tarbawi.vol18.iss1.art1"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.4018/979-8-3693-3306-8",
+            "ids": {
+              "doi": "10.4018/979-8-3693-3306-8",
+              "openalex": "W4400953882"
+            },
+            "title": "Principles of Conducting Qualitative Research in Multicultural Settings",
+            "year": 2024,
+            "venue": "Advances in library and information science (ALIS) book series",
+            "citations": 261,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://openalex.org/W4400953882",
+              "doi": "https://doi.org/10.4018/979-8-3693-3306-8"
+            }
+          },
+          "label": "background",
+          "score": 1.935,
+          "reasons": [
+            "261 citations"
+          ],
+          "supports": [
+            "doi:10.20885/tarbawi.vol18.iss1.art1"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.47044",
+      "pick_title": "Optimal radio labelings of trees",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.47044: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.47044/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.61091/ars169-17: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.61091/ars169-17?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.45348",
+      "pick_title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "source": "s2",
+      "references_seen": 31,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2108.05997",
+            "ids": {
+              "arxiv": "2108.05997",
+              "doi": "10.1109/iccv48922.2021.00510",
+              "s2": "e3d06054af531ee2f42270d43100b309c28546ef"
+            },
+            "title": "MUSIQ: Multi-scale Image Quality Transformer",
+            "year": 2021,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 2130,
+            "influential_citations": 220,
+            "is_review": false,
+            "tldr": "A novel hash-based 2D spatial embedding and a scale embedding is proposed to support the positional embedding in the multi-scale representation of IQA, which can achieve state-of-the-art performance on multiple large scale IQA datasets.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2108.05997",
+              "pdf": "https://arxiv.org/pdf/2108.05997",
+              "doi": "https://doi.org/10.1109/iccv48922.2021.00510"
+            }
+          },
+          "label": "background",
+          "score": 6.835,
+          "reasons": [
+            "Influential reference for this paper",
+            "2.1k citations"
+          ],
+          "quote": "For each video generated with an untextured reference guide (Table 5), we compute the mean frame prediction M from MUSIQ-SPAQ and the technical and aesthetic predictions T and A from DOVER++ (Appendix E.6).",
+          "supports": [
+            "arxiv:2612.45348"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1214/aoms/1177732186",
+            "ids": {
+              "doi": "10.1214/aoms/1177732186",
+              "s2": "e6d55ec9324158fc82f1f0ef8286fafaab132f69"
+            },
+            "title": "The Problem of $m$ Rankings",
+            "year": 1939,
+            "citations": 1264,
+            "influential_citations": 66,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e6d55ec9324158fc82f1f0ef8286fafaab132f69",
+              "doi": "https://doi.org/10.1214/aoms/1177732186"
+            }
+          },
+          "label": "background",
+          "score": 6.395,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.3k citations"
+          ],
+          "quote": "Kendall’s coefficient of concordance (Kendall and Babington Smith, 1939) is 0.920 [0 .",
+          "supports": [
+            "arxiv:2612.45348"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/978-0-387-75692-9_9",
+            "ids": {
+              "doi": "10.1007/978-0-387-75692-9_9",
+              "s2": "ea825c57ffebc7065f5279165e6fc261ac317691"
+            },
+            "title": "Bootstrap Methods: Another Look at the Jackknife",
+            "year": 2008,
+            "citations": 10825,
+            "influential_citations": 840,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/ea825c57ffebc7065f5279165e6fc261ac317691",
+              "doi": "https://doi.org/10.1007/978-0-387-75692-9_9"
+            }
+          },
+          "label": "background",
+          "score": 4.69,
+          "reasons": [
+            "11k citations"
+          ],
+          "quote": "Unless otherwise stated, pointwise 95% intervals use 10,000 paired bootstrap resamples of whole scenes (Efron, 1979), keeping both access requests and all uses of shared videos together.",
+          "supports": [
+            "arxiv:2612.45348"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
