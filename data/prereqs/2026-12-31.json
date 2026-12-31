@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T10:56:30.765233Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.46632",
+      "pick_title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "source": "s2",
+      "references_seen": 40,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1145/3315508.3329973",
+            "ids": {
+              "doi": "10.1145/3315508.3329973",
+              "s2": "661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f"
+            },
+            "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+            "year": 2019,
+            "venue": "MAPL@PLDI",
+            "citations": 1379,
+            "influential_citations": 186,
+            "is_review": false,
+            "tldr": "Triton is presented, a language and compiler centered around the concept of tile, i.e., statically shaped multi-dimensional sub-arrays for expressing tensor programs in terms of operations on parametric tile variables and a set of novel tile-level optimization passes for compiling these programs into efficient GPU code.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f",
+              "doi": "https://doi.org/10.1145/3315508.3329973"
+            }
+          },
+          "label": "background",
+          "score": 6.648,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.4k citations"
+          ],
+          "quote": "Table 10 compares this mixed-precision configuration with all-FP8 attention, the Triton BF16 variant, and the optimized cuDNN BF16 baseline.",
+          "supports": [
+            "arxiv:2612.46632"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2312.12337",
+            "ids": {
+              "arxiv": "2312.12337",
+              "doi": "10.1109/cvpr52733.2024.01840",
+              "s2": "632a4956aebedd85f61445718ec5df9589bb5843"
+            },
+            "title": "PixelSplat: 3D Gaussian Splats from Image Pairs for Scalable Generalizable 3D Reconstruction",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 1073,
+            "influential_citations": 160,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2312.12337",
+              "pdf": "https://arxiv.org/pdf/2312.12337",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.01840"
+            }
+          },
+          "label": "background",
+          "score": 6.528,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.1k citations"
+          ],
+          "quote": "Explicit representations such as meshes or 3D Gaussians encode much of the scene geometry and appearance in a rendering-ready form, allowing novel views to be produced with lightweight rendering operations.",
+          "supports": [
+            "arxiv:2612.46632"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.17242",
+            "ids": {
+              "arxiv": "2410.17242",
+              "doi": "10.48550/arxiv.2410.17242",
+              "s2": "594c9854f65486cc0f84805dd6ae24a1114f188e"
+            },
+            "title": "LVSM: A Large View Synthesis Model with Minimal 3D Inductive Bias",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 281,
+            "influential_citations": 69,
+            "is_review": false,
+            "tldr": "Comprehensive evaluations across multiple datasets demonstrate that both LVSM variants achieve state-of-the-art novel view synthesis quality, and surpass all previous methods even with reduced computational resources (1-2 GPUs).",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.17242",
+              "pdf": "https://arxiv.org/pdf/2410.17242",
+              "doi": "https://doi.org/10.48550/arxiv.2410.17242"
+            }
+          },
+          "label": "background",
+          "score": 5.883,
+          "reasons": [
+            "Influential reference for this paper",
+            "281 citations"
+          ],
+          "quote": "Geometry-free methods instead encode appearance, and optionally camera information, into source tokens without assuming any 3D structure (Sajjadi et al., 2022; 2023; Jin et al., 2025; Jiang et al., 2025a).",
+          "supports": [
+            "arxiv:2612.46632"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.48731",
+      "pick_title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.48731: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.48731/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2612.48731: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.48731?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.47800",
+      "pick_title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "source": "none",
+      "references_seen": 0,
+      "prerequisites": [],
+      "errors": [
+        "S2 references for ARXIV:2612.47800: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.47800/references?fields=isInfluential%2Cintents%2Ccontexts%2CpaperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy%2Cs2FieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "OpenAlex references for doi:10.48550/arXiv.2612.47800: HTTPStatusError: Client error '404 Not Found' for url 'https://api.openalex.org/works/doi:10.48550/arXiv.2612.47800?select=id%2Creferenced_works&api_key=O1Uap6HBIHDyUKaOtmeXdE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,867 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T10:56:30.765233Z",
+  "graphs": [
+    {
+      "pick_id": "arxiv:2612.46632",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.46632",
+            "ids": {
+              "arxiv": "2612.46632",
+              "s2": "324a890ab2fe587556e88c34cccf9ce06ae2441f",
+              "openalex": "W7255279412"
+            },
+            "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+            "year": 2026,
+            "venue": "ICLR 2027",
+            "citations": 0,
+            "influential_citations": 0,
+            "is_review": false,
+            "tldr": "A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering quality, and independently encode spatially coherent groups of source views and select the most relevant group for each target, improving both encoding efficiency and rendering quality in many-view settings.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.46632",
+              "pdf": "https://arxiv.org/pdf/2612.46632"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3315508.3329973",
+            "ids": {
+              "doi": "10.1145/3315508.3329973",
+              "s2": "661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f"
+            },
+            "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+            "year": 2019,
+            "venue": "MAPL@PLDI",
+            "citations": 1379,
+            "influential_citations": 186,
+            "is_review": false,
+            "tldr": "Triton is presented, a language and compiler centered around the concept of tile, i.e., statically shaped multi-dimensional sub-arrays for expressing tensor programs in terms of operations on parametric tile variables and a set of novel tile-level optimization passes for compiling these programs into efficient GPU code.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f",
+              "doi": "https://doi.org/10.1145/3315508.3329973"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2312.12337",
+            "ids": {
+              "arxiv": "2312.12337",
+              "doi": "10.1109/cvpr52733.2024.01840",
+              "s2": "632a4956aebedd85f61445718ec5df9589bb5843"
+            },
+            "title": "PixelSplat: 3D Gaussian Splats from Image Pairs for Scalable Generalizable 3D Reconstruction",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 1073,
+            "influential_citations": 160,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2312.12337",
+              "pdf": "https://arxiv.org/pdf/2312.12337",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.01840"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.17242",
+            "ids": {
+              "arxiv": "2410.17242",
+              "doi": "10.48550/arxiv.2410.17242",
+              "s2": "594c9854f65486cc0f84805dd6ae24a1114f188e"
+            },
+            "title": "LVSM: A Large View Synthesis Model with Minimal 3D Inductive Bias",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 281,
+            "influential_citations": 69,
+            "is_review": false,
+            "tldr": "Comprehensive evaluations across multiple datasets demonstrate that both LVSM variants achieve state-of-the-art novel view synthesis quality, and surpass all previous methods even with reduced computational resources (1-2 GPUs).",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.17242",
+              "pdf": "https://arxiv.org/pdf/2410.17242",
+              "doi": "https://doi.org/10.48550/arxiv.2410.17242"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.23884",
+            "ids": {
+              "arxiv": "2505.23884",
+              "doi": "10.48550/arxiv.2505.23884",
+              "s2": "c039d5c73107dcc6fd61bbec2a1363a8cb8634af"
+            },
+            "title": "Test-Time Training Done Right",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 197,
+            "influential_citations": 24,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.23884",
+              "pdf": "https://arxiv.org/pdf/2505.23884",
+              "doi": "https://doi.org/10.48550/arxiv.2505.23884"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.00702",
+            "ids": {
+              "arxiv": "2505.00702",
+              "doi": "10.1109/iccv51701.2025.00468",
+              "s2": "1770fe638bd30e0ba1ba6efb1283ac40651b52e0"
+            },
+            "title": "Rayzer: a Self-Supervised Large View Synthesis Model",
+            "year": 2025,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 125,
+            "influential_citations": 25,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.00702",
+              "pdf": "https://arxiv.org/pdf/2505.00702",
+              "doi": "https://doi.org/10.1109/iccv51701.2025.00468"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2308.04079",
+            "ids": {
+              "arxiv": "2308.04079",
+              "doi": "10.1145/3592433",
+              "s2": "2cc1d857e86d5152ba7fe6a8355c2a0150cc280a"
+            },
+            "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+            "year": 2023,
+            "venue": "ACM Transactions on Graphics",
+            "citations": 12904,
+            "influential_citations": 3155,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2308.04079",
+              "pdf": "https://arxiv.org/pdf/2308.04079",
+              "doi": "https://doi.org/10.1145/3592433"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.20176",
+            "ids": {
+              "arxiv": "2603.20176",
+              "doi": "10.1109/cvpr54509.2026.01442",
+              "s2": "e1125145f9c380de834ef7bca281aea17b67fc40"
+            },
+            "title": "LagerNVS: Latent Geometry for Fully Neural Real-time Novel View Synthesis",
+            "year": 2026,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 41,
+            "influential_citations": 19,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.20176",
+              "pdf": "https://arxiv.org/pdf/2603.20176",
+              "doi": "https://doi.org/10.1109/cvpr54509.2026.01442"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.11651",
+            "ids": {
+              "arxiv": "2503.11651",
+              "doi": "10.1109/cvpr52734.2025.00499",
+              "s2": "4356b46e5dd1a4ebd579b1cd6eb3eeedddd5a65c"
+            },
+            "title": "VGGT: Visual Geometry Grounded Transformer",
+            "year": 2025,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 2895,
+            "influential_citations": 686,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.11651",
+              "pdf": "https://arxiv.org/pdf/2503.11651",
+              "doi": "https://doi.org/10.1109/cvpr52734.2025.00499"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2003.08934",
+            "ids": {
+              "arxiv": "2003.08934",
+              "doi": "10.48550/arxiv.2003.08934",
+              "s2": "428b663772dba998f5dc6a24488fff1858a0899f"
+            },
+            "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+            "year": 2020,
+            "venue": "European Conference on Computer Vision",
+            "citations": 3135,
+            "influential_citations": 409,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2003.08934",
+              "pdf": "https://arxiv.org/pdf/2003.08934",
+              "doi": "https://doi.org/10.48550/arxiv.2003.08934"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2012.02190",
+            "ids": {
+              "arxiv": "2012.02190",
+              "doi": "10.1109/cvpr46437.2021.00455",
+              "s2": "4365f51fc270c55005adb794002685078a6fca1d"
+            },
+            "title": "pixelNeRF: Neural Radiance Fields from One or Few Images",
+            "year": 2020,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 2471,
+            "influential_citations": 294,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2012.02190",
+              "pdf": "https://arxiv.org/pdf/2012.02190",
+              "doi": "https://doi.org/10.1109/cvpr46437.2021.00455"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2210.09461",
+            "ids": {
+              "arxiv": "2210.09461",
+              "doi": "10.48550/arxiv.2210.09461",
+              "s2": "1dff6b1b35e2d45d4db57c8b4e4395486c3e365f"
+            },
+            "title": "Token Merging: Your ViT But Faster",
+            "year": 2022,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1792,
+            "influential_citations": 293,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2210.09461",
+              "pdf": "https://arxiv.org/pdf/2210.09461",
+              "doi": "https://doi.org/10.48550/arxiv.2210.09461"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2511.10647",
+            "ids": {
+              "arxiv": "2511.10647",
+              "doi": "10.48550/arxiv.2511.10647",
+              "s2": "bdc42352b968f52386fb09d1b43db9d8816fe083"
+            },
+            "title": "Depth Anything 3: Recovering the Visual Space from Any Views",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1548,
+            "influential_citations": 352,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2511.10647",
+              "pdf": "https://arxiv.org/pdf/2511.10647",
+              "doi": "https://doi.org/10.48550/arxiv.2511.10647"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2106.02034",
+            "ids": {
+              "arxiv": "2106.02034",
+              "doi": "10.48550/arxiv.2106.02034",
+              "s2": "dbdcabd0444ad50b68ee09e30f39b66e9068f5d2"
+            },
+            "title": "DynamicViT: Efficient Vision Transformers with Dynamic Token Sparsification",
+            "year": 2021,
+            "venue": "Neural Information Processing Systems",
+            "citations": 1601,
+            "influential_citations": 164,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2106.02034",
+              "pdf": "https://arxiv.org/pdf/2106.02034",
+              "doi": "https://doi.org/10.48550/arxiv.2106.02034"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2102.13090",
+            "ids": {
+              "arxiv": "2102.13090",
+              "doi": "10.1109/cvpr46437.2021.00466",
+              "s2": "7cbc3dd0280b8c4551ac934af42dc227d43754f7"
+            },
+            "title": "IBRNet: Learning Multi-View Image-Based Rendering",
+            "year": 2021,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 1094,
+            "influential_citations": 183,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2102.13090",
+              "pdf": "https://arxiv.org/pdf/2102.13090",
+              "doi": "https://doi.org/10.1109/cvpr46437.2021.00466"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2311.04400",
+            "ids": {
+              "arxiv": "2311.04400",
+              "doi": "10.48550/arxiv.2311.04400",
+              "s2": "eb2cbd12f749f14716296f7f415e921562c9079b"
+            },
+            "title": "LRM: Large Reconstruction Model for Single Image to 3D",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1158,
+            "influential_citations": 147,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2311.04400",
+              "pdf": "https://arxiv.org/pdf/2311.04400",
+              "doi": "https://doi.org/10.48550/arxiv.2311.04400"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2103.15595",
+            "ids": {
+              "arxiv": "2103.15595",
+              "doi": "10.1109/iccv48922.2021.01386",
+              "s2": "169971b60749264cbbe2b577dc4d2ad23ca4f46c"
+            },
+            "title": "MVSNeRF: Fast Generalizable Radiance Field Reconstruction from Multi-View Stereo",
+            "year": 2021,
+            "venue": "IEEE International Conference on Computer Vision",
+            "citations": 1183,
+            "influential_citations": 138,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2103.15595",
+              "pdf": "https://arxiv.org/pdf/2103.15595",
+              "doi": "https://doi.org/10.1109/iccv48922.2021.01386"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2312.16256",
+            "ids": {
+              "arxiv": "2312.16256",
+              "doi": "10.1109/cvpr52733.2024.02092",
+              "s2": "ac980fe6382a89d50ebf395f626b8677541a2547"
+            },
+            "title": "DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision",
+            "year": 2023,
+            "venue": "Computer Vision and Pattern Recognition",
+            "citations": 865,
+            "influential_citations": 180,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2312.16256",
+              "pdf": "https://arxiv.org/pdf/2312.16256",
+              "doi": "https://doi.org/10.1109/cvpr52733.2024.02092"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2403.14627",
+            "ids": {
+              "arxiv": "2403.14627",
+              "doi": "10.1007/978-3-031-72664-4_21",
+              "s2": "fa0c7c850b6298fa49518e42e9f9e492dd4c5541"
+            },
+            "title": "MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images",
+            "year": 2024,
+            "venue": "European Conference on Computer Vision",
+            "citations": 851,
+            "influential_citations": 139,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2403.14627",
+              "pdf": "https://arxiv.org/pdf/2403.14627",
+              "doi": "https://doi.org/10.1007/978-3-031-72664-4_21"
+            }
+          },
+          "role": "reference"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2612.46632",
+          "target": "doi:10.1145/3315508.3329973",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2312.12337",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2410.17242",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2505.23884",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2505.00702",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2603.20176",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2503.11651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2003.08934",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2210.09461",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2511.10647",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2106.02034",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2102.13090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2311.04400",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2103.15595",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2312.16256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.46632",
+          "target": "arxiv:2403.14627",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.12337",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.12337",
+          "target": "arxiv:2103.15595",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.12337",
+          "target": "arxiv:2102.13090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.12337",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.17242",
+          "target": "arxiv:2103.15595",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.17242",
+          "target": "arxiv:2403.14627",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.17242",
+          "target": "arxiv:2102.13090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.17242",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.17242",
+          "target": "arxiv:2311.04400",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.17242",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.17242",
+          "target": "arxiv:2312.12337",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.23884",
+          "target": "arxiv:2410.17242",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.23884",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.23884",
+          "target": "arxiv:2312.16256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.00702",
+          "target": "arxiv:2410.17242",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.00702",
+          "target": "arxiv:2103.15595",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.00702",
+          "target": "arxiv:2403.14627",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.00702",
+          "target": "arxiv:2102.13090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.00702",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.00702",
+          "target": "arxiv:2312.16256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.00702",
+          "target": "arxiv:2311.04400",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.00702",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.00702",
+          "target": "arxiv:2312.12337",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2308.04079",
+          "target": "arxiv:2003.08934",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2410.17242",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2103.15595",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2403.14627",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2505.00702",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2312.16256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2503.11651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2003.08934",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.20176",
+          "target": "arxiv:2312.12337",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.11651",
+          "target": "arxiv:2410.17242",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.11651",
+          "target": "arxiv:2312.16256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.11651",
+          "target": "arxiv:2311.04400",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2210.09461",
+          "target": "arxiv:2106.02034",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.10647",
+          "target": "arxiv:2103.15595",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.10647",
+          "target": "arxiv:2403.14627",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.10647",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.10647",
+          "target": "arxiv:2312.16256",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.10647",
+          "target": "arxiv:2311.04400",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.10647",
+          "target": "arxiv:2503.11651",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.10647",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2511.10647",
+          "target": "arxiv:2312.12337",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2102.13090",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2311.04400",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2103.15595",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2103.15595",
+          "target": "arxiv:2102.13090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.16256",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.16256",
+          "target": "arxiv:2103.15595",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2312.16256",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.14627",
+          "target": "arxiv:2012.02190",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.14627",
+          "target": "arxiv:2312.12337",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.14627",
+          "target": "arxiv:2103.15595",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.14627",
+          "target": "arxiv:2102.13090",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.14627",
+          "target": "arxiv:2308.04079",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 0,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.48731",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.48731",
+            "ids": {
+              "arxiv": "2612.48731"
+            },
+            "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+            "year": 2026,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.48731",
+              "pdf": "https://arxiv.org/pdf/2612.48731"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.48731: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.48731/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "pick_id": "arxiv:2612.47800",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2612.47800",
+            "ids": {
+              "arxiv": "2612.47800"
+            },
+            "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+            "year": 2026,
+            "venue": "ICLR 2027",
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.47800",
+              "pdf": "https://arxiv.org/pdf/2612.47800"
+            }
+          },
+          "role": "pick"
+        }
+      ],
+      "edges": [],
+      "citing_seen": 0,
+      "errors": [
+        "S2 citations for ARXIV:2612.47800: HTTPStatusError: Client error '404 Not Found' for url 'https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.47800/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2CpublicationTypes%2CcitationCount%2CinfluentialCitationCount%2CfieldsOfStudy&limit=1000'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    }
+  ]
+}

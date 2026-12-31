@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T10:56:23.872139Z",
+  "candidates_file": "candidates/2026-12-31.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 0.9309,
+      "adjusted": 0.7913,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8264,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.7143,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "11 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.46632",
+        "ids": {
+          "arxiv": "2612.46632",
+          "doi": null,
+          "s2": "324a890ab2fe587556e88c34cccf9ce06ae2441f",
+          "openalex": "W7255279412"
+        },
+        "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+        "authors": [
+          {
+            "name": "Younggeun Lee",
+            "affiliation": null
+          },
+          {
+            "name": "Byeonghyeon Lee",
+            "affiliation": null
+          },
+          {
+            "name": "Seungtae Nam",
+            "affiliation": null
+          },
+          {
+            "name": "Seungryong Lee",
+            "affiliation": null
+          },
+          {
+            "name": "Jungwoo Kim",
+            "affiliation": null
+          },
+          {
+            "name": "Woonho Ko",
+            "affiliation": null
+          },
+          {
+            "name": "Solgil Oh",
+            "affiliation": null
+          },
+          {
+            "name": "Jiaolong Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Eunbyung Park",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-time view-synthesis transformer co-designed around four complementary principles. A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering quality. We independently encode spatially coherent groups of source views and select the most relevant group for each target, improving both encoding efficiency and rendering quality in many-view settings. Target-aware token pruning further reduces the number of source tokens, while mixed-precision inference accelerates the remaining decoder computation. Together, these designs keep the computational cost of the neural renderer independent of the number of source views after group retrieval. FlashLVSM renders $256\\times256$ images at 188 FPS on a single consumer-grade GPU, maintaining its speed from 32 to 256 input views, and is over $100\\times$ faster than LagerNVS at 256 views. Despite these computational savings, FlashLVSM consistently outperforms LagerNVS in rendering quality, achieving up to 7.84 dB higher PSNR.",
+        "tldr": "A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering quality, and independently encode spatially coherent groups of source views and select the most relevant group for each target, improving both encoding efficiency and rendering quality in many-view settings.",
+        "topics": [
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2026-12-31",
+          "submitted": "2026-12-29",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 11,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.46632",
+          "pdf": "https://arxiv.org/pdf/2612.46632",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-31T10:52:49.566767Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "robotics",
+      "funnel": "fresh",
+      "score": 0.7292,
+      "adjusted": 0.7292,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8434,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "13 upvotes on Hugging Face · New this week",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.48731",
+        "ids": {
+          "arxiv": "2612.48731",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+        "authors": [
+          {
+            "name": "Hongcheng Gao",
+            "affiliation": null
+          },
+          {
+            "name": "Zelin Zheng",
+            "affiliation": null
+          },
+          {
+            "name": "Alex Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Jay Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Shijia Ge",
+            "affiliation": null
+          },
+          {
+            "name": "Yazhe Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Xiping Li",
+            "affiliation": null
+          },
+          {
+            "name": "Jianshu Zeng",
+            "affiliation": null
+          },
+          {
+            "name": "Di Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Lingyu He",
+            "affiliation": null
+          },
+          {
+            "name": "Sihang Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Xiao He",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories. We build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped supervised fine-tuning (SFT) and agentic reinforcement learning (RL), keeping the vision encoder and projector frozen. Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens. Ablations over training stages and rewards confirm that physics-grounded interaction drives scalable physical understanding.",
+        "tldr": null,
+        "topics": [
+          "robotics"
+        ],
+        "source_categories": [
+          "cs.RO"
+        ],
+        "dates": {
+          "first_seen": "2026-12-31",
+          "submitted": "2026-12-30",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 13,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.48731",
+          "pdf": "https://arxiv.org/pdf/2612.48731",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-31T10:52:49.566767Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "fresh",
+      "score": 1.0,
+      "adjusted": 0.7225,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7623,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.5,
+          "weight": 0.1,
+          "known": false
+        },
+        {
+          "signal": "influential",
+          "value": 0.5,
+          "weight": 0.0,
+          "known": false
+        },
+        {
+          "signal": "recency",
+          "value": 0.8571,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "3 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.47800",
+        "ids": {
+          "arxiv": "2612.47800",
+          "doi": null,
+          "s2": null,
+          "openalex": null
+        },
+        "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+        "authors": [
+          {
+            "name": "Chak-Wing Mak",
+            "affiliation": null
+          },
+          {
+            "name": "Zewen Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaojie Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Guanyu Zhu",
+            "affiliation": null
+          },
+          {
+            "name": "Yuhan Rui",
+            "affiliation": null
+          },
+          {
+            "name": "Yu-Kai Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Yinyu Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Chuyao Fu",
+            "affiliation": null
+          },
+          {
+            "name": "Kuangzhi Ge",
+            "affiliation": null
+          },
+          {
+            "name": "Shengjie Gao",
+            "affiliation": null
+          },
+          {
+            "name": "Kevin Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaowei Chi",
+            "affiliation": null
+          },
+          {
+            "name": "Yike Guo",
+            "affiliation": null
+          },
+          {
+            "name": "Sirui Han",
+            "affiliation": null
+          },
+          {
+            "name": "Shanghang Zhang",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com.",
+        "tldr": null,
+        "topics": [
+          "ml",
+          "robotics"
+        ],
+        "source_categories": [
+          "cs.RO",
+          "cs.LG"
+        ],
+        "dates": {
+          "first_seen": "2026-12-31",
+          "submitted": "2026-12-30",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": null,
+          "influential": null,
+          "last_12_months": null,
+          "per_month": null,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 3,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.47800",
+          "pdf": "https://arxiv.org/pdf/2612.47800",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2026-12-31T10:52:49.566767Z"
+      }
+    }
+  ]
+}
