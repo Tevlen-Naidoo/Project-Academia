@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T11:04:57.038758Z",
+  "picks": [
+    {
+      "pick_id": "doi:10.1007/s00146-025-02667-2",
+      "pick_title": "Perceptions and integration of generative artificial intelligence in creative practices and industries: a scoping review and conceptual model",
+      "source": "s2",
+      "references_seen": 45,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.1016/j.plrev.2017.02.003",
+            "ids": {
+              "doi": "10.1016/j.plrev.2017.02.003",
+              "s2": "5d336a727c7954b69b4233506ccf0f88eeb38a8f"
+            },
+            "title": "Move me, astonish me… delight my eyes and brain: The Vienna Integrated Model of top-down and bottom-up processes in Art Perception (VIMAP) and corresponding affective, evaluative, and neurophysiological correlates.",
+            "year": 2017,
+            "venue": "Physics of Life Reviews",
+            "citations": 401,
+            "influential_citations": 15,
+            "is_review": true,
+            "tldr": "A comprehensive theory explaining, and further providing hypotheses for the empirical study of, the multiple ways by which people respond to art is presented, by combining several recent lines of theoretical research into a new integrated approach built around three processing checks.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5d336a727c7954b69b4233506ccf0f88eeb38a8f",
+              "doi": "https://doi.org/10.1016/j.plrev.2017.02.003"
+            }
+          },
+          "label": "background",
+          "score": 3.185,
+          "reasons": [
+            "401 citations",
+            "Survey: a good entry point"
+          ],
+          "supports": [
+            "doi:10.1007/s00146-025-02667-2"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2309.14556",
+            "ids": {
+              "arxiv": "2309.14556",
+              "doi": "10.1145/3613904.3642731",
+              "s2": "7b1a6db0909856a345f055a9607f43711b3df375"
+            },
+            "title": "Art or Artifice? Large Language Models and the False Promise of Creativity",
+            "year": 2023,
+            "venue": "International Conference on Human Factors in Computing Systems",
+            "citations": 345,
+            "influential_citations": 31,
+            "is_review": false,
+            "tldr": "This work uses the Consensual Assessment Technique and proposes Torrance Test of Creative Writing (TTCW) to evaluate creativity as product, and explores the use of LLMs as assessors to automate the TTCW evaluation, revealing that none of the LLMs positively correlate with the expert assessments.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2309.14556",
+              "pdf": "https://arxiv.org/pdf/2309.14556",
+              "doi": "https://doi.org/10.1145/3613904.3642731"
+            }
+          },
+          "label": "background",
+          "score": 2.784,
+          "reasons": [
+            "345 citations"
+          ],
+          "supports": [
+            "doi:10.1007/s00146-025-02667-2"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "doi:10.1093/pnasnexus/pgae052",
+            "ids": {
+              "doi": "10.1093/pnasnexus/pgae052",
+              "s2": "441922f7ed3a91c5ef9fdac7025bc67012a88815"
+            },
+            "title": "Generative artificial intelligence, human creativity, and art",
+            "year": 2024,
+            "venue": "PNAS Nexus",
+            "citations": 524,
+            "influential_citations": 11,
+            "is_review": false,
+            "tldr": "The results suggest that ideation and filtering are likely necessary skills in the text-to-image process, thus giving rise to “generative synesthesia”—the harmonious blending of human exploration and AI exploitation to discover new creative workflows.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/441922f7ed3a91c5ef9fdac7025bc67012a88815",
+              "doi": "https://doi.org/10.1093/pnasnexus/pgae052"
+            }
+          },
+          "label": "background",
+          "score": 2.716,
+          "reasons": [
+            "524 citations"
+          ],
+          "supports": [
+            "doi:10.1007/s00146-025-02667-2"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2604.13016",
+      "pick_title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+      "source": "s2",
+      "references_seen": 45,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2504.11456",
+            "ids": {
+              "arxiv": "2504.11456",
+              "doi": "10.48550/arxiv.2504.11456",
+              "s2": "89713edb86935480d2223358de41104a72985ed4"
+            },
+            "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 339,
+            "influential_citations": 71,
+            "is_review": false,
+            "tldr": "DeepMath-103K is introduced, a large-scale mathematical dataset designed with high difficulty, rigorous decontamination against numerous benchmarks, and verifiable answers for rule-based RL reward that fosters the development of generalizable and advancing reasoning.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.11456",
+              "pdf": "https://arxiv.org/pdf/2504.11456",
+              "doi": "https://doi.org/10.48550/arxiv.2504.11456"
+            }
+          },
+          "label": "background",
+          "score": 5.954,
+          "reasons": [
+            "Influential reference for this paper",
+            "339 citations"
+          ],
+          "quote": "We remove any DeepMath example flagged by either exact-match or semantic deduplication.",
+          "supports": [
+            "arxiv:2604.13016"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1503.02531",
+            "ids": {
+              "arxiv": "1503.02531",
+              "doi": "10.48550/arxiv.1503.02531",
+              "s2": "0c908739fbff75f03469d13d4a1a07de3414ee19"
+            },
+            "title": "Distilling the Knowledge in a Neural Network",
+            "year": 2015,
+            "venue": "arXiv.org",
+            "citations": 29276,
+            "influential_citations": 3101,
+            "is_review": false,
+            "tldr": "This work shows that it can significantly improve the acoustic model of a heavily used commercial system by distilling the knowledge in an ensemble of models into a single model and introduces a new type of ensemble composed of one or more full models and many specialist models which learn to distinguish fine-grained classes that the full models confuse.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1503.02531",
+              "pdf": "https://arxiv.org/pdf/1503.02531",
+              "doi": "https://doi.org/10.48550/arxiv.1503.02531"
+            }
+          },
+          "label": "background",
+          "score": 5.319,
+          "reasons": [
+            "29k citations"
+          ],
+          "quote": "Knowledge distillation (KD) [Hinton et al., 2015] transfers knowledge from a large model to a smaller one by training a student network on the soft output distributions of a teacher.",
+          "supports": [
+            "arxiv:2604.13016"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.09388",
+            "ids": {
+              "arxiv": "2505.09388",
+              "s2": "d2d84d56f730f81d276a02b48d5d44db5bde0b4a"
+            },
+            "title": "Qwen3 Technical Report",
+            "year": 2025,
+            "citations": 12122,
+            "influential_citations": 1782,
+            "is_review": false,
+            "tldr": "Empirical evaluations demonstrate that Qwen3 achieves state-of-the-art results across diverse benchmarks, including tasks in code generation, mathematical reasoning, agent tasks, etc., competitive against larger MoE models and proprietary models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.09388",
+              "pdf": "https://arxiv.org/pdf/2505.09388"
+            }
+          },
+          "label": "background",
+          "score": 4.892,
+          "reasons": [
+            "12k citations"
+          ],
+          "supports": [
+            "arxiv:2604.13016"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2607.04434",
+      "pick_title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+      "source": "s2",
+      "references_seen": 66,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2601.02456",
+            "ids": {
+              "arxiv": "2601.02456",
+              "doi": "10.48550/arxiv.2601.02456",
+              "s2": "14a08f3dc790992872957a2fe71d56e3a58b996e"
+            },
+            "title": "InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 84,
+            "influential_citations": 16,
+            "is_review": false,
+            "tldr": "This model employs a unified Mixture-of-Transformers architecture, coordinating three experts for scene understanding, visual foresight generation, and action execution, which shows that InternVLA-A1 consistently outperforms prior leading models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.02456",
+              "pdf": "https://arxiv.org/pdf/2601.02456",
+              "doi": "https://doi.org/10.48550/arxiv.2601.02456"
+            }
+          },
+          "label": "background",
+          "score": 5.159,
+          "reasons": [
+            "Influential reference for this paper",
+            "84 citations"
+          ],
+          "quote": "Inspired by RMBench (Chen et al., 2026b), the Memory dimension includes 6 tasks that evaluate long-context observation modeling, key-frame memory, and non-Markovian decision making.",
+          "supports": [
+            "arxiv:2607.04434"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.13705",
+            "ids": {
+              "arxiv": "2304.13705",
+              "doi": "10.48550/arxiv.2304.13705",
+              "s2": "91eb20f923ea3b0246868902aef4e9bea572b800"
+            },
+            "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+            "year": 2023,
+            "venue": "Robotics: Science and Systems Conference",
+            "citations": 3653,
+            "influential_citations": 475,
+            "is_review": false,
+            "tldr": "A low-cost system that performs end-to-end imitation learning directly from real demonstrations, collected with a custom teleoperation interface, and develops a simple yet novel algorithm, Action Chunking with Transformers (ACT), which learns a generative model over action sequences.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.13705",
+              "pdf": "https://arxiv.org/pdf/2304.13705",
+              "doi": "https://doi.org/10.48550/arxiv.2304.13705"
+            }
+          },
+          "label": "background",
+          "score": 4.189,
+          "reasons": [
+            "3.7k citations"
+          ],
+          "supports": [
+            "arxiv:2607.04434"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.10897",
+            "ids": {
+              "arxiv": "1910.10897",
+              "doi": "10.48550/arxiv.1910.10897",
+              "s2": "0bc855f84668b35cb65618d996d09f6e434d28c9"
+            },
+            "title": "Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning",
+            "year": 2019,
+            "venue": "Conference on Robot Learning",
+            "citations": 2105,
+            "influential_citations": 358,
+            "is_review": false,
+            "tldr": "An open-source simulated benchmark for meta-reinforcement learning and multi-task learning consisting of 50 distinct robotic manipulation tasks is proposed to make it possible to develop algorithms that generalize to accelerate the acquisition of entirely new, held-out tasks.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.10897",
+              "pdf": "https://arxiv.org/pdf/1910.10897",
+              "doi": "https://doi.org/10.48550/arxiv.1910.10897"
+            }
+          },
+          "label": "background",
+          "score": 3.936,
+          "reasons": [
+            "2.1k citations"
+          ],
+          "supports": [
+            "arxiv:2607.04434"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

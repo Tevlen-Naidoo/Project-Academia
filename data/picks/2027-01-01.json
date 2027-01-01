@@ -1,0 +1,541 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T11:04:52.351646Z",
+  "candidates_file": "candidates/2027-01-01.json",
+  "light_day": true,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "light",
+      "topic": "art",
+      "funnel": "waves",
+      "score": 0.8413,
+      "adjusted": 0.8413,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9286,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.2143,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "53 citations, about 4 a month · Published in Ai & Society",
+      "repick": false,
+      "paper": {
+        "id": "doi:10.1007/s00146-025-02667-2",
+        "ids": {
+          "arxiv": null,
+          "doi": "10.1007/s00146-025-02667-2",
+          "s2": "5416e8c5a419c6ce2512cc8cd66a1cab9ebcaf62",
+          "openalex": "W4414939510"
+        },
+        "title": "Perceptions and integration of generative artificial intelligence in creative practices and industries: a scoping review and conceptual model",
+        "authors": [
+          {
+            "name": "Jack W. Tsao",
+            "affiliation": null
+          },
+          {
+            "name": "Cindy Liang",
+            "affiliation": null
+          },
+          {
+            "name": "Collier Nogues",
+            "affiliation": null
+          },
+          {
+            "name": "Alice Wong",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Generative Artificial Intelligence (GenAI) is fundamentally transforming notions of creativity and creative production across disciplines, yet a comprehensive understanding of professional attitudes and integration patterns remains challenging. This scoping review examines how creative professionals perceive and integrate GenAI technologies across four domains: visual art and design, writing and literature, performing arts, and environmental and spatial design. Following PRISMA-ScR guidelines, we analysed 57 papers (2022–2025) from multiple databases, focusing mainly on empirically based studies of professional creative practice. We identify universal trends, including the shift from creation to curation and meta-creation, the emergence of new literacies (prompt engineering, AI evaluation), and the reconfiguration of expertise hierarchies. Career stage emerges as a critical factor: across domains, entry-level professionals demonstrate enthusiasm and view GenAI as a natural extension of digital tools, while senior practitioners express scepticism about expertise devaluation. All fields consistently position GenAI in early-stage conceptualisation rather than final production, developing hybrid methodologies that preserve human judgment in convergent creative phases. However, impacts manifest differently based on each field/ sub-field’s relationship to embodiment and materiality. Integration levels follow an inverse relationship with traditional notions of “pure” creativity—fields prioritising embodied practice and cultural authenticity (fine arts, literary fiction, classical music) show the most significant resistance. At the same time, commercially oriented domains embrace higher adoption for efficiency gains. Visual artists face “erasure by obscurity” from AI output volume; writers negotiate between nonlinear, associative language generation and AI’s tendency toward coherence and cliché; performers uniquely embrace computational unpredictability as a generative force; architects balance efficiency imperatives with concerns about cultural homogenisation effects of Western-centric AI systems. Our conceptual framework positions creative professionals’ attitudes along two dimensions: knowledge codifiability (tacit/embodied to explicit/codifiable) and output materiality (physical/permanent to digital/ephemeral). Key tensions include balancing productivity with meaningful engagement, volume with distinction, precision with serendipity, and individual with collective intelligence. Ultimately, our findings reveal complex patterns of ambivalence shaped by competing value systems. This review contributes a comprehensive mapping of GenAI applications across creative disciplines, potential disconnects between educational emphasis on critique and industry’s pragmatic adoption, and gaps for future research on longitudinal skill impacts, emerging AI-native practices, Global South perspectives, and forms of creative resistance.",
+        "tldr": "This scoping review examines how creative professionals perceive and integrate GenAI technologies across four domains: visual art and design, writing and literature, performing arts, and environmental and spatial design, finding complex patterns of ambivalence shaped by competing value systems.",
+        "topics": [
+          "art"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2027-01-01",
+          "submitted": null,
+          "published": "2025-10-08"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Ai & Society",
+          "venue_type": "journal",
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 53,
+          "influential": 2,
+          "last_12_months": 103,
+          "per_month": 3.585,
+          "by_year": {
+            "2026": 103,
+            "2025": 7
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://doi.org/10.1007/s00146-025-02667-2",
+          "pdf": null,
+          "doi": "https://doi.org/10.1007/s00146-025-02667-2",
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2027-01-01T11:02:04.359429Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "ml",
+      "funnel": "waves",
+      "score": 0.9722,
+      "adjusted": 0.5619,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.9857,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.6,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "436 citations, about 218 a month · Published in Transactions on machine learning research",
+      "repick": true,
+      "paper": {
+        "id": "arxiv:2604.13016",
+        "ids": {
+          "arxiv": "2604.13016",
+          "doi": null,
+          "s2": "02671a75ba5aa68941e5d8ce46ab6a8350acdd14",
+          "openalex": "W7154505894"
+        },
+        "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+        "authors": [
+          {
+            "name": "Yaxuan Li",
+            "affiliation": null
+          },
+          {
+            "name": "Yuxin Zuo",
+            "affiliation": null
+          },
+          {
+            "name": "Bingxiang He",
+            "affiliation": null
+          },
+          {
+            "name": "Jinqian Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Chaojun Xiao",
+            "affiliation": null
+          },
+          {
+            "name": "Cheng Qian",
+            "affiliation": null
+          },
+          {
+            "name": "Tianyu Yu",
+            "affiliation": null
+          },
+          {
+            "name": "Huan-ang Gao",
+            "affiliation": null
+          },
+          {
+            "name": "Wenkai Yang",
+            "affiliation": null
+          },
+          {
+            "name": "Zhiyuan Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Ning Ding",
+            "affiliation": null
+          }
+        ],
+        "abstract": "On-policy distillation (OPD) has become a core technique in the post-training of large language models, yet its training dynamics remain poorly understood. This paper provides a systematic investigation of OPD dynamics and mechanisms. We first identify that two conditions govern whether OPD succeeds or fails: (i) the student and teacher should share compatible thinking patterns; and (ii) even with consistent thinking patterns and higher scores, the teacher must offer genuinely new capabilities beyond what the student has seen during training. We validate these findings through weak-to-strong reverse distillation, showing that same-family 1.5B and 7B teachers are distributionally indistinguishable from the student's perspective. Probing into the token-level mechanism, we show that successful OPD is characterized by progressive alignment on high-probability tokens at student-visited states, a small shared token set that concentrates most of the probability mass (97%-99%). We further propose two practical strategies to recover failing OPD: off-policy cold start and teacher-aligned prompt selection. Finally, we show that OPD's apparent free lunch of dense token-level reward comes at a cost, raising the question of whether OPD can scale to long-horizon distillation.",
+        "tldr": null,
+        "topics": [
+          "ml",
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2027-01-01",
+          "submitted": null,
+          "published": "2026-11-01"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Transactions on machine learning research",
+          "venue_type": "journal",
+          "evidence": "openalex_published_version"
+        },
+        "citations": {
+          "total": 436,
+          "influential": 62,
+          "last_12_months": 447,
+          "per_month": 217.571,
+          "by_year": {
+            "2026": 448
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2604.13016",
+          "pdf": "https://arxiv.org/pdf/2604.13016",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2027-01-01T11:02:04.359429Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "waves",
+      "score": 0.6896,
+      "adjusted": 0.5517,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.8333,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.8333,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "353 citations, about 60 a month · 110 influential citations",
+      "repick": true,
+      "paper": {
+        "id": "arxiv:2607.04434",
+        "ids": {
+          "arxiv": "2607.04434",
+          "doi": null,
+          "s2": "697fee3831e3bebd5052c607383bd42a0b50e9dd",
+          "openalex": "W7167635130"
+        },
+        "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+        "authors": [
+          {
+            "name": "Tianxing Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Yue Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Zixuan Li",
+            "affiliation": null
+          },
+          {
+            "name": "Junyuan Tang",
+            "affiliation": null
+          },
+          {
+            "name": "Kailun Su",
+            "affiliation": null
+          },
+          {
+            "name": "Haoran Lu",
+            "affiliation": null
+          },
+          {
+            "name": "Weijie Wan",
+            "affiliation": null
+          },
+          {
+            "name": "Baijun Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Songling Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Haowen Yan",
+            "affiliation": null
+          },
+          {
+            "name": "Honghao Su",
+            "affiliation": null
+          },
+          {
+            "name": "Zhiyang Dou",
+            "affiliation": null
+          },
+          {
+            "name": "Kaixuan Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Dandan Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Yunze Liu",
+            "affiliation": null
+          },
+          {
+            "name": "Yan Qin",
+            "affiliation": null
+          },
+          {
+            "name": "Qiwei Liang",
+            "affiliation": null
+          },
+          {
+            "name": "Qiwei Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Zijian Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Wenwei Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Yuran Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Minghua He",
+            "affiliation": null
+          },
+          {
+            "name": "Tianshu Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Ruihai Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Jingquan Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Kai-Chong Lei",
+            "affiliation": null
+          },
+          {
+            "name": "Haibao Yu",
+            "affiliation": null
+          },
+          {
+            "name": "Yuanfeng Ji",
+            "affiliation": null
+          },
+          {
+            "name": "Weiyang Jin",
+            "affiliation": null
+          },
+          {
+            "name": "Guanyu Lin",
+            "affiliation": null
+          },
+          {
+            "name": "Xiaofan Li",
+            "affiliation": null
+          },
+          {
+            "name": "Qi Xiong",
+            "affiliation": null
+          },
+          {
+            "name": "Renjing Xu",
+            "affiliation": null
+          },
+          {
+            "name": "Zhongyu Li",
+            "affiliation": null
+          },
+          {
+            "name": "Wenhao Chai",
+            "affiliation": null
+          },
+          {
+            "name": "Enze Xie",
+            "affiliation": null
+          },
+          {
+            "name": "Ziwei Wang",
+            "affiliation": null
+          },
+          {
+            "name": "Yao Mu",
+            "affiliation": null
+          },
+          {
+            "name": "Hao Dong",
+            "affiliation": null
+          },
+          {
+            "name": "Wojciech Matusik",
+            "affiliation": null
+          },
+          {
+            "name": "Mingyu Ding",
+            "affiliation": null
+          },
+          {
+            "name": "Wenbo Ding",
+            "affiliation": null
+          },
+          {
+            "name": "Ping Luo",
+            "affiliation": null
+          },
+          {
+            "name": "Masayoshi Tomizuka",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Generalist robot manipulation policies have advanced rapidly, yet existing benchmarks remain limited in systematically evaluating their capabilities. Many rely on simple, short-horizon, or skill-narrow tasks with limited capability coverage, and are often conducted only in simulation or only in the real world. Simulation enables scalable feedback but misses physical deployment challenges, while real-world evaluation is costly, time-consuming, and difficult to reproduce. We introduce RoboDojo, a unified sim-and-real benchmark for comprehensive evaluation of generalist robot manipulation policies. RoboDojo includes 42 simulation tasks and 18 real-world tasks covering diverse and complementary manipulation capabilities. The simulation benchmark evaluates five dimensions: generalization, memory, precision, long-horizon execution, and open-vocabulary instruction following, while the real-world benchmark exposes policies to challenging physical-world deployment conditions. RoboDojo supports scalable evaluation through heterogeneous parallel simulation in Isaac Sim and provides RoboDojo-RealEval, a reproducible real-world evaluation system with remote cloud access, standardized hardware, scene reset, evaluation protocol, and deployment interface. Together with XPolicyLab, policies can be integrated once and evaluated across simulation and real-world settings with minimal adaptation. We integrate 30 policies into XPolicyLab and evaluate them on RoboDojo, establishing a public leaderboard and systematic analysis of current policy performance. The website is available at http://robodojo-benchmark.com/.",
+        "tldr": "RoboDojo is introduced, a unified sim-and-real benchmark for comprehensive evaluation of generalist robot manipulation policies that integrates 30 policies into XPolicyLab and evaluates them on RoboDojo, establishing a public leaderboard and systematic analysis of current policy performance.",
+        "topics": [
+          "ai",
+          "robotics"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2027-01-01",
+          "submitted": "2026-07-05",
+          "published": null
+        },
+        "publication": {
+          "status": "preprint",
+          "venue": null,
+          "venue_type": null,
+          "evidence": "none"
+        },
+        "citations": {
+          "total": 353,
+          "influential": 110,
+          "last_12_months": 378,
+          "per_month": 59.696,
+          "by_year": {
+            "2026": 379
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2607.04434",
+          "pdf": "https://arxiv.org/pdf/2607.04434",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2027-01-01T11:02:04.359429Z"
+      }
+    }
+  ]
+}

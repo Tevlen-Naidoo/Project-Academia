@@ -1,0 +1,3537 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T11:04:57.038758Z",
+  "graphs": [
+    {
+      "pick_id": "doi:10.1007/s00146-025-02667-2",
+      "nodes": [
+        {
+          "paper": {
+            "id": "doi:10.1007/s00146-025-02667-2",
+            "ids": {
+              "doi": "10.1007/s00146-025-02667-2",
+              "s2": "5416e8c5a419c6ce2512cc8cd66a1cab9ebcaf62",
+              "openalex": "W4414939510"
+            },
+            "title": "Perceptions and integration of generative artificial intelligence in creative practices and industries: a scoping review and conceptual model",
+            "year": 2025,
+            "venue": "Ai & Society",
+            "citations": 53,
+            "influential_citations": 2,
+            "is_review": false,
+            "tldr": "This scoping review examines how creative professionals perceive and integrate GenAI technologies across four domains: visual art and design, writing and literature, performing arts, and environmental and spatial design, finding complex patterns of ambivalence shaped by competing value systems.",
+            "links": {
+              "abstract_page": "https://doi.org/10.1007/s00146-025-02667-2",
+              "doi": "https://doi.org/10.1007/s00146-025-02667-2"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.plrev.2017.02.003",
+            "ids": {
+              "doi": "10.1016/j.plrev.2017.02.003",
+              "s2": "5d336a727c7954b69b4233506ccf0f88eeb38a8f"
+            },
+            "title": "Move me, astonish me… delight my eyes and brain: The Vienna Integrated Model of top-down and bottom-up processes in Art Perception (VIMAP) and corresponding affective, evaluative, and neurophysiological correlates.",
+            "year": 2017,
+            "venue": "Physics of Life Reviews",
+            "citations": 401,
+            "influential_citations": 15,
+            "is_review": true,
+            "tldr": "A comprehensive theory explaining, and further providing hypotheses for the empirical study of, the multiple ways by which people respond to art is presented, by combining several recent lines of theoretical research into a new integrated approach built around three processing checks.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5d336a727c7954b69b4233506ccf0f88eeb38a8f",
+              "doi": "https://doi.org/10.1016/j.plrev.2017.02.003"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2309.14556",
+            "ids": {
+              "arxiv": "2309.14556",
+              "doi": "10.1145/3613904.3642731",
+              "s2": "7b1a6db0909856a345f055a9607f43711b3df375"
+            },
+            "title": "Art or Artifice? Large Language Models and the False Promise of Creativity",
+            "year": 2023,
+            "venue": "International Conference on Human Factors in Computing Systems",
+            "citations": 345,
+            "influential_citations": 31,
+            "is_review": false,
+            "tldr": "This work uses the Consensual Assessment Technique and proposes Torrance Test of Creative Writing (TTCW) to evaluate creativity as product, and explores the use of LLMs as assessors to automate the TTCW evaluation, revealing that none of the LLMs positively correlate with the expert assessments.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2309.14556",
+              "pdf": "https://arxiv.org/pdf/2309.14556",
+              "doi": "https://doi.org/10.1145/3613904.3642731"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1093/pnasnexus/pgae052",
+            "ids": {
+              "doi": "10.1093/pnasnexus/pgae052",
+              "s2": "441922f7ed3a91c5ef9fdac7025bc67012a88815"
+            },
+            "title": "Generative artificial intelligence, human creativity, and art",
+            "year": 2024,
+            "venue": "PNAS Nexus",
+            "citations": 524,
+            "influential_citations": 11,
+            "is_review": false,
+            "tldr": "The results suggest that ideation and filtering are likely necessary skills in the text-to-image process, thus giving rise to “generative synesthesia”—the harmonious blending of human exploration and AI exploitation to discover new creative workflows.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/441922f7ed3a91c5ef9fdac7025bc67012a88815",
+              "doi": "https://doi.org/10.1093/pnasnexus/pgae052"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.yjoc.2023.100063",
+            "ids": {
+              "doi": "10.1016/j.yjoc.2023.100063",
+              "s2": "4d332a702989a36019bd89b3f50234062306b793"
+            },
+            "title": "AI can only produce artificial creativity",
+            "year": 2023,
+            "venue": "Journal of Creativity",
+            "citations": 178,
+            "influential_citations": 15,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4d332a702989a36019bd89b3f50234062306b793",
+              "doi": "https://doi.org/10.1016/j.yjoc.2023.100063"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1051/e3sconf/202342601102",
+            "ids": {
+              "doi": "10.1051/e3sconf/202342601102",
+              "s2": "c3a3d57a2ef87405058d4f8949d383fc31178b8a"
+            },
+            "title": "Leveraging Generative AI Solutions in Art and Design Education: Bridging Sustainable Creativity and Fostering Academic Integrity for Innovative Society",
+            "year": 2023,
+            "venue": "E3S Web of Conferences",
+            "citations": 60,
+            "influential_citations": 5,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/c3a3d57a2ef87405058d4f8949d383fc31178b8a",
+              "doi": "https://doi.org/10.1051/e3sconf/202342601102"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1007/s00521-024-10555-x",
+            "ids": {
+              "doi": "10.1007/s00521-024-10555-x",
+              "s2": "1ce925830b303291a106b91e9a5f29e34c02b15d"
+            },
+            "title": "Artificial intelligence in music: recent trends and challenges",
+            "year": 2024,
+            "venue": "Neural computing & applications (Print)",
+            "citations": 59,
+            "influential_citations": 4,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1ce925830b303291a106b91e9a5f29e34c02b15d",
+              "doi": "https://doi.org/10.1007/s00521-024-10555-x"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/10400419.2022.2107850",
+            "ids": {
+              "doi": "10.1080/10400419.2022.2107850",
+              "s2": "5d4bf95028b301bc277f6fb5f7c673934c6312b1"
+            },
+            "title": "Redefining Creativity in the Era of AI? Perspectives of Computer Scientists and New Media Artists",
+            "year": 2022,
+            "venue": "Creativity Research Journal",
+            "citations": 209,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/5d4bf95028b301bc277f6fb5f7c673934c6312b1",
+              "doi": "https://doi.org/10.1080/10400419.2022.2107850"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3715336.3735843",
+            "ids": {
+              "doi": "10.1145/3715336.3735843",
+              "s2": "7101c0cc9d0574d2014bb68f3fc62e991506315e"
+            },
+            "title": "Designing Interactions with Generative AI for Art and Creativity: A Systematic Review and Taxonomy",
+            "year": 2025,
+            "venue": "Conference on Designing Interactive Systems",
+            "citations": 60,
+            "influential_citations": 1,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/7101c0cc9d0574d2014bb68f3fc62e991506315e",
+              "doi": "https://doi.org/10.1145/3715336.3735843"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.poetic.2024.101865",
+            "ids": {
+              "doi": "10.1016/j.poetic.2024.101865",
+              "s2": "bbe608237c5ea3d61a7eac9f2734bcb3d36b9d7d"
+            },
+            "title": "Beyond the author: Artificial intelligence, creative writing and intellectual emancipation",
+            "year": 2024,
+            "venue": "Poetics",
+            "citations": 86,
+            "influential_citations": 6,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/bbe608237c5ea3d61a7eac9f2734bcb3d36b9d7d",
+              "doi": "https://doi.org/10.1016/j.poetic.2024.101865"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/14606925.2024.2353479",
+            "ids": {
+              "doi": "10.1080/14606925.2024.2353479",
+              "s2": "840e16757dd39b61cfcc0ed24f94a2a3dacccb87"
+            },
+            "title": "Using Generative AI Midjourney to enhance divergent and convergent thinking in an architect’s creative design process",
+            "year": 2024,
+            "venue": "The Design Journal",
+            "citations": 93,
+            "influential_citations": 3,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/840e16757dd39b61cfcc0ed24f94a2a3dacccb87",
+              "doi": "https://doi.org/10.1080/14606925.2024.2353479"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2507.23653",
+            "ids": {
+              "arxiv": "2507.23653",
+              "doi": "10.1515/eng-2024-0098",
+              "s2": "659a89e4bc855a6fdacd0ae3c4c639cf090d049a"
+            },
+            "title": "Architectural practice process and artificial intelligence – an evolving practice",
+            "year": 2025,
+            "venue": "Open Engineering",
+            "citations": 24,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2507.23653",
+              "pdf": "https://arxiv.org/pdf/2507.23653",
+              "doi": "https://doi.org/10.1515/eng-2024-0098"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/10400419.2020.1855905",
+            "ids": {
+              "doi": "10.1080/10400419.2020.1855905",
+              "s2": "88f0b3d1aa30a5a269b2057f699438f6d8b15782"
+            },
+            "title": "Defining Creativity: A View from the Arts",
+            "year": 2021,
+            "venue": "Creativity Research Journal",
+            "citations": 44,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/88f0b3d1aa30a5a269b2057f699438f6d8b15782",
+              "doi": "https://doi.org/10.1080/10400419.2020.1855905"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3635636.3656185",
+            "ids": {
+              "doi": "10.1145/3635636.3656185",
+              "s2": "282e56b5dcaecaa0198b2bdfdf49a441bf350609"
+            },
+            "title": "Reflection Across AI-based Music Composition",
+            "year": 2024,
+            "venue": "Creativity & Cognition",
+            "citations": 30,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/282e56b5dcaecaa0198b2bdfdf49a441bf350609",
+              "doi": "https://doi.org/10.1145/3635636.3656185"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3544549.3585644",
+            "ids": {
+              "doi": "10.1145/3544549.3585644",
+              "s2": "fe1ea945eecb477194f4e6b7603b2892b93d7590"
+            },
+            "title": "Fashioning the Future: Unlocking the Creative Potential of Deep Generative Models for Design Space Exploration",
+            "year": 2023,
+            "venue": "CHI Extended Abstracts",
+            "citations": 27,
+            "influential_citations": 2,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/fe1ea945eecb477194f4e6b7603b2892b93d7590",
+              "doi": "https://doi.org/10.1145/3544549.3585644"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3658852.3661317",
+            "ids": {
+              "doi": "10.1145/3658852.3661317",
+              "s2": "163b77c3361c0720bb2d8d66f4c7f79c0d14d422"
+            },
+            "title": "Human-AI Co-Dancing: Evolving Cultural Heritage through Collaborative Choreography with Generative Virtual Characters",
+            "year": 2024,
+            "venue": "MOCO",
+            "citations": 29,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/163b77c3361c0720bb2d8d66f4c7f79c0d14d422",
+              "doi": "https://doi.org/10.1145/3658852.3661317"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3689040",
+            "ids": {
+              "doi": "10.1145/3689040",
+              "s2": "e64f7937f561274b2efbcf42282181e974973819"
+            },
+            "title": "The Choreographer-Performer Continuum: A Diffraction Tool to Illuminate Authorship in More Than Human Co-Performances",
+            "year": 2024,
+            "venue": "ACM Trans. Comput. Hum. Interact.",
+            "citations": 27,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e64f7937f561274b2efbcf42282181e974973819",
+              "doi": "https://doi.org/10.1145/3689040"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/14626268.2024.2327006",
+            "ids": {
+              "doi": "10.1080/14626268.2024.2327006",
+              "s2": "04f03432e4289bece6814c381d7998ab4fd85bcf"
+            },
+            "title": "Breaking from realism: exploring the potential of glitch in AI-generated dance",
+            "year": 2024,
+            "venue": "Digital Creativity",
+            "citations": 26,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/04f03432e4289bece6814c381d7998ab4fd85bcf",
+              "doi": "https://doi.org/10.1080/14626268.2024.2327006"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1080/01436597.2022.2059462",
+            "ids": {
+              "doi": "10.1080/01436597.2022.2059462",
+              "s2": "d162e72ab3c5f41f0c95d8a79c40aadad455a827"
+            },
+            "title": "Communicating creativities: interculturality, postcoloniality and power relations",
+            "year": 2022,
+            "venue": "Third World Quarterly",
+            "citations": 16,
+            "influential_citations": 1,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/d162e72ab3c5f41f0c95d8a79c40aadad455a827",
+              "doi": "https://doi.org/10.1080/01436597.2022.2059462"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "doi:10.3390/systems14020138",
+            "ids": {
+              "doi": "10.3390/systems14020138",
+              "s2": "e6f94b5c4c041a4ca9ecd1b0a67962fd0ed267dd"
+            },
+            "title": "Generative Artificial Intelligence and the Creative Industries: A Bibliometric Review and Research Agenda",
+            "year": 2026,
+            "venue": "Syst.",
+            "citations": 14,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/e6f94b5c4c041a4ca9ecd1b0a67962fd0ed267dd",
+              "doi": "https://doi.org/10.3390/systems14020138"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1016/j.chb.2026.108929",
+            "ids": {
+              "doi": "10.1016/j.chb.2026.108929",
+              "s2": "4f66f06393123c4466ce01b3fb21dcc6c63c839f"
+            },
+            "title": "Blissful (A)Ignorance: Despite the widespread adoption of AI in communication, people do not suspect AI use in realistic contexts",
+            "year": 2026,
+            "venue": "Computers in Human Behavior",
+            "citations": 12,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/4f66f06393123c4466ce01b3fb21dcc6c63c839f",
+              "doi": "https://doi.org/10.1016/j.chb.2026.108929"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.59543/jidmis.v3.2225",
+            "ids": {
+              "doi": "10.59543/jidmis.v3.2225",
+              "s2": "9a8a539de2b96ddd54dd9d370600441c25613564"
+            },
+            "title": "Transforming SMEs through AI-Driven Digital Ecosystems to Improve Sustainable Performance: The Roles of Organizational Resilience, Sustainable Value Co-Creation, and Digital Maturity",
+            "year": 2026,
+            "venue": "Journal of Intelligent Decision Making and Information Science",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/9a8a539de2b96ddd54dd9d370600441c25613564",
+              "doi": "https://doi.org/10.59543/jidmis.v3.2225"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3803784.3816821",
+            "ids": {
+              "doi": "10.1145/3803784.3816821",
+              "s2": "0ff1cc3798fb44c84ad4e5f8852f0a9592bd0ec3"
+            },
+            "title": "Generative AI in Game Sound Design: Practitioner Workflows, Challenges, and a Design Framework",
+            "year": 2026,
+            "venue": "Creativity & Cognition",
+            "citations": 2,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/0ff1cc3798fb44c84ad4e5f8852f0a9592bd0ec3",
+              "doi": "https://doi.org/10.1145/3803784.3816821"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3816933",
+            "ids": {
+              "doi": "10.1145/3816933",
+              "s2": "498d11e55861b585c5e350edce09266e86f5d36c"
+            },
+            "title": "Exploring the Impact of AI-powered Creativity Support Tools on Professional Creative Workflows",
+            "year": 2026,
+            "venue": "Proc. ACM Hum. Comput. Interact.",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/498d11e55861b585c5e350edce09266e86f5d36c",
+              "doi": "https://doi.org/10.1145/3816933"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1371/journal.pone.0358542",
+            "ids": {
+              "doi": "10.1371/journal.pone.0358542",
+              "s2": "995c4d8c930ddad6dd1dffb1c8ecf58d6576c41c"
+            },
+            "title": "Generative AI as a cognitive support tool in early-stage design ideation: A human–AI co-ideation experiment",
+            "year": 2026,
+            "venue": "PLoS ONE",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/995c4d8c930ddad6dd1dffb1c8ecf58d6576c41c",
+              "doi": "https://doi.org/10.1371/journal.pone.0358542"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.47814/ijssrr.v9i9.3536",
+            "ids": {
+              "doi": "10.47814/ijssrr.v9i9.3536",
+              "s2": "68433314909562d8a2f32f66df22302561e08a03"
+            },
+            "title": "Impact of Generative AI on Freelance and Professional Artists: An Empirical Study",
+            "year": 2026,
+            "venue": "International Journal of Social Science Research and Review",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/68433314909562d8a2f32f66df22302561e08a03",
+              "doi": "https://doi.org/10.47814/ijssrr.v9i9.3536"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2608.16189",
+            "ids": {
+              "arxiv": "2608.16189",
+              "doi": "10.1145/3829807.3829878",
+              "s2": "f2244d1bb49c58d89d8bb04259317248999d9ac9"
+            },
+            "title": "Artly: Exploring Digital Artists' Perceptions of AI-Generated Feedback",
+            "year": 2026,
+            "venue": "Proceedings of the 14th Nordic Conference on Human-Computer Interaction",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2608.16189",
+              "pdf": "https://arxiv.org/pdf/2608.16189",
+              "doi": "https://doi.org/10.1145/3829807.3829878"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.1145/3772363.3799212",
+            "ids": {
+              "doi": "10.1145/3772363.3799212",
+              "s2": "1d99317137e61418d1a2f9af28d54bcf983ec021"
+            },
+            "title": "Human-GenAI Collaboration in Creative Tasks: Creative Industry Perspective",
+            "year": 2026,
+            "venue": "CHI Extended Abstracts",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/1d99317137e61418d1a2f9af28d54bcf983ec021",
+              "doi": "https://doi.org/10.1145/3772363.3799212"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "doi:10.70211/bafr.v2i1.410",
+            "ids": {
+              "doi": "10.70211/bafr.v2i1.410",
+              "s2": "3e25a7b698acc1e11dcb218e63d9c3394474a9eb"
+            },
+            "title": "Can Generative AI Be a Solution or a Threat to Creative Industry Professionals? Assessing Readiness with the Rasch Model",
+            "year": 2026,
+            "venue": "Blockchain, Artificial Intelligence, and Future Research",
+            "citations": 1,
+            "influential_citations": 0,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3e25a7b698acc1e11dcb218e63d9c3394474a9eb",
+              "doi": "https://doi.org/10.70211/bafr.v2i1.410"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1016/j.plrev.2017.02.003",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "arxiv:2309.14556",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1093/pnasnexus/pgae052",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1016/j.yjoc.2023.100063",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1051/e3sconf/202342601102",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1007/s00521-024-10555-x",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1080/10400419.2022.2107850",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1145/3715336.3735843",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1016/j.poetic.2024.101865",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1080/14606925.2024.2353479",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "arxiv:2507.23653",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1080/10400419.2020.1855905",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1145/3635636.3656185",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1145/3544549.3585644",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1145/3658852.3661317",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1145/3689040",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1080/14626268.2024.2327006",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1007/s00146-025-02667-2",
+          "target": "doi:10.1080/01436597.2022.2059462",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.3390/systems14020138",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1016/j.chb.2026.108929",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.59543/jidmis.v3.2225",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1145/3803784.3816821",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1145/3816933",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1371/journal.pone.0358542",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.47814/ijssrr.v9i9.3536",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.16189",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1145/3772363.3799212",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.70211/bafr.v2i1.410",
+          "target": "doi:10.1007/s00146-025-02667-2",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1145/3715336.3735843",
+          "target": "doi:10.1145/3544549.3585644",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.1145/3816933",
+          "target": "arxiv:2309.14556",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2608.16189",
+          "target": "doi:10.1093/pnasnexus/pgae052",
+          "kind": "cites"
+        },
+        {
+          "source": "doi:10.70211/bafr.v2i1.410",
+          "target": "doi:10.1016/j.yjoc.2023.100063",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 53,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2604.13016",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2604.13016",
+            "ids": {
+              "arxiv": "2604.13016",
+              "s2": "02671a75ba5aa68941e5d8ce46ab6a8350acdd14",
+              "openalex": "W7154505894"
+            },
+            "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+            "year": 2026,
+            "venue": "Transactions on machine learning research",
+            "citations": 436,
+            "influential_citations": 62,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.13016",
+              "pdf": "https://arxiv.org/pdf/2604.13016"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2504.11456",
+            "ids": {
+              "arxiv": "2504.11456",
+              "doi": "10.48550/arxiv.2504.11456",
+              "s2": "89713edb86935480d2223358de41104a72985ed4"
+            },
+            "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+            "year": 2025,
+            "venue": "International Conference on Learning Representations",
+            "citations": 339,
+            "influential_citations": 71,
+            "is_review": false,
+            "tldr": "DeepMath-103K is introduced, a large-scale mathematical dataset designed with high difficulty, rigorous decontamination against numerous benchmarks, and verifiable answers for rule-based RL reward that fosters the development of generalizable and advancing reasoning.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2504.11456",
+              "pdf": "https://arxiv.org/pdf/2504.11456",
+              "doi": "https://doi.org/10.48550/arxiv.2504.11456"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1503.02531",
+            "ids": {
+              "arxiv": "1503.02531",
+              "doi": "10.48550/arxiv.1503.02531",
+              "s2": "0c908739fbff75f03469d13d4a1a07de3414ee19"
+            },
+            "title": "Distilling the Knowledge in a Neural Network",
+            "year": 2015,
+            "venue": "arXiv.org",
+            "citations": 29276,
+            "influential_citations": 3101,
+            "is_review": false,
+            "tldr": "This work shows that it can significantly improve the acoustic model of a heavily used commercial system by distilling the knowledge in an ensemble of models into a single model and introduces a new type of ensemble composed of one or more full models and many specialist models which learn to distinguish fine-grained classes that the full models confuse.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1503.02531",
+              "pdf": "https://arxiv.org/pdf/1503.02531",
+              "doi": "https://doi.org/10.48550/arxiv.1503.02531"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2505.09388",
+            "ids": {
+              "arxiv": "2505.09388",
+              "s2": "d2d84d56f730f81d276a02b48d5d44db5bde0b4a"
+            },
+            "title": "Qwen3 Technical Report",
+            "year": 2025,
+            "citations": 12122,
+            "influential_citations": 1782,
+            "is_review": false,
+            "tldr": "Empirical evaluations demonstrate that Qwen3 achieves state-of-the-art results across diverse benchmarks, including tasks in code generation, mathematical reasoning, agent tasks, etc., competitive against larger MoE models and proprietary models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.09388",
+              "pdf": "https://arxiv.org/pdf/2505.09388"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1908.10084",
+            "ids": {
+              "arxiv": "1908.10084",
+              "doi": "10.18653/v1/d19-1410",
+              "s2": "93d63ec754f29fa22572615320afe0521f7ec66d"
+            },
+            "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+            "year": 2019,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 24215,
+            "influential_citations": 2844,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1908.10084",
+              "pdf": "https://arxiv.org/pdf/1908.10084",
+              "doi": "https://doi.org/10.18653/v1/d19-1410"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2402.03300",
+            "ids": {
+              "arxiv": "2402.03300",
+              "doi": "10.48550/arxiv.2402.03300",
+              "s2": "35b142ea69598e6241f0011312128031df55895c"
+            },
+            "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 12764,
+            "influential_citations": 3621,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2402.03300",
+              "pdf": "https://arxiv.org/pdf/2402.03300",
+              "doi": "https://doi.org/10.48550/arxiv.2402.03300"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.01108",
+            "ids": {
+              "arxiv": "1910.01108",
+              "doi": "10.48550/arxiv.1910.01108",
+              "s2": "a54b56af24bb4873ed0163b77df63b92bd018ddc"
+            },
+            "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+            "year": 2019,
+            "venue": "arXiv.org",
+            "citations": 11570,
+            "influential_citations": 1373,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.01108",
+              "pdf": "https://arxiv.org/pdf/1910.01108",
+              "doi": "https://doi.org/10.48550/arxiv.1910.01108"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2109.01652",
+            "ids": {
+              "arxiv": "2109.01652",
+              "doi": "10.48550/arxiv.2109.01652",
+              "s2": "ff0b2681d7b05e16c46dfb71d980cc2f605907cd"
+            },
+            "title": "Finetuned Language Models Are Zero-Shot Learners",
+            "year": 2021,
+            "venue": "International Conference on Learning Representations",
+            "citations": 5781,
+            "influential_citations": 510,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2109.01652",
+              "pdf": "https://arxiv.org/pdf/2109.01652",
+              "doi": "https://doi.org/10.48550/arxiv.2109.01652"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.14476",
+            "ids": {
+              "arxiv": "2503.14476",
+              "doi": "10.48550/arxiv.2503.14476",
+              "s2": "dd4cfde3e135f799a9a71b4f57e13a29de89f7e3"
+            },
+            "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 3696,
+            "influential_citations": 729,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.14476",
+              "pdf": "https://arxiv.org/pdf/2503.14476",
+              "doi": "https://doi.org/10.48550/arxiv.2503.14476"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2002.10957",
+            "ids": {
+              "arxiv": "2002.10957",
+              "doi": "10.48550/arxiv.2002.10957",
+              "s2": "c6c734e16f66fbfcefac7625cc64599e83292c1e"
+            },
+            "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+            "year": 2020,
+            "venue": "Neural Information Processing Systems",
+            "citations": 3312,
+            "influential_citations": 298,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2002.10957",
+              "pdf": "https://arxiv.org/pdf/2002.10957",
+              "doi": "https://doi.org/10.48550/arxiv.2002.10957"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1909.10351",
+            "ids": {
+              "arxiv": "1909.10351",
+              "doi": "10.48550/arxiv.1909.10351",
+              "s2": "0cbf97173391b0430140117027edcaf1a37968c7"
+            },
+            "title": "TinyBERT: Distilling BERT for Natural Language Understanding",
+            "year": 2019,
+            "venue": "Findings",
+            "citations": 2769,
+            "influential_citations": 358,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1909.10351",
+              "pdf": "https://arxiv.org/pdf/1909.10351",
+              "doi": "https://doi.org/10.48550/arxiv.1909.10351"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1506.03099",
+            "ids": {
+              "arxiv": "1506.03099",
+              "doi": "10.48550/arxiv.1506.03099",
+              "s2": "df137487e20ba7c6e1e2b9a1e749f2a578b5ad99"
+            },
+            "title": "Scheduled Sampling for Sequence Prediction with Recurrent Neural Networks",
+            "year": 2015,
+            "venue": "Neural Information Processing Systems",
+            "citations": 2845,
+            "influential_citations": 232,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1506.03099",
+              "pdf": "https://arxiv.org/pdf/1506.03099",
+              "doi": "https://doi.org/10.48550/arxiv.1506.03099"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.13649",
+            "ids": {
+              "arxiv": "2306.13649",
+              "s2": "a57ef1f5c3af185af79751855b8033b7fc6d89b3"
+            },
+            "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+            "year": 2023,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1719,
+            "influential_citations": 284,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.13649",
+              "pdf": "https://arxiv.org/pdf/2306.13649"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2110.08207",
+            "ids": {
+              "arxiv": "2110.08207",
+              "doi": "10.48550/arxiv.2110.08207",
+              "s2": "17dd3555fd1ccf1141cf984347fa1b3fd6b009ca"
+            },
+            "title": "Multitask Prompted Training Enables Zero-Shot Task Generalization",
+            "year": 2021,
+            "venue": "arXiv.org",
+            "citations": 2160,
+            "influential_citations": 149,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2110.08207",
+              "pdf": "https://arxiv.org/pdf/2110.08207",
+              "doi": "https://doi.org/10.48550/arxiv.2110.08207"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1606.07947",
+            "ids": {
+              "arxiv": "1606.07947",
+              "doi": "10.18653/v1/d16-1139",
+              "s2": "57a10537978600fd33dcdd48922c791609a4851a"
+            },
+            "title": "Sequence-Level Knowledge Distillation",
+            "year": 2016,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 1866,
+            "influential_citations": 171,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1606.07947",
+              "pdf": "https://arxiv.org/pdf/1606.07947",
+              "doi": "https://doi.org/10.18653/v1/d16-1139"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2403.13372",
+            "ids": {
+              "arxiv": "2403.13372",
+              "doi": "10.48550/arxiv.2403.13372",
+              "s2": "d5d7b26dbdf09737878644530b226a79c9f43bfb"
+            },
+            "title": "LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models",
+            "year": 2024,
+            "venue": "Annual Meeting of the Association for Computational Linguistics",
+            "citations": 2279,
+            "influential_citations": 94,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2403.13372",
+              "pdf": "https://arxiv.org/pdf/2403.13372",
+              "doi": "https://doi.org/10.48550/arxiv.2403.13372"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1902.03393",
+            "ids": {
+              "arxiv": "1902.03393",
+              "doi": "10.1609/aaai.v34i04.5963",
+              "s2": "bc6dfc6bda2d929fec91042dce1831fd07999b39"
+            },
+            "title": "Improved Knowledge Distillation via Teacher Assistant",
+            "year": 2019,
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "citations": 1627,
+            "influential_citations": 144,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1902.03393",
+              "pdf": "https://arxiv.org/pdf/1902.03393",
+              "doi": "https://doi.org/10.1609/aaai.v34i04.5963"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.18734",
+            "ids": {
+              "arxiv": "2601.18734",
+              "doi": "10.48550/arxiv.2601.18734",
+              "s2": "06571d39f14fbd771423bf57c9a237faaf7994bf"
+            },
+            "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 673,
+            "influential_citations": 163,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.18734",
+              "pdf": "https://arxiv.org/pdf/2601.18734",
+              "doi": "https://doi.org/10.48550/arxiv.2601.18734"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2602.15763",
+            "ids": {
+              "arxiv": "2602.15763",
+              "doi": "10.48550/arxiv.2602.15763",
+              "s2": "e0db747ad65d72559e583ff92f729d68949e9daf"
+            },
+            "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 925,
+            "influential_citations": 81,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2602.15763",
+              "pdf": "https://arxiv.org/pdf/2602.15763",
+              "doi": "https://doi.org/10.48550/arxiv.2602.15763"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.25562",
+            "ids": {
+              "arxiv": "2603.25562",
+              "doi": "10.48550/arxiv.2603.25562",
+              "s2": "727028cfc4acdc13a400945fc4eb1b713a67e32e"
+            },
+            "title": "Revisiting On-Policy Distillation: Empirical Failure Modes and Simple Fixes",
+            "year": 2026,
+            "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
+            "citations": 193,
+            "influential_citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.25562",
+              "pdf": "https://arxiv.org/pdf/2603.25562",
+              "doi": "https://doi.org/10.48550/arxiv.2603.25562"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.10165",
+            "ids": {
+              "arxiv": "2603.10165",
+              "doi": "10.48550/arxiv.2603.10165",
+              "s2": "a9c7ba60203bafc0f1c3da9813ca49f28434e981"
+            },
+            "title": "OpenClaw-RL: Train Any Agent Simply by Talking",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 105,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.10165",
+              "pdf": "https://arxiv.org/pdf/2603.10165",
+              "doi": "https://doi.org/10.48550/arxiv.2603.10165"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.11137",
+            "ids": {
+              "arxiv": "2603.11137",
+              "doi": "10.48550/arxiv.2603.11137",
+              "s2": "5d14aa153ecbbb5d8ef376b679ced75f0177a14a"
+            },
+            "title": "Scaling Reasoning Efficiently via Relaxed On-Policy Distillation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 103,
+            "influential_citations": 16,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.11137",
+              "pdf": "https://arxiv.org/pdf/2603.11137",
+              "doi": "https://doi.org/10.48550/arxiv.2603.11137"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.26844",
+            "ids": {
+              "arxiv": "2605.26844",
+              "doi": "10.48550/arxiv.2605.26844",
+              "s2": "f8824d04b6252002eebd55bcf871afad88bd537b"
+            },
+            "title": "Not All Disagreement Is Learnable: Token Teachability in On-Policy Distillation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 85,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.26844",
+              "pdf": "https://arxiv.org/pdf/2605.26844",
+              "doi": "https://doi.org/10.48550/arxiv.2605.26844"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.11709",
+            "ids": {
+              "arxiv": "2606.11709",
+              "doi": "10.48550/arxiv.2606.11709",
+              "s2": "c145a1aadc5c7629fd50b2296bc43411a6d7f1c3"
+            },
+            "title": "RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 74,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.11709",
+              "pdf": "https://arxiv.org/pdf/2606.11709",
+              "doi": "https://doi.org/10.48550/arxiv.2606.11709"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.03677",
+            "ids": {
+              "arxiv": "2605.03677",
+              "doi": "10.48550/arxiv.2605.03677",
+              "s2": "c6fdaa84594c99e5a1946f739df2b0e4bf593209"
+            },
+            "title": "Uni-OPD: Unifying On-Policy Distillation with a Dual-Perspective Recipe",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 69,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.03677",
+              "pdf": "https://arxiv.org/pdf/2605.03677",
+              "doi": "https://doi.org/10.48550/arxiv.2605.03677"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2606.15912",
+            "ids": {
+              "arxiv": "2606.15912",
+              "doi": "10.48550/arxiv.2606.15912",
+              "s2": "127369212d3ac2cee7f8120e4aa23342173b2c1c"
+            },
+            "title": "On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents",
+            "year": 2026,
+            "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+            "citations": 55,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2606.15912",
+              "pdf": "https://arxiv.org/pdf/2606.15912",
+              "doi": "https://doi.org/10.48550/arxiv.2606.15912"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2605.06387",
+            "ids": {
+              "arxiv": "2605.06387",
+              "doi": "10.48550/arxiv.2605.06387",
+              "s2": "308808813603509236930cd73a9ea1a8fa1126e1"
+            },
+            "title": "Asymmetric On-Policy Distillation: Bridging Exploitation and Imitation at the Token Level",
+            "year": 2026,
+            "venue": "Conference on Empirical Methods in Natural Language Processing",
+            "citations": 50,
+            "influential_citations": 11,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2605.06387",
+              "pdf": "https://arxiv.org/pdf/2605.06387",
+              "doi": "https://doi.org/10.48550/arxiv.2605.06387"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2604.13010",
+            "ids": {
+              "arxiv": "2604.13010",
+              "doi": "10.48550/arxiv.2604.13010",
+              "s2": "52d4f110af917a6244e9c90e3b75f6c8bc1482f7"
+            },
+            "title": "Lightning OPD: Efficient Post-Training for Large Reasoning Models with Offline On-Policy Distillation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 49,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2604.13010",
+              "pdf": "https://arxiv.org/pdf/2604.13010",
+              "doi": "https://doi.org/10.48550/arxiv.2604.13010"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.04172",
+            "ids": {
+              "arxiv": "2609.04172",
+              "doi": "10.48550/arxiv.2609.04172",
+              "s2": "21b0dbf4c8ef2099ad0f39e5ad1c20d2b5848516"
+            },
+            "title": "Rethinking On-Policy Distillation of Large Language Models II: One Training Example",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 48,
+            "influential_citations": 5,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.04172",
+              "pdf": "https://arxiv.org/pdf/2609.04172",
+              "doi": "https://doi.org/10.48550/arxiv.2609.04172"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1908.10084",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2109.01652",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2002.10957",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1909.10351",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1506.03099",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2110.08207",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2403.13372",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:1902.03393",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2602.15763",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.26844",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04172",
+          "target": "arxiv:2604.13016",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13016",
+          "target": "arxiv:2603.11137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.11456",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2504.11456",
+          "target": "arxiv:1908.10084",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2505.09388",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.01108",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.01108",
+          "target": "arxiv:1902.03393",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.01108",
+          "target": "arxiv:1909.10351",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2109.01652",
+          "target": "arxiv:2110.08207",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14476",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2002.10957",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2002.10957",
+          "target": "arxiv:1909.10351",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2002.10957",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.10351",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.10351",
+          "target": "arxiv:2002.10957",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.10351",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.10351",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:2002.10957",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1506.03099",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.13649",
+          "target": "arxiv:1909.10351",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1606.07947",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.13372",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2403.13372",
+          "target": "arxiv:2109.01652",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1902.03393",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.18734",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.15763",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.15763",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2602.15763",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2603.10165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2602.15763",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:2603.11137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.25562",
+          "target": "arxiv:1910.01108",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.10165",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.11137",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.26844",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.26844",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2604.13010",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2602.15763",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.11709",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2604.13010",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2602.15763",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2603.10165",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2603.11137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.03677",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2605.03677",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2606.15912",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:2602.15763",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:2504.11456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:1506.03099",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2605.06387",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:1503.02531",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2402.03300",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2403.13372",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2602.15763",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:2601.18734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2604.13010",
+          "target": "arxiv:1606.07947",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04172",
+          "target": "arxiv:2503.14476",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04172",
+          "target": "arxiv:2603.25562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04172",
+          "target": "arxiv:2505.09388",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04172",
+          "target": "arxiv:2602.15763",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04172",
+          "target": "arxiv:2306.13649",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04172",
+          "target": "arxiv:2605.26844",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.04172",
+          "target": "arxiv:2603.11137",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 436,
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2607.04434",
+      "nodes": [
+        {
+          "paper": {
+            "id": "arxiv:2607.04434",
+            "ids": {
+              "arxiv": "2607.04434",
+              "s2": "697fee3831e3bebd5052c607383bd42a0b50e9dd",
+              "openalex": "W7167635130"
+            },
+            "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+            "year": 2026,
+            "citations": 353,
+            "influential_citations": 110,
+            "is_review": false,
+            "tldr": "RoboDojo is introduced, a unified sim-and-real benchmark for comprehensive evaluation of generalist robot manipulation policies that integrates 30 policies into XPolicyLab and evaluates them on RoboDojo, establishing a public leaderboard and systematic analysis of current policy performance.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.04434",
+              "pdf": "https://arxiv.org/pdf/2607.04434"
+            }
+          },
+          "role": "pick"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2601.02456",
+            "ids": {
+              "arxiv": "2601.02456",
+              "doi": "10.48550/arxiv.2601.02456",
+              "s2": "14a08f3dc790992872957a2fe71d56e3a58b996e"
+            },
+            "title": "InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 84,
+            "influential_citations": 16,
+            "is_review": false,
+            "tldr": "This model employs a unified Mixture-of-Transformers architecture, coordinating three experts for scene understanding, visual foresight generation, and action execution, which shows that InternVLA-A1 consistently outperforms prior leading models.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2601.02456",
+              "pdf": "https://arxiv.org/pdf/2601.02456",
+              "doi": "https://doi.org/10.48550/arxiv.2601.02456"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.13705",
+            "ids": {
+              "arxiv": "2304.13705",
+              "doi": "10.48550/arxiv.2304.13705",
+              "s2": "91eb20f923ea3b0246868902aef4e9bea572b800"
+            },
+            "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+            "year": 2023,
+            "venue": "Robotics: Science and Systems Conference",
+            "citations": 3653,
+            "influential_citations": 475,
+            "is_review": false,
+            "tldr": "A low-cost system that performs end-to-end imitation learning directly from real demonstrations, collected with a custom teleoperation interface, and develops a simple yet novel algorithm, Action Chunking with Transformers (ACT), which learns a generative model over action sequences.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.13705",
+              "pdf": "https://arxiv.org/pdf/2304.13705",
+              "doi": "https://doi.org/10.48550/arxiv.2304.13705"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1910.10897",
+            "ids": {
+              "arxiv": "1910.10897",
+              "doi": "10.48550/arxiv.1910.10897",
+              "s2": "0bc855f84668b35cb65618d996d09f6e434d28c9"
+            },
+            "title": "Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning",
+            "year": 2019,
+            "venue": "Conference on Robot Learning",
+            "citations": 2105,
+            "influential_citations": 358,
+            "is_review": false,
+            "tldr": "An open-source simulated benchmark for meta-reinforcement learning and multi-task learning consisting of 50 distinct robotic manipulation tasks is proposed to make it possible to develop algorithms that generalize to accelerate the acquisition of entirely new, held-out tasks.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1910.10897",
+              "pdf": "https://arxiv.org/pdf/1910.10897",
+              "doi": "https://doi.org/10.48550/arxiv.1910.10897"
+            }
+          },
+          "role": "background"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2506.18088",
+            "ids": {
+              "arxiv": "2506.18088",
+              "doi": "10.48550/arxiv.2506.18088",
+              "s2": "1002f84d1b487e49d3bc2d353dfb77e1495d3c58"
+            },
+            "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 1224,
+            "influential_citations": 659,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.18088",
+              "pdf": "https://arxiv.org/pdf/2506.18088",
+              "doi": "https://doi.org/10.48550/arxiv.2506.18088"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2303.04137",
+            "ids": {
+              "arxiv": "2303.04137",
+              "doi": "10.1177/02783649241273668",
+              "s2": "bdba3bd30a49ea4c5b20b43dbd8f0eb59e9d80e2"
+            },
+            "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
+            "year": 2023,
+            "venue": "Robotics: Science and Systems Conference",
+            "citations": 6287,
+            "influential_citations": 1068,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2303.04137",
+              "pdf": "https://arxiv.org/pdf/2303.04137",
+              "doi": "https://doi.org/10.1177/02783649241273668"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2406.09246",
+            "ids": {
+              "arxiv": "2406.09246",
+              "doi": "10.48550/arxiv.2406.09246",
+              "s2": "8f9ceb5ffad8e7a066dfc9d9aaa5153b714740ee"
+            },
+            "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+            "year": 2024,
+            "venue": "Conference on Robot Learning",
+            "citations": 5584,
+            "influential_citations": 687,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2406.09246",
+              "pdf": "https://arxiv.org/pdf/2406.09246",
+              "doi": "https://doi.org/10.48550/arxiv.2406.09246"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.24164",
+            "ids": {
+              "arxiv": "2410.24164",
+              "doi": "10.48550/arxiv.2410.24164",
+              "s2": "7e7e59d2e247d99954081080ddd5aae93d10b9e0"
+            },
+            "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+            "year": 2024,
+            "venue": "arXiv.org",
+            "citations": 4827,
+            "influential_citations": 753,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.24164",
+              "pdf": "https://arxiv.org/pdf/2410.24164",
+              "doi": "https://doi.org/10.48550/arxiv.2410.24164"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2306.03310",
+            "ids": {
+              "arxiv": "2306.03310",
+              "doi": "10.48550/arxiv.2306.03310",
+              "s2": "98cfd7b1b29453c4e82536f5afdc6ddc58bbb1b3"
+            },
+            "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+            "year": 2023,
+            "venue": "Neural Information Processing Systems",
+            "citations": 3201,
+            "influential_citations": 807,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2306.03310",
+              "pdf": "https://arxiv.org/pdf/2306.03310",
+              "doi": "https://doi.org/10.48550/arxiv.2306.03310"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2503.14734",
+            "ids": {
+              "arxiv": "2503.14734",
+              "doi": "10.48550/arxiv.2503.14734",
+              "s2": "731c50b0d6af4c1cb8d95f506541681ea487973b"
+            },
+            "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 2410,
+            "influential_citations": 347,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2503.14734",
+              "pdf": "https://arxiv.org/pdf/2503.14734",
+              "doi": "https://doi.org/10.48550/arxiv.2503.14734"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2502.19645",
+            "ids": {
+              "arxiv": "2502.19645",
+              "doi": "10.48550/arxiv.2502.19645",
+              "s2": "5088b84507462bf725bb4898623d1dead4c6a206"
+            },
+            "title": "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success",
+            "year": 2025,
+            "venue": "Robotics",
+            "citations": 1658,
+            "influential_citations": 305,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2502.19645",
+              "pdf": "https://arxiv.org/pdf/2502.19645",
+              "doi": "https://doi.org/10.48550/arxiv.2502.19645"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "s2:69764fcc646e4c608ac08eeb4c784cf8465268d2",
+            "ids": {
+              "s2": "69764fcc646e4c608ac08eeb4c784cf8465268d2"
+            },
+            "title": "BEHAVIOR-1K: A Benchmark for Embodied AI with 1, 000 Everyday Activities and Realistic Simulation",
+            "year": 2022,
+            "venue": "Conference on Robot Learning",
+            "citations": 641,
+            "influential_citations": 75,
+            "is_review": true,
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/69764fcc646e4c608ac08eeb4c784cf8465268d2"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:1909.12271",
+            "ids": {
+              "arxiv": "1909.12271",
+              "doi": "10.1109/lra.2020.2974707",
+              "s2": "a2fdfda785b3a2a0178d174daa515377c531f222"
+            },
+            "title": "RLBench: The Robot Learning Benchmark & Learning Environment",
+            "year": 2019,
+            "venue": "IEEE Robotics and Automation Letters",
+            "citations": 1377,
+            "influential_citations": 188,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1909.12271",
+              "pdf": "https://arxiv.org/pdf/1909.12271",
+              "doi": "https://doi.org/10.1109/lra.2020.2974707"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2603.16666",
+            "ids": {
+              "arxiv": "2603.16666",
+              "doi": "10.48550/arxiv.2603.16666",
+              "s2": "b5be12ccbb037be57a1dbc03fbd43d379170055f"
+            },
+            "title": "Fast-WAM: Do World Action Models Need Test-time Future Imagination?",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 869,
+            "influential_citations": 300,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2603.16666",
+              "pdf": "https://arxiv.org/pdf/2603.16666",
+              "doi": "https://doi.org/10.48550/arxiv.2603.16666"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2112.03227",
+            "ids": {
+              "arxiv": "2112.03227",
+              "doi": "10.48550/arxiv.2112.03227",
+              "s2": "4be02694125b71876552900a53c85c47a2a83614"
+            },
+            "title": "CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks",
+            "year": 2021,
+            "venue": "IEEE Robotics and Automation Letters",
+            "citations": 1111,
+            "influential_citations": 182,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2112.03227",
+              "pdf": "https://arxiv.org/pdf/2112.03227",
+              "doi": "https://doi.org/10.48550/arxiv.2112.03227"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2506.01844",
+            "ids": {
+              "arxiv": "2506.01844",
+              "doi": "10.48550/arxiv.2506.01844",
+              "s2": "6ab4d113676d00e74b55e918fee4c7affaa8652f"
+            },
+            "title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 1045,
+            "influential_citations": 183,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2506.01844",
+              "pdf": "https://arxiv.org/pdf/2506.01844",
+              "doi": "https://doi.org/10.48550/arxiv.2506.01844"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2410.07864",
+            "ids": {
+              "arxiv": "2410.07864",
+              "doi": "10.48550/arxiv.2410.07864",
+              "s2": "41ba8127b73abd32051a89764cb976095b1dee94"
+            },
+            "title": "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation",
+            "year": 2024,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1284,
+            "influential_citations": 108,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2410.07864",
+              "pdf": "https://arxiv.org/pdf/2410.07864",
+              "doi": "https://doi.org/10.48550/arxiv.2410.07864"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2405.05941",
+            "ids": {
+              "arxiv": "2405.05941",
+              "doi": "10.48550/arxiv.2405.05941",
+              "s2": "202cc3fcea588cee37ffabcb0b5e145567109a66"
+            },
+            "title": "Evaluating Real-World Robot Manipulation Policies in Simulation",
+            "year": 2024,
+            "venue": "Conference on Robot Learning",
+            "citations": 881,
+            "influential_citations": 163,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2405.05941",
+              "pdf": "https://arxiv.org/pdf/2405.05941",
+              "doi": "https://doi.org/10.48550/arxiv.2405.05941"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2009.12293",
+            "ids": {
+              "arxiv": "2009.12293",
+              "doi": "10.48550/arxiv.2009.12293",
+              "s2": "cf34efc663284da131e747407ac3f389f898e471"
+            },
+            "title": "robosuite: A Modular Simulation Framework and Benchmark for Robot Learning",
+            "year": 2020,
+            "venue": "arXiv.org",
+            "citations": 1003,
+            "influential_citations": 86,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2009.12293",
+              "pdf": "https://arxiv.org/pdf/2009.12293",
+              "doi": "https://doi.org/10.48550/arxiv.2009.12293"
+            }
+          },
+          "role": "reference"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.07398",
+            "ids": {
+              "arxiv": "2609.07398",
+              "doi": "10.48550/arxiv.2609.07398",
+              "s2": "a6613a1d16827e567f619d15b8088d8933a44ec2"
+            },
+            "title": "OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 192,
+            "influential_citations": 47,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.07398",
+              "pdf": "https://arxiv.org/pdf/2609.07398",
+              "doi": "https://doi.org/10.48550/arxiv.2609.07398"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.24170",
+            "ids": {
+              "arxiv": "2609.24170",
+              "doi": "10.48550/arxiv.2609.24170",
+              "s2": "2691fcca03cc89f0203bc682d4516c682d56cfa0"
+            },
+            "title": "An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 167,
+            "influential_citations": 35,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.24170",
+              "pdf": "https://arxiv.org/pdf/2609.24170",
+              "doi": "https://doi.org/10.48550/arxiv.2609.24170"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2607.15330",
+            "ids": {
+              "arxiv": "2607.15330",
+              "doi": "10.48550/arxiv.2607.15330",
+              "s2": "0469f16cd7600b3475e241b6a73269179094a186"
+            },
+            "title": "Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 147,
+            "influential_citations": 34,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2607.15330",
+              "pdf": "https://arxiv.org/pdf/2607.15330",
+              "doi": "https://doi.org/10.48550/arxiv.2607.15330"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.01939",
+            "ids": {
+              "arxiv": "2610.01939",
+              "doi": "10.48550/arxiv.2610.01939",
+              "s2": "86cf3e5b3dddeeec91a477662183eb6ee5087d07"
+            },
+            "title": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 107,
+            "influential_citations": 24,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.01939",
+              "pdf": "https://arxiv.org/pdf/2610.01939",
+              "doi": "https://doi.org/10.48550/arxiv.2610.01939"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.10270",
+            "ids": {
+              "arxiv": "2610.10270",
+              "doi": "10.48550/arxiv.2610.10270",
+              "s2": "1a49991c0cea0b2668d605b0d170b5ebd44e3946"
+            },
+            "title": "Video Prediction Policy 2: Predict Better, Act Better",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 89,
+            "influential_citations": 10,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.10270",
+              "pdf": "https://arxiv.org/pdf/2610.10270",
+              "doi": "https://doi.org/10.48550/arxiv.2610.10270"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.18562",
+            "ids": {
+              "arxiv": "2611.18562",
+              "s2": "70d0feae86b84027c2975e73ed66b38854f5a424"
+            },
+            "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+            "year": 2026,
+            "citations": 69,
+            "influential_citations": 22,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.18562",
+              "pdf": "https://arxiv.org/pdf/2611.18562"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2611.01560",
+            "ids": {
+              "arxiv": "2611.01560",
+              "s2": "b2626800b91d890fc5b28e8a6ef69f4bc40c0bf3"
+            },
+            "title": "Democratizing Robot-Use Agents: A Unified Harness with Open Models",
+            "year": 2026,
+            "citations": 66,
+            "influential_citations": 12,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2611.01560",
+              "pdf": "https://arxiv.org/pdf/2611.01560"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2612.06021",
+            "ids": {
+              "arxiv": "2612.06021",
+              "s2": "2f9e92c4ed8d5fad53abb050c76c58348b8b4740"
+            },
+            "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+            "year": 2026,
+            "citations": 56,
+            "influential_citations": 14,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2612.06021",
+              "pdf": "https://arxiv.org/pdf/2612.06021"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.22966",
+            "ids": {
+              "arxiv": "2609.22966",
+              "doi": "10.48550/arxiv.2609.22966",
+              "s2": "d659435a32f31cb4fd665c3d66b708c2c9826c01"
+            },
+            "title": "Transferring the Intelligence of VLMs to Robotic Control",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 53,
+            "influential_citations": 13,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.22966",
+              "pdf": "https://arxiv.org/pdf/2609.22966",
+              "doi": "https://doi.org/10.48550/arxiv.2609.22966"
+            }
+          },
+          "role": "citing"
+        },
+        {
+          "paper": {
+            "id": "arxiv:2610.18867",
+            "ids": {
+              "arxiv": "2610.18867",
+              "doi": "10.48550/arxiv.2610.18867",
+              "s2": "3cc768d806622292a5ab5badf69ab4c0b974973f"
+            },
+            "title": "EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence",
+            "year": 2026,
+            "venue": "arXiv.org",
+            "citations": 50,
+            "influential_citations": 7,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2610.18867",
+              "pdf": "https://arxiv.org/pdf/2610.18867",
+              "doi": "https://doi.org/10.48550/arxiv.2610.18867"
+            }
+          },
+          "role": "citing"
+        }
+      ],
+      "edges": [
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2601.02456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:1910.10897",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2503.14734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2502.19645",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "s2:69764fcc646e4c608ac08eeb4c784cf8465268d2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:1909.12271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2603.16666",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2112.03227",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2506.01844",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2410.07864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2405.05941",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.04434",
+          "target": "arxiv:2009.12293",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.15330",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.18562",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.01560",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06021",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.22966",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18867",
+          "target": "arxiv:2607.04434",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.02456",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.02456",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.02456",
+          "target": "arxiv:2112.03227",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.02456",
+          "target": "arxiv:1909.12271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.02456",
+          "target": "arxiv:2503.14734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2601.02456",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1910.10897",
+          "target": "arxiv:1909.12271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2410.07864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2009.12293",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:1910.10897",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2112.03227",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2502.19645",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.18088",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2406.09246",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2406.09246",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2406.09246",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.24164",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.24164",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.24164",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.03310",
+          "target": "arxiv:1910.10897",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.03310",
+          "target": "s2:69764fcc646e4c608ac08eeb4c784cf8465268d2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.03310",
+          "target": "arxiv:2009.12293",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2306.03310",
+          "target": "arxiv:1909.12271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14734",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14734",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14734",
+          "target": "arxiv:1909.12271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14734",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2503.14734",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.19645",
+          "target": "arxiv:2410.07864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.19645",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.19645",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.19645",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.19645",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2502.19645",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:1909.12271",
+          "target": "arxiv:1910.10897",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.16666",
+          "target": "arxiv:2410.07864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.16666",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.16666",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.16666",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.16666",
+          "target": "arxiv:2503.14734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.16666",
+          "target": "arxiv:2506.01844",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2603.16666",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2112.03227",
+          "target": "arxiv:1910.10897",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.01844",
+          "target": "arxiv:1910.10897",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.01844",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.01844",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.01844",
+          "target": "arxiv:2503.14734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.01844",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.01844",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2506.01844",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.07864",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.07864",
+          "target": "arxiv:2112.03227",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.07864",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2410.07864",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2405.05941",
+          "target": "arxiv:2009.12293",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2405.05941",
+          "target": "arxiv:1910.10897",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2405.05941",
+          "target": "arxiv:2112.03227",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2405.05941",
+          "target": "arxiv:1909.12271",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2405.05941",
+          "target": "s2:69764fcc646e4c608ac08eeb4c784cf8465268d2",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2405.05941",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2601.02456",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2607.15330",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2503.14734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2502.19645",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2603.16666",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.07398",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2611.01560",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.24170",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.15330",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.15330",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.15330",
+          "target": "arxiv:2503.14734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.15330",
+          "target": "arxiv:2502.19645",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.15330",
+          "target": "arxiv:2603.16666",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.15330",
+          "target": "arxiv:2303.04137",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2607.15330",
+          "target": "arxiv:2410.07864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2610.10270",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2609.24170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.01939",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2607.15330",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2603.16666",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2609.07398",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2410.07864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2304.13705",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.10270",
+          "target": "arxiv:2609.24170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.18562",
+          "target": "arxiv:2610.01939",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.18562",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.18562",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.18562",
+          "target": "arxiv:2609.24170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.18562",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.18562",
+          "target": "arxiv:2611.01560",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.01560",
+          "target": "arxiv:2610.01939",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.01560",
+          "target": "arxiv:2609.22966",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.01560",
+          "target": "arxiv:2609.24170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2611.01560",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06021",
+          "target": "arxiv:2610.01939",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06021",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06021",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06021",
+          "target": "arxiv:2306.03310",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06021",
+          "target": "arxiv:2611.18562",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06021",
+          "target": "arxiv:2503.14734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06021",
+          "target": "arxiv:2609.24170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2612.06021",
+          "target": "arxiv:2611.01560",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.22966",
+          "target": "arxiv:2410.07864",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.22966",
+          "target": "arxiv:2506.18088",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.22966",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.22966",
+          "target": "arxiv:2607.15330",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.22966",
+          "target": "arxiv:2503.14734",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.22966",
+          "target": "arxiv:2603.16666",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.22966",
+          "target": "arxiv:2609.24170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2609.22966",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18867",
+          "target": "arxiv:2410.24164",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18867",
+          "target": "arxiv:2609.22966",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18867",
+          "target": "arxiv:2609.24170",
+          "kind": "cites"
+        },
+        {
+          "source": "arxiv:2610.18867",
+          "target": "arxiv:2406.09246",
+          "kind": "cites"
+        }
+      ],
+      "citing_seen": 353,
+      "errors": []
+    }
+  ]
+}
