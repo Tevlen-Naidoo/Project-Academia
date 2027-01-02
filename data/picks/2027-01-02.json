@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:24:22.168937Z",
+  "candidates_file": "candidates/2027-01-02.json",
+  "light_day": false,
+  "notes": [],
+  "picks": [
+    {
+      "rank": 1,
+      "slot": "open",
+      "topic": "ai",
+      "funnel": "fresh",
+      "score": 0.9038,
+      "adjusted": 0.7682,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.7978,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.5714,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "4 upvotes on Hugging Face · Accepted at ICLR 2027",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.47551",
+        "ids": {
+          "arxiv": "2612.47551",
+          "doi": null,
+          "s2": "8955214cd258bbe993f9c9b2c84acd186ed8ae4d",
+          "openalex": "W7255281105"
+        },
+        "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+        "authors": [
+          {
+            "name": "Seongyun Lee",
+            "affiliation": null
+          },
+          {
+            "name": "Gangwoo Kim",
+            "affiliation": null
+          },
+          {
+            "name": "Çağatay Demiralp",
+            "affiliation": null
+          },
+          {
+            "name": "Suvodeep Majumder",
+            "affiliation": null
+          },
+          {
+            "name": "Konstantinos Kanellis",
+            "affiliation": null
+          },
+          {
+            "name": "Song Feng",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replanning raises success by 12 points where DECAF requests it and by only one point where it continues.",
+        "tldr": "This work compares DECAF with baselines selected under equal tuning budgets, and shows why selective repair can help, and compares DECAF with baselines selected under equal tuning budgets on five benchmarks.",
+        "topics": [
+          "ai",
+          "nlp"
+        ],
+        "source_categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "dates": {
+          "first_seen": "2027-01-02",
+          "submitted": "2026-12-30",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR 2027",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 4,
+          "hf_comments": 2,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.47551",
+          "pdf": "https://arxiv.org/pdf/2612.47551",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2027-01-02T10:21:21.567009Z"
+      }
+    },
+    {
+      "rank": 2,
+      "slot": "open",
+      "topic": "vision",
+      "funnel": "fresh",
+      "score": 0.8921,
+      "adjusted": 0.7583,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.8474,
+          "weight": 0.4,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 0.8,
+          "weight": 0.3,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.0,
+          "weight": 0.1,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.4286,
+          "weight": 0.2,
+          "known": true
+        }
+      ],
+      "reason": "9 upvotes on Hugging Face · Accepted at ICLR",
+      "repick": false,
+      "paper": {
+        "id": "arxiv:2612.47029",
+        "ids": {
+          "arxiv": "2612.47029",
+          "doi": null,
+          "s2": "a385636e820ea1c14f770ddf7e0f83fe5ecf3f68",
+          "openalex": "W7255266958"
+        },
+        "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+        "authors": [
+          {
+            "name": "Yifei Li",
+            "affiliation": null
+          },
+          {
+            "name": "Jihang Wu",
+            "affiliation": null
+          },
+          {
+            "name": "Yanran Zhang",
+            "affiliation": null
+          },
+          {
+            "name": "Yu Zheng",
+            "affiliation": null
+          },
+          {
+            "name": "Lei Chen",
+            "affiliation": null
+          },
+          {
+            "name": "Jie Zhou",
+            "affiliation": null
+          },
+          {
+            "name": "Jiwen Lu",
+            "affiliation": null
+          }
+        ],
+        "abstract": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a language-model agent records a hypothesis and predicted outcome; the revision is then measured across image sources and processed copies of the same images, with controlled revisions compared against their parents. Persistent experimental lineages link each outcome to its prediction, so later revisions build on accumulated evidence. The discovered detector reaches 94.34% mean balanced accuracy across 12 public benchmarks, exceeding the strongest published detector by 9.12 percentage points; it ranks first on nine, including all four excluded from search, where it reduces mean balanced error by 55% relative to the best published result. With the same backbone and training data, it exceeds standard adaptation by 4.14 points overall and outperforms three transplanted state-of-the-art recipes on every benchmark.",
+        "tldr": "ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs, is introduced, an agentic framework for hypothesis-driven evolution of detector programs that outperforms three transplanted state-of-the-art recipes on every benchmark.",
+        "topics": [
+          "vision",
+          "image-processing"
+        ],
+        "source_categories": [
+          "cs.CV"
+        ],
+        "dates": {
+          "first_seen": "2027-01-02",
+          "submitted": "2026-12-29",
+          "published": null
+        },
+        "publication": {
+          "status": "accepted",
+          "venue": "ICLR",
+          "venue_type": null,
+          "evidence": "arxiv_comment"
+        },
+        "citations": {
+          "total": 0,
+          "influential": 0,
+          "last_12_months": null,
+          "per_month": 0.0,
+          "by_year": {}
+        },
+        "buzz": {
+          "hf_upvotes": 9,
+          "hf_comments": 1,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2612.47029",
+          "pdf": "https://arxiv.org/pdf/2612.47029",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "fresh"
+        ],
+        "fetched_at": "2027-01-02T10:21:21.567009Z"
+      }
+    },
+    {
+      "rank": 3,
+      "slot": "open",
+      "topic": "theory",
+      "funnel": "waves",
+      "score": 0.9151,
+      "adjusted": 0.7321,
+      "breakdown": [
+        {
+          "signal": "buzz",
+          "value": 0.0,
+          "weight": 0.15,
+          "known": true
+        },
+        {
+          "signal": "status",
+          "value": 1.0,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "citation_speed",
+          "value": 0.8333,
+          "weight": 0.45,
+          "known": true
+        },
+        {
+          "signal": "influential",
+          "value": 0.8333,
+          "weight": 0.2,
+          "known": true
+        },
+        {
+          "signal": "recency",
+          "value": 0.0,
+          "weight": 0.0,
+          "known": true
+        }
+      ],
+      "reason": "20 citations, about 5 a month · Published in Electron. Colloquium Comput. Complex.",
+      "repick": true,
+      "paper": {
+        "id": "arxiv:2609.05870",
+        "ids": {
+          "arxiv": "2609.05870",
+          "doi": null,
+          "s2": "95604451a5163580ffb20451e3cc6dcf609ae99b",
+          "openalex": "W7212063356"
+        },
+        "title": "Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed-Solomon Codes",
+        "authors": [
+          {
+            "name": "Fernando Granha Jeronimo",
+            "affiliation": null
+          }
+        ],
+        "abstract": "We give a unified hidden-derivative framework for list decoding and mutual correlated agreement of ordinary Reed--Solomon codes over prime fields, on arbitrary prescribed evaluation sets. For every fixed slack $γ>0$, every sufficiently large block length $n$, every prime $q\\ge n$, and every dimension $1\\le k\\le(1-γ)n$, a deterministic algorithm finds all codewords within relative distance $1-k/n-γ$ in $q^{O_γ(1)}$ time. The final list has size $n^{O_γ(1)}$, independently of $q$. Both statements extend to bounded-input-list recovery, with constants depending additionally on the input-list bound. For every fixed curve degree $\\ell$, at most $n^{O_{γ,\\ell}(1)}$ parameters on a curve $f_0+zf_1+\\cdots+z^\\ell f_\\ell$ admit a nearby codeword whose exact agreement support is not a maximal jointly explained support of the coefficient words. For lines this gives MCA error $n^{O_γ(1)}/q$, with no proximity loss. The interpolation stage reparameterizes and optimizes the hidden-derivative construction of Brakensiek, Chen, Putterman, Zhang, and Zheng; differential root enumeration uses Kopparty's algorithm. We then prove that a specialization-safe differential equation has a cover by constant-dimensional varieties of polynomial cumulative degree, outside polynomially many parameter values. Intersecting these varieties with equations from the full agreement support yields both the field-size-independent list bound and exact-support MCA.",
+        "tldr": "The interpolation stage reparameterizes and optimizes the hidden-derivative construction of Brakensiek, Chen, Putterman, Zhang, and Zheng; differential root enumeration uses Kopparty's algorithm.",
+        "topics": [
+          "theory"
+        ],
+        "source_categories": [],
+        "dates": {
+          "first_seen": "2027-01-02",
+          "submitted": "2026-09-05",
+          "published": "2026-09-05"
+        },
+        "publication": {
+          "status": "published",
+          "venue": "Electron. Colloquium Comput. Complex.",
+          "venue_type": null,
+          "evidence": "s2_venue"
+        },
+        "citations": {
+          "total": 20,
+          "influential": 12,
+          "last_12_months": 25,
+          "per_month": 5.116,
+          "by_year": {
+            "2026": 25
+          }
+        },
+        "buzz": {
+          "hf_upvotes": null,
+          "hf_comments": null,
+          "hn_points": null,
+          "hn_comments": null,
+          "awards": []
+        },
+        "links": {
+          "abstract_page": "https://arxiv.org/abs/2609.05870",
+          "pdf": "https://arxiv.org/pdf/2609.05870",
+          "doi": null,
+          "code": null
+        },
+        "funnel": [
+          "waves"
+        ],
+        "fetched_at": "2027-01-02T10:21:21.567009Z"
+      }
+    }
+  ]
+}

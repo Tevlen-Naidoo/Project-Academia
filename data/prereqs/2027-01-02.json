@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:24:26.715167Z",
+  "picks": [
+    {
+      "pick_id": "arxiv:2612.47551",
+      "pick_title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "source": "s2",
+      "references_seen": 38,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2010.03768",
+            "ids": {
+              "arxiv": "2010.03768",
+              "doi": "10.48550/arxiv.2010.03768",
+              "s2": "398a0625e8707a0b41ac58eaec51e8feb87dd7cb"
+            },
+            "title": "ALFWorld: Aligning Text and Embodied Environments for Interactive Learning",
+            "year": 2020,
+            "venue": "International Conference on Learning Representations",
+            "citations": 1766,
+            "influential_citations": 401,
+            "is_review": false,
+            "tldr": "ALFWorld, a simulator that enables agents to learn abstract, text-based policies in TextWorld and then execute goals from the ALFRED benchmark in a rich visual environment, enables the creation of a new BUTLER agent whose abstract knowledge corresponds directly to concrete, visually grounded actions.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2010.03768",
+              "pdf": "https://arxiv.org/pdf/2010.03768",
+              "doi": "https://doi.org/10.48550/arxiv.2010.03768"
+            }
+          },
+          "label": "background",
+          "score": 6.9,
+          "reasons": [
+            "Influential reference for this paper",
+            "1.8k citations"
+          ],
+          "quote": "We evaluate multi-application tool use on AppWorld (Trivedi et al., 2024), household tasks on ALFWorld (Shridhar et al., 2020), puzzle solving on Sokoban (Racanière et al., 2017), multi-hop question answering on MuSiQue (Trivedi et al., 2022) and financial analysis on MCP-Universe (Luo et al., 2025…",
+          "supports": [
+            "arxiv:2612.47551"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:1707.06203",
+            "ids": {
+              "arxiv": "1707.06203",
+              "doi": "10.48550/arxiv.1707.06203",
+              "s2": "600bfe5f0597ebd84898f0c4270ddfb3750594f5"
+            },
+            "title": "Imagination-Augmented Agents for Deep Reinforcement Learning",
+            "year": 2017,
+            "venue": "Neural Information Processing Systems",
+            "citations": 612,
+            "influential_citations": 35,
+            "is_review": false,
+            "tldr": "Imagination-Augmented Agents (I2As), a novel architecture for deep reinforcement learning combining model-free and model-based aspects, shows improved data efficiency, performance, and robustness to model misspecification compared to several baselines.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/1707.06203",
+              "pdf": "https://arxiv.org/pdf/1707.06203",
+              "doi": "https://doi.org/10.48550/arxiv.1707.06203"
+            }
+          },
+          "label": "background",
+          "score": 6.008,
+          "reasons": [
+            "Influential reference for this paper",
+            "612 citations"
+          ],
+          "quote": "We evaluate multi-application tool use on AppWorld (Trivedi et al., 2024), household tasks on ALFWorld (Shridhar et al., 2020), puzzle solving on Sokoban (Racanière et al., 2017), multi-hop question answering on MuSiQue (Trivedi et al., 2022) and financial analysis on MCP-Universe (Luo et al., 2025…",
+          "supports": [
+            "arxiv:2612.47551"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2508.14704",
+            "ids": {
+              "arxiv": "2508.14704",
+              "doi": "10.48550/arxiv.2508.14704",
+              "s2": "6935b713ca7e42dfa2ec93b0adacc16b291edc1d"
+            },
+            "title": "MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers",
+            "year": 2025,
+            "venue": "arXiv.org",
+            "citations": 147,
+            "influential_citations": 30,
+            "is_review": false,
+            "tldr": "MCP-Universe is introduced, the first comprehensive benchmark specifically designed to evaluate LLMs in realistic and hard tasks through interaction with real-world MCP servers, and implements execution-based evaluators, including format evaluators for agent format compliance, static evaluators for time-invariant content matching, and dynamic evaluators that automatically retrieve real-time ground truth for temporally sensitive tasks.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.14704",
+              "pdf": "https://arxiv.org/pdf/2508.14704",
+              "doi": "https://doi.org/10.48550/arxiv.2508.14704"
+            }
+          },
+          "label": "background",
+          "score": 5.482,
+          "reasons": [
+            "Influential reference for this paper",
+            "147 citations"
+          ],
+          "quote": "MCP-Universe: the benchmark’s own graded success signal.",
+          "supports": [
+            "arxiv:2612.47551"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2612.47029",
+      "pick_title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+      "source": "s2",
+      "references_seen": 37,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "arxiv:2505.14359",
+            "ids": {
+              "arxiv": "2505.14359",
+              "doi": "10.48550/arxiv.2505.14359",
+              "s2": "f462846f364767d0f8eccd5957a9a34ed1363545"
+            },
+            "title": "Dual Data Alignment Makes AI-Generated Image Detector Easier Generalizable",
+            "year": 2025,
+            "venue": "Neural Information Processing Systems",
+            "citations": 111,
+            "influential_citations": 26,
+            "is_review": false,
+            "tldr": "Dual Data Alignment (DDA), which aligns both the pixel and frequency domains, is proposed and demonstrated that a detector trained exclusively on DDA-aligned MSCOCO could improve across 8 diverse benchmarks by a non-trivial margin, highlighting the improved generalizability of unbiased detectors.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2505.14359",
+              "pdf": "https://arxiv.org/pdf/2505.14359",
+              "doi": "https://doi.org/10.48550/arxiv.2505.14359"
+            }
+          },
+          "label": "background",
+          "score": 5.355,
+          "reasons": [
+            "Influential reference for this paper",
+            "111 citations"
+          ],
+          "quote": "We evaluate JPEG recompression, resizing, and Gaussian blur, following the three perturbation families studied by DDA (Chen et al., 2025).",
+          "supports": [
+            "arxiv:2612.47029"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2304.07193",
+            "ids": {
+              "arxiv": "2304.07193",
+              "doi": "10.48550/arxiv.2304.07193",
+              "s2": "5a9cb1b3dc4655218b3deeaf4a2417a9a8cd0891"
+            },
+            "title": "DINOv2: Learning Robust Visual Features without Supervision",
+            "year": 2023,
+            "venue": "Trans. Mach. Learn. Res.",
+            "citations": 14517,
+            "influential_citations": 2000,
+            "is_review": false,
+            "tldr": "This work revisits existing approaches and combines different techniques to scale the pretraining in terms of data and model size, and proposes an automatic pipeline to build a dedicated, diverse, and curated image dataset instead of uncurated data, as typically done in the self-supervised literature.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2304.07193",
+              "pdf": "https://arxiv.org/pdf/2304.07193",
+              "doi": "https://doi.org/10.48550/arxiv.2304.07193"
+            }
+          },
+          "label": "background",
+          "score": 4.98,
+          "reasons": [
+            "15k citations"
+          ],
+          "quote": "DINOv2-L (Oquab et al., 2024) gains the most in J , while DINOv3-H retains the strongest endpoint: search complements a strong initial representation.",
+          "supports": [
+            "arxiv:2612.47029"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2508.10104",
+            "ids": {
+              "arxiv": "2508.10104",
+              "s2": "b49c1adc847c8e2cb9f1b97358366e4887e532ce"
+            },
+            "title": "DINOv3",
+            "year": 2025,
+            "citations": 2730,
+            "influential_citations": 476,
+            "is_review": false,
+            "tldr": "This technical report introduces DINOv3, a major milestone toward realizing the promise of eliminating the need for manual data annotation, and introduces a new method called Gram anchoring, which effectively addresses the known yet unsolved issue of dense feature maps degrading during long training schedules.",
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2508.10104",
+              "pdf": "https://arxiv.org/pdf/2508.10104"
+            }
+          },
+          "label": "background",
+          "score": 4.088,
+          "reasons": [
+            "2.7k citations"
+          ],
+          "supports": [
+            "arxiv:2612.47029"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "pick_id": "arxiv:2609.05870",
+      "pick_title": "Algorithmic List Decoding at Capacity and Optimal Proximity Gaps for Reed-Solomon Codes",
+      "source": "s2",
+      "references_seen": 30,
+      "prerequisites": [
+        {
+          "paper": {
+            "id": "doi:10.4086/toc.2015.v011a005",
+            "ids": {
+              "doi": "10.4086/toc.2015.v011a005",
+              "s2": "3dc79c3cab5df78e80b70536d2ad42f9f0ac9dec"
+            },
+            "title": "List-Decoding Multiplicity Codes",
+            "year": 2012,
+            "venue": "Theory of Computing",
+            "citations": 116,
+            "influential_citations": 16,
+            "is_review": false,
+            "tldr": "It is shown that univariate multiplicity codes of rate R over fields of prime order can be list-decoded from a (1 R e) fraction of errors in polynomial time (for constant R;e).",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/3dc79c3cab5df78e80b70536d2ad42f9f0ac9dec",
+              "doi": "https://doi.org/10.4086/toc.2015.v011a005"
+            }
+          },
+          "label": "background",
+          "score": 5.27,
+          "reasons": [
+            "Influential reference for this paper",
+            "116 citations"
+          ],
+          "quote": "The nonsingular Taylor lifting and the singular reduction by a highest-variable partial derivative follow Kopparty [Kop15, Section 4.2, Theorem 4.4 and the proof of Theorem 4.3].",
+          "supports": [
+            "arxiv:2609.05870"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "arxiv:2609.08005",
+            "ids": {
+              "arxiv": "2609.08005",
+              "doi": "10.48550/arxiv.2609.08005",
+              "s2": "ad29a36a5e48a74f0e28961b217596f2f3faa10b"
+            },
+            "title": "Algorithmic List Decoding of Reed-Solomon Codes up to Capacity in the Low-Rate Regime",
+            "year": 2026,
+            "venue": "Electron. Colloquium Comput. Complex.",
+            "citations": 20,
+            "influential_citations": 4,
+            "is_review": false,
+            "links": {
+              "abstract_page": "https://arxiv.org/abs/2609.08005",
+              "pdf": "https://arxiv.org/pdf/2609.08005",
+              "doi": "https://doi.org/10.48550/arxiv.2609.08005"
+            }
+          },
+          "label": "background",
+          "score": 4.407,
+          "reasons": [
+            "Influential reference for this paper",
+            "20 citations"
+          ],
+          "quote": "The construction follows the hidden-derivative mechanism of Brakensiek, Chen, Putterman, Zhang, and Zheng [BCPZZ26].",
+          "supports": [
+            "arxiv:2609.05870"
+          ],
+          "chain": []
+        },
+        {
+          "paper": {
+            "id": "s2:deb34a26594db07d13b19e497521b052d129c5ad",
+            "ids": {
+              "s2": "deb34a26594db07d13b19e497521b052d129c5ad"
+            },
+            "title": "Polynomial Codes Over Certain Finite Fields",
+            "year": 2017,
+            "citations": 1631,
+            "influential_citations": 108,
+            "is_review": false,
+            "tldr": "A programmable logic device as may be used in a communication System device Such as a digital Subscriber line modem to perform Reed-Solomon decoding upon a received frame of digital values is disclosed.",
+            "links": {
+              "abstract_page": "https://www.semanticscholar.org/paper/deb34a26594db07d13b19e497521b052d129c5ad"
+            }
+          },
+          "label": "background",
+          "score": 3.589,
+          "reasons": [
+            "1.6k citations"
+          ],
+          "supports": [
+            "arxiv:2609.05870"
+          ],
+          "chain": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
